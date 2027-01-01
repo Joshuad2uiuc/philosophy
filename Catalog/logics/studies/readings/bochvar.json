@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574b58e03c57",
+  "title": "Bochvar’s weak Kleene logic (B₃)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values: gaps and gluts",
+      "role": "João Marcos, Adam Přenosil and Paul Egré present the weak Kleene tables and the truth preservation rule for Bochvar’s B₃."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-574a839e7c92",
+      "access": "direct",
+      "locator": "Table 1, p. 167, and §4, p. 174 (PDF p. 189)",
+      "role": "Ciuni and Carrara compare the two directions of atom inclusion. Their summary of Bochvar consequence on p. 174 omits the exception for unsatisfiable premises required by the truth preservation rule used here."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d39a94ae74",
+      "access": "direct",
+      "locator": "§1, pp. 1–2",
+      "role": "The authors connect Bochvar logic to right variable inclusion and distinguish a separate route to consequence through inconsistent premises."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "An undefined atom makes every formula containing it undefined. B₃ requires a true conclusion whenever all premises are true. For classically satisfiable premises, this amounts to classical entailment with every atom of the conclusion present in the premises."
+    },
+    {
+      "role": "Scope",
+      "claim": "The test covers single conclusions built with negation, conjunction and disjunction. When the premises have no classical model, every conclusion follows even if it introduces a fresh atom."
+    }
+  ]
+}

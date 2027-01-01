@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-982d797de59e",
+  "title": "Avicenna on reversing a negative premise",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-982bda7cf67b",
+      "access": "direct",
+      "locator": "§3.1.1, Modality and reading, with Appendix A, rows for referential one-sided absoluteness and descriptional unrestricted perpetuity",
+      "role": "Riccardo Strobino distinguishes a person or thing throughout its existence from that same individual while a given description applies."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-982bda7cf67b",
+      "access": "direct",
+      "locator": "§4.3, Conversion of Categorical Propositions",
+      "role": "Strobino gives the animal and sleep example for the failure of conversion. The two-time cat model makes that failure explicit."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-982bda7cf67b",
+      "access": "direct",
+      "locator": "§5.1.1, Categorical syllogistic, second figure in the table of modal combinations and discussion of conversion",
+      "role": "The second figure has the same predicate in both premises. Our test isolates the role of conversion in a single form, later called Cesare."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9825c1eb8ffc",
+      "access": "direct",
+      "locator": "§6, The Categorical Syllogistic, discussion of Cesare at al-Qiyās 114–115",
+      "role": "Chatti presents the qualified form in which both premises concern what holds while each subject description applies."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-982cd6394576",
+      "access": "direct",
+      "locator": "Chapter 6, pp. 156–157, especially text 6.14, translation of Qiyās II.1, 75.4–76.4",
+      "role": "Avicenna contrasts the ordinary scientific reading of a negative premise with a weaker one. His example of white and black motivates the changing sample."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The same individuals exist throughout the times under consideration. A subject term picks out anyone to whom it applies at least once. We distinguish failing to hold at all times from never holding while another description applies."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are temporal tests of selected categorical inferences. They do not interpret necessity as permanence or reconstruct all of Avicenna’s modal syllogistic."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-981743ffdde4",
+  "title": "Must a modifier of modifiers also modify nouns directly? Yes if the empty word is available as a modifier. Exclude it and take nouns of length one or at least three. A one-letter word can modify modifiers but fails on a one-letter noun.",
+  "reading": "01a2cf9e-97f6-7300-b434-981470d3270c",
+  "declaration": "Philosophy.Logic.Studies.Resources.Lambek.modifier_boundary"
+}

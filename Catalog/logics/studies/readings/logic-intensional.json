@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab32733d21eb",
+  "title": "Intensional logic and the scope of possibility",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3052b333b8",
+      "access": "direct",
+      "locator": "§3.4, The Semantics Formally, equations (2)–(4)",
+      "role": "Melvin Fitting gives the implication from local rigidity to agreement between the two scopes in first-order intensional logic."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3052b333b8",
+      "access": "direct",
+      "locator": "§3.4.2, Possible Extra Requirements, equations (16)–(17) and the following choice schema",
+      "role": "Fitting separates naming every object at a state from having a concept that selects witnesses across states."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3167e443a2",
+      "access": "direct",
+      "locator": "§5.1, De Re/De Dicto Difficulties, author’s manuscript at https://id144254.securedata.net/melvinfitting/bookspapers/pdf/papers/foil.pdf",
+      "role": "The two readings of possibility differ in where the object of predication is selected."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "An individual concept picks one object at each world from a fixed domain. A de re reading follows the present object into an accessible world. A de dicto reading looks up the description there."
+    },
+    {
+      "role": "Scope",
+      "claim": "This fragment uses total concepts. The converse test ranges over all world-sensitive properties, which may exceed those expressible in a particular language."
+    }
+  ]
+}

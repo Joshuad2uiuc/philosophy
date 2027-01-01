@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e06512a80b68",
+  "title": "Rescher–Manor consequence from maximal consistent subsets",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.2, Non-Adjunctive Systems",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber give the inclusion test for maximality and the inference from one such subset."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e064349a5bcc",
+      "access": "direct",
+      "locator": "Abstract",
+      "role": "Rescher and Manor distinguish weak consequence from at least one maximal consistent subset and inevitable consequence from every such subset."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Four reports say that the sensor is online and detects smoke, that it is online and smoke implies an alarm, that it is offline, and that it is raining. A weak consequence follows classically from some consistent subset to which no further report can be added consistently."
+    },
+    {
+      "role": "Scope",
+      "claim": "Each compound report is indivisible. All assignments to the four Boolean facts are available. The example compares weak and inevitable consequence without ranking reports by credibility."
+    }
+  ]
+}

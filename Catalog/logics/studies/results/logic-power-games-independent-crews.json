@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e088789dfef3",
+  "title": "Can two pump crews secure both pumps if one controls the main selector and the other controls backup power? Yes. Each crew starts its local pump. The north crew selects north on the main supply while the south crew enables backup.",
+  "reading": "01a2cf9e-97f0-7466-b194-e086f7b69f83",
+  "declaration": "Philosophy.Logic.Studies.Games.independent_crews"
+}

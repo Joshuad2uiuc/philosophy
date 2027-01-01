@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-80250db7d190",
+  "title": "Relevance logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80237095dc6d",
+      "access": "direct",
+      "locator": "§1, Semantics for Relevant Implication",
+      "role": "Edwin Mares gives Routley and Meyer’s ternary clause, credits Urquhart’s precursor and explains how symmetry affects application."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80249eadd979",
+      "access": "direct",
+      "locator": "§1, Models for relevant logics, pp. 2–3",
+      "role": "Restall presents Alasdair Urquhart’s combination of information points and evaluation at zero in the implicational fragment of R."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Propositions are sets of points. At a point x, A → B requires that combining x with every A point yields a B point. Test validity at a neutral point. The two-point example combines Boolean values by disjunction."
+    },
+    {
+      "role": "Scope",
+      "claim": "This study uses the functional case of ternary semantics for implication. It varies the algebraic laws individually. Only the associative, commutative and idempotent examples are semilattices. It makes no completeness claim for a full relevance logic."
+    }
+  ]
+}

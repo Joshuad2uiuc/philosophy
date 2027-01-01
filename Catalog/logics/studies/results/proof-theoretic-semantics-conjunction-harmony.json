@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e0943017f562",
+  "title": "What happens if we build a conjunction and immediately ask for one side? We can return the corresponding input proof directly. This works even inside nested proofs. Conversely, projecting both sides from a given conjunction supplies everything needed to introduce it again.",
+  "reading": "01a2cf9e-97f0-7466-b194-e09370091ca4",
+  "declaration": "Philosophy.Logic.Studies.Harmony.conjunction_harmony"
+}

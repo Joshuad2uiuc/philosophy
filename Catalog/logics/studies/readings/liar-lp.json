@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f9-7113-a6f0-072f6e0b46e5",
+  "title": "The Liar and the truth teller",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "access": "direct",
+      "locator": "§III, pp. 224–225 and §VII, pp. 232–233, especially argument (xiv)",
+      "role": "Priest writes, “A liar sentence, if true, is false, and if false is true.” We test the consequence alongside a second sentence that affirms its own truth."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§2.3.1, Truth Theory",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber explain the Liar using a truth predicate and self-reference. The two sentences here use equality of truth values."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In Priest’s Logic of Paradox (LP), each sentence can be true only, false only or both. A claim that a sentence is true takes the sentence’s full value. Negation exchanges truth and falsity."
+    },
+    {
+      "role": "Scope",
+      "claim": "The model concerns two named sentences. The separate test for missing positive support operates outside their language. The example leaves open whether any actual contradiction is true."
+    }
+  ]
+}

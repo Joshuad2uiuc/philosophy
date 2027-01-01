@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-981aef3eb815",
+  "title": "Belief revision by ranked worlds",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9818d8d19080",
+      "access": "direct",
+      "locator": "§3 Revision, basic and supplementary postulates",
+      "role": "Sven Ove Hansson presents the AGM approach of Alchourrón, Gärdenfors and Makinson. The selected world sets test success, consistency, compatibility and the effect of adding a conjunct."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9818d8d19080",
+      "access": "direct",
+      "locator": "§4 Possible world modelling, diagrams 1–2",
+      "role": "Hansson explains Adam Grove’s selection of the nearest sphere meeting the input. We represent nested spheres by natural-number ranks."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9819fcf21f58",
+      "access": "direct",
+      "locator": "§3.2, Theorem 3.1, p. 1415",
+      "role": "Selection of minimal models in a total preorder. We use the construction for one ranking and supply our own examples."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Lower ranks mean greater plausibility. We initially accept what holds at every world of least rank. Revision takes all least-ranked worlds satisfying the input. In the lamp example, the lamp is dark exactly when the fuse has blown, the bulb has broken or both. We add the whole-number costs of the faults."
+    },
+    {
+      "role": "Scope",
+      "claim": "The ranking is fixed for one revision. These results cover selected AGM postulates and their consequences. They leave open how to choose the ranking, how to change it for later inputs and whether every suitable revision policy can be represented this way."
+    }
+  ]
+}

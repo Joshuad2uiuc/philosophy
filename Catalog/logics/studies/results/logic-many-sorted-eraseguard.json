@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8010ea5e3978",
+  "title": "Can dropping only the adviser restriction turn a false claim true? Yes. One student and one different adviser each advise only themselves. Removing the adviser restriction lets the student count as their own adviser.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-800ed7fad0d4",
+  "declaration": "Philosophy.Logic.Studies.Quantifiers.eraseGuard"
+}

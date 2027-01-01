@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b6a3ac350e9",
+  "title": "If p and the implication from p to q are both necessary, must q be necessary? Yes. At each accessible world the two premises yield q by modus ponens. This works on every frame, giving the distribution axiom of K.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b690a212a00",
+  "declaration": "Philosophy.Logic.Studies.Modal.distribution"
+}

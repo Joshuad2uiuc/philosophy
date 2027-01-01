@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b88e3a4ed67",
+  "title": "Suppose someone accepts both the sensor report and its negation. Does that require believing the alarm sounded? Classical logic makes every claim follow from those premises. Applying the narrow obligation to every conclusion would demand acceptance of everything. In the model every permitted profile follows the wide rule for every argument, yet some accept the alarm claim and others reject it.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b854e4073a9",
+  "declaration": "Philosophy.Logic.Studies.Norms.alarm_conflict"
+}

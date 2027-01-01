@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-073aac23332e",
+  "title": "Would it help to add a report denying that the parcel is both present and absent at north? No. Even when the northern records conflict, LP gives positive support to that denial. Adding a formula that already holds in every model rules out no possibilities.",
+  "reading": "01a2cf9e-97f9-7113-a6f0-0738f98dcd1b",
+  "declaration": "Philosophy.Examples.Paradox.Parcel.check_fails"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e0763d5dbd63",
+  "title": "Reiter’s default logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§3.4 Default logic, fixed points and the examples of nonexistence and failure of cautious monotony",
+      "role": "Christian Strasser and G. Aldo Antonelli present Reiter’s fixed point and credit the cautious monotony example to David Makinson. We retain the added disjunction in the rival extension, so accepting ¬p there also gives q."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e07536a1f9b7",
+      "access": "direct",
+      "locator": "§2.2, Definition 1 and Theorem 2.1, pp. 89–90",
+      "role": "The candidate controls the consistency checks. The least closed set of consequences controls the prerequisites. We reverse inclusion by working with sets of worlds."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each default has a prerequisite, a justification and a conclusion. For a proposed extension, test whether the justification is consistent with it. Generate consequences from the facts using the enabled rules as their prerequisites become available. An extension must reproduce itself."
+    },
+    {
+      "role": "Scope",
+      "claim": "We represent a closed theory by its possible worlds. The least theory leaves the most worlds open. These are propositional rules with one justification each. The examples use independent letters and skeptical consequence requires support in every extension."
+    }
+  ]
+}

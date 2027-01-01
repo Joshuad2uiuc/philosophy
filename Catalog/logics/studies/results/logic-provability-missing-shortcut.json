@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec3ad96a873b",
+  "title": "Is decreasing height enough if a three-point chain loses its shortcut? No. Keeping only 2 → 1 and 1 → 0 preserves decreasing height. Löb's principle implies transitivity, which would require the missing edge 2 → 0.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec386b1811b2",
+  "declaration": "Philosophy.Logic.Studies.Provability.missing_shortcut"
+}

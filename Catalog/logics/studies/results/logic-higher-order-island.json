@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab1cb3dd5381",
+  "title": "Does a family that distinguishes every pair of ports also detect every missing route? No. The only boat goes from dock to beach. With just singletons, the empty set and the whole set, the only closed set containing the dock includes the island. The full range also tests the dock and beach together, ruling out the island.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab1ada8d19c5",
+  "declaration": "Philosophy.Logic.Studies.HigherOrder.island"
+}

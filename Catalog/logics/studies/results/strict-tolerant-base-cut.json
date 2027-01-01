@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d1efa5c871c",
+  "title": "With no truth constants, can two globally valid ST steps ever yield an invalid inference by Cut? No. In this language ST validates exactly the classical inferences. Filling every atomic gap with false preserves definite truth and definite falsity, so any ST counterexample gives a classical one.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1d33905739",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.base_cut"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ec-7141-8e8b-ea7ac7ac51af",
+  "title": "Do keys 0 and 4 identify the same extension when their order changes? Yes. A binary code uses one bit per key. Reversing the rows preserves the code and lookup of 0. Replacing 0 with 8 changes both.",
+  "reading": "01a2cf9e-97ec-7141-8e8b-ea79fe41dde6",
+  "declaration": "Philosophy.Logic.Studies.Abstraction.Extensions.lookup"
+}

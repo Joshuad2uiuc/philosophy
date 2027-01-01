@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-983690194139",
+  "title": "Can a new column record whether two bits differ while depending only on the first? Exactly when the first bit already determines the second. Complementary pairs pass. Including both second-bit values for a fixed first bit defeats the requirement.",
+  "reading": "01a2cf9e-97f6-7300-b434-9833bd68921a",
+  "declaration": "Philosophy.Logic.Studies.Teams.parity_dependency"
+}

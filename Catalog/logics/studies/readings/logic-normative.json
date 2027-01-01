@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b854e4073a9",
+  "title": "What valid arguments require of believers",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b83a42f511b",
+      "access": "direct",
+      "locator": "§3.1, The objections, item 1",
+      "role": "Florian Steinberger presents Gilbert Harman’s objection that giving up a premise can be rational even when the inference is valid."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b83a42f511b",
+      "access": "direct",
+      "locator": "§4, Bridge principles",
+      "role": "Steinberger explains the scope and polarity of obligations and distinguishes simultaneous constraints on belief from instructions to change beliefs."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b843b918b62",
+      "access": "direct",
+      "locator": "Table 1, p. 7, and discussion on pp. 8–9",
+      "role": "MacFarlane supplies the candidate principles Co+, Wo+ and Wo−. The models of permitted attitudes and the alarm examples are our applications."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Propositional validity stays classical. Each profile records acceptance, rejection or suspension for each formula. An obligation holds across every permitted profile at one time, with at least one profile permitted."
+    },
+    {
+      "role": "Scope",
+      "claim": "The choice of permitted profiles is an input. These comparisons leave open which attitudes are rational and how a person should revise a belief over time."
+    }
+  ]
+}

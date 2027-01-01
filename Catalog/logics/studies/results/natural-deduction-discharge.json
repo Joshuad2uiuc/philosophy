@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e3043b0b7422",
+  "title": "Can a proof of q under a temporary assumption p be recovered after discharge? Closing the proof gives p → q under the remaining assumptions. To recover q, bring that conditional into the context containing p and apply it there.",
+  "reading": "01a2cf9e-97ee-7540-858e-54b04f92b604",
+  "declaration": "Philosophy.Logic.Studies.Deduction.discharge"
+}

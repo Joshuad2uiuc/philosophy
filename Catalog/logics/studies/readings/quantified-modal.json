@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-7ffdb19722fb",
+  "title": "Quantified modal logic and the Barcan formulas",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81bc159043b9",
+      "access": "direct",
+      "locator": "§16, Quantifiers in Modal Logic",
+      "role": "James Garson states both box formulas and explains how the converse restricts world-relative domains."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-7ffb0e54677c",
+      "access": "direct",
+      "locator": "§6, Actualism and the Barcan Formula",
+      "role": "Roberta Ballarin discusses the diamond forms and relates validity to whether accessible domains grow or shrink."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-7ffc7b60befe",
+      "access": "direct",
+      "locator": "Axiom 11 on p. 2 and theorems 37–38 on pp. 7–8",
+      "role": "Barcan states the possibility and existence principles with strict implication. We test their modern semantic counterparts."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each world has a local domain drawn from a shared set of individuals. A variable keeps its value through a modal step. Predicates can be evaluated even where that individual falls outside the local domain."
+    },
+    {
+      "role": "Scope",
+      "claim": "The results quantify over all unary predicates on individuals and worlds. They give semantic conditions for these inferences and leave the choice of an account of existence open."
+    }
+  ]
+}

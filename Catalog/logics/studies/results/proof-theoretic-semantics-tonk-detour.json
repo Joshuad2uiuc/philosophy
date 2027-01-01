@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab16c1cc99ac",
+  "title": "Can Prior’s tonk turn a proof of A into a proof of an unrelated B? Yes. Introduce A tonk B from A alone and project B. For two distinct atoms with only A assumed, there is no normal proof of B. The detour supplies something unavailable from the original assumption.",
+  "reading": "01a2cf9e-97f0-7466-b194-e09370091ca4",
+  "declaration": "Philosophy.Logic.Studies.Harmony.tonk_detour"
+}

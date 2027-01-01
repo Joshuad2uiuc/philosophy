@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81bae4613844",
+  "title": "Does a conflicting report about the battery defeat the switch inference as a conflicting sensor report would? No. The battery conflict can stand alone. A further conflict about the sensor would be avoidable. Forcing a conflict about the sensor itself instead makes the original LP counterexample minimal.",
+  "reading": "01a2cf9e-97f2-705a-be72-81b80755d771",
+  "declaration": "Philosophy.Logic.Studies.MinimalLP.Reports.location_matters"
+}

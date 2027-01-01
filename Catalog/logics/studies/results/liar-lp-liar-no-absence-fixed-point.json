@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-073207761688",
+  "title": "What if the sentence says that it lacks positive support? No value works. If the sentence has positive support, its report of missing support is false. If it lacks support, that report is true. LP negation cannot perform this test. When the sole input is both, every formula built from it with negation, conjunction and disjunction stays both.",
+  "reading": "01a2cf9e-97f9-7113-a6f0-072f6e0b46e5",
+  "declaration": "Philosophy.Examples.Paradox.Liar.no_absence_fixed_point"
+}

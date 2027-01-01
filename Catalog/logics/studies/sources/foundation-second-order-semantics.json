@@ -1,0 +1,6 @@
+{
+  "kind": "source",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab19f48ecc66",
+  "title": "Foundation second-order semantics",
+  "citation": "FormalizedFormalLogic contributors, Foundation, revision 9a1b8963da1e9669ce60034a7fa761ea9593bc2c, https://github.com/FormalizedFormalLogic/Foundation/blob/9a1b8963da1e9669ce60034a7fa761ea9593bc2c/Foundation/SecondOrder/Tarski/Basic.lean"
+}

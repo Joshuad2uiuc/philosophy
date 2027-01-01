@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e314910f0114",
+  "title": "Do “smoke” and “no smoke or siren” imply that the siren sounds? Yes in K3. LP and FDE allow conflicting smoke reports to support both premises while the siren stays silent.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e3125a4a8f52",
+  "declaration": "Philosophy.Logic.Studies.Degrees.Alarm.siren_required"
+}

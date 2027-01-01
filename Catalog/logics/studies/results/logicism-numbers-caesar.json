@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72c6d692d6bb",
+  "title": "Does Hume’s principle decide whether Julius Caesar is the number of a pair? No. Keep the object named Caesar fixed at label 2. Using list length makes Caesar the number of a pair. Adding three to every length leaves Caesar outside the range while preserving the equality of the numbers assigned to any two fixed rosters. Now count the distinct objects among Caesar and the number of a pair. That roster has one entry in the first interpretation and two in the second.",
+  "reading": "01a2cf9e-97ed-7065-b831-72c393016c19",
+  "declaration": "Philosophy.Logic.Studies.Abstraction.Numbers.caesar"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e07bd9f7efe2",
+  "title": "Moore’s autoepistemic logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§3.5 Autoepistemic logic, the older brother, epistemic bootstrapping and the translation of defaults",
+      "role": "Christian Strasser and G. Aldo Antonelli discuss Moore’s stable expansions and report Kurt Konolige’s translation. We test the translated rule under Moore’s ordinary criterion."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e07a139d8b20",
+      "access": "direct",
+      "locator": "§§II–IV, especially pp. 7–12",
+      "role": "Moore evaluates belief over a complete S5 structure and objective letters at a separate valuation. His two-letter example in §IV supplies the competing premises."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A candidate is a set of worlds. Believing a sentence means it holds throughout that set. With the candidate fixed, we evaluate the premises at every possible world. An expansion keeps exactly the worlds where the premises hold."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a semantic account with all subsets available as objective propositions. We allow the empty state for inconsistency. We test Moore’s criterion and leave stronger requirements on the grounds of belief open."
+    }
+  ]
+}

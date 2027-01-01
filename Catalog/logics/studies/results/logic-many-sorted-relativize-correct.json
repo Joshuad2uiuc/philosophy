@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-800f6c4daf3e",
+  "title": "Can sort predicates preserve truth even when quantifiers nest? Yes. Require the sort as a condition on each universal claim and as a conjunct for each existential witness. Induction on formulas verifies the translation at every assignment.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-800ed7fad0d4",
+  "declaration": "Philosophy.Logic.Studies.Quantifiers.relativize_correct"
+}

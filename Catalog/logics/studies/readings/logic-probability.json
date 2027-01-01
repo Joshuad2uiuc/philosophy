@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1a9b59d9d1",
+  "title": "Adams’ probability logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec18f88d77f3",
+      "access": "direct",
+      "locator": "§2.2 Adams’ Probability Logic, Theorems 2–3 and the definition of Adams-probabilistic validity",
+      "role": "Lorenz Demey, Barteld Kooi and Joshua Sack present Ernest Adams’ uncertainty bound, its connection to classical validity and the earlier work of Patrick Suppes."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec19c10cdd41",
+      "access": "direct",
+      "locator": "Theorem 2, pp. 54–56",
+      "role": "Suppes derives a bound with a common error allowance for the premises and examines when equality is possible. Our detachment example uses two different allowances."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each ticket in a nonempty finite list has equal probability. Repeating a world increases its weight. An event’s uncertainty is the share of tickets on which it fails."
+    },
+    {
+      "role": "Scope",
+      "claim": "This tests truth preservation for Boolean events and finite lists of premises. The conditional here is material implication. The models have finite support and rational weights."
+    }
+  ]
+}

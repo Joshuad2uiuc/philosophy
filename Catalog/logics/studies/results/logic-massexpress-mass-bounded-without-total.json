@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab3bb8a9de73",
+  "title": "Can the finite cover requirement be dropped? No. Accept a portion of numbered units whenever its indices have a finite upper bound. Every single unit qualifies and both closure rules hold. A total containing every unit would violate the bound.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab38be551666",
+  "declaration": "Philosophy.Logic.Studies.Intensions.Mass.bounded_without_total"
+}

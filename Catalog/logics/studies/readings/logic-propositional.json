@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec2f859955e8",
+  "title": "Classical propositional logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec2eff8106ab",
+      "access": "direct",
+      "locator": "Opening discussion of Socrates",
+      "role": "Curtis Franks contrasts extracting a conjunct with reasoning about the words inside it. We add an explicit conditional for the Socrates instance."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec2eff8106ab",
+      "access": "direct",
+      "locator": "§2.1.4, The material conditional",
+      "role": "Franks distinguishes the truth of a conditional from the relation of implication. We test what a single row can reveal about that relation."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec2eff8106ab",
+      "access": "direct",
+      "locator": "§2.1.2, Truth-functional completeness",
+      "role": "Franks credits Charles Sanders Peirce and Henry Sheffer with the observation that NAND alone suffices as a Boolean basis. We give a recursive translation."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Letters stand for whole sentences. Each assignment gives every letter one Boolean value. Negation, conjunction and disjunction determine the rest. A consequence must hold on every assignment that satisfies the premises."
+    },
+    {
+      "role": "Scope",
+      "claim": "The language leaves the internal structure of letters unanalyzed. The NAND translation covers formulas built from these operations and makes no claim about optimal circuit size."
+    }
+  ]
+}

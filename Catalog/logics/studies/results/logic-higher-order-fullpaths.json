@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab1b346675e6",
+  "title": "Can quantification over properties express reachability by a finite path? Yes. Every set containing the start and closed under steps must contain the destination. For the converse, the full range lets us test the set of reachable points itself. A path may have zero steps.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab1ada8d19c5",
+  "declaration": "Philosophy.Logic.Studies.HigherOrder.fullPaths"
+}

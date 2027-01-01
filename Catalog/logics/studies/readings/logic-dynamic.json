@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec2a01be15b7",
+  "title": "Propositional dynamic logic and repetition",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec28d158e003",
+      "access": "direct",
+      "locator": "§2.1, Syntax and semantics, transition relations and valuation clauses",
+      "role": "Nicolas Troquard and Philippe Balbiani give the relational semantics for the propositional program logic introduced by Fischer and Ladner."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec28d158e003",
+      "access": "direct",
+      "locator": "§3.2, Hoare calculus and PDL, definition of the while loop",
+      "role": "A loop combines a test before each repetition with a test for exit. The queue proof applies the invariant rule to this encoding."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec28d158e003",
+      "access": "direct",
+      "locator": "§3.3, Total correctness, semantics of infinite repetition",
+      "role": "The authors distinguish partial correctness from termination and describe Streett’s extension for infinite repetition."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec29bc921ffe",
+      "access": "direct",
+      "locator": "p. 114, Semantics and The Segerberg axioms, especially (6)–(7)",
+      "role": "The clauses for composition, choice and finite paths support the induction argument. The guard tests follow the SEP treatment."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A program relates initial states to successful final states. A box checks all such states and a diamond asks for one. Programs may sequence actions, choose alternatives, test a condition or repeat a finite number of times, including zero."
+    },
+    {
+      "role": "Scope",
+      "claim": "Infinite repetition is tested separately with Streett’s additional operator. An enabled action can be postponed forever because no fairness condition is imposed."
+    }
+  ]
+}

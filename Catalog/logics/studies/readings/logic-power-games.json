@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e086f7b69f83",
+  "title": "Coalition power in normal form games",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e084a00a113d",
+      "access": "direct",
+      "locator": "§2.2, Choices",
+      "role": "Paolo Turrini and Thomas Ågotnes introduce effectivity functions following Moulin and Peleg and give the superadditivity condition for disjoint coalitions."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e084a00a113d",
+      "access": "direct",
+      "locator": "§3.2, Non-cooperative Games and Their Logic, Definition 12",
+      "role": "Turrini and Ågotnes define power by fixing the coalition's actions before quantifying over outside choices."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e085d2b8caa2",
+      "access": "direct",
+      "locator": "Definition 6",
+      "role": "The definition of α-effectivity uses partial strategy profiles. We specify a total profile and require agreement only on the coalition."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Agents choose pure actions simultaneously. A coalition has power over a goal if one choice of its members' actions ensures the goal for every completion by outsiders. This is α-effectivity."
+    },
+    {
+      "role": "Scope",
+      "claim": "The examples concern one move with available action profiles. The proof constructs a merged profile using decidable membership in the first coalition. It does not assess incentives or enforce cooperation."
+    }
+  ]
+}

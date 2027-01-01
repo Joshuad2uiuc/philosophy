@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e318c6265335",
+  "title": "Łukasiewicz, Gödel and product fuzzy logics",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e3161d8a7737",
+      "access": "direct",
+      "locator": "§1, Fuzzy connectives based on t-norms",
+      "role": "Petr Cintula, Christian G. Fermüller and Carles Noguera present strong conjunctions and their residual implications."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e3161d8a7737",
+      "access": "direct",
+      "locator": "§10, Fuzzy logic and vagueness",
+      "role": "The authors explain how local tolerance enters a sorites argument. We use four steps for comparison."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e317c0480f70",
+      "access": "direct",
+      "locator": "§2.1, Theorem 2.1.8, p. 30",
+      "role": "Hájek derives the three implications from the corresponding conjunctions."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Rational grades range from zero to one. Each strong conjunction has a matching implication. Residuation gives the exact trade between the degree of a rule and the bound on its conclusion."
+    },
+    {
+      "role": "Scope",
+      "claim": "The calculations use rational grades and finite chains. Completeness over the real interval and the interpretation of vagueness remain open here."
+    }
+  ]
+}

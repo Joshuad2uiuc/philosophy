@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e08e384b4b22",
+  "title": "Can [p [q]] and [q [r]] yield [p [r]]? Yes. Temporarily write p. Removing the inner copy of p leaves a double cut around q. Repeat with q to get r, then discharge p using the derived conditional rule.",
+  "reading": "01a2cf9e-97f0-7466-b194-e08c79a92ffb",
+  "declaration": "Philosophy.Logic.Studies.Graphs.chain"
+}

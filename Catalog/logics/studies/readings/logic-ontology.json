@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b8b9bd847ea",
+  "title": "Quantifiers and ontological commitment",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b896d82840b",
+      "access": "direct",
+      "locator": "§4.1, Formal languages and ontological commitment",
+      "role": "Thomas Hofweber discusses Quine’s test of commitment, the number between six and eight, and the alternative of quantifying by substitution. He credits earlier work on substitutional quantification to Ruth Marcus."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b8af814b3c5",
+      "access": "direct",
+      "locator": "pp. 29–32, red houses and sunsets and the test by bound variables",
+      "role": "Quine distinguishes using a predicate from asserting a common attribute. The two models of attribute possession and the restricted stock of numerals are our constructions."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A theory incurs a commitment to a kind when it has a model and every model of it contains an object of that kind. A second comparison asks whether searching for a true instance among available terms can settle existence as reliably as ranging over objects."
+    },
+    {
+      "role": "Scope",
+      "claim": "The formalization fixes which expressions count as predicates and which count as names. It leaves open the best analysis of ordinary language and whether the theory is true."
+    }
+  ]
+}

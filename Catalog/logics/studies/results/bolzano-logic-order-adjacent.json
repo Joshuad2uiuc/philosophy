@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5748c86ed33e",
+  "title": "What if only the middle number can vary and the endpoints move from 4 and 6 to 4 and 5? The first pair admits 5 as a witness. Between 4 and 5 each inequality can be satisfied separately, but no natural number satisfies both. Truth preservation remains and deducibility fails.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5746e81c3f02",
+  "declaration": "Philosophy.Logic.Studies.Variation.Order.adjacent"
+}

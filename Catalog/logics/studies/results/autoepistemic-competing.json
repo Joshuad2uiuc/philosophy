@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e07d96632a20",
+  "title": "If p is not believed, infer q. If q is not believed, infer p. Can we settle on both? No. For independent letters there are exactly two expansions. One accepts p and leaves q open. The other accepts q and leaves p open. Believing both would remove both grounds for inference.",
+  "reading": "01a2cf9e-97f0-7466-b194-e07bd9f7efe2",
+  "declaration": "Philosophy.Logic.Studies.Extensions.competing"
+}

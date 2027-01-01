@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-8195bba0f788",
+  "title": "Can every claim satisfy excluded middle while double negation elimination fails? Yes. Mark every world and leave p unsupported. Every negation holds, so every disjunction of a claim with its negation holds, yet ¬¬p holds without p. Given a decision about p, eliminating its double negation requires exactly the inference from absurdity to p.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab3d91dca24e",
+  "declaration": "Philosophy.Logic.Studies.Intermediate.all_decisions"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1f0fe80231",
+  "title": "Bayesian inductive support",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec1ea5306978",
+      "access": "direct",
+      "locator": "§1.4 Inference Rule RB, the ratio form of Bayes’ theorem",
+      "role": "James Hawthorne relates posterior odds to prior odds and the likelihood ratio. We compare likelihoods directly for complementary alternatives, including a possible zero likelihood on one side."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec19c10cdd41",
+      "access": "direct",
+      "locator": "Urn example, pp. 56–57, equation (10)",
+      "role": "Suppes considers two hypotheses about urn composition and two draws with replacement. We choose the numbers and add the comparison with a copied observation."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Finite ticket counts supply exact prior and conditional probabilities. The hypothesis and its complement exhaust the possibilities. Confirmation means a strict increase over the prior."
+    },
+    {
+      "role": "Scope",
+      "claim": "The test compares two alternatives at fixed background assumptions. Conditioning requires positive evidence probability. The examples stipulate the urn frequencies and sampling procedure."
+    }
+  ]
+}

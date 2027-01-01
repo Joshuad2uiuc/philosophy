@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e30e8465573a",
+  "title": "An open door can close only if an exception occurs. After someone walks to a desk, should the system expect the door to stay open? Yes, if the final door position can vary during comparison. An open outcome needs no exception. Fixing the position protects a closed outcome from this comparison. A separate observation that the door closed forces an exception even when variation is allowed.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e30d06a13e83",
+  "declaration": "Philosophy.Logic.Studies.Defaults.Door.frame_choice"
+}

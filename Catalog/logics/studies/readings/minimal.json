@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab3d91dca24e",
+  "title": "Minimal propositional logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§6.1, Subintuitionistic and Intermediate Logics",
+      "role": "Joan Moschovakis identifies the removal of ex falso and the surviving principle that a contradiction implies every negation."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3c197f4259",
+      "access": "direct",
+      "locator": "Forcing clauses on pp. 9–10 and Propositions 8, 9 and 13",
+      "role": "Diener and McKubre-Jordens use persistent abnormal worlds and give the model in which every world is abnormal. Their full models name every upward closed set by an atom. We also examine arbitrary fixed valuations and the cost of eliminating one double negation."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A mark on a world means it supports absurdity. Marks and atomic evidence persist independently. Negating a claim says that every accessible stage supporting it is marked. With no marks the ordinary intuitionistic semantics returns."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are semantic results. A fixed valuation can already support every atom at a marked world. Requiring explosion under every possible valuation would exclude such a world."
+    }
+  ]
+}

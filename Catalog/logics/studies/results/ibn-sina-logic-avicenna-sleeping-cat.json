@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-982e04daecaa",
+  "title": "What goes wrong when we exchange animals and sleepers? Both animals in the example are awake at first and asleep later. Neither sleeps all the time, but the cat that sleeps later remains an animal throughout. The reversed premise fails.",
+  "reading": "01a2cf9e-97f6-7300-b434-982d797de59e",
+  "declaration": "Philosophy.Logic.Studies.Syllogisms.Avicenna.sleeping_cat"
+}

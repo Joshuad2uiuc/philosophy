@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-07399688ebcb",
+  "title": "Can both reports have positive support while south lacks it? Yes. Suppose records both place the parcel at north and deny it is there. The first record supports the tracking report and the second supports the scan. South can be false only.",
+  "reading": "01a2cf9e-97f9-7113-a6f0-0738f98dcd1b",
+  "declaration": "Philosophy.Examples.Paradox.Parcel.counterexample"
+}

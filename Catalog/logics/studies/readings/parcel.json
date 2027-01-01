@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f9-7113-a6f0-073c903bc039",
+  "title": "Two questions about a parcel",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§§2.2–2.3, gaps, gluts and the four truth values",
+      "role": "Marcos, Přenosil and Egré compare the three- and four-valued matrices. We use only formulas without constants."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Priest, Tanaka and Weber explain how the designated values affect consequence. The two questions and identification proof are our comparison."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "We keep the truth conditions for negation, conjunction and disjunction fixed. An atom may have positive support, negative support, both or neither. Each atom independently draws from the same set of allowed values. True alone and false alone are always available. A conclusion must have positive support whenever all the premises do."
+    },
+    {
+      "role": "Scope",
+      "claim": "This identifies the allowed atomic values in one four-value family. Other connectives, restrictions on joint assignments or rules for accepting a conclusion can change the result. An empty set of allowed values would pass both tests vacuously."
+    }
+  ]
+}

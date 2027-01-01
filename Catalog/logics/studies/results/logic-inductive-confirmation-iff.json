@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec20e0bc51ce",
+  "title": "How can we tell whether a result favors a hypothesis before calculating the posterior? For two alternatives with positive priors, a possible result raises the hypothesis’s probability exactly when that result is more likely under the hypothesis than under its rival.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1f0fe80231",
+  "declaration": "Philosophy.Logic.Studies.Probability.confirmation_iff"
+}

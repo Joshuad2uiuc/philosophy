@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72d15fcc0dbc",
+  "title": "Both dispatchers turn their switches on. Can the western dispatcher ensure that the eastern dispatcher guarantees a green signal? Only if the switches are interlocked. The eastern switch alone sets the signal. With independent switches, west can stay on while east turns off. Interlocking rules out that combination and still allows both switches to be off.",
+  "reading": "01a2cf9e-97ed-7065-b831-72cef3607e2c",
+  "declaration": "Philosophy.Logic.Studies.Agency.Switches.interlock"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72ea7909c2d2",
+  "title": "Must a preferred extension attack every argument it leaves out? No. With A attacking B, B attacking C and C attacking A, defending any member of the cycle requires accepting its target too. Only an independent fourth argument survives in the preferred extension. No stable extension exists. Removing the attack from C to A makes A, C and the independent argument a stable set.",
+  "reading": "01a2cf9e-97ed-7065-b831-72e7892cbd75",
+  "declaration": "Philosophy.Logic.Studies.Attack.Cycle.break_cycle"
+}

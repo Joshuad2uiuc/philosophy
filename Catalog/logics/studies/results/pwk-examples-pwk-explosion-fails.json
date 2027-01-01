@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5751d68847a7",
+  "title": "Can p and ¬p force an unrelated q? No. Leave p undefined and set q to false. Both premises are undefined and the conclusion is false.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574f6a4780dc",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.pwk_explosion_fails"
+}

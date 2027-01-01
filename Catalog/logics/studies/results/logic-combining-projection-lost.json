@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72dd2be28fbd",
+  "title": "Can we recover the first input after pairing conjunction with disjunction? No. Give the inputs (true, false) and (true, true). Both output coordinates pass, but the first input fails in the second coordinate. Conjunction alone permits the inference.",
+  "reading": "01a2cf9e-97ed-7065-b831-72dbfbdc3bc8",
+  "declaration": "Philosophy.Logic.Studies.Algebras.projection_lost"
+}

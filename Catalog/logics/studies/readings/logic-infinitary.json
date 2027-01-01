@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2cd5accda0",
+  "title": "Infinitary logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2a395ce1ed",
+      "access": "direct",
+      "locator": "§1, Definition and Basic Properties of Infinitary Languages",
+      "role": "John L. Bell gives the formation rules and interpretation of infinitary conjunctions and their duals."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2a395ce1ed",
+      "access": "direct",
+      "locator": "§3, The Compactness Property, opening definition",
+      "role": "Bell distinguishes ordinary finite-subset compactness from its cardinal generalizations."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2b673c63f4",
+      "access": "direct",
+      "locator": "p. 10, discussion of formulas of L(ω₁,ω) as well-founded trees",
+      "role": "The tree presentation motivates the inductive syntax. The switch examples use variable sentence letters in place of fixed truth values."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The propositional fragment of L(ω₁,ω) here allows negation, binary conjunction and conjunctions indexed by natural numbers. Each sentence letter receives a truth condition. Countable disjunction is defined by duality."
+    },
+    {
+      "role": "Scope",
+      "claim": "The counterexample concerns ordinary compactness for finite subsets. No infinitary quantifier blocks, cardinal generalizations of compactness or proof systems are covered."
+    }
+  ]
+}

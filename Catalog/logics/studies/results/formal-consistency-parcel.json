@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54a6dd8dd7ea",
+  "title": "The parcel is north or south and a scan rules out north. Which check licenses south? ○north works. Checking south instead allows conflicting northern records with the parcel absent from south. Even ¬(north ∧ ¬north) holds in that case. With ○north the inference succeeds even if records at south conflict.",
+  "reading": "01a2cf9e-97ee-7540-858e-54a46fe540a8",
+  "declaration": "Philosophy.Logic.Studies.Consistency.parcel"
+}

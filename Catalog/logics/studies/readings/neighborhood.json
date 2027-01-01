@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b79e59612de",
+  "title": "Neighborhood semantics for evidence",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81bc159043b9",
+      "access": "direct",
+      "locator": "§2 Modal Logics, the distribution axiom of K",
+      "role": "James Garson gives the standard distribution principle tested here under a different reading of the box."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b733316a5f2",
+      "access": "direct",
+      "locator": "§2.5 Beliefs in Terms of Evidence",
+      "role": "Sonja Smets and Fernando Velázquez-Quesada describe Montague–Scott neighborhoods and the distinction between basic evidence and belief in van Benthem and Pacuit’s evidence logic."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b78233b316f",
+      "access": "direct",
+      "locator": "pp. 63–64, Definitions 2.2 and 2.4",
+      "role": "The uniform case motivates the evidence and belief tests. The alarm and switch scenarios are our examples."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each report is a nonempty set of possibilities. The box requires some report to imply the claim. Belief requires the claim to hold wherever a maximal compatible collection of reports can all be true."
+    },
+    {
+      "role": "Scope",
+      "claim": "Reports are the same at every world. Following the encyclopedia, we require a compatible collection to share a common point. In the finite examples this agrees with requiring every finite subcollection to share a point. The two tests can differ on infinite sets of worlds."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54926eba8f93",
+  "title": "Does a plan yielding 1 or 5 points beat a plan yielding 3 for sure? Coverage says yes because 5 beats 3. The all-pairs test fails because 1 loses to 3. The steady plan also fails to cover the variable one because 3 cannot beat 5.",
+  "reading": "01a2cf9e-97ee-7540-858e-5491e4044b0e",
+  "declaration": "Philosophy.Logic.Studies.Choice.Preference.variable_score"
+}

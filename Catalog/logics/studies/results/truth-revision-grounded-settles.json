@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfa4-1719-714d-8b4e-124f637bcc7e",
+  "title": "Any value reached at a finite stage from the empty assignment persists from that stage on in every two-valued revision run.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d3b533a96f2",
+  "declaration": "Philosophy.Logic.Studies.Truth.grounded_settles"
+}

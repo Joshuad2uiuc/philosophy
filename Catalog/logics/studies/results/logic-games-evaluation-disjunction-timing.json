@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e31f35c7e31d",
+  "title": "Every bit is either zero or one. Can the verifier choose one of these two descriptions for all bits in advance? No. The verifier can choose a true disjunct after seeing the bit. If a single disjunct must hold universally, the challenger can choose the other bit.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e31d954c1a23",
+  "declaration": "Philosophy.Logic.Studies.Dialogue.Evaluation.disjunction_timing"
+}

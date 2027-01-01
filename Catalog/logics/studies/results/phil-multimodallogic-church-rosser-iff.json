@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b7680177626",
+  "title": "What does ◇₁□₂p → □₂◇₁p require of two arbitrary relations? Every pair of outgoing moves, one of each kind, must lead to points that can reach a common endpoint by taking the other kind of move. To detect a missing endpoint, let p hold exactly at the second-relation successors of the first destination.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b74acdf73a9",
+  "declaration": "Philosophy.Logic.Studies.Modal.church_rosser_iff"
+}

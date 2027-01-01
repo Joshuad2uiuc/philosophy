@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e077f12b4149",
+  "title": "Suppose we presume p by default, and presume ¬p only once p ∨ q follows. With no initial facts, which belief wins? The only extension accepts p and therefore p ∨ q. If we try to block p, nothing establishes the disjunction needed to start the competing rule.",
+  "reading": "01a2cf9e-97f0-7466-b194-e0763d5dbd63",
+  "declaration": "Philosophy.Logic.Studies.Extensions.Caution.before"
+}

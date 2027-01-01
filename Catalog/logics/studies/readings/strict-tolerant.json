@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d1d33905739",
+  "title": "Strict–tolerant consequence (ST)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§5.2, Inferential many-valuedness, schema 2",
+      "role": "João Marcos, Adam Přenosil and Paul Egré trace the dual of Malinowski’s pattern to Frankowski and explain the strict and tolerant standards used by Cobreros and colleagues."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d1bd30eb462",
+      "access": "direct",
+      "locator": "§1, pp. 1058–1061 and §2.2, Definition 2",
+      "role": "The authors distinguish the constant-free language from one with fixed truth values, including a middle constant. The signal example is our construction."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d1c0954a109",
+      "access": "direct",
+      "locator": "§2 and the discussion of local Cut after Lemma 7",
+      "role": "The authors use a middle valuation to invalidate Cut locally. We characterize failure for a shared set of premises and a single conclusion."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Strong Kleene evaluation gives each formula one of three values. ST requires true premises and accepts a true or middle conclusion. Cut uses one inference’s conclusion as a premise in a second inference, then removes that intermediate claim."
+    },
+    {
+      "role": "Scope",
+      "claim": "The language uses negation, conjunction and disjunction with one conclusion. A test at one valuation differs from validity over all valuations. In the last case a designated symbol has a fixed middle value. There is no truth predicate."
+    }
+  ]
+}

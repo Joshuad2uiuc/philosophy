@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e09370091ca4",
+  "title": "Proof-theoretic semantics and harmony",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e0909ff57694",
+      "access": "direct",
+      "locator": "§2.2.1, Inversion principles and harmony",
+      "role": "Peter Schroeder-Heister explains Gentzen’s account of introduction rules and Prawitz’s proposal that the immediate elimination of an introduced connective should be avoidable."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e091c35fd361",
+      "access": "direct",
+      "locator": "§3, Rules and Connectives, discussion of tonk",
+      "role": "Lloyd Humberstone gives Arthur Prior’s introduction from the first argument and elimination to the second, along with their effect on previously unrelated claims."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e092733bf8d5",
+      "access": "direct",
+      "locator": "pp. L3.1–L3.2, local soundness, local completeness and conjunction",
+      "role": "Pfenning distinguishes local reductions from expansions. His conjunction example motivates checking both directions and varying the available projections independently."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A binary connective has one introduction rule specifying which inputs are needed. Each elimination selects one side. We test whether proofs can avoid immediate introduction and elimination detours and whether projections from the compound supply enough to rebuild it."
+    },
+    {
+      "role": "Scope",
+      "claim": "The criteria are exact for this family with two atoms, reusable assumptions and arbitrary nesting. The normalizer finds a normal proof. Termination of every possible reduction sequence and other accounts of harmony remain open here."
+    }
+  ]
+}

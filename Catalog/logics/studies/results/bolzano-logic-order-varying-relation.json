@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574780960582",
+  "title": "Does a two-step chain from x through y to z warrant a direct link from x to z? Yes for strict numerical order. If the relation also varies, immediate succession links 0 to 1 and 1 to 2 but skips the direct link. Adding transitivity as a premise restores the deduction.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5746e81c3f02",
+  "declaration": "Philosophy.Logic.Studies.Variation.Order.varying_relation"
+}

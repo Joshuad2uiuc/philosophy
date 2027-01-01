@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-549944ace41f",
+  "title": "If two terms return every input unchanged, must one reduce to the other? No. S K K and S K (K K) both return their argument. Each is already irreducible before application, and the terms are distinct.",
+  "reading": "01a2cf9e-97ee-7540-858e-54980ae37ee8",
+  "declaration": "Philosophy.Logic.Studies.Combinators.identity_observations"
+}

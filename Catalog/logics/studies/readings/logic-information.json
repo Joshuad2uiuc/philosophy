@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-5485f44b899f",
+  "title": "Information flow through channels",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72eb022c3d19",
+      "access": "direct",
+      "locator": "§2.3, Distributed information systems and channel theory",
+      "role": "Maricarmen Martinez and Sebastian Sequoiah-Grayson present Barwise and Seligman’s connections and constraints. Their question about translating constraints back motivates the calibration tests."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72ec4c3dfe9e",
+      "access": "direct",
+      "locator": "Chapter 4, Classifications and Infomorphisms, p. 69, Definitions 4.1–4.2",
+      "role": "An infomorphism translates types forward and projects tokens back. Its defining law ensures that the two ways of checking a classification agree."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each component classifies individual tokens by type. A shared record in the core connects two tokens. A type on one side signals a type on the other if the translated implication holds for every core record and the tokens in question are connected."
+    },
+    {
+      "role": "Scope",
+      "claim": "The results cover implications between single types in a two-component channel. They presuppose the classification and the connections and assign no probabilities to errors."
+    }
+  ]
+}

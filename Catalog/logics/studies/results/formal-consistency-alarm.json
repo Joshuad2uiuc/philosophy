@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54a579e9d8ba",
+  "title": "One report says the alarm sounds, another says it is silent. Must the gate be open? No. Both reports can hold with the gate closed. Add ○alarm and no assignment satisfies all three premises, so every conclusion follows. This is gentle explosion. Removing any one premise lets the gate stay closed.",
+  "reading": "01a2cf9e-97ee-7540-858e-54a46fe540a8",
+  "declaration": "Philosophy.Logic.Studies.Consistency.alarm"
+}

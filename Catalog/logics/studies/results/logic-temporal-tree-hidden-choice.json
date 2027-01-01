@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d1af4b02674",
+  "title": "Can two lights have identical possible color sequences while only one always retains a chance of green after the first input? Yes. Both show red twice and then a permanent color. The first controller can already have committed to red after one input. The second still allows green after either first input, which is what AX EX green tests.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1750179fcd",
+  "declaration": "Philosophy.Logic.Studies.Time.Tree.hidden_choice"
+}

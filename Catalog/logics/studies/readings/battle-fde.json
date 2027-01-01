@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-575e7c6ed375",
+  "title": "A lookout today and a sea battle tomorrow",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber present the Logic of Paradox (LP) and Dunn’s four-valued semantics for first-degree entailment (FDE)."
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c5332db7c7",
+      "access": "direct",
+      "locator": "Chapter 9, closing discussion of the sea fight, 19a23–39",
+      "role": "Aristotle distinguishes the necessity of the alternative from the necessity of a particular outcome. The lookout and forecast log are constructed examples."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2446958a9d",
+      "access": "direct",
+      "locator": "§4.1, Jan Łukasiewicz’s Three-valued Semantics",
+      "role": "Peter Øhrstrøm and Per Hasle explain why an undetermined forecast raises a question about excluded middle. The four-valued test here uses FDE."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The log affirms that a lookout was posted. The forecast concerns a sea battle tomorrow. In first-degree entailment (FDE), we test excluded middle by asking whether the record supports “P or not P” for a particular claim P."
+    },
+    {
+      "role": "Scope",
+      "claim": "The gap represents a missing forecast in this example. The model has no temporal operators and makes no claim that Aristotle accepted gaps."
+    }
+  ]
+}

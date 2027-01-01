@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54ad9a0fec47",
+  "title": "Must one of p and q imply the other? Yes when every pair of accessible stages is comparable. Persistence then rules out opposing counterexamples. On a fork, p alone on one branch and q alone on the other defeat both implications at the root.",
+  "reading": "01a2cf9e-97ee-7540-858e-54aaa81e8fdb",
+  "declaration": "Philosophy.Logic.Studies.Deduction.linear_futures"
+}

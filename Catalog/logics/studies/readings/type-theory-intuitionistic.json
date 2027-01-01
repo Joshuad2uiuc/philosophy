@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-573fec5c745e",
+  "title": "Intuitionistic type theory",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-573d7aa4e7bd",
+      "access": "direct",
+      "locator": "§2.1.2, division theorem and its proof object",
+      "role": "Peter Dybjer and Erik Palmgren explain how a constructive proof of division returns quotient, remainder and evidence. Our program uses a successor to encode a positive divisor."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-573d7aa4e7bd",
+      "access": "direct",
+      "locator": "§3.8, The Axiom of Choice is a Theorem",
+      "role": "Dybjer and Palmgren present the dependent choice function obtained by projection and explain the separate question of respect for equivalence relations."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-573e01390468",
+      "access": "direct",
+      "locator": "p. 11 of the linked text, discussion of AC!",
+      "role": "Martin-Löf explains why uniqueness can restore extensionality. The proof here specializes to ordinary equality of outputs."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A dependent function supplies a pair for each input. The pair contains an answer and evidence indexed by that answer. Projecting the answers produces a function and projecting the evidence certifies that same function."
+    },
+    {
+      "role": "Scope",
+      "claim": "This shallow Martin-Löf fragment uses Lean’s dependent types, an indexed equation certificate and Lean proof objects for numerical bounds. The parity example tests two actual programs and leaves the general status of extensional choice open."
+    }
+  ]
+}

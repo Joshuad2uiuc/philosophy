@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2189686746",
+  "title": "If a size is borderline, does it have to be either large or not large? The disjunction is supertrue. Every cutoff resolves it, although neither side holds at all cutoffs. In K3 both sides and their disjunction receive a gap.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab2069506c42",
+  "declaration": "Philosophy.Logic.Studies.Indeterminacy.Vague.borderline_excluded_middle"
+}

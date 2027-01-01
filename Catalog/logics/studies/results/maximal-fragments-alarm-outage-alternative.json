@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e0679119a932",
+  "title": "Can a smaller subset still count as maximal and leave the alarm silent? Yes. The outage and rain reports already exclude both online reports. They admit a silent alarm, so the alarm is a weak consequence that fails the test for inevitability.",
+  "reading": "01a2cf9e-97f0-7466-b194-e06512a80b68",
+  "declaration": "Philosophy.Logic.Studies.Discussion.Alarm.outage_alternative"
+}

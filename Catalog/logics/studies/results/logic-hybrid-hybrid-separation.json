@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b72edc48f94",
+  "title": "Can an ordinary modal formula define the absence of self-loops? No. Every ordinary formula valid on a two-world cycle is valid on a one-world loop, as copying the loop's valuation to both worlds shows. The formula ↓i□¬i holds throughout the cycle and fails on the loop.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b6fea57f676",
+  "declaration": "Philosophy.Logic.Studies.Modal.hybrid_separation"
+}

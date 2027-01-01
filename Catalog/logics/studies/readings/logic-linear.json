@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-980ee7c73f84",
+  "title": "Linear logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-980c5dee7eff",
+      "access": "direct",
+      "locator": "§2.1, Sequent calculus",
+      "role": "Roberto Di Cosmo and Dale Miller explain the rules of Girard’s linear logic and the special status of exponential assumptions."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-980c5dee7eff",
+      "access": "direct",
+      "locator": "§2.2, Focused proofs",
+      "role": "Di Cosmo and Miller contrast the resource split for tensor with shared contexts for additive conjunction."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-980d51ac8e6a",
+      "access": "direct",
+      "locator": "§§2–3, Linear Sequent Calculus and Connectives of Linear Logic",
+      "role": "Pfenning gives the single-conclusion formulation with atomic identity and multiset contexts."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A single-conclusion proof starts with a count of linear atoms and a separate supply of reusable atoms. Tensor splits the stock, additive conjunction prepares for either request and additive disjunction lets the prover choose."
+    },
+    {
+      "role": "Scope",
+      "claim": "The fragment has atomic assumptions and three connectives on the right. Reuse is available only for the marked atoms. The counting criterion covers tensor goals built out of atoms."
+    }
+  ]
+}

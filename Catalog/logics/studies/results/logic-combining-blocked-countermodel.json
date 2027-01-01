@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72de6f23fe39",
+  "title": "Can the pair validate an inference rejected by one component? Yes. A tag-sensitive negation lets an atom and its negation both pass while another atom fails. Pairing with classical negation makes the premises impossible together, so the product entails that other atom vacuously.",
+  "reading": "01a2cf9e-97ed-7065-b831-72dbfbdc3bc8",
+  "declaration": "Philosophy.Logic.Studies.Algebras.blocked_countermodel"
+}

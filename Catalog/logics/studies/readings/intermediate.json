@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-81966d96f9f8",
+  "title": "Gödel–Dummett and Jankov intermediate logics",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§6.1, Subintuitionistic and Intermediate Logics",
+      "role": "Joan Moschovakis describes Gödel–Dummett logic LC and Jankov logic KC by the principles each adds to intuitionistic logic."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3c197f4259",
+      "access": "direct",
+      "locator": "Proposition 11 and §6, model W4",
+      "role": "Diener and McKubre-Jordens use the sets above two incomparable points to defeat prelinearity and separate the principles on a diamond. We reconstruct their example and establish the exact common-extension condition for testability at a point."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Absurdity holds nowhere. Fix a point in a reflexive and transitive frame and vary every persistent assignment of the letters. Gödel–Dummett prelinearity asks whether one of two implications holds. Jankov’s testability asks for a choice between ¬p and ¬¬p."
+    },
+    {
+      "role": "Scope",
+      "claim": "The frame arguments use classical reasoning about models. They characterize the two schemata at a point and leave completeness of the corresponding calculi open."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab269813d0c4",
+  "title": "Future contingents in branching time",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2446958a9d",
+      "access": "direct",
+      "locator": "§5.1, Prior’s Ockhamist Solution",
+      "role": "Peter Øhrstrøm and Per Hasle explain Arthur Prior’s reconstruction of evaluation at a moment relative to a chronicle. We use fixed one-day shifts."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2446958a9d",
+      "access": "direct",
+      "locator": "§4.2, The Peircean Solution",
+      "role": "Prior’s first Peircean interpretation requires the predicted event along every chronicle through the moment of prediction."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab2446958a9d",
+      "access": "direct",
+      "locator": "§5.4, The Supervaluationist Theory",
+      "role": "Øhrstrøm and Hasle discuss Richmond Thomason’s account of future excluded middle when both predictions are indeterminate."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab25422c7365",
+      "access": "direct",
+      "locator": "§2, Definition 2.3 and §3, Object-level truth in indeterminist tense logic",
+      "role": "Thomason defines satisfaction at a moment by agreement across histories and distinguishes this rule from adding a truth operator to the language."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each day after a peaceful day zero can bring a sea battle or peace. Histories through today agree up to and including today. Ockhamist evaluation follows one history, supervaluation checks the whole formula on every such history, and the Peircean rule checks every continuation at each tomorrow operator."
+    },
+    {
+      "role": "Scope",
+      "claim": "This full binary tree has one event and one-day shifts. No history is privileged. The retrospective example uses a past tense operator without a separate predicate of truth."
+    }
+  ]
+}

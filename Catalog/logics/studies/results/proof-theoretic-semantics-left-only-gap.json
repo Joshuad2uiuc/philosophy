@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab17ead3131a",
+  "title": "If we keep both inputs for conjunction but remove the right projection, is the remaining rule harmonious? It passes the reduction test and fails the expansion test. Every remaining projection returns a supplied input, yet the left projection alone cannot recover the right input needed to rebuild the compound.",
+  "reading": "01a2cf9e-97f0-7466-b194-e09370091ca4",
+  "declaration": "Philosophy.Logic.Studies.Harmony.left_only_gap"
+}

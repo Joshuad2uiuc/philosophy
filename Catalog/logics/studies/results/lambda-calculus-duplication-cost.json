@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81b02f0cb6ba",
+  "title": "When both orders terminate, is leftmost always faster? No. In (λx. z x x) ((λy. y) w), leftmost copies the argument and needs three steps. Rightmost reduces it once before substitution and reaches the same normal form z w w in two.",
+  "reading": "01a2cf9e-97f2-705a-be72-81addb3abd63",
+  "declaration": "Philosophy.Logic.Studies.Lambda.duplication_cost"
+}

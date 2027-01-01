@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f9-7113-a6f0-0745da07c445",
+  "title": "A match that got wet",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§1, Dealing with the dynamics of defeasible reasoning",
+      "role": "Christian Strasser and G. Aldo Antonelli explain how new information can warrant withdrawing an inference. The match and its evidence table are our example."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Chapter 3, §§3.1.2–3.1.3, pp. 109–110 and 114–115, rules R→ and L∧, conditions DD and AA",
+      "role": "Ulf Hlobil gives the NMMS rules for expressing an inference as a conditional and grouping premises into a conjunction. Invertibility lets us check the original support in each direction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Consider one match and one proposed strike. Our table says when striking supports ignition. Hlobil’s NMMS calculus lets us express this support as a conditional while keeping the other evidence in view."
+    },
+    {
+      "role": "Scope",
+      "claim": "The table stipulates which reports count as reasons. A missing report leaves a fact open. The example makes no claim about how reliably real matches ignite."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e089f7473fe5",
+  "title": "What if both crews rely on the same selector and an outsider controls backup? Each crew can guarantee its own pump by directing main power to it. The outsider can leave backup off, so the crews together cannot guarantee both pumps even though both can run.",
+  "reading": "01a2cf9e-97f0-7466-b194-e086f7b69f83",
+  "declaration": "Philosophy.Logic.Studies.Games.shared_selector"
+}

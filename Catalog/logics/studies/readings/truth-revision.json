@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d3b533a96f2",
+  "title": "Gupta and Belnap’s revision theory of truth",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d3966309a40",
+      "access": "direct",
+      "locator": "§3.1, Revision rules, Definition 3.2",
+      "role": "Philip Kremer and Edoardo Rivello present the classical reevaluation rule. They credit Hans Herzberger and Anil Gupta with independent origins of revision theory."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d3966309a40",
+      "access": "direct",
+      "locator": "§3.2, Revision sequences, Examples 3.4–3.5",
+      "role": "The authors explain Gupta and Nuel Belnap’s freedom at a limit for sentences that do not stabilize. The examples here use a smaller propositional language."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d3966309a40",
+      "access": "direct",
+      "locator": "§4.5, The supervenience of semantics, example (11)",
+      "role": "Kremer and Rivello compare the Truth Teller in three-valued interpretations and classical revision sequences."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d3ad1decaa2",
+      "access": "direct",
+      "locator": "§3.1, Revision theory of definitions, author manuscript pp. 9–10 at https://philarchive.org/archive/GUPCIT",
+      "role": "The authors specify successor revision and coherence at limits for circular definitions. We use these features without introducing their new conditionals."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Start from any assignment of true or false to the named sentences. Simultaneously reevaluate their bodies by classical logic. At the first limit, retain every answer that eventually stays constant. A sentence that keeps switching can receive either answer there."
+    },
+    {
+      "role": "Scope",
+      "claim": "The results cover finite iterations, the first limit and its next step. They leave open later limit stages and do not establish validity in any full transfinite revision theory."
+    }
+  ]
+}

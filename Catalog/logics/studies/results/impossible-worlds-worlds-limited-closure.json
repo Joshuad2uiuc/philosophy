@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b82a924a01e",
+  "title": "Can we restore that inference without making the observer know every logical truth? Yes. Require the record to include the first part of each conjunction it affirms. The observer can then extract the first part, while the record still omits even the implication from p to itself.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b7f19e3f6be",
+  "declaration": "Philosophy.Logic.Studies.ModalAlternatives.Worlds.limited_closure"
+}

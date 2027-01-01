@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b6fea57f676",
+  "title": "Hybrid logic with names and a binder",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b6dee378ccd",
+      "access": "direct",
+      "locator": "§2, Formal semantics",
+      "role": "Torben Braüner gives the semantics of names, @ and ↓ and the irreflexivity example in the tradition of Arthur Prior."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b6e8932aecf",
+      "access": "direct",
+      "locator": "§2, pp. 5–6 of the preprint",
+      "role": "The authors express a named edge by @i◇j. We use the propositional fragment of their construction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A nominal holds at exactly its named world. The operator @ evaluates a claim at that world. The binder ↓ names the current world for use inside its scope."
+    },
+    {
+      "role": "Scope",
+      "claim": "The comparison language has propositional letters, negation, conjunction, box and diamond. The separation concerns validity on frames and makes no claim about quantified hybrid logics."
+    }
+  ]
+}

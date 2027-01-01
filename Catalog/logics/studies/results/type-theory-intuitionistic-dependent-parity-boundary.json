@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-57418837fecc",
+  "title": "If the input is known only up to parity, must the program give the same answer on 0 and 2? No. Asking for a number of matching parity allows either the input itself or its remainder modulo two. Only the second program gives the same answer on every pair of equivalent inputs.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-573fec5c745e",
+  "declaration": "Philosophy.Logic.Studies.Types.Dependent.parity_boundary"
+}

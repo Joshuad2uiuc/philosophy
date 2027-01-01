@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec3597b0418c",
+  "title": "Can we subtract Sunday’s rain from a report that it rained both days? The conditional gives the weakest premise that suffices with Sunday’s rain to recover the full report. It holds even on a dry weekend. Whenever Sunday is dry the conjunction loses Saturday’s value, so no binary truth function can always recover it.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec330ce942a4",
+  "declaration": "Philosophy.Logic.Studies.Propositions.rain_subtraction"
+}

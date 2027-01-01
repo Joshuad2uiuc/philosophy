@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-575bc981343c",
+  "title": "Can we reverse both claims before pooling? Yes. Negating swaps support and opposition. Pooling the two negated reports gives the same result as negating their pool. Negating an “or” instead joins the negated claims with “and”.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-57594b4179c6",
+  "declaration": "Philosophy.Examples.Information.Dispatch.negation"
+}

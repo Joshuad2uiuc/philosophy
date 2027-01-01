@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-9833bd68921a",
+  "title": "Dependence logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-98312b404c49",
+      "access": "direct",
+      "locator": "§2, Team semantics, clauses for dependence, disjunction and existential quantification",
+      "role": "Pietro Galliani presents team semantics, tracing it to Wilfrid Hodges, and explains functional dependence in Jouko Väänänen’s logic."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-983260755f1c",
+      "access": "direct",
+      "locator": "pp. 94–95, TS-∨, TS-∃, TS-fdep and TS-const",
+      "role": "The team rules and the distinction between restriction and union motivate the table tests."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A team is a set of assignments. Agreement on the key must force agreement on the dependent value. Disjunction covers the team with two possibly overlapping subteams. An existential step supplies at least one new value per row."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are semantic operations on fixed sets of columns, with existential extension only by a fresh variable. The examples do not implement the full syntax."
+    }
+  ]
+}

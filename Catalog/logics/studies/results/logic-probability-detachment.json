@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1c7e44aec7",
+  "title": "If P has probability at least 90% and P → Q at least 80%, what can we infer about Q? Q has probability at least 70%. The two premises of modus ponens can account for at most 10% and 20% failure respectively.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1a9b59d9d1",
+  "declaration": "Philosophy.Logic.Studies.Probability.detachment"
+}

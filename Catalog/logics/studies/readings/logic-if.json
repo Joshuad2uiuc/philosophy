@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d115c5aff48",
+  "title": "Independence friendly logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d0f867a151c",
+      "access": "direct",
+      "locator": "§3.2, Semantics, strategy functions and the clauses for satisfaction and dissatisfaction",
+      "role": "Tero Tulenheimo describes independence by restricting the arguments of strategy functions in the tradition of Jaakko Hintikka and Gabriel Sandu."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d0f867a151c",
+      "access": "direct",
+      "locator": "§3.3, Basic properties and notions, non-determinacy",
+      "role": "Tulenheimo distinguishes failure of a verifying strategy from a winning strategy for the falsifier."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d102d494adf",
+      "access": "direct",
+      "locator": "pp. 2–3, formulas (3)–(6)",
+      "role": "The Skolem functions and Henkin branching prefix supply the information pattern for the two-response problems."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The falsifier supplies universal inputs. Each existential response is a pure function of its visible inputs. A verifier wins by satisfying the final relation on every input."
+    },
+    {
+      "role": "Scope",
+      "claim": "The games have an initial universal block and one or two existential responses. The strategies cannot use an earlier response as a signal. The team comparison for a single response uses choice to extend a strategy to unseen inputs."
+    }
+  ]
+}

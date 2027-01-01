@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-54aaa81e8fdb",
+  "title": "Intuitionistic propositional logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§1, Rejection of Tertium Non Datur",
+      "role": "Joan Moschovakis explains Brouwer’s objection to unrestricted excluded middle and the intuitionistic proof of its double negation."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§5.1, Kripke and Beth semantics for intuitionistic logic",
+      "role": "Moschovakis gives Kripke’s forcing clauses, a branching counterexample to weak excluded middle and the comparison law on linear frames. We use persistent preorders and test linearity above one stage."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a96b8a47fd",
+      "access": "direct",
+      "locator": "§1, The model theory, pp. 94–95",
+      "role": "Kripke gives the reflexive and transitive relation, persistence of atomic truth and the propositional clauses. Our evaluator treats the point of evaluation as an argument and defines negation through absurdity."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Evidence persists along a reflexive and transitive relation. A disjunction needs a supported side now. An implication must work at every accessible stage, including the present. Negation means implication to absurdity."
+    },
+    {
+      "role": "Scope",
+      "claim": "The derivations are intuitionistic. The proof about linear futures uses classical reasoning about models. The examples give no completeness theorem or account of quantifiers."
+    }
+  ]
+}

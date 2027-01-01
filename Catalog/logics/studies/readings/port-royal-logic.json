@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1493c53319",
+  "title": "Port-Royal logic and the extension of an idea",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec113388e481",
+      "access": "direct",
+      "locator": "§4, Ideas, discussion of abstraction and Logic I.5–6",
+      "role": "Alan Nelson and Jill Buroker explain how adding attributes restricts extension. They discuss the text’s references to both individuals and species and caution against identifying comprehension with Fregean sense."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec113388e481",
+      "access": "direct",
+      "locator": "§6, Reasoning and Formal Methods, discussion of distribution and conversion in Logic II.17–20",
+      "role": "Nelson and Buroker distinguish a term’s extension on its own from its use in a particular judgment. Conversion exchanges the subject and predicate."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec1276c3496a",
+      "access": "direct",
+      "locator": "I.5–6, abstraction from an equilateral triangle and the definitions of compréhension and étendue",
+      "role": "Arnauld and Nicole distinguish dropping the requirement of equal sides from restricting which triangles are under discussion."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec132f7d46d1",
+      "access": "direct",
+      "locator": "II.17, axioms II–IV, II.18, rule I, II.19, axioms V–VI, and II.20, rule III",
+      "role": "The authors distinguish affirming a predicate with all its attributes from denying it as a whole. They give different rules for converting affirmative and negative judgments."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "An idea’s comprehension consists of its required attributes. Its extension here consists of the drawings on a page that have them all. The full page shows a plain equilateral triangle, a blue scalene triangle and a blue square. We track three attributes, having three sides, having all sides equal and being blue."
+    },
+    {
+      "role": "Scope",
+      "claim": "This reconstruction tests inclusion and exclusion among individuals in a chosen collection. It states existence separately and leaves open how a mind forms ideas or judges them. The drawings and the test for recovering requirements are our examples."
+    }
+  ]
+}

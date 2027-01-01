@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-800ed7fad0d4",
+  "title": "Many-sorted quantification",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-800d4587d1e9",
+      "access": "direct",
+      "locator": "§1.2, Fundamental Ideas",
+      "role": "María Manzano and Víctor Aranda distinguish liberal relations from relations that require particular argument sorts. Their standard nonemptiness condition holds in the adviser example."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-800d4587d1e9",
+      "access": "direct",
+      "locator": "§6.1, Reduction of Many-sorted Logic to One-sorted Logic",
+      "role": "The authors describe relativizing quantifiers and credit earlier treatments by Wang, Feferman and Enderton. The checked translation addresses satisfaction in corresponding interpretations."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A sort selects a range of objects in a common domain. Sorts may overlap. The translation gives each sort a fresh predicate, represented by a binary relation that ignores its second argument."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a liberal relational fragment with sorted binders. The translation also works for empty ranges. The study does not enforce sort checking of terms or reconstruct a sorted model from an arbitrary one-sorted theory."
+    }
+  ]
+}

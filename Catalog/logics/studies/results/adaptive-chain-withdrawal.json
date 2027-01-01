@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72c91c53462e",
+  "title": "The signal is off, and either the signal is on or the breaker tripped. Can we infer a trip? Provisionally, yes. The remaining reports say power is on, either power is off or the relay is on, and either the relay is off or the signal is on. We can now locate a conflict somewhere among power, relay and signal. Both strategies allow the signal alone to conflict while the breaker stays put.",
+  "reading": "01a2cf9e-97ed-7065-b831-72c8ab671791",
+  "declaration": "Philosophy.Logic.Studies.Adaptive.Chain.withdrawal"
+}

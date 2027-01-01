@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfa4-1718-7605-a5d6-8839b6836ef5",
+  "title": "What a second scan can undo",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.5, Logics of Formal Inconsistency",
+      "role": "The tradition initiated by Newton da Costa motivates expressing consistency in the language, gentle explosion and classical recovery. The specific semantics here is LP°."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a3fe408d10",
+      "access": "direct",
+      "locator": "§2.2, Definitions 11–13 and 16, Proposition 17, manuscript pp. 9–10",
+      "role": "Picollo gives the meaning of the consistency operator. Requiring a certificate for every report is our policy."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81b673cb0703",
+      "access": "direct",
+      "locator": "§§16.4–16.5, pp. 224–225, definition of the consistency ordering and Facts 1–3",
+      "role": "Priest orders models by strict inclusion of contradictory atomic facts. He contrasts a conflict on an atom used in the inference with a conflict elsewhere and proves classical recovery."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values: gaps and gluts",
+      "role": "João Marcos, Adam Přenosil and Paul Egré present the weak Kleene tables and the truth preservation rule for Bochvar’s B₃."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The first report says “north or south”. A scan says “not north”. Compare three policies. In LP° add a consistency certificate for each report. In minimally inconsistent LP (LPm) prefer models whose sets of conflicting atoms are minimal under inclusion. In Bochvar’s B₃ require true reports and let a missing value spread to every formula containing it."
+    },
+    {
+      "role": "Scope",
+      "claim": "The comparison uses a shared propositional language without constants. Certificates apply to whole premises. The general test for agreement allows the case of no minimal models. Both stages of the scan example have explicit minimal models. The example and the comparison are our own."
+    }
+  ]
+}

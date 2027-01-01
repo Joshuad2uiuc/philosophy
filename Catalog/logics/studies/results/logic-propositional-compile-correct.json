@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec323cf03ba3",
+  "title": "Can a circuit built entirely from NAND gates match a nested formula on every input? Yes. Feeding an input to both pins negates it. Negating the output of NAND gives conjunction, and feeding NAND two negated inputs gives disjunction. These replacements preserve every row through arbitrary nesting.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec2f859955e8",
+  "declaration": "Philosophy.Logic.Studies.Propositions.compile_correct"
+}

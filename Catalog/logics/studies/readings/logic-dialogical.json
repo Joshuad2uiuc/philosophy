@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e3238de926bf",
+  "title": "Dialogical logic with one challenge per statement",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e321ac1be44e",
+      "access": "direct",
+      "locator": "§2.1.1, The rules of the game, particle rules and SR0–SR3",
+      "role": "Nicolas Clerbout and Zoe McConaughey present the rules of the Lorenzen and Lorenz tradition, including projection by requesting an atom, the rank bound and the formal rule governing atomic assertions."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e321ac1be44e",
+      "access": "direct",
+      "locator": "§2.1.2, The strategy level",
+      "role": "Clerbout and McConaughey distinguish a winning play from a strategy covering every challenge. The two branches of a conjunction defence implement this requirement."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e322b0bef082",
+      "access": "direct",
+      "locator": "p. 119, SR2 and SR3",
+      "role": "Clerbout's classical presentation confirms the prior atomic assertion requirement and terminal victory rule. The fragment uses the SEP entry's intuitionistic play rule for challenges and answers."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Both repetition ranks are fixed at one. The opponent challenges an implication by stating a conjunction of two atoms. The proponent may request one of those atoms or defend the consequent. If the consequent is a conjunction, the opponent chooses the conjunct to request."
+    },
+    {
+      "role": "Scope",
+      "claim": "Only implications with a two-atom conjunction as antecedent and an atom or pair of conjoined atoms as consequent are covered. Forced replies are compressed into single steps. The tests leave the general choice of ranks and full dialogical validity open."
+    }
+  ]
+}

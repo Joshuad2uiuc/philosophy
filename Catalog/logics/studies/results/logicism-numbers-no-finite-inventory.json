@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72c5eafa1a86",
+  "title": "Can one finite list contain the numbers of every finite concept? No. Start with the empty list and repeatedly add the number of the current list. Its earlier entries each count a shorter list, so the new number must be fresh. The process outgrows every finite inventory.",
+  "reading": "01a2cf9e-97ed-7065-b831-72c393016c19",
+  "declaration": "Philosophy.Logic.Studies.Abstraction.Numbers.no_finite_inventory"
+}

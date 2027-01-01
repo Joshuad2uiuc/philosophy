@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97fa-77bb-ac9a-111d59ca4659",
+  "title": "Does an undocumented joint press have the same effect on reasoning as a safety interlock? Both block the inference from ‘raise or lower’ to motion. Only the interlock supports a definite conclusion of no motion when both are pressed. A third panel gives one button priority, so even a joint press supports motion and the inference succeeds.",
+  "reading": "01a2cf9e-97fa-77bb-ac9a-111bbc3ad84e",
+  "declaration": "Philosophy.Examples.Reasons.Curtain.panel_iff"
+}

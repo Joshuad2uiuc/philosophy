@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72c8ab671791",
+  "title": "Adaptive logic with two ways to handle conflicts",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.4, Adaptive Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber distinguish changing the premises from learning more about their consequences. The first case uses their five premises with LP as the underlying logic."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72c772379854",
+      "access": "direct",
+      "locator": "§5, stages 8–9 and Definitions 1–2, §6 on LPm, §7 on rule RC and Definition 3, §8, Definitions 7–11",
+      "role": "Batens supplies the rule for marking lines and the two model selection strategies. We use the library’s minimal LP models for Minimal Abnormality and adapt the equipment example to test the difference."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In Priest’s LP, call an atom with support both for and against it a conflict. Reliability allows conflicts only on atoms in minimal lists where the premises force at least one conflict and no proper sublist suffices. Minimal Abnormality keeps a model when no other model of the premises has a strictly smaller set of conflicts by inclusion."
+    },
+    {
+      "role": "Scope",
+      "claim": "The examples check provisional marks for Reliability and compare the final models of both strategies. They use atomic conflicts and leave completeness of a full proof procedure open."
+    }
+  ]
+}

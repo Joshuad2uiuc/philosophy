@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-819d10c9c01f",
+  "title": "Justification logic with explicit reasons",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-819a29b6fb5e",
+      "access": "direct",
+      "locator": "§2.2 Basic Justification Logic J₀",
+      "role": "Sergei Artemov, Melvin Fitting and Thomas Studer introduce application and sum for explicit reasons."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-819a29b6fb5e",
+      "access": "direct",
+      "locator": "§3.5 Ontologically Transparent Semantics",
+      "role": "Modular evaluations distinguish syntactic support for a formula from its truth."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-819a29b6fb5e",
+      "access": "direct",
+      "locator": "§6 Russell’s Example, Induced Factivity",
+      "role": "The authors analyze Russell’s surname case by removing the premise that supplies the correct reason."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-819b58058f6f",
+      "access": "direct",
+      "locator": "§3.1 and §6.1, especially (12) and (18)",
+      "role": "Application and the analysis of the right and wrong reasons for believing the surname began with B."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-819c38f77f3f",
+      "access": "direct",
+      "locator": "Definitions 3.3 and 3.4",
+      "role": "Membership gives truth of a justification assertion. Factivity additionally requires truth of each supported formula."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In a single world, a reason supports a set of formulas. Application uses a supported implication and its premise. A sum carries the evidence of either input. Our generated models give each compound term exactly the support those operations require."
+    },
+    {
+      "role": "Scope",
+      "claim": "The negative examples use the least generated evidence sets. The general closure rules allow more evidence. We do not assume that every reason supports only truths, or that every axiom has a designated proof."
+    }
+  ]
+}

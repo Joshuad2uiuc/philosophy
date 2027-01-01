@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574eb24b92cc",
+  "title": "Can p and ¬p entail a fresh atom q? Yes. No assignment makes both premises true. Even leaving p undefined gives two undefined premises, so there is no counterexample.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574b58e03c57",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.b3_fresh_consequence"
+}

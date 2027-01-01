@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81a45d2764d7",
+  "title": "Can an agent still be wrong if we drop the requirement to believe they know everything they believe? Yes. An agent trusts a monitor stuck in the on position. Both states of the light remain open for knowledge. With the light off, the agent falsely believes it is on and does not believe they know it is on.",
+  "reading": "01a2cf9e-97f2-705a-be72-81a218859006",
+  "declaration": "Philosophy.Logic.Studies.Knowledge.faulty_monitor"
+}

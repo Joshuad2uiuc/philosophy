@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d14aa328a21",
+  "title": "Can the two responses differ exactly when both input bits are true? No, if each response sees only its own bit. They can differ exactly when the inputs differ. Letting just the first response see both inputs also solves the original task.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d115c5aff48",
+  "declaration": "Philosophy.Logic.Studies.Teams.separate_inputs"
+}

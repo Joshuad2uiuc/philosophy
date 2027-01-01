@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e320154521b5",
+  "title": "Who can force a win when the verifier must match a hidden bit? Neither player. A visible bit can be copied. With the bit hidden no single reply matches both possibilities, yet every opening still admits a matching reply.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e31d954c1a23",
+  "declaration": "Philosophy.Logic.Studies.Dialogue.Evaluation.hidden_match"
+}

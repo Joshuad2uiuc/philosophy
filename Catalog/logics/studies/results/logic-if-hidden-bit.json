@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d1232eba2a2",
+  "title": "Can a verifier always copy a hidden bit? Seeing the bit makes copying possible. In the hidden game no fixed guess always matches, and no input defeats every guess. Neither player has a pure winning strategy.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d115c5aff48",
+  "declaration": "Philosophy.Logic.Studies.Teams.hidden_bit"
+}

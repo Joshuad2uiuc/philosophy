@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-80279b7a111f",
+  "title": "When can we supply an argument before its conditional? A → ((A → B) → B) holds at zero for every valuation exactly when combining two points is commutative. Singleton propositions detect any difference in order.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-80250db7d190",
+  "declaration": "Philosophy.Logic.Studies.Relevance.Relevant.application_iff"
+}

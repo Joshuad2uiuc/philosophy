@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72cfaf90cfd1",
+  "title": "A clerk must route a parcel east or west and picks east. Does the clerk see to it that the parcel takes some route? Yes on the Chellas reading. Deliberative STIT holds for the conjunction that the parcel goes east and takes some route. It fails for the second part alone because every available move sends the parcel somewhere.",
+  "reading": "01a2cf9e-97ed-7065-b831-72cef3607e2c",
+  "declaration": "Philosophy.Logic.Studies.Agency.Depot.route_choice"
+}

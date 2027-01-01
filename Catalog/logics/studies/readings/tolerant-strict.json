@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d211983e6cc",
+  "title": "Tolerant–strict consequence (TS)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§5.2, Inferential many-valuedness, schema 1",
+      "role": "João Marcos, Adam Přenosil and Paul Egré trace this consequence pattern to Malinowski and distinguish the form of identity that fails from other forms of reflexivity."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values",
+      "role": "The strong Kleene operations preserve the middle when every input is middle. The comparison with LP changes the interpretation of that value."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d1bd30eb462",
+      "access": "direct",
+      "locator": "§1, pp. 1058–1061, especially p. 1059 and note 4",
+      "role": "The authors give the four combinations of standards and explain why the absence of valid TS inferences depends on the language."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "TS accepts true or middle premises and requires a strictly true conclusion. The strong Kleene tables stay fixed. Identity for a formula means that the formula alone entails itself."
+    },
+    {
+      "role": "Scope",
+      "claim": "The first case allows every three-valued assignment. Later cases explicitly vary which valuations are allowed. Requiring a particular signal to be bivalent is our restriction on the example."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d13ef5f76b1",
+  "title": "When can two separate responses disagree in exactly the cells marked in a two-by-two table? Exactly when the two rows agree on whether their entries differ. Each response function sees only its own coordinate. The first row and first column force the remaining entry.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d115c5aff48",
+  "declaration": "Philosophy.Logic.Studies.Teams.rectangle_iff"
+}

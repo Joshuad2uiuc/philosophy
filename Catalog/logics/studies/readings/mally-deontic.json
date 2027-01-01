@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-81b2d420dd6d",
+  "title": "Mally’s deontic logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81b1bd2fd15a",
+      "access": "direct",
+      "locator": "§2, Mally’s Formal Language",
+      "role": "Gert-Jan Lokhorst, Stefania Centrone and Pierluigi Minari explain Mally’s definition of a requirement and his constant U for the unconditionally obligatory."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81b1bd2fd15a",
+      "access": "direct",
+      "locator": "§3, Mally’s Axioms",
+      "role": "The five laws follow the entry’s reading of Mally’s 1926 system, including the choice in §3.4 to treat U as a constant in Law IV."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81b1bd2fd15a",
+      "access": "direct",
+      "locator": "§6, Menger’s Criticism and the Deontic Collapse",
+      "role": "Karl Menger identified the equivalence in 1939. We follow the entry’s later derivation, which isolates the laws used in each direction."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81b1bd2fd15a",
+      "access": "direct",
+      "locator": "§10.2, Alternative Deontic Principles",
+      "role": "Centrone’s amended system Mm keeps the definition of requirement, replaces Law I with a rule and drops Law III. The test of restoring III and the library example are our own."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Read “A requires B” as “if A holds here, B is obligatory here.” Mally’s Law I transfers a duty from B to C whenever B implies C at the current world. The repair tests that implication across all worlds and drops Law III, which moves “if A” inside the duty."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a classical semantic reconstruction. The repair interprets U as truth and models Centrone’s rule RI′ with implication throughout a model. In the calculus the premise must be a theorem. The study does not establish completeness."
+    }
+  ]
+}

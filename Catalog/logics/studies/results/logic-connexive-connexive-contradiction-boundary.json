@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-980b50ddc1b0",
+  "title": "Does accepting a conditional together with its denial make everything follow? No. The conditional from A and its negation to their disjunction is valid, and so is its denial. A one-state model still refutes the inference from a contradiction to an unrelated claim.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-802ac2d7fb9c",
+  "declaration": "Philosophy.Logic.Studies.Relevance.Connexive.contradiction_boundary"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d237fbe8735",
+  "title": "Can fixing truth constants alone make a TS conclusion genuinely depend on its premises? No. Set the remaining atoms to the middle. This gives a least informative valuation. If the premises can all be accepted and the inference is valid, the conclusion must already hold without any premises.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d211983e6cc",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.constantsTS"
+}

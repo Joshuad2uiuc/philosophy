@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574c081c4ed1",
+  "title": "If p is true, must p ∨ q be true? No. Set p to true and leave q undefined. The undefined value spreads to the whole disjunction.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574b58e03c57",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.b3_addition_fails"
+}

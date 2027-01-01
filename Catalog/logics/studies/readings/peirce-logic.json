@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e08c79a92ffb",
+  "title": "Peirce’s Alpha existential graphs",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e08a11fd6c79",
+      "access": "direct",
+      "locator": "§2.2, Alpha system, Semantics",
+      "role": "Sun-Joo Shin gives the two-valued interpretation of empty space, sentence letters, cuts and juxtaposition."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e08a11fd6c79",
+      "access": "direct",
+      "locator": "§2.2, Alpha system, Reformulated Transformation Rules RR1–RR3",
+      "role": "Shin’s presentation links erasure and insertion to even and odd depth and describes local copying permissions."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e08b8c5cea82",
+      "access": "direct",
+      "locator": "CP 4.564–567, conditional scrolls and the first three permissions",
+      "role": "Peirce permits copying into the same or any included area. The double cut may be removed when there is nothing between its boundaries."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The blank sheet is true. Side-by-side inscriptions assert both claims, and each enclosing cut negates its contents. Square brackets denote cuts. A derivation transforms the sheet by layout changes, deletion or insertion, copying or removing duplicates, and double cuts."
+    },
+    {
+      "role": "Scope",
+      "claim": "This reconstruction uses the inclusive copying rule from Peirce’s 1906 presentation. It proves soundness for propositional Alpha graphs, leaving completeness, identity lines and quantified Beta graphs open."
+    }
+  ]
+}

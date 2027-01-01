@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b703db68909",
+  "title": "If i can reach j and p holds at j, what follows at i? The claim ◇p holds at i. The name j picks out the very successor that witnesses the possibility, even when the premises are evaluated elsewhere.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b6fea57f676",
+  "declaration": "Philosophy.Logic.Studies.Modal.named_step"
+}

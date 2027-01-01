@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d1f5cc0443f",
+  "title": "At a single valuation, can both steps pass while their composite fails? Yes. Let the signal be false and a second reading undecided. Their disjunction passes as a conclusion from no premises. As a premise it falls short of strict truth, so the step to the signal passes too. The signal itself fails as a conclusion from no premises.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1d33905739",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.Switch.local_switch"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d35af946319",
+  "title": "Kripke’s Strong Kleene fixed points",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d337d3e49bd",
+      "access": "direct",
+      "locator": "§4.1.1, Paracomplete, subsection on Kripke’s theory",
+      "role": "Jc Beall, Michael Glanzberg and Ellie Ripley explain the partial extension and anti-extension of truth and iteration from the empty assignment."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d344a284fef",
+      "access": "direct",
+      "locator": "pp. 703–709, construction of the least fixed point and the definitions of groundedness and paradoxicality",
+      "role": "Kripke distinguishes absence of a value at the smallest fixed point from absence of a value at every fixed point. The snow example is our application."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Named sentences refer to ground facts and to the truth of other named sentences, including themselves. Begin with every truth ascription undecided. Each Strong Kleene step reevaluates all sentence bodies. The least fixed point contains only information forced by this process."
+    },
+    {
+      "role": "Scope",
+      "claim": "The five-sentence system reaches its least fixed point in two steps. The language has no quantifiers or internal coding of sentences. Other valuation schemes can give different answers."
+    }
+  ]
+}

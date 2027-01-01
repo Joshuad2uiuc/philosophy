@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e31b171bd79c",
+  "title": "Tallness starts at degree one. If every implication from one person to the next scores at least ¾, what is guaranteed after four steps? The sharp lower bounds for tallness after four steps are zero for Łukasiewicz, ¾ for Gödel and 81/256 for product. For each logic, one chain can attain the bound at every step.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e318c6265335",
+  "declaration": "Philosophy.Logic.Studies.Degrees.Fuzzy.four_steps"
+}

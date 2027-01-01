@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e08230589a7b",
+  "title": "If each terminal result gives victory to exactly one side, must someone have a winning strategy? Yes for decidable terminal goals. At a fork the mover takes a winning branch if one is available. Otherwise the opponent can win on both branches. Induction gives exactly one side a guarantee.",
+  "reading": "01a2cf9e-97f0-7466-b194-e08051933b73",
+  "declaration": "Philosophy.Logic.Studies.Games.determined"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f9-7113-a6f0-0749b4e60561",
+  "title": "Is the book on the shelf?",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§3.1, The closed-world assumption, discussion of negation as failure",
+      "role": "Christian Strasser and G. Aldo Antonelli describe systems that allow a negative default when a proof is missing. Our library example requires separate grounds for a negative verdict."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Chapter 2, §2.1, pp. 55–56, and §2.3, p. 67, condition II",
+      "role": "Robert B. Brandom distinguishes giving a reason for a claim from giving grounds incompatible with it. Negation makes the latter relation explicit."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Chapter 3, §§3.1.2–3.1.3, pp. 109 and 114–115, rule R¬ and condition II",
+      "role": "Ulf Hlobil shows how to test for a negative conclusion by adding the disputed claim to the premises and checking for incompatibility."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "We follow one library copy through a catalogue listing, a checkout and a later reshelving scan. At each stage the NMMS calculus tests separately whether the record supports shelf presence and whether it rules shelf presence out."
+    },
+    {
+      "role": "Scope",
+      "claim": "The example stipulates how to read these three records. It supplies no general rule that the latest scan wins or that every unconfirmed claim is false."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e071e0236597",
+  "title": "Hilbert’s epsilon calculus",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e06ef8a59f6d",
+      "access": "direct",
+      "locator": "§2, The Epsilon Calculus",
+      "role": "Jeremy Avigad and Richard Zach distinguish David Hilbert’s early dual convention from the witness convention in Wilhelm Ackermann’s dissertation. They explain quantifier reduction and the optional extensionality schema."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e06fd648986b",
+      "access": "direct",
+      "locator": "Definitions 18 and 37–38",
+      "role": "Zach presents total choice functions on extensions and a family indexed by term type and parameter values. Our labels retain only the distinction between descriptions."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e06ef8a59f6d",
+      "access": "direct",
+      "locator": "§7, Epsilon Operators in Linguistics, Philosophy, and Non-classical Logics",
+      "role": "Avigad and Zach discuss how a pronoun can refer back to a choice restricted by the antecedent of a conditional."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e070738ac572",
+      "access": "direct",
+      "locator": "Example (32), especially (32d)–(32f)",
+      "role": "Von Heusinger contrasts a contextually selected witness with all possible choices and credits Gawron and colleagues and Chierchia for the strong reading. Our book example tests a shared policy whose only input is the set of borrowed books."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each predicate is a Boolean test on a nonempty domain. A choice function returns an object even when the test fails everywhere. The critical formula requires a successful choice whenever some object passes. Distinct descriptions may use different choice functions."
+    },
+    {
+      "role": "Scope",
+      "claim": "This study treats denotations of decidable predicates. Labels stand for descriptions with parameters held fixed. It leaves substitution, proof elimination and the full intensional term syntax open."
+    }
+  ]
+}

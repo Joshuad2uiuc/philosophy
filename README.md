@@ -6,7 +6,7 @@ A public Lean 4 library for studying what follows from philosophical commitments
 
 **Logical pluralism.** A contributor can work within a logic, compare rival logics, or question the rules of inference themselves. Share definitions and proofs where their assumptions agree. Make the differences visible where they diverge.
 
-**[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Bilateral.md)**
+**[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Logic.md)**
 
 In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree about the initial probability of Heads. Their reconstructions predict the same increase on learning the day. Joel Pust questions a premise both use. You can follow the dependency in Lean, remove that premise and see which conclusions survive.
 
@@ -14,11 +14,14 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 
 | I want to… | Start with |
 | --- | --- |
+| Start with the same two reports in four logics | [The parcel example](Docs/LogicExamples.md) |
+| Find a system by its Stanford Encyclopedia entry | [Logic by SEP entry](Docs/Stanford.md) |
 | Compare the proposed readings of Descartes | [Cogito](Docs/Cogito.md) |
 | Inspect modal assumptions in the ontological argument | [Gödel and Scott](Docs/Ontological.md) |
 | Follow an inference from one paper to another | [Sleeping Beauty](Docs/SleepingBeauty.md) |
 | Allow gaps, contradictions or both | [LP, FDE and classical consequence](Docs/Bilateral.md) |
-| Test whether a new premise can defeat a reason | [Hlobil and Brandom](Docs/Reasons.md) |
+| Test whether a new premise can defeat a reason | [Hlobil and Brandom](Docs/Reasons.md) and [the wet match](Docs/Logic/match-nmms.md) |
+| Reuse proofs across rival treatments of contradiction | [What a second scan can undo](Docs/Logic/repairs.md) |
 | Find a boundary between two formalizations | [Transfers and counterexamples](Docs/Connections.md) |
 | Revisit simpler models of the same arguments | [Boolean](Docs/Boolean.md) and [constructive](Docs/Persistence.md) tests |
 | Separate shared commitments from local premises | [Context](Philosophy/Foundation/Context.lean) |

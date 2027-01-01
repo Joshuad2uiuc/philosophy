@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72d653243d64",
+  "title": "Can a four-valued table with a changing tag reduce to Boolean conjunction and negation? Yes. Only the first bit determines acceptance, and neither operation reads the tag when computing that bit. Dropping the tag preserves and reflects every consequence.",
+  "reading": "01a2cf9e-97ed-7065-b831-72d4f398b32f",
+  "declaration": "Philosophy.Logic.Studies.Algebras.tag_removal"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72dbfbdc3bc8",
+  "title": "Combining logics by pairing connectives",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d864afd902",
+      "access": "direct",
+      "locator": "§4.6, New perspectives on combining logics, final paragraphs on meet combination",
+      "role": "Walter Carnielli and Marcelo Esteban Coniglio discuss pairing operations of the same arity and looking for shared laws."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d91df408ff",
+      "access": "direct",
+      "locator": "Concluding discussion of products of matrix semantics and inherited constructors",
+      "role": "Source for the distinction between paired connectives and embeddings of the components."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72daef9928ea",
+      "access": "direct",
+      "locator": "Preprint pp. 5–6, definition of the class of product matrices",
+      "role": "Gives the coordinate operations and the Cartesian product of designated sets."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A variable receives a pair of independently chosen values. Each connective acts coordinate by coordinate, and both results must be designated. The language keeps one unary and one binary pair of operations."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a fragment of product matrix semantics. It does not treat the full embeddings, admissibility or completeness of meet-combination."
+    }
+  ]
+}

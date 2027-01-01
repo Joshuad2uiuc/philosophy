@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54ab170b1fc9",
+  "title": "Can we refute the claim that either p or its negation holds? Any such refutation would give us the right disjunct and defeat itself. Yet if p holds on just one of two terminal branches, the root supports neither excluded middle nor the weaker choice between ¬p and ¬¬p.",
+  "reading": "01a2cf9e-97ee-7540-858e-54aaa81e8fdb",
+  "declaration": "Philosophy.Logic.Studies.Deduction.double_negated_decision"
+}

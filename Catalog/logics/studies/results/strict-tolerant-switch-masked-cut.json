@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d200f1cdffd",
+  "title": "What if the second reading stays at the middle value while the signal varies? Both steps now hold at every allowed valuation. The disjunction is never false and becomes strictly true precisely when the signal is true. Cut still fails when the signal is false. Using K3 standards throughout blocks the first step. Using LP standards throughout blocks the second.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1d33905739",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.Switch.masked_cut"
+}

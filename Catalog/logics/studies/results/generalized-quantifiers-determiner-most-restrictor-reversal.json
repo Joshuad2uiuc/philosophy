@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1040bb76ea",
+  "title": "Can adding voters first erase a majority and then restore it? Yes. Start with one supporter, add an opponent, then add a second supporter. The vote passes, ties, then passes. The same roster shows why reversing the two arguments can change the result.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b9719a03de8",
+  "declaration": "Philosophy.Logic.Studies.Plurality.Determiner.most_restrictor_reversal"
+}

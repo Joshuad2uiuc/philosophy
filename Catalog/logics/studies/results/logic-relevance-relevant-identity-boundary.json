@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-80263aec945f",
+  "title": "Does A imply the identity conditional B → B? It can fail. Let A hold only at the upper point and B only at zero. At zero, B → B holds. At the upper point, combining with zero produces the upper point, where B fails. The same model also refutes B → (A → B).",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-80250db7d190",
+  "declaration": "Philosophy.Logic.Studies.Relevance.Relevant.identity_boundary"
+}

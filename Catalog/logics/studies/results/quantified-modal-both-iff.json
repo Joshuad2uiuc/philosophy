@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-7ffe404efbfc",
+  "title": "When do both directions of ∀x □P(x) ↔ □∀x P(x) hold for every predicate? Exactly when the two domains agree across every accessibility edge. Worlds in separate components can have different populations. For example, both schemes hold when each world sees only itself.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-7ffdb19722fb",
+  "declaration": "Philosophy.Logic.Studies.QuantifiedModal.both_iff"
+}

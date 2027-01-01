@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec30738fe043",
+  "title": "All humans are mortal and Socrates is human. Does conjunction alone yield his mortality? It gives the first conjunct. With three independent letters both conjuncts can be true while the mortality of Socrates is false. Adding the rule that applies the general claim to Socrates makes the inference valid.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec2f859955e8",
+  "declaration": "Philosophy.Logic.Studies.Propositions.socrates"
+}

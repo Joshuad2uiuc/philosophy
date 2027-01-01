@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b74acdf73a9",
+  "title": "Multi-modal logic and product frames",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b733316a5f2",
+      "access": "direct",
+      "locator": "§3.2, Product",
+      "role": "Sonja Smets and Fernando Velázquez-Quesada describe coordinatewise accessibility, commuting modalities and the Church–Rosser interaction law."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Two accessibility relations give distinct boxes and diamonds. On a product, each relation changes only its own coordinate. We compare these products with arbitrary pairs of relations on one set of worlds."
+    },
+    {
+      "role": "Scope",
+      "claim": "The results concern two interaction laws. They do not characterize every product frame or establish completeness for product logics."
+    }
+  ]
+}

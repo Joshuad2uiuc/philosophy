@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54862e8a23c4",
+  "title": "Which crate should be cold if scanner record 0 requests refrigeration? The routing log links record 0 to crate 1, which is cold. Crate 0 shares the number and sits in the regular bay. A reverse inference also fails because crate 2 uses spare cold space without a request.",
+  "reading": "01a2cf9e-97ee-7540-858e-5485f44b899f",
+  "declaration": "Philosophy.Logic.Studies.Channels.Parcels.matching_crates"
+}

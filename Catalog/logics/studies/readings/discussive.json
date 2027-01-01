@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e328da7c5275",
+  "title": "Jaśkowski’s discussive logic",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.1, Discussive Logic",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber explain Jaśkowski’s S5 interpretation, the failure of ordinary adjunction and the discussive connectives."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e327f815c3e2",
+      "access": "direct",
+      "locator": "Definition of discussive logic D₂, clauses 2(c)–(d) and rule RC",
+      "role": "The translation puts possibility on the right conjunct and on the antecedent of the conditional. The outer possibility also applies to the whole conditional."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each participant is a world in one S5 cluster with universal accessibility. An assertion has support when it holds at some world. Separate assertions can have different witnesses."
+    },
+    {
+      "role": "Scope",
+      "claim": "These tests cover pooled assertions, conjunction and detachment in a single cluster. Each world remains locally consistent. No completeness claim for a proof calculus is intended."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-573a3e546ef1",
+  "title": "Does the higher-order test allow a different iteration count for each input? A common positive count must work on every input. One of the predicates tested is membership in the family of positive powers itself.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5739f5eb13ea",
+  "declaration": "Philosophy.Logic.Studies.Types.Church.uniform_iff"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab38be551666",
+  "title": "Mass expressions and the parts of a sum",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab36016cce46",
+      "access": "direct",
+      "locator": "§1.2, Semantic criteria",
+      "role": "David Nicolas traces cumulative reference to Quine and discusses the limits of distributing a mass predicate to parts."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab36016cce46",
+      "access": "direct",
+      "locator": "§2, The purely mereological approach",
+      "role": "Nicolas presents the single-sum proposal and Parsons’s wood and furniture objection. The two-table inventory is our test."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab3786e7e404",
+      "access": "direct",
+      "locator": "Discussion of concrete nouns, subsections on distributive and cumulative reference in the manuscript at https://www.sfu.ca/~jeffpell/Ling480.08/Nicolas_Mass_Nouns1.pdf",
+      "role": "Nicolas distinguishes combining portions in a fixed situation from changing the situation and considers a noun-specific notion of part."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Portions are nonempty collections of material units. Inclusion expresses parthood and union expresses summation in one fixed situation. A noun selects some portions."
+    },
+    {
+      "role": "Scope",
+      "claim": "The model uses ordinary parts at a chosen scale. Alternative part relations can change the answer. The closure conditions do not define the grammatical mass and count distinction."
+    }
+  ]
+}

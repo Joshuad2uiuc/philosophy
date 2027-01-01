@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5746e81c3f02",
+  "title": "Bolzano’s deducibility under variation",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-5743f2c19deb",
+      "access": "direct",
+      "locator": "§6.1, Propositions and propositional forms",
+      "role": "Paul Rusnock and Jan Šebestik explain how the selection of variable ideas and their allowed replacements determines the variants considered."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-5743f2c19deb",
+      "access": "direct",
+      "locator": "§6.3, Relations among several propositions with variable parts",
+      "role": "Rusnock and Šebestik present compatibility and deducibility in terms of verifying substitutions and summarize the restrictions on varying fewer ideas."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-5743f2c19deb",
+      "access": "direct",
+      "locator": "§6.5, Deducibility more closely considered",
+      "role": "The comparison between varying numbers and also varying the order relation motivates the shortcut problem. We use natural numbers to expose a further restriction on intermediate values."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-5744196bfa3a",
+      "access": "direct",
+      "locator": "§155, pp. 113–114, no. 19 on p. 120 and no. 24 on p. 122",
+      "role": "The definition requires compatibility. We test what must be assumed about the combined premises when an intermediate conclusion is used with additional premises."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-574518680a31",
+      "access": "direct",
+      "locator": "Author manuscript, Restricted Cut and Transitivity",
+      "role": "Poggiolesi states the compatibility condition on the combined premises and distinguishes this restricted rule from ordinary chaining."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each substitution replaces a term uniformly throughout the premises and conclusions. At least one allowed substitution must make them all true, and every substitution verifying the premises must verify all the conclusions."
+    },
+    {
+      "role": "Scope",
+      "claim": "We represent substitutions by numbers and relations on numbers. This tests Bolzano’s general deducibility without deciding which ideas are logical, how ideas are individuated or what grounds a truth."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e31d954c1a23",
+  "title": "Semantic evaluation games",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e31c25e0df5d",
+      "access": "direct",
+      "locator": "§3, Semantic Games for Classical Logic",
+      "role": "Wilfrid Hodges and Jouko Väänänen explain Henkin's use of functions for replies to earlier choices and Hintikka's treatment of connective choices."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e31c25e0df5d",
+      "access": "direct",
+      "locator": "§4, Semantic Games with Imperfect Information",
+      "role": "Hodges and Väänänen give the hidden two-number matching game while discussing the independence restrictions of Hintikka and Sandu."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Over two objects the challenger chooses the value of each universal variable. The verifier chooses existential witnesses and disjuncts. A plan wins if every resulting atomic test holds. In a separate two-move game we can hide the opening choice."
+    },
+    {
+      "role": "Scope",
+      "claim": "The truth equivalence covers positive formulas with full information on this domain. The hidden move is tested only for one universal followed by one existential."
+    }
+  ]
+}

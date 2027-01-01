@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1d3bb8e545",
+  "title": "Do exact probabilities of 90% and 80% fix the probability of Q? No. Of ten tickets, seven satisfy both P and Q and two satisfy P alone. On the remaining ticket P is false. Changing Q there moves its probability from 70% to 80% while preserving both premise probabilities.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1a9b59d9d1",
+  "declaration": "Philosophy.Logic.Studies.Probability.detachment_sharp"
+}

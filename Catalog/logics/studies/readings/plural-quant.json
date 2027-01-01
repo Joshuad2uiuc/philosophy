@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b91790508d8",
+  "title": "Plural quantification and the Geach–Kaplan sentence",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b8ff5575e7e",
+      "access": "direct",
+      "locator": "§1.1, Regimenting plural quantification, formula (3″)",
+      "role": "Øystein Linnebo gives the plural regimentation of the Geach–Kaplan sentence, with an explicit critic predicate and a prohibition on self-admiration."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b8ff5575e7e",
+      "access": "direct",
+      "locator": "§1.2, The Theories PFO and PFO+, comprehension and (6)",
+      "role": "Linnebo requires a nonempty witness and permits one member in the standard treatment."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b90689fac04",
+      "access": "direct",
+      "locator": "§3.1, Plurals, GKB (plural version)",
+      "role": "Rayo presents a domain consisting of critics. We compare the effect of omitting admiration directed at outsiders."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A plural variable ranges over all nonempty collections of individuals, including singletons. Each member must be a critic. Whoever a member admires must be a different member."
+    },
+    {
+      "role": "Scope",
+      "claim": "Reachability is a test in the surrounding mathematics. This argument settles neither first-order definability nor the ontological commitments of plural quantification."
+    }
+  ]
+}

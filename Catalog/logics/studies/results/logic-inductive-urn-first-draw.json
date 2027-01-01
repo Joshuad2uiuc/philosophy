@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec21ea5b0972",
+  "title": "One of four equally likely urns has two white balls out of three. The others each have one. Does a white draw make the first urn the more likely alternative? It raises the first urn’s probability from 1/4 to 2/5. The draw is twice as likely under that hypothesis, yet the other three urns together still have probability 3/5.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1f0fe80231",
+  "declaration": "Philosophy.Logic.Studies.Probability.Urn.first_draw"
+}

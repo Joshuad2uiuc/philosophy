@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5749a24adb10",
+  "title": "A number at least 2 is positive. May we combine that step with the inference from positive and below 2 to either 1 or 2? Both steps work separately. Combining them requires a number at least 2 and below 2, so there is no verifying substitution. Changing the upper bound to 3 preserves both steps and lets 2 verify the combined premises.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5746e81c3f02",
+  "declaration": "Philosophy.Logic.Studies.Variation.Cut.two_bounds"
+}

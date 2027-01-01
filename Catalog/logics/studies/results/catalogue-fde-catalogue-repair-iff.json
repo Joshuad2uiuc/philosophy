@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-57565446497d",
+  "title": "Which field must a rule against blanks cover? It must cover the shelf field. Requiring a shelf answer is enough to guarantee both comparisons. Requiring answers everywhere else still lets the shelf check go missing.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5753c14f2eaf",
+  "declaration": "Philosophy.Examples.Information.Catalogue.repair_iff"
+}
