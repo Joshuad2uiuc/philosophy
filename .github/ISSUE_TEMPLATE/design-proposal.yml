@@ -1,0 +1,27 @@
+name: Design proposal
+description: Discuss a shared concept, semantic choice or change to a published result.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question and sources
+      description: Which claim or interpretation is at stake? Cite passages, earlier readings or the technical problem.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed statement and assumptions
+      description: Ordinary language is welcome. Explain the logic, domain, assumptions and any competing reading.
+    validations:
+      required: true
+  - type: textarea
+    id: reuse
+    attributes:
+      label: Existing work and downstream uses
+      description: Identify the closest definitions, intended clients, public names or catalog IDs affected. Describe any migration.
+  - type: textarea
+    id: boundary
+    attributes:
+      label: What would distinguish the proposals?
+      description: Give an expected consequence and a nearby failure, countermodel or open question.

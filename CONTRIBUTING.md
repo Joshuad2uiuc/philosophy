@@ -2,6 +2,14 @@
 
 Small, independently reviewable changes are welcome. A source correction, counterexample, alternative reading or test can be useful even if you do not write Lean.
 
+## Choose a starting point
+
+* A focused correction, counterexample or test can go straight to a PR.
+* For a shared abstraction, a new dependency between areas or a change to a published claim, [propose the design](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=design-proposal.yml). Link an existing discussion if it already covers the question. Plain language is welcome.
+* For a study spanning several PRs, [start a research roadmap](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=roadmap.yml). Split the work so each claim can be reviewed with its evidence.
+
+Read the [design principles](DESIGN.md) before extracting shared definitions. For public interfaces, add a representative client or a [stability check](Tests/ApiStability.lean). Run `lake build Tests.ApiStability Tests.Relational` for a focused check. The full check includes both through the Tests target.
+
 ## Pull requests
 
 Every change to `main` goes through a pull request, including changes by maintainers. Fork the repository if you lack write access, create a topic branch, push it to your fork and open a PR against `main`. Keep it current with `main` and resolve review conversations. The [branch rules](https://github.com/Joshuad2uiuc/philosophy/rules) require both `check` and `contribution`. No second reviewer is required while the project has one maintainer. Identify any independent review that is still needed.
@@ -35,6 +43,6 @@ Agents should read [AGENTS.md](AGENTS.md). The [computational hermeneutics skill
 
 ## Review
 
-Review formal validity and source correspondence separately. Check nonvacuity, the precise scope of the conclusion and how the result changes under weaker assumptions. Inspect all affected interpretations when a shared definition changes, even when the code still builds.
+Follow the [review guide](Docs/Reviewing.md). Review formal validity and source correspondence separately. Check nonvacuity, the precise scope of the conclusion and how the result changes under weaker assumptions. Inspect all affected interpretations when a shared definition changes, even when the code still builds.
 
 Record human and tool contributions accurately. Distinguish the source author, earlier interpreter, formalizer and reviewer. Include identifiers or links to earlier work and disclose substantive AI assistance. Only submit material you have permission to share. Keep private paths, personal notes and source scans out of the repository.

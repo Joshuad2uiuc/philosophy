@@ -33,7 +33,9 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 | See how reclassifying a premise changes a later inference | [Context tests](Tests/Context.lean) |
 | Work without Foundation | [Independent semantics](Tests/Independent.lean) |
 | Credit an earlier interpretation or link a result | [Catalog format](Catalog/README.md) |
-| Add a module or review a contribution | [Contributor guide](CONTRIBUTING.md) |
+| Reuse a modal proof across two readings | [Compiled example](Tests/Relational.lean) |
+| Design a shared concept | [Library design](DESIGN.md) |
+| Add a module or review a contribution | [Contributor guide](CONTRIBUTING.md) · [Review guide](Docs/Reviewing.md) |
 | Work with an agent | [Computational hermeneutics skill](skills/computational-hermeneutics/SKILL.md) |
 | Understand what the checks can miss | [Adversarial review](Docs/Review.md) |
 
@@ -70,6 +72,7 @@ The [reading guides](Docs/Arguments.md#scope-and-credit) describe how OpenAI Cod
 Their [discussion of Rudolf Carnap’s meaning postulates](https://arxiv.org/pdf/1906.06582#page=4) inspired the distinction between shared commitments and local premises in [Context](Philosophy/Foundation/Context.lean). The [LogiKEy framework](https://doi.org/10.1016/j.artint.2020.103348) of Christoph Benzmüller, Xavier Parent and Leendert van der Torre shaped the library’s commitment to logical pluralism.
 
 - [Lean](https://lean-lang.org/) checks the proofs. [Foundation](https://github.com/FormalizedFormalLogic/Foundation) supplies the default semantics interface and brings in [Mathlib](https://github.com/leanprover-community/mathlib4).
+- [MathEconLib](https://github.com/matheconlib/matheconlib) inspired our [design principles](DESIGN.md#attribution), [review process and proposal forms](Docs/Reviewing.md#credit) and [Lean stability checks](Tests/ApiStability.lean). We thank Daniel Lyng, Scott Duke Kominers, Bo Cowgill, Ruiz Chen and the MathEconLib contributors.
 - [OpenAI Mathematics](https://github.com/openai/math/tree/main/lean), [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) and [Anthropic’s Golden Library research](https://www.anthropic.com/research/tools-for-a-golden-library) informed how the project distinguishes proof checking from review of a statement against its sources.
 - [PhilPapers](https://philpapers.org/help/categorization.html) and the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) inspired multiple ways to find related work. [The Stacks Project](https://stacks.math.columbia.edu/tags) inspired the use of permanent identifiers that survive file moves.
 

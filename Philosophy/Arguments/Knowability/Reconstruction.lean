@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Relational
 
 /-!
 # Fitch — The knowability paradox
@@ -32,9 +33,9 @@ variable {W : Type}
 def both (p q : Assertion W) : Assertion W := fun x => p x ∧ q x
 def deny (p : Assertion W) : Assertion W := fun x => ¬ p x
 def box (r : Relation W) (p : Assertion W) : Assertion W :=
-  fun x => ∀ y, r x y → p y
+  Logic.Relational.box r p
 def dia (r : Relation W) (p : Assertion W) : Assertion W :=
-  fun x => ∃ y, r x y ∧ p y
+  Logic.Relational.dia r p
 
 def moore (k : Operator W) (p : Assertion W) : Assertion W :=
   both p (deny (k p))

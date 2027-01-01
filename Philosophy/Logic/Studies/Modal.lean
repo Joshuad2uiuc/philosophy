@@ -1,6 +1,6 @@
 module
 
-public import Init
+public import Philosophy.Logic.Relational
 
 /-!
 # Accessibility, names and two independent moves
@@ -21,9 +21,9 @@ namespace Philosophy.Logic.Studies.Modal
 abbrev Frame (W : Type) := W → W → Prop
 variable {W V : Type}
 
-def box (r : Frame W) (p : W → Prop) (x : W) := ∀ y, r x y → p y
+def box (r : Frame W) (p : W → Prop) (x : W) := Relational.box r p x
 
-def dia (r : Frame W) (p : W → Prop) (x : W) := ∃ y, r x y ∧ p y
+def dia (r : Frame W) (p : W → Prop) (x : W) := Relational.dia r p x
 
 def valid (p : W → Prop) := ∀ x, p x
 
