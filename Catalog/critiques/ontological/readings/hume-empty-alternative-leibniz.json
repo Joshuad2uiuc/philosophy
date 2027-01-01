@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-526ceb736db6",
+  "title": "Hume on an empty alternative · Leibniz",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §§5–6, KS 189–190",
+      "role": "Cleanthes is answering Demea’s argument from necessity. His words enter the other proofs here as a test of their scope.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "1676, A VI,3 no. 80, pp. 575–577, especially steps 13–14",
+      "role": "The move to an arbitrary number of perfections motivates the finite and unrestricted compatibility tests.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can all the perfections belong to the same thing?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Compatibility requires one possible individual with every listed quality together. The move from that situation to this one needs separate support."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes replies to Demea that a distinct conception of nonexistence defeats a demonstration. We test the strong denial that nothing answers the description."
+    },
+    {
+      "role": "test",
+      "claim": "The wise candidate lives only in the situation designated actual. Every premise holds there. Switching actuality to the other situation breaks the rule that transfers existence to actuality."
+    },
+    {
+      "role": "limit",
+      "claim": "The rule in this reconstruction picks out one actual situation. Requiring it to work at every situation would strengthen the proof."
+    }
+  ]
+}

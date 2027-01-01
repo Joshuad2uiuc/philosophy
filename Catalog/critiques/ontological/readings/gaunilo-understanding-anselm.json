@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3ddf-72a9-8ee9-28ff63bdc42c",
+  "title": "Gaunilo on the hearer · Anselm",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §§4–5 and Anselm’s Apologetic VIII, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "Anselm’s reply appeals to our ability to ascend from lesser goods. Try that reply on a scale with no largest value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapters II–III, translation by Sidney Norton Deane",
+      "role": "Distinguishes existence in reality from the inability to conceive absence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "Gaunilo is addressing Anselm. The particular cases and tests are modern."
+    },
+    {
+      "role": "target",
+      "claim": "Can something unsurpassable exist only in the understanding?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The object of comparison is a conceivable content. Realization means that some individual answers to it here."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo asks how the hearer gets from familiar words to an adequate conception of the thing described. The later comparisons ask what warrants treating several features as one possible nature."
+    },
+    {
+      "role": "test",
+      "claim": "In the ascending example the hearer can picture each numbered good. The next is always better. Both premises about imagining and ranking an improvement hold, yet there is no highest good."
+    },
+    {
+      "role": "limit",
+      "claim": "Anselm appeals to ascent from lesser goods. If that ascent yields a maximal content, the original proof of its realization goes through."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de3-769a-bbfa-5c895e0d73d2",
+  "title": "Hume on one loss at a time · Leibniz",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §7, KS 190, read with §§5–6",
+      "role": "This comparison extends Cleanthes’s example of particles. We vary the individual that fails to qualify.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "1676, A VI,3 no. 80, pp. 575–577, especially steps 13–14",
+      "role": "The move to an arbitrary number of perfections motivates the finite and unrestricted compatibility tests.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can all the perfections belong to the same thing?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Compatibility requires one possible individual with every listed quality together. The move from that situation to this one needs separate support."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes asks why conceivable changes to particles should count against matter if similar changes can be imagined for deity. We use his comparison to test the scope of the denial."
+    },
+    {
+      "role": "test",
+      "claim": "Two wise candidates are present here. Each other situation retains just one of them. Both transfer back to actuality, and the third, ignorant candidate never qualifies."
+    },
+    {
+      "role": "limit",
+      "claim": "Adding uniqueness here changes the answer. If every situation is occupied, each bearer must then be the same actual one."
+    }
+  ]
+}

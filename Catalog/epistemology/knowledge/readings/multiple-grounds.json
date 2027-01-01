@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd3-6ca3-76a7-94da-286714fe053d",
+  "title": "Does one good route suffice when Smith uses several?",
+  "sources": [
+    {
+      "source": "01a2cfd2-4f5d-7152-b073-7f6db47977fe",
+      "locator": "Reprint p. 448, the chain ending with (7) and condition (iv′)",
+      "role": "Gives a test for truth throughout a chain. The extension to multiple independent routes needs a further choice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4f7c-7619-965e-52c04e4d8af6",
+      "locator": "pp. 357–358 and 367–369, especially the first two paragraphs on p. 368",
+      "role": "Goldman reads Clark as requiring truth on every used route. His objection motivates a test requiring one adequate connection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Count belief when Smith uses at least one route and justification when at least one used route is warranted. The same belief is assessed across routes. Each immediate premise entails the target in this fragment.",
+      "role": "translation"
+    },
+    {
+      "claim": "EveryGround requires justified true belief and truth throughout each chain used. Connected asks for a used, warranted route with a true immediate premise and transmission from its source.",
+      "role": "historical interpretation"
+    },
+    {
+      "claim": "SomeGround asks for at least one used and warranted route with the entire chain true and the belief passing the revision. This tests how far changing the quantifier alone takes us.",
+      "role": "constructed rival"
+    },
+    {
+      "claim": "Transmission is a supplied fact about a route. The implication from connection to justified true belief concerns these inferential paths only.",
+      "role": "limit"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-f7ff-7510-87e7-18cdd3cfb885",
+  "title": "Using Leibniz’s compatibility argument in Descartes’s Fifth Meditation",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Meditation V, AT VII 65–68, Bennett PDF pp. 25–26",
+      "role": "Descartes considers whether inseparability in thought establishes existence. He appeals to the nature of the supremely perfect being.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "Monadica 2183, §§13–17 and 22–25, especially §§13 and 25",
+      "role": "Leibniz extends the reasoning about two simple qualities to any number of perfections. The compatibility theorem reconstructs this step.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-f7ff-7510-87e7-18cb2c90c44b",
+      "locator": "Monadica 2184, §§6–8 and scholium §§12–13, Akademie p. 579",
+      "role": "Leibniz accepts the inference conditional on possibility and challenges Descartes to show that the concept is coherent.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d27bd143bd",
+      "locator": "Philosophical Studies 34 (1978), pp. 105–109, especially pp. 106–108, formulas (1), (2) and (5). https://www.philosophy.rutgers.edu/images/documents/publications/Leibniz_and_the_Ontological_Argument.pdf",
+      "role": "Formal precedent for the inference from possibility and for distinguishing consistency across models from possibility within the chosen model.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-f7ff-7510-87e7-18ccad7e421b",
+      "locator": "Author PDF pp. 2–3, 9 and 13–14, especially Figures 5–6",
+      "role": "Independent Isabelle/HOL study of a different argument in Leibniz’s 1678 letter to Huthmann. It examines what the possibility condition does under an algebra of concepts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Meaning",
+      "claim": "One individual at one possible situation must satisfy the whole description. Both interpretations use the same candidates, situations and feature names. They agree on presence and on the features of every present candidate."
+    },
+    {
+      "role": "Leibnizian premises",
+      "claim": "Every incompatible collection contains an opposed pair or a decomposable feature. No two positive qualities oppose each other. Perfections are positive, unlimited and indecomposable. Applying this test to arbitrary collections is a strengthening."
+    },
+    {
+      "role": "Cost",
+      "claim": "Given these restrictions on perfections and opposition, the conflict test for the full list of perfections is equivalent to their joint compatibility. The same holds for the demand that all subcollections of that list pass the test."
+    },
+    {
+      "role": "Comparison premise",
+      "claim": "Each feature required by the Cartesian idea is a Leibnizian perfection. This suffices to transfer the witness. The converse alone leaves room for incompatible additions."
+    },
+    {
+      "role": "Premise supplied",
+      "claim": "The Cartesian conditional says that if the idea is clear, it has a possible instance. Joint compatibility yields the instance independently of clarity."
+    },
+    {
+      "role": "Retained Cartesian premises",
+      "claim": "The idea is clear and includes every Cartesian perfection. Necessary existence counts as one and means existence in every world. A bearer retains the nature wherever present."
+    },
+    {
+      "role": "Counterexamples",
+      "claim": "When both candidates exist everywhere, one wise and one ignorant, adding ignorance to wisdom prevents a joint instance. In the second test the idea stays fixed and the wise candidate exists only at the alternative world. Ordinary presence then fails to mean necessary existence."
+    }
+  ]
+}

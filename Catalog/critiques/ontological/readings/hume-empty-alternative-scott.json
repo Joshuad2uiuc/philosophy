@@ -1,0 +1,58 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-526e759605be",
+  "title": "Hume on an empty alternative · Scott · full",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §§5–6, KS 189–190",
+      "role": "Cleanthes is answering Demea’s argument from necessity. His words enter the other proofs here as a test of their scope.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "What must follow if being Godlike means having every positive property?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Individuals are fixed. Every predicate of individuals and worlds is admitted. Accessibility is symmetric. Necessary existence concerns the recurrence of essences."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes replies to Demea that a distinct conception of nonexistence defeats a demonstration. We test the strong denial that nothing answers the description."
+    },
+    {
+      "role": "test",
+      "claim": "Even before asking about a missing bearer, noncontradictory positivity, closure under necessary consequence and positive necessary existence force each world to see only itself under symmetry. Drop the last premise and two linked worlds can differ over whether there is a bearer."
+    },
+    {
+      "role": "limit",
+      "claim": "The critic still owes a reason for taking the imagined world as accessible. The restricted reading tests a setting with genuinely distinct alternatives."
+    }
+  ]
+}

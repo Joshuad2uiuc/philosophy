@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de1-76bd-906c-8bcf8407f2aa",
+  "title": "Kant on withdrawing the subject · Descartes",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A593–598/B621–626, especially A596/B624 note, and A601–602/B629–630",
+      "role": "Removing an instance and denying a predicate of an existing subject have different consequences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "Kant discusses Cartesian and Leibnizian themes. His precise targets are disputed. This pairing is an interpretive test."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "A definition can settle what any instance would be like while leaving open whether there is one. What prevents us from withdrawing every instance?"
+    },
+    {
+      "role": "test",
+      "claim": "One candidate always exists but lacks wisdom. Another is wise only at the alternative world and exists only there. Each perfection has a bearer, yet no one has both. With the other assumptions fixed, granting a joint possible bearer is equivalent to granting an actual one."
+    },
+    {
+      "role": "limit",
+      "claim": "Equivalence alone does not establish circular reasoning. Descartes appeals to clear perception of a genuine nature."
+    }
+  ]
+}

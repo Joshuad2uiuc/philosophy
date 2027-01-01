@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de0-76a8-aa40-2f70af322fff",
+  "title": "Kant on withdrawing the subject · Anselm",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A593–598/B621–626, especially A596/B624 note, and A601–602/B629–630",
+      "role": "Removing an instance and denying a predicate of an existing subject have different consequences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapters II–III, translation by Sidney Norton Deane",
+      "role": "Distinguishes existence in reality from the inability to conceive absence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "Can something unsurpassable exist only in the understanding?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The object of comparison is a conceivable content. Realization means that some individual answers to it here."
+    },
+    {
+      "role": "objection",
+      "claim": "A definition can settle what any instance would be like while leaving open whether there is one. What prevents us from withdrawing every instance?"
+    },
+    {
+      "role": "test",
+      "claim": "Remove the highest candidate’s actual instances. The thinker still understands it, can picture it and cannot picture its absence. The claim that an imagined real counterpart would outrank it now fails."
+    },
+    {
+      "role": "limit",
+      "claim": "This retrospective test of Proslogion II leaves the proof intact if the ranking has independent support."
+    }
+  ]
+}

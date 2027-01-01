@@ -2,6 +2,26 @@
 
 A later paper can reuse an argument, change one of its premises, or challenge the inference that got it there. The [Lean modules](../Philosophy/Connections/) distinguish those moves by proving what carries over and by exhibiting cases where a proposed translation fails. The [catalog](../Catalog/connections/readings/) records the assumptions and credit for these comparisons.
 
+## When does a later proof depend on the earlier one?
+
+| Papers | What the import supplies | What still needs checking |
+| --- | --- | --- |
+| [Gettier → Clark → Goldman](Knowledge.md) | The original rental rules out the car as the source of the truth. In the two-route case only the letter remains. | A letter can arrive without being used. A counterfeit may even be convincing. |
+| [Multiple realization → two levels of possibility](Agency.md) | Putnam and Fodor provide antecedents. A machine realizing the same alarm in different ways permits the construction of branching histories in a model of List’s kind. | Restore a particular update and common input. The projected alarm can no longer split. |
+| [List 2014 → the argument in 2019](Agency.md) | The six histories test when a proposition can be expressed at the other level. | A hidden physical tag defeats unrestricted expression without changing the agent’s options. |
+| [Leibniz → Descartes](Perfections.md) | Leibniz’s joint possibility result supplies the possible instance used in the Fifth Meditation reconstruction. | The direction of feature inclusion matters. The conflict test is itself strong. |
+
+The arrows indicate how we use results in Lean. The last one runs backwards in historical time. For challenges to premises and failed analogies, see the [three objection tables](Comparisons.md).
+
+Try these queries after building. The trace follows references inside compiled proofs. An import or a mention in a theorem statement alone does not qualify.
+
+```sh
+python3 Tools/proof_trace.py Goldman.Barcelona.original --to Gettier.case_ii --sources
+python3 Tools/proof_trace.py LeibnizBridge.common_bearer --to Leibniz.joint_possibility
+python3 Tools/proof_trace.py Histories.FixedInput.alternative_alarm --to behavior_dissociates
+python3 Tools/proof_trace.py Expression.Extra.preserved_split --to List.figures
+```
+
 ## Following a proof
 
 After `./Tools/check.sh`, ask which results [Pust’s reconstruction](../Philosophy/Epistemology/SleepingBeauty/Pust.lean) uses.

@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6762-747b-b409-6c6b73c86b9e",
+  "title": "Must intellectual love have a personal bearer at its own level?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.C, pp. 375–376",
+      "role": "Bulgakov’s requirement of a personal center and his denial of personality to Spinoza’s substance",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.C, pp. 74–75",
+      "role": "English parallel to the objection about the subject of love",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "Ip17 scholium, Ip31, IIp1, Vp17 and corollary, Vp35–36 with proof",
+      "role": "Spinoza’s claims about intellect, the exclusion of passions and the part played by the human mind in divine intellectual love",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Historical reading",
+      "claim": "Treat denial of divine personality as Bulgakov’s reading. The denial of divine passions alone does not introduce that premise."
+    },
+    {
+      "role": "Strong requirement",
+      "claim": "Every activity of intellectual love has a personal bearer at its own level. With divine self-love this contradicts the denial of divine personality."
+    },
+    {
+      "role": "Weaker alternative",
+      "claim": "It suffices for the activity itself or a constituent intellectual expression to have a personal bearer. The human expression satisfies this demand for the encompassing activity in the example."
+    },
+    {
+      "role": "Proposed inference",
+      "claim": "To recover the strong requirement from the weak one, allow personality to pass from the bearer of a constituent expression to the bearer of the whole. This additional rule fails in the impersonal model."
+    },
+    {
+      "role": "Cost of transfer",
+      "claim": "In the model with two bearer roles, the personal human mind and the specified part of divine love, upward transfer, the strong personal requirement and divine personality are equivalent. Transfer cannot independently justify the contested conclusion. The converse depends on the two roles exhausting the model."
+    },
+    {
+      "role": "Controls",
+      "claim": "Allow divine personality while keeping the attributions. Alternatively keep the personal requirement and impersonal God but withdraw divine intellectual self-love. The latter model still contains human intellectual love and gives up Vp35."
+    },
+    {
+      "role": "Limit",
+      "claim": "No contradiction in the Ethics follows without the disputed personal requirement and interpretation of God."
+    }
+  ]
+}

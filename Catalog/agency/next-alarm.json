@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd8-4f74-770c-a6a9-02f5319677aa",
+  "title": "The next alarm equals the current damage input for every initial state",
+  "reading": "01a2cfd1-35a9-7314-8e7f-07339d0f072d",
+  "declaration": "Philosophy.Agency.Histories.FixedInput.next_alarm"
+}

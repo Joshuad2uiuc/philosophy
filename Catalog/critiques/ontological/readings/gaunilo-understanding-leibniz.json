@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3ddf-72a9-8ee9-2903245599e0",
+  "title": "Gaunilo on the hearer · Leibniz",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §§4–5 and Anselm’s Apologetic VIII, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "Anselm’s reply appeals to our ability to ascend from lesser goods. Try that reply on a scale with no largest value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "1676, A VI,3 no. 80, pp. 575–577, especially steps 13–14",
+      "role": "The move to an arbitrary number of perfections motivates the finite and unrestricted compatibility tests.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "Can all the perfections belong to the same thing?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Compatibility requires one possible individual with every listed quality together. The move from that situation to this one needs separate support."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo asks how the hearer gets from familiar words to an adequate conception of the thing described. The later comparisons ask what warrants treating several features as one possible nature."
+    },
+    {
+      "role": "test",
+      "claim": "His analysis requires every incompatibility to reveal an opposition or a feature with parts. His perfections rule out both. Merely checking pairs fails when three features each exclude a different one of three candidates."
+    },
+    {
+      "role": "limit",
+      "claim": "The example challenges the weaker test. Whether the two sources of conflict exhaust all possibilities remains open."
+    }
+  ]
+}

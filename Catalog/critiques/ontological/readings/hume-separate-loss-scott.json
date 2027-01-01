@@ -1,0 +1,58 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de4-70bb-904d-f71488adf7c9",
+  "title": "Hume on one loss at a time · Scott · full",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §7, KS 190, read with §§5–6",
+      "role": "This comparison extends Cleanthes’s example of particles. We vary the individual that fails to qualify.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "What must follow if being Godlike means having every positive property?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Individuals are fixed. Every predicate of individuals and worlds is admitted. Accessibility is symmetric. Necessary existence concerns the recurrence of essences."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes asks why conceivable changes to particles should count against matter if similar changes can be imagined for deity. We use his comparison to test the scope of the denial."
+    },
+    {
+      "role": "test",
+      "claim": "With every property available, the negation and closure rules A1a and A2, positive necessary existence A5 and symmetry force each world to see only itself. Two disconnected worlds can still choose different individuals."
+    },
+    {
+      "role": "limit",
+      "claim": "The domain is fixed. This tests loss of Godlikeness. It does not model annihilation of an individual."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-c23c-70d3-9ae6-1c888a6b3ef9",
+  "title": "What makes Smith’s Barcelona disjunction true?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, justification and deduction, Case II (f)–(i). Scan at https://courses.grainger.illinois.edu/PHYS419/sp2021/Gettier.pdf#page=2",
+      "role": "Source of Smith’s evidence, the three inferences, the rental and Brown’s actual location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fff-73d1-854d-3e83b8b534aa",
+      "locator": "Evidence.Supported, Route.JTB, Ford.ordinary, Ford.only_h and Ford.ignorant",
+      "role": "Imported account of justification and acceptance. The translation reuses its proof about the three cities.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fc0-7027-965e-3e7641869cfd",
+      "locator": "Cities, lines 238–320, especially selective_case, selective_strict and three_inferences",
+      "role": "Independent Lean precedent for separating the inferences Smith draws from other consequences and allowing a renter to own another Ford.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Jones has owned Fords and offers a ride in a Ford. The actual car is rented and Jones owns no other Ford. Brown is in Barcelona.",
+      "role": "premise"
+    },
+    {
+      "claim": "Favor matching situations in which a habitual owner offering such a ride owns the car. Accept the three disjunctions Smith actually draws. The cues leave Brown’s location open.",
+      "role": "interpretive choice"
+    },
+    {
+      "claim": "Keep truth, acceptance and warrant separate when projecting a deduction to justified true belief. No knowledge judgment enters the mismatch.",
+      "role": "translation"
+    }
+  ]
+}

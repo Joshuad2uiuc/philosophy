@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de3-769a-bbfa-5c87a37e7a9f",
+  "title": "Hume on one loss at a time · Descartes",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §7, KS 190, read with §§5–6",
+      "role": "This comparison extends Cleanthes’s example of particles. We vary the individual that fails to qualify.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes asks why conceivable changes to particles should count against matter if similar changes can be imagined for deity. We use his comparison to test the scope of the denial."
+    },
+    {
+      "role": "test",
+      "claim": "Necessary existence as a perfection keeps a possible bearer in existence. The separate premise about essential features keeps that individual qualified. Dropping the latter lets wisdom change while everyone survives."
+    },
+    {
+      "role": "limit",
+      "claim": "A loss of wisdom and the disappearance of the individual are different objections."
+    }
+  ]
+}

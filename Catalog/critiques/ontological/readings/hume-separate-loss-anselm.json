@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de3-769a-bbfa-5c856a40a81f",
+  "title": "Hume on one loss at a time · Anselm",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §7, KS 190, read with §§5–6",
+      "role": "This comparison extends Cleanthes’s example of particles. We vary the individual that fails to qualify.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapters II–III, translation by Sidney Norton Deane",
+      "role": "Distinguishes existence in reality from the inability to conceive absence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can something unsurpassable exist only in the understanding?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The object of comparison is a conceivable content. Realization means that some individual answers to it here."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes asks why conceivable changes to particles should count against matter if similar changes can be imagined for deity. We use his comparison to test the scope of the denial."
+    },
+    {
+      "role": "test",
+      "claim": "One individual fills the role in the first imagined situation and a different one in the second. Anselm II still gives an actual instance. Even the stronger comparison in III holds."
+    },
+    {
+      "role": "limit",
+      "claim": "The idea stays the same. Identity of its instances across pictures is an extra demand."
+    }
+  ]
+}

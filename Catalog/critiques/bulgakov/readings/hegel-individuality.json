@@ -1,0 +1,57 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6761-73d4-99ca-4277f048b0d0",
+  "title": "When can common language identify one speaker?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.B, pp. 359–362 and Excursus III.2.3, pp. 517–518",
+      "role": "Bulgakov questions the transition from a universal determination to a particular self",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.B, pp. 58–61",
+      "role": "English presentation of the criticism of panlogism",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "Sense-Certainty, §§101–103. https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm",
+      "role": "Shared first-person expression in rival claims",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Subjective Logic, The Notion in General, online §§1290–1295. https://www.marxists.org/reference/archive/hegel/works/hl/hlnotion.htm",
+      "role": "Hegel’s clarification by reference to the I includes individuality alongside universality",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Restricted target",
+      "claim": "Can a report of the claim and the order of turns identify the particular speaker? Either of two people can open and either can make either claim."
+    },
+    {
+      "role": "Counterexample",
+      "claim": "Exchange the speakers and preserve words and turn. The referent changes in every case."
+    },
+    {
+      "role": "Reply",
+      "claim": "When each person speaks once, knowing who opened and whether the utterance is a reply fixes the speaker. A description alone works exactly when it distinguishes the two people."
+    },
+    {
+      "role": "Restricted order",
+      "claim": "If the tree claim always precedes the house claim, the words reveal the turn. The opener and the words now identify the speaker. In the larger set of conversations the same words can occur on either turn."
+    },
+    {
+      "role": "Extension",
+      "claim": "The assignment of turns and the reserved seat are our constructions. Hegel’s Concept includes more than shared descriptive features."
+    },
+    {
+      "role": "Limit",
+      "claim": "Identification presupposes people to identify. The rule gives no explanation of the existence of self-conscious subjects."
+    }
+  ]
+}

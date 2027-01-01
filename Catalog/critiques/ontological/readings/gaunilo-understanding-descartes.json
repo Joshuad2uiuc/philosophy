@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3ddf-72a9-8ee9-290125ff9b24",
+  "title": "Gaunilo on the hearer · Descartes",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §§4–5 and Anselm’s Apologetic VIII, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "Anselm’s reply appeals to our ability to ascend from lesser goods. Try that reply on a scale with no largest value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo asks how the hearer gets from familiar words to an adequate conception of the thing described. The later comparisons ask what warrants treating several features as one possible nature."
+    },
+    {
+      "role": "test",
+      "claim": "Grant even the stated clarity premise. One candidate endures but lacks wisdom. The wise candidate exists only elsewhere. Each feature has an instance, yet their combination has none."
+    },
+    {
+      "role": "limit",
+      "claim": "The model treats clarity as a separate premise. If perceiving a genuine nature guarantees a possible instance, the other assumptions carry it to actuality."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de1-76bd-906c-8bd91fc86927",
+  "title": "Kant on existence as a predicate · Descartes",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A598–601/B626–629, especially A599/B627",
+      "role": "The test of which instances a predicate separates follows a disputed reading of Kant. Compare Stang and Bader.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1922a386f587",
+      "locator": "Chapter 1, §1.6, esp. p. 39",
+      "role": "Stang asks whether a determination can divide the possible instances of a concept. The tests of necessity here adapt that idea.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1923fffc2ad6",
+      "locator": "§2.1, Determination as extension-dividing predication",
+      "role": "Bader questions whether this test handles features shared necessarily by every instance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "Kant discusses Cartesian and Leibnizian themes. His precise targets are disputed. This pairing is an interpretive test."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "Actual possession of a hundred thalers changes the owner’s wealth. Does it change what a hundred thalers are? Separate bare existence from necessary existence."
+    },
+    {
+      "role": "test",
+      "claim": "Two wise candidates exist at the second world. Only one exists at both worlds. Removing necessary existence admits the second candidate too. Keeping it, the original proof has a genuine witness."
+    },
+    {
+      "role": "limit",
+      "claim": "The test leaves open why necessary existence should count as a perfection and why a perfect being is possible."
+    }
+  ]
+}

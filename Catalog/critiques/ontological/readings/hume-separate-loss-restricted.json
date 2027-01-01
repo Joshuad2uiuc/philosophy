@@ -1,0 +1,64 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de4-70bb-904d-f7165d7cc08d",
+  "title": "Hume on one loss at a time · Scott · restricted",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §7, KS 190, read with §§5–6",
+      "role": "This comparison extends Cleanthes’s example of particles. We vary the individual that fails to qualify.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, IN1–IN3",
+      "role": "The restriction of properties and closure conditions motivate this variation. Our examples leave open which properties count as intrinsic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "What if properties cannot always pick out a particular person?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The quantifiers over properties have a restricted range shared by the rules and definitions. This family of tests allows several different choices of range."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes asks why conceivable changes to particles should count against matter if similar changes can be imagined for deity. We use his comparison to test the scope of the denial."
+    },
+    {
+      "role": "test",
+      "claim": "The two worlds see each other. Admitted properties are unchanged when we swap both people and worlds together. The first person qualifies in one world and the second in the other."
+    },
+    {
+      "role": "limit",
+      "claim": "This concerns a role in a fixed population. Allowing every property of a named person to be recast as a condition on everyone would force the same bearer to persist."
+    }
+  ]
+}

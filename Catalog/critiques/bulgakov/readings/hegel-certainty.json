@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd9-a6aa-7354-ba80-a45d16a699aa",
+  "title": "Does immediate seeing decide between rival speakers?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.B, pp. 359–360",
+      "role": "Bulgakov’s reading of the universal I in the discussion of sense-certainty",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.B, pp. 58–61",
+      "role": "English discussion of the I and universal thought",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "Sense-Certainty, §§101–103. https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm",
+      "role": "The speakers who see a tree and a house each appeal to the immediacy of seeing",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Reconstruction",
+      "claim": "Let the two people speak once each. One reports a tree, the other a house."
+    },
+    {
+      "role": "Policy under test",
+      "claim": "Admission depends only on the kind of evidence offered. Both reports appeal to sight. Equal standing follows even though the speaker and the claim differ."
+    },
+    {
+      "role": "Revision",
+      "claim": "An earlier policy assumed equal treatment of the two speakers. The revised policy operates on evidence types. Changing the second appeal to hearsay allows a rule to distinguish the reports."
+    },
+    {
+      "role": "Limit",
+      "claim": "The evidence restriction and hearsay case are our reconstructions. They leave the truth of each claim open."
+    }
+  ]
+}

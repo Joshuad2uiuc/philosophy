@@ -1,0 +1,58 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3ddf-72a9-8ee9-2905dba7f9c6",
+  "title": "Gaunilo on the hearer · Scott · full",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §§4–5 and Anselm’s Apologetic VIII, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "Anselm’s reply appeals to our ability to ascend from lesser goods. Try that reply on a scale with no largest value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "What must follow if being Godlike means having every positive property?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Individuals are fixed. Every predicate of individuals and worlds is admitted. Accessibility is symmetric. Necessary existence concerns the recurrence of essences."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo asks how the hearer gets from familiar words to an adequate conception of the thing described. The later comparisons ask what warrants treating several features as one possible nature."
+    },
+    {
+      "role": "test",
+      "claim": "Call a property positive if two of three people have it. Every pair of positive properties shares a bearer, yet each person misses the property of being someone else. The other axioms and symmetry still hold."
+    },
+    {
+      "role": "limit",
+      "claim": "With the omitted premise restored, Scott derives possible and necessary existence without appealing to what a hearer grasps."
+    }
+  ]
+}

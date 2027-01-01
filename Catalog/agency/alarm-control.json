@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd8-4f74-770c-a6a9-02f6f1c97183",
+  "title": "A common input stream and the initial alarm determine the entire alarm path under the inherited update",
+  "reading": "01a2cfd1-35a9-7314-8e7f-07339d0f072d",
+  "declaration": "Philosophy.Agency.Histories.FixedInput.alarm_control"
+}

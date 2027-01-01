@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd1-35a9-7314-8e7f-072af47d201d",
+  "title": "Which state maps permit a split under some deterministic dynamics?",
+  "sources": [
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§4, pp. 15–17, projection, accessibility and Figures 1–2",
+      "role": "List projects physical histories point by point and tests alternatives against the entire history up to the given time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§5, p. 19 n. 36",
+      "role": "List cites Fodor and Putnam while qualifying the sense in which reduction is unrealistic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1947430762",
+      "locator": "Special Sciences, Synthese 28 (1974), pp. 110–112, especially discussion of (5) and (6). https://doi.org/10.1007/BF00485230",
+      "role": "Fodor distinguishes a disjunction of physical kinds from the laws connecting particular realizers.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Domain",
+      "claim": "A finite history gives a state at each time. An index picks a complete admissible path. Different indices may pick the same path."
+    },
+    {
+      "role": "Physical determinism",
+      "claim": "At every time, two admissible paths that agree through that time agree throughout."
+    },
+    {
+      "role": "Projection",
+      "claim": "A fixed map sends each physical state to a single higher-level state. Every projected path must have a complete physical witness."
+    },
+    {
+      "role": "Our generalization",
+      "claim": "Hold the map and time fixed while varying the admissible histories. The construction needs no rule that stays the same at all times."
+    },
+    {
+      "role": "Limit",
+      "claim": "The criterion tests whether a split is possible for some family. It does not guarantee branching for given laws or identify a later event as an action."
+    }
+  ]
+}

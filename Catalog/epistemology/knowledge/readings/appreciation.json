@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd3-2233-71bd-82ab-1eefee09d087",
+  "title": "Must Smith see the force of his evidence?",
+  "sources": [
+    {
+      "source": "01a2cfd2-4f5d-7152-b073-7f6db47977fe",
+      "locator": "Reprint p. 448, paragraph immediately following (iv′) on retaining (iii)",
+      "role": "Clark conditionally raises the need to appreciate good grounds. He leaves room for a choice about justification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Keep the informed report, the truth of the history, continuing ownership and Smith’s acceptance fixed for the comparison.",
+      "role": "shared premise"
+    },
+    {
+      "claim": "One test takes support for the current claim as enough for justification. The reflective test adds appreciation of the evidence. A full chain entails the observable cues in this model.",
+      "role": "rival standards"
+    },
+    {
+      "claim": "Remove appreciation alone to see whether the separate justification clause still matters.",
+      "role": "constructed control"
+    }
+  ]
+}

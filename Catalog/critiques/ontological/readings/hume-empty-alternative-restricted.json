@@ -1,0 +1,64 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de3-769a-bbfa-5c83f63c192e",
+  "title": "Hume on an empty alternative · Scott · restricted",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §§5–6, KS 189–190",
+      "role": "Cleanthes is answering Demea’s argument from necessity. His words enter the other proofs here as a test of their scope.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, IN1–IN3",
+      "role": "The restriction of properties and closure conditions motivate this variation. Our examples leave open which properties count as intrinsic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "What if properties cannot always pick out a particular person?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The quantifiers over properties have a restricted range shared by the rules and definitions. This family of tests allows several different choices of range."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes replies to Demea that a distinct conception of nonexistence defeats a demonstration. We test the strong denial that nothing answers the description."
+    },
+    {
+      "role": "test",
+      "claim": "Given the other restricted postulates and symmetric access, that axiom is equivalent to ruling out every such gap. Without it, predicates can distinguish two worlds while treating everyone alike within each. Only one world then has bearers."
+    },
+    {
+      "role": "limit",
+      "claim": "The critic still owes a reason to count the imagined gap as accessible. Restricting predicates alone supplies none."
+    }
+  ]
+}

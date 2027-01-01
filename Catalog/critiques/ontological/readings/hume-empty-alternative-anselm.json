@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-5268b130ab57",
+  "title": "Hume on an empty alternative · Anselm",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §§5–6, KS 189–190",
+      "role": "Cleanthes is answering Demea’s argument from necessity. His words enter the other proofs here as a test of their scope.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapters II–III, translation by Sidney Norton Deane",
+      "role": "Distinguishes existence in reality from the inability to conceive absence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can something unsurpassable exist only in the understanding?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The object of comparison is a conceivable content. Realization means that some individual answers to it here."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes replies to Demea that a distinct conception of nonexistence defeats a demonstration. We test the strong denial that nothing answers the description."
+    },
+    {
+      "role": "test",
+      "claim": "In a two-situation example the highest idea has an actual instance yet can be pictured without one. In that picture either the comparison with an imagined rival or the ranking rule fails."
+    },
+    {
+      "role": "limit",
+      "claim": "Anselm II does not require both rules to hold in every picture. Calling a picture distinct enough to establish possibility takes another step."
+    }
+  ]
+}

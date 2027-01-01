@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-5262f1e27f09",
+  "title": "Kant on existence as a predicate · Leibniz",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A598–601/B626–629, especially A599/B627",
+      "role": "The test of which instances a predicate separates follows a disputed reading of Kant. Compare Stang and Bader.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "1676, A VI,3 no. 80, pp. 575–577, especially steps 13–14",
+      "role": "The move to an arbitrary number of perfections motivates the finite and unrestricted compatibility tests.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1922a386f587",
+      "locator": "Chapter 1, §1.6, esp. p. 39",
+      "role": "Stang asks whether a determination can divide the possible instances of a concept. The tests of necessity here adapt that idea.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1923fffc2ad6",
+      "locator": "§2.1, Determination as extension-dividing predication",
+      "role": "Bader questions whether this test handles features shared necessarily by every instance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "Kant discusses Cartesian and Leibnizian themes. His precise targets are disputed. This pairing is an interpretive test."
+    },
+    {
+      "role": "target",
+      "claim": "Can all the perfections belong to the same thing?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Compatibility requires one possible individual with every listed quality together. The move from that situation to this one needs separate support."
+    },
+    {
+      "role": "objection",
+      "claim": "Actual possession of a hundred thalers changes the owner’s wealth. Does it change what a hundred thalers are? Separate bare existence from necessary existence."
+    },
+    {
+      "role": "test",
+      "claim": "Removing the existence requirement leaves every eligible bearer unchanged. A wise candidate can exist only elsewhere. For bare existence to bring it here, the original rule requires every possible individual to be present here."
+    },
+    {
+      "role": "limit",
+      "claim": "The conclusion still follows if the transfer rule is granted. A stronger modal reading of existence would need its own defense."
+    }
+  ]
+}
