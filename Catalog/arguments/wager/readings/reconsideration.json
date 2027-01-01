@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd97-765b-8d6c-01d23b2d9a41",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed21d616c572",
+      "locator": "§§2–4, pp. 643–645. His n. 11 reference corresponds to Hájek’s n. 13 in the consulted text.",
+      "role": "Reconsiders remaining choices after a losing draw.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "At a decision, compare the remaining courses actually available using their conditional expected utilities."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "At every occasion where some choice remains, an effective bid for the infinite prize is feasible."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "At a live choice, rule out a continuation with no chance of the prize only when an available alternative has positive support or a better finite return. Compare options executable on the evidence."
+    },
+    {
+      "role": "Effect",
+      "claim": "The player may stop after a deadline despite the chance to study. Even a small remaining possibility of timely success can instead favor studying uniformly without knowing which lifetime will occur."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The analysis assumes one positive infinite reward, an independent positive chance of God and a specified relation between available time and conviction. It leaves Pascal’s psychological and theological premises open."
+    }
+  ]
+}

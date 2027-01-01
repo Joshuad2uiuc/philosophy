@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb2-74f4-bd3f-bfca86f3bc4e",
+  "title": "Dependence requires a source",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If removing a cause disables its effect, must every active chain of causes have a first member?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some active item has no cause, directly causes at least one item and has a route to b."
+    }
+  ]
+}

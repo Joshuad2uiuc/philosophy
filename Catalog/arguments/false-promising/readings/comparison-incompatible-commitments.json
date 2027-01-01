@@ -1,0 +1,114 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc2-7292-a559-8df0a170faa9",
+  "title": "Comparison · Incompatible commitments",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c06e651b5d",
+      "locator": "§§2.7–2.8, especially PDF p. 14, and part I (C), enforcement and psychologist examples",
+      "role": "Challenges universal knowledge of the maxim and reliance on sincerity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24076d8d1c2f",
+      "locator": "pp. 94 and 106–107",
+      "role": "Separates a frustrated purpose from conflicting volitions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24066382d0c4",
+      "locator": "§§2.1 and 4.2",
+      "role": "Reports and answers Timmons’s objection about failure at the first stage.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7953f3d37db",
+      "locator": "Publisher’s abstract on §§3–5 only",
+      "role": "Confirms the distinction between moral testing and deliberative coherence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7953f3d37db",
+      "locator": "Objection as discussed in Kleingeld’s §§2.1 and 4.2",
+      "role": "Questions the need for a further test after failure at the first stage.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-24066382d0c4"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which facts establish a conflict in jointly willing this plan for oneself and as a universal law?"
+    },
+    {
+      "role": "Standard",
+      "claim": "The plan is to obtain money through reliance on an insincere assurance. For a conflict diagnosed specifically by universalization, compare a possible private success with impossibility of success by these means under the tested law. Asking what the agent actually wills is separate. A collateral-only payment is outside this plan."
+    },
+    {
+      "role": "Assumption",
+      "claim": "No scenario can jointly meet the personal commitment and the law."
+    },
+    {
+      "role": "Test · public",
+      "claim": "The private deception can work. Under universal adoption every lender recognizes this need and the rule, and lends on this assurance only if sincerity remains possible. Universalization defeats the plan."
+    },
+    {
+      "role": "Answer · public",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · secret",
+      "claim": "Private success is possible. All needy borrowers adopt the maxim. Lenders may remain ignorant of this fact. Universalization alone excludes every trust-based loan."
+    },
+    {
+      "role": "Answer · secret",
+      "claim": "no"
+    },
+    {
+      "role": "Test · exception",
+      "claim": "Private success is possible. Under universal adoption one creditor remains credulous and lends on the false assurance. The others refuse. A simultaneous-willing conflict is established by impossibility of success."
+    },
+    {
+      "role": "Answer · exception",
+      "claim": "no"
+    },
+    {
+      "role": "Test · security",
+      "claim": "As in public, except one creditor lends against collateral alone independently of trust. The original plan still fails."
+    },
+    {
+      "role": "Answer · security",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · blocked",
+      "claim": "A ban already rules out all such private loans. Under the universal rule no such loan is possible either. The comparison establishes a conflict specifically due to universalizing the means."
+    },
+    {
+      "role": "Answer · blocked",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · joint",
+      "claim": "Take the private opportunity and universal impossibility in public. Test simultaneously willing to succeed by this plan and willing the law that excludes it for everyone including oneself. The commitments under test conflict."
+    },
+    {
+      "role": "Answer · joint",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · actual",
+      "claim": "The public case holds. The transgressor seeks a private exception and wants trustworthy conduct by others. The transgressor actually wills the pair of conflicting commitments in joint."
+    },
+    {
+      "role": "Answer · actual",
+      "claim": "no"
+    }
+  ]
+}

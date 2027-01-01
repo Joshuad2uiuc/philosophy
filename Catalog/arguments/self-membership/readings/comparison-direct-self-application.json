@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc8-73bc-b5ce-ec6a4b01efe3",
+  "title": "Comparison · Direct self-application",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6c6d1c07c9",
+      "locator": "§§2–3",
+      "role": "Distinguishes plural reference from adding one more individual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6df4997a54",
+      "locator": "§4, discussion of denying (C)",
+      "role": "Highlights the cost of identifying equivalent propositions for belief reports.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does diagonal reversal rule out the proposed representation or association on the assumptions given?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes if the proposed rules together force the same test both ways at one eligible representative and thereby fail. No if these assumptions leave a coherent possibility. Do not infer the impossibility of a plurality from an impossible individual. In the network probes the range W collects those singular propositions which are products of some range that omits them. Admit W as a range, and give each admitted range a product in the domain of propositions unless specified otherwise."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require both directions of the membership condition at the purported object. The method alone gives no test of products."
+    },
+    {
+      "role": "Test · self",
+      "claim": "All objects including r are eligible. For each x, x belongs to r exactly when x does not belong to itself. Rule out this r."
+    },
+    {
+      "role": "Answer · self",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · out",
+      "claim": "Only membership in r implying nonselfmembership is required, even at r. Rule out this r."
+    },
+    {
+      "role": "Answer · out",
+      "claim": "no"
+    },
+    {
+      "role": "Test · many",
+      "claim": "The many nonselfmembers are specified collectively by the condition on objects. No individual corresponding to them is required. Rule out the collective specification."
+    },
+    {
+      "role": "Answer · many",
+      "claim": "no"
+    },
+    {
+      "role": "Test · limited",
+      "claim": "Require the biconditional at every object except r. The domain has at least one object other than r. Rule out this restricted representative."
+    },
+    {
+      "role": "Answer · limited",
+      "claim": "no"
+    },
+    {
+      "role": "Test · outside",
+      "claim": "A code r lies outside the initial subjects, but the rules separately extend the very same biconditional and significance to the code itself. Rule out this code."
+    },
+    {
+      "role": "Answer · outside",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · product",
+      "claim": "Different admitted ranges receive distinct propositions as products. Rule out this system of products."
+    },
+    {
+      "role": "Answer · product",
+      "claim": "no"
+    },
+    {
+      "role": "Test · truth",
+      "claim": "Products need preserve only joint truth. Different ranges may receive the same product. A true and a false proposition exist. Rule out this system of products."
+    },
+    {
+      "role": "Answer · truth",
+      "claim": "no"
+    },
+    {
+      "role": "Test · local",
+      "claim": "Different ranges may share a product but must then agree on whether that product itself belongs to them. Rule out this system of products."
+    },
+    {
+      "role": "Answer · local",
+      "claim": "no"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Every admitted range receives a distinct code in a separate domain. No code is itself a proposition or an eligible member of any range. Rule out this coding."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    }
+  ]
+}

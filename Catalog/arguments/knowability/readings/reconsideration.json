@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda6-72e3-a498-3f76d095117c",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cb5d748ba0",
+      "locator": "pp. 4–5, fig. 1, §§3–4, pp. 7–8 and theorem 1, pp. 16–17",
+      "role": "Compares Church and Fitch and tests ignorance after public announcement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep factivity and extraction at the assessed state. Excluding knowledge of a report leaves knowledge of its negation a separate question."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the assumption that ignorance keeps its original evaluation through an information change. For the dynamic application use one observer's current ignorance."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Preserve the conflict inside a single evaluation. Separate the content admitting a state from the report evaluated there after an update."
+    },
+    {
+      "role": "Effect",
+      "claim": "The truthful announcement makes the current report known false. Registering the earlier report and its lamp fact alone does not settle whether."
+    },
+    {
+      "role": "Limitation",
+      "claim": "One observer and one change. The test of weaker announcements has two states. No inference to the ability of a historical person to remember the update."
+    }
+  ]
+}

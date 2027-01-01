@@ -1,0 +1,46 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd89-7100-9341-e1b1c501ced8",
+  "title": "Must each act settle either the past or the laws for their consequences to be beyond anyone’s control?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0e6f0ee120",
+      "locator": "Coin example discussed in van Inwagen, part I, pp. 4–8",
+      "role": "Challenges unrestricted transfer using a mixed outcome.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-241a1242d8f2"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24098b3037a9",
+      "locator": "pp. 4–5 and 10–13, especially steps 17–23",
+      "role": "Defends transfer using conditional excluded middle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6f33b15439",
+      "locator": "pp. 113–121, especially pp. 115–118 and n. 4",
+      "role": "Separates causing a violation from acting where one occurs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The original no-guaranteed-falsity reading, a fixed pair of propositions and every target they jointly entail."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. If the past and laws hold actually, every consequence of the pair is fixed exactly when each available act leaves some outcome matching both. Separate matches can still allow an act that guarantees disagreement."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Full determinism makes the actual history the only joint match. Any act excluding it then defeats transfer for the actual singleton. The examples stipulate which acts are available."
+    }
+  ]
+}

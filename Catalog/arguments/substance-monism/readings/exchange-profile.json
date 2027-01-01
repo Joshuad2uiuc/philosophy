@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dded-7705-9c71-740fb28f3ba0",
+  "title": "Profile · God alone exists as substance here and every admitted substance candidate equals God.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "I definitions 3–6 with explanation of 6, axiom 6, propositions 5, 7, 8 scholium 2, 10 scholium, 11 and 14 proof",
+      "role": "Tests coverage by divine attributes and the exclusion of a conceived rival.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24585d9d6769",
+      "locator": "§§2–4, author manuscript pp. 3–4 and 7–8",
+      "role": "Questions whether a positive description identifies a rival substance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order relations over candidates, attributes and indices. Coexistence is tested at one index."
+    },
+    {
+      "role": "Vocabulary · sub : W → S → Prop",
+      "claim": "Existing substance at a test index."
+    },
+    {
+      "role": "Vocabulary · has : S → A → Prop",
+      "claim": "Stable attribute assignment."
+    },
+    {
+      "role": "Vocabulary · conceived : S → Prop",
+      "claim": "Candidate admitted as a substance conception."
+    },
+    {
+      "role": "Vocabulary · via : S → S → Prop",
+      "claim": "First thought through second."
+    },
+    {
+      "role": "Vocabulary · truth : S → Prop",
+      "claim": "True idea of a candidate."
+    },
+    {
+      "role": "Vocabulary · matchBy : S → S → Prop",
+      "claim": "Second supplies content required by first."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Independence requires self-conception and excludes dependence on a distinct subject."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A bearer must agree on the presence and absence of all attributes."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every existing substance has some attribute. God has all attributes and exists at every index."
+    },
+    {
+      "role": "Premise",
+      "claim": "Coexisting substances sharing any attribute are identical."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each true idea depends on a distinct subject or is matched by some existing substance."
+    },
+    {
+      "role": "Premise",
+      "claim": "A conceived substance is thought truly and only through itself."
+    },
+    {
+      "role": "Test",
+      "claim": "Every conceived profile matches God's."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Agreement and unique existence hold but candidate identity fails."
+    }
+  ]
+}

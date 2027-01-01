@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf5-70f0-b3c3-4b9ce4914d33",
+  "title": "Means · (∀ a, ¬apart R a active) ↔ Common R uses",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.5–7, 9–11, 22–23",
+      "role": "Moves from two goings to two goers and questions the basis of the mover’s designation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "III.1–6",
+      "role": "Applies traversal to vision and distinguishes sight from the seer.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "III.3–6, pp. 92–94",
+      "role": "Explains doubling and considers sight as an instrument.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed49455b5f43",
+      "locator": "pp. 409–413",
+      "role": "Questions an explanatory reading of the argument about a bearer.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over episode relations. Equality counts distinct tokens within one occasion."
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "A → E → Prop, actor performs episode"
+    },
+    {
+      "role": "Vocabulary · Count",
+      "claim": "predicate of R requiring distinct actors on two distinct acts in every attended route with at least two episodes"
+    },
+    {
+      "role": "Vocabulary · Unique",
+      "claim": "predicate of R requiring at most one actor per episode"
+    },
+    {
+      "role": "Vocabulary · apart",
+      "claim": "predicate of R, actor a and label L. Some performed act e leaves L true on the other acts by a."
+    },
+    {
+      "role": "Vocabulary · active",
+      "claim": "label requiring a nonempty set"
+    },
+    {
+      "role": "Vocabulary · uses",
+      "claim": "I → E → Prop, instrument i serves in e"
+    },
+    {
+      "role": "Vocabulary · Common",
+      "claim": "each pair of acts of a given agent, including equal pairs, has a common instrument"
+    },
+    {
+      "role": "Vocabulary · Equipped",
+      "claim": "each act by an agent has an instrument"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Apply the motion rule to instruments. Use the active label separately for agents."
+    },
+    {
+      "role": "Premise",
+      "claim": "Unique uses"
+    },
+    {
+      "role": "Premise",
+      "claim": "Count uses"
+    },
+    {
+      "role": "Premise",
+      "claim": "Equipped R uses"
+    },
+    {
+      "role": "Test",
+      "claim": "A common means used twice also passes deletion."
+    },
+    {
+      "role": "Test",
+      "claim": "Equipment supplies the instrument when the acts coincide."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Two different instruments pass the count rule while one actor repeats."
+    }
+  ]
+}

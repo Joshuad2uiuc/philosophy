@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddeb-75b4-9daf-01c0a789c3fc",
+  "title": "Infinity as number",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2effdf876bf3",
+      "locator": "§II, pp. 34–35, odd integers and n. 1",
+      "role": "Challenges the move from infinitely many attributes to all attributes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does the proof of a single substance need from divine infinity beyond an infinite number of attributes?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "For each label, varying the number gives infinitely many distinct attributes. Each substance can use itself as the partner with a shared attribute. The other label supplies both a missing attribute and a distinct substance in the same world."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Both substances exist necessarily, so every conceivable substance is realized. Each has infinitely many attributes and lacks some. Each is conceived through itself alone. Sharing an attribute implies identity and hence conception through one another. With every substance eligible, each shares an attribute with an eligible substance, yet neither is the sole substance."
+    }
+  ]
+}

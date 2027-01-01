@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf1-7726-9241-f33ee92ff2f7",
+  "title": "Revision · A private mark",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d4b591b152",
+      "locator": "Letter 64 to Schuller, 29 July 1675, first answer, and letters 65–66, 12 and 18 August, pp. 29–30",
+      "role": "Limits which attributes one human mind can infer or perceive.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "An affirmative description must be true of its intended bearer and of no other admitted bearer. Conjunctions of genuine attributes are allowed."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A particular mind can use every attribute true of the bearer in its description."
+    },
+    {
+      "role": "Change",
+      "claim": "Require one attribute exclusive to this bearer."
+    },
+    {
+      "role": "Test · joint",
+      "claim": "Three proposed profiles are cd, ce and de. The inquirer can use c and d and seeks to single out the bearer of cd. This inquirer has a positive description that singles out the intended bearer."
+    },
+    {
+      "role": "Answer · joint",
+      "claim": "no"
+    },
+    {
+      "role": "Test · hidden",
+      "claim": "Keep the same profiles and available attributes. The inquirer seeks to single out the bearer of ce. This inquirer has a positive description that singles out the intended bearer."
+    },
+    {
+      "role": "Answer · hidden",
+      "claim": "no"
+    }
+  ]
+}

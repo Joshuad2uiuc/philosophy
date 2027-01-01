@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7a-73c1-9ea8-04d2b91730a0",
+  "title": "Inability rules out a duty",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b0814d437c",
+      "locator": "pp. 42–44, (1)–(2c), (2*), p. 43 n. 1",
+      "role": "Separates denial of a duty from prohibition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the fact that an agent cannot perform an action settle whether the agent has a duty to perform it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "A single world where the action never occurs witnesses impossibility. No nonempty ideal set can then require the action. With two worlds that disagree on the action, choosing first one and then the other as the sole ideal world can change the verdict about obligation."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The claim that the action is impossible has a model and survives every change of standard. It entails that the action is not obligatory, even though this conclusion can change with the standard in other models. From any model of impossibility, every change still preserves the conclusion. This meets the exception in the barrier argument."
+    }
+  ]
+}

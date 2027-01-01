@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde7-71f2-b2f9-32da09a1a759",
+  "title": "Match · Does profile recurrence still secure an actual G bearer?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3ced4f9c94",
+      "locator": "p. 93, fig. 1, A2, D1–D3, T2 and A5, also observation 7",
+      "role": "Presents Scott’s formulation of essence and necessary exemplification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed55c38e0ec0",
+      "locator": "§§2.2.1–2.2.2, p. 240",
+      "role": "Discusses the revisions of essence and Godlikeness due to Anderson and Fitting.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b2661a446e",
+      "locator": "§5.1",
+      "role": "Reopens the charge of assuming existence in thinking possibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical higher-order modal logic with a constant domain. Distinguishes quantification over possible individuals from membership among actual ones."
+    },
+    {
+      "role": "Vocabulary · R : W → W → Prop",
+      "claim": "World access."
+    },
+    {
+      "role": "Vocabulary · P : (I → W → Prop) → W → Prop",
+      "claim": "Positivity."
+    },
+    {
+      "role": "Vocabulary · G : I → W → Prop",
+      "claim": "Possession of every positive property."
+    },
+    {
+      "role": "Vocabulary · e : I → W → Prop",
+      "claim": "Presence."
+    },
+    {
+      "role": "Vocabulary · key : I → W → F",
+      "claim": "Qualitative signature."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Profile tests have the form q(key x w). Restrict possession and entailment in D2 to these tests."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require each such essence to have an actual instance at every accessible world."
+    },
+    {
+      "role": "Premise",
+      "claim": "At all worlds, exactly one of a property and its complement is positive. Necessary entailment preserves positivity, G is positive and positivity persists."
+    },
+    {
+      "role": "Premise",
+      "claim": "R is symmetric."
+    },
+    {
+      "role": "Premise",
+      "claim": "At every world positivity includes actual recurrence of every profile essence."
+    },
+    {
+      "role": "Test",
+      "claim": "Exact signature recurrence with actual witnesses suffices in both directions."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Positivity at individual 1 in the true world leaves no G at false. Ordinary A5 fails."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Profile positivity holds, while full actuality positivity fails for every choice of records on this frame."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Values 1 and 2 alternate. The profile property distinguishes 1 and 3 but G still has no actual bearer at false."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Listing 2 under the test n ≤ 2 preserves ordinary A5 and profile positivity while losing actual G."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb7-7256-a917-482a96946e36",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 46 a. 2 reply 7, q. 104 a. 1 objection 2 and body, a. 2 body and reply 1",
+      "role": "Distinguishes succession, production and continued existence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Each admissible way to sustain the specified effect must fail before removal establishes its loss."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every contributor required to produce the effect is still a necessary current contributor after its production."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use the requirement of present support. A completed production may leave its effect supported by the recipient, temporarily or while a stable arrangement endures."
+    },
+    {
+      "role": "Effect",
+      "claim": "Withdrawal after heating can leave the water warm. Withdrawal of sole illumination immediately removes the light under Aquinas’s assumptions. The original production still needs the source in both cases."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Retention capacities and the distinction between stable and temporary support are supplied. Neither the physical accuracy of the examples nor a requirement that every active order have a first is proved here."
+    }
+  ]
+}

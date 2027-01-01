@@ -1,0 +1,90 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd8c-728a-87f2-5f9b0d353dbc",
+  "title": "Whole · NP for every actual P.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d20ebcdbc03",
+      "locator": "Accepted manuscript pp. 4–10, especially p. 7 and nn. 12–20",
+      "role": "Combines weak and strong fixity in one transfer argument.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0e6f0ee120",
+      "locator": "p. 119, cited by Gustafsson",
+      "role": "Precedent for mixed transfer principles.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d20ebcdbc03"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78e953ce769",
+      "locator": "Manuscript pp. 7–9",
+      "role": "Questions existence of minimal accessible regions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical truth sets. Necessity is truth at every history, so actual conditions do not limit strict entailment."
+    },
+    {
+      "role": "Vocabulary · H,L,P : W → Prop",
+      "claim": "Past, laws and an actual target as regions of histories."
+    },
+    {
+      "role": "Vocabulary · A : I × Region → Prop",
+      "claim": "Access at an opportunity, including each region containing actuality, upward closed and nonempty."
+    },
+    {
+      "role": "Vocabulary · K : W → Prop",
+      "claim": "Actuality plus all regions minimal for access at some opportunity."
+    },
+    {
+      "role": "Vocabulary · N,M : Region → Prop",
+      "claim": "Weak and strong fixedness."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Nq iff q is actual and overlaps every accessible region."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Mq iff K ⊆ q."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Full determination means every history satisfying H ∧ L is the actual history."
+    },
+    {
+      "role": "Premise",
+      "claim": "Full determination."
+    },
+    {
+      "role": "Premise",
+      "claim": "NH and ML, or NL and MH."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every revised truth is a weak truth."
+    },
+    {
+      "role": "Test",
+      "claim": "One exact and one overlap premise already confine every exact region to actuality. Weak fixity of the actual point is equivalent here to the bridge from revised to weak truths."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With H true only at zero and L universal, all positive tails can avoid zero despite strong H and weak L."
+    },
+    {
+      "role": "Test",
+      "claim": "When every accessible region includes zero, H holds through 1 and L excludes 1. Both notions of fixedness retain every actual truth."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6b-74d1-92db-7a01f0399b94",
+  "title": "Can a creator prevent a single wrong merely because the person could freely choose well?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a9b165c164",
+      "locator": "IX §6, pp. 180–181",
+      "role": "Allows opposite free responses to like circumstances.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a823d37673",
+      "locator": "pp. 46–47, (31)–(32)",
+      "role": "Separates what Curley could do from what he would do.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One offense, two freely answerable offers and a separate control that removes the choice. The counterfactual response to each offer is supplied."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Keep both responses possible and change only what the person would do at another offer. The objection moves from the power premise to the prevention duty. If power means possible success and duty uses what would happen, both premises can hold while Walton’s next inference fails."
+    },
+    {
+      "role": "Limitation",
+      "claim": "No claim establishes the counterfactuals, knowledge of them, or the value of retaining a free choice. The restriction on available interventions is decisive."
+    }
+  ]
+}

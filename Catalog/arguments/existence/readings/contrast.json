@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde5-7279-8870-8846d4a7da2c",
+  "title": "Hold the description fixed",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can necessary existence distinguish two individuals in the same world, and how does that bear on Scott’s fifth axiom?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "For the restricted test it suffices that someone in each world matches the original profile. Only one profile recurs. With all properties available, each individual has an essence tied to that very individual and world, which cannot recur in the other world."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At the first world, necessary existence distinguishes the individuals if essence uses only tests of their profiles. With all properties allowed, necessary existence cannot distinguish them there."
+    }
+  ]
+}

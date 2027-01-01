@@ -1,0 +1,30 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda0-7077-8254-b3f31c5847c6",
+  "title": "Classical reasoning",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93defc0dc39c",
+      "locator": "§§3–3.1, pp. 112–114, proof 3.1 steps (1)–(11), p. 116",
+      "role": "Supplies the classical derivation. The reconstruction restores a missing negation at (6).",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "p. 139, theorem 5 as reproduced on p. 112",
+      "role": "Moves from an unknown truth to an unknowable one.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93defc0dc39c"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If every truth is knowable, must every truth be known?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every claim true at x is known at x."
+    }
+  ]
+}

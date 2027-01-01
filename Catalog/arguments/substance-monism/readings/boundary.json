@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddec-77a7-8796-92f7f800b862",
+  "title": "Can nonsharing exclude a conceived rival that never coexists with God?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "I definitions 3–6 with explanation of 6, axiom 6, propositions 5, 7, 8 scholium 2, 10 scholium, 11 and 14 proof",
+      "role": "Tests coverage by divine attributes and the exclusion of a conceived rival.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2effdf876bf3",
+      "locator": "§II, pp. 34–35, odd integers and n. 1",
+      "role": "Challenges the move from infinitely many attributes to all attributes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24642ecf8bcb",
+      "locator": "§1.1",
+      "role": "Tests exclusion of merely possible substances.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Fixed attributes across indices and the original realization bridge."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Only if the scope extends beyond coexisting candidates or another premise brings them together. Cross-scenario nonsharing amounts to local nonsharing plus joint realizability for sharers. With actual presence it restores I.14 while leaving vacancy open."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Persistence of every admitted bearer is a strong reading of I.7. Indices are tests of consistency."
+    }
+  ]
+}

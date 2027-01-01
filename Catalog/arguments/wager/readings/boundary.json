@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd91-77ff-bd0b-80613e4e8a0a",
+  "title": "Can the stories of former doubters establish that practice is the only rational choice?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four equally weighted people, two observed choices and a positive independent prior for God. A separate test restores the full menu of independent lotteries over practice."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "The same observed convert may have needed practice or would have believed anyway. Even a genuine increase from one quarter to one half leaves both choices optimal. Requiring inspiration as well can remove every chance of the prize without changing who believes."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The panel does not establish the chooser’s own prospects. A fixed gift of inspiration is conjectural. When no one qualifies, adding an earthly benefit for practice breaks the finite tie."
+    }
+  ]
+}

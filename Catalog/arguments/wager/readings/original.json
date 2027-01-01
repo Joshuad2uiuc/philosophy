@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd90-73bb-b89f-e23887b24fa4",
+  "title": "An unavoidable wager",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does an infinite reward give me a reason to commit outright instead of letting a coin decide?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A strategy maximizes expected utility if and only if it is on the menu and assigns a strictly positive probability to accepting the wager."
+    }
+  ]
+}

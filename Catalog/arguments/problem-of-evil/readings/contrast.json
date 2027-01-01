@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6a-744c-bfde-410f37214176",
+  "title": "A cost of prevention",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8fc4a808d0",
+      "locator": "pp. 335–337, premise (2), clauses (i)–(iii), nn. 1–2",
+      "role": "Qualifies prevention by comparable harms and lost greater goods.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a good agent prevent each harm it can prevent, even when avoiding one makes another unavoidable?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Choose the plan incurring only the first harm. Its rival incurs only the second. The last plan incurs both. None improves on the chosen plan without introducing the second harm, even though avoiding the first alone is possible."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Walton’s rule (7) fails. The agent is good and omnipotent, every harm can be avoided separately, and preventing all actual harms would leave no actual harm. The agent prevents the second harm and the first occurs. No way of combining plans always retains everything either plan avoids."
+    }
+  ]
+}

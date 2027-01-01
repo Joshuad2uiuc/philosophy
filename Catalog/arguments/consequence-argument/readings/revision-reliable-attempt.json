@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd8f-75b6-8a78-24ca355e6d98",
+  "title": "Revision · Reliable attempt",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2455ea80d99b",
+      "locator": "ch. 4, pp. 125–126, 136–137",
+      "role": "Uses a missed putt to distinguish kinds of successful ability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Assess a contrary performance through outcomes of an available effort, holding fixed the stated circumstances."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Having a relevant ability is settled entirely by one possible success or by guaranteed success."
+    },
+    {
+      "role": "Change",
+      "claim": "Count the situations relevant to each assessment"
+    },
+    {
+      "role": "Test · general",
+      "claim": "A golfer aims and misses in adverse wind. Of 100 relevant intended attempts, all 90 calm attempts and one of ten windy attempts succeed. Use a strict majority reliability standard. The golfer can hole the putt in this practice with wind varied."
+    },
+    {
+      "role": "Answer · general",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · wind",
+      "claim": "Same effort, actual miss and reliability standard. Keep the adverse wind fixed. Only the ten windy attempts count, one successful. The golfer retains this reliable ability with that wind held fixed."
+    },
+    {
+      "role": "Answer · wind",
+      "claim": "no"
+    }
+  ]
+}

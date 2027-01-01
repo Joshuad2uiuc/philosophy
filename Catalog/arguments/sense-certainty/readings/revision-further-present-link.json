@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de05-74a2-a45e-3ee2e712b9a0",
+  "title": "Revision · Further present link",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–4, 15, 18–19",
+      "role": "The meeting at noon separates knowing the schedule from locating oneself in time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A warranted reuse of an occasion for arbitrary predications requires its identity across the relevant links."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A demonstrated link between two records suffices to identify their topic with the present of consultation."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep the original record link and require transfer to the present."
+    },
+    {
+      "role": "Test · chime",
+      "claim": "A register and inscription both indicate a meeting beginning at noon. It is noon. A trusted signal heard only at the start rules out every alternative current time. The records can supply the premise that the meeting starts now."
+    },
+    {
+      "role": "Answer · chime",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · board",
+      "claim": "Same records and actual noon. Without a timing signal the professor leaves open both noon and an earlier night as the current time. The records alone warrant saying the meeting starts now."
+    },
+    {
+      "role": "Answer · board",
+      "claim": "no"
+    }
+  ]
+}

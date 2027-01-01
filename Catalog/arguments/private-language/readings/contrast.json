@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd2-75ec-a816-1020c9687849",
+  "title": "A use for the sign",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a blood pressure reading show that a diarist was wrong to record the same sensation twice?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Flag a second mark without a rise. A sincere diary with a different second sensation can trigger that alarm. Without the pressure condition, any sincere record is compatible with a second sensation that makes the entry correct."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "If every match requires a pressure rise, a test of the record can flag at least one incorrect entry without ever flagging a correct one. Sincerity alone permits no such test."
+    }
+  ]
+}

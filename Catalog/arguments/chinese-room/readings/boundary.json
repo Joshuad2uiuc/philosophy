@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd8-7361-86d7-90546e4d703a",
+  "title": "Can the same Chinese dialogue conceal loss of an instruction that guided another action before memorization?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d399d71b7eb",
+      "locator": "pp. 417–421, especially systems reply p. 419 and robot reply p. 420",
+      "role": "Tests understanding after internalizing the program or adding sensory links.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3819abbc5a",
+      "locator": "pp. 453–454, responses to Pylyshyn, Fodor, Sloman and Croucher",
+      "role": "Distinguishes causal powers from execution of a formal procedure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae70fe49309",
+      "locator": "pp. 447–448, house fire and other minds",
+      "role": "Asks whether the larger system uses information to alter plans.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two scripted layouts and one extra bit set from a supplied instruction. Every adaptive script test is covered. The separate action test uses both instructions, both reminders and both authorization values."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "All script replies can agree after an instruction is erased. A fresh prompt can also mimic both instructed choices. Independent reminders and authorized changes separate prompt copying, rigid recall and flexible control. With transfer to the operator granted, the operator’s denial blocks a guarantee for all rooms if the internalized room lacks an eligible guest. Restricting the guarantee to rooms passing the control test removes that objection."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The guest’s eligibility is a proposed reading. The test establishes neither understanding, semantic reference, acquisition of the instruction nor continuity of a mind. The ledger qualifies for the guest role by assumption, with the separate action checked independently."
+    }
+  ]
+}

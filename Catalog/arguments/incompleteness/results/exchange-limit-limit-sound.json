@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-ddcf-74f0-85c5-ea26cf4a192d",
+  "title": "All instances and C should hold at the limit.",
+  "reading": "01a2cf62-ddce-7386-ae9a-92bfbbde6bcb",
+  "declaration": "Philosophy.Arguments.Incompleteness.Exchange.limit_sound"
+}

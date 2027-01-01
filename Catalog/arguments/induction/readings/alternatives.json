@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd72-7507-8238-9158533a512a",
+  "title": "Can a local license for the next loaf be distinguished from assuming the forecast itself?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed676badf69d",
+      "locator": "IV.14–21, especially 16 and 18–19 (SBN 32–38), V.3–6, VI.4, X.4",
+      "role": "Questions projection from past bread and examines custom and mixed evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d279e41ead4",
+      "locator": "§§2.1–2.3, pp. 649–651",
+      "role": "Contrasts factual warrants for projecting bismuth and wax properties.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One projection rule after any run of at least two successes. All combinations of outcome history and one material fact are allowed. Invariance is equivalent to dependence on the past and that fact alone."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A true license alone admits both. Requiring the license to stay fixed when future outcomes change excludes self-licensing and admits a separate material fact even when uniformity fails. Unconditional permission also passes."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Every accepted input admits a failed prediction. The test establishes neither relevance nor independent provenance of the material fact. Fallibility alone does not refute material warrant."
+    }
+  ]
+}

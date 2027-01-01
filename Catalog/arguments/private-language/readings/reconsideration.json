@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd7-723d-bafa-9d9449fbb4fc",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78d62a7a91f",
+      "locator": "§§86–87, 3rd edition, pp. 40e–41e",
+      "role": "Varies the path used to follow the same table.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A verdict is warranted if a compatible rule exists and all compatible readings agree. Each taught rule picks one of the two dimensions."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A recorded negative example already tells us which episode was rejected."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Require agreement over compatible readings of the instruction as well as candidate uses of the mark."
+    },
+    {
+      "role": "Effect",
+      "claim": "Horizontal training selects C and settles the mark at B. A second allowed route restores ambiguity."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The one-feature restriction is a granted feature of this exercise. The chart supplies no justification of its own use."
+    }
+  ]
+}

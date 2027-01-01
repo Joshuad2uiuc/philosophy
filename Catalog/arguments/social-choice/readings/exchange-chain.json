@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd99-7406-9cbb-0004b6c23ccf",
+  "title": "Chain · The three-option menu can lack a best item, so no rule works on every profile.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41acba7f9a8d",
+      "locator": "pp. 153–154, definition 3, U, P, L*, theorem II and n. 3",
+      "role": "Tests limited individual rights against Pareto choice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed37fd6da8c9",
+      "locator": "§3.3.2",
+      "role": "Motivates testing transitivity of strict preference alone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning over all profiles of two weak orders on a, b, c. Distinguish strict edges from their weak completion."
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "pair of complete transitive ballots with possible ties"
+    },
+    {
+      "role": "Vocabulary · R(P,x,y)",
+      "claim": "strict social edge x over y"
+    },
+    {
+      "role": "Vocabulary · Own(i,x,y)",
+      "claim": "at every P, strict support by i entails R(P,x,y)"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "nonempty list of options"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A choice from L is any x in L with no y in L satisfying R(P,y,x)."
+    },
+    {
+      "role": "Premise",
+      "claim": "All unanimous strict preferences prevail."
+    },
+    {
+      "role": "Premise",
+      "claim": "Own(1,a,b) and Own(2,c,a). Adding the converse powers gives L* on these pairs."
+    },
+    {
+      "role": "Test",
+      "claim": "On abc and bca the edges c>a, a>b and b>c defeat every item."
+    },
+    {
+      "role": "Test",
+      "claim": "Only the two active directions were required. Independence is idle."
+    }
+  ]
+}

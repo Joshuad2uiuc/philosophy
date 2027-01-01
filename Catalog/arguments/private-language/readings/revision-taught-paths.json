@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd6-730a-8376-1dfa4f033496",
+  "title": "Revision · Taught paths",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78d62a7a91f",
+      "locator": "§§86–87, 3rd edition, pp. 40e–41e",
+      "role": "Varies the path used to follow the same table.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A verdict is warranted if a compatible rule exists and all compatible readings agree. Each taught rule picks one of the two dimensions."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A recorded negative example already tells us which episode was rejected."
+    },
+    {
+      "role": "Change",
+      "claim": "Admit the taught ways of reading the table and a single feature."
+    },
+    {
+      "role": "Test · straight",
+      "claim": "A is positive. Training fixes the horizontal reading, directing the rejection sign to C. A second scheme would direct it to D but does not apply. B is presented directly. The mark at B is correct."
+    },
+    {
+      "role": "Answer · straight",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · crossing",
+      "claim": "Same physical chart and direct test at B. Horizontal and crossed use are both licensed, selecting C or D as negative. No cue settles which applies here. The mark at B is correct."
+    },
+    {
+      "role": "Answer · crossing",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd91-77ff-bd0b-806f696962df",
+  "title": "Value · Does maximizing expectation require the pure wager?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed395c29e4f0",
+      "locator": "§3 and §9.1, cases 1–3, nn. 44–46",
+      "role": "Tests stochastic dominance against mixed strategies and the cost of wagering.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Extended expectation on a two-state lottery."
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "Positive chance of God"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "Chance of wagering"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "f₁ and f₃ for declining with and without God, f₂ for wagering without God"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Any positive chance of the sole infinite prize gives infinite expectation. Every maximizer must meet a requirement."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the pure choices with all independent draws."
+    },
+    {
+      "role": "Test",
+      "claim": "Even with cost the pure expectation test requires it."
+    }
+  ]
+}

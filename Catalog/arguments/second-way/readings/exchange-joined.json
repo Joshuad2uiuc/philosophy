@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb3-7087-8042-63e1e4d01906",
+  "title": "Joined · Exactly one first reaches b and it operates.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 11 a. 3, third argument, q. 103 aa. 3 and 6, q. 105 aa. 5–6",
+      "role": "Distinguishes a governor’s direction from the contribution of secondary causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a90a97f118b",
+      "locator": "§4.1",
+      "role": "Considers several cooperating designers under a single leader.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic on arbitrary directed graphs with induction over grounded dependencies."
+    },
+    {
+      "role": "Vocabulary · R : N → N → Prop",
+      "claim": "Indispensable efficient input."
+    },
+    {
+      "role": "Vocabulary · Route : N → N → Prop",
+      "claim": "Finite R path including identity."
+    },
+    {
+      "role": "Vocabulary · on : N → Prop",
+      "claim": "Currently operating."
+    },
+    {
+      "role": "Vocabulary · governs : N → N → Prop",
+      "claim": "Direction of an agent."
+    },
+    {
+      "role": "Meaning",
+      "claim": "First means without input and having an output."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Grounded b means b belongs to every class admitting each node whose inputs all belong."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Support carries activity upstream."
+    },
+    {
+      "role": "Premise",
+      "claim": "R a b, b grounded and operating, activity supported."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each two inputs of a node share a director whose direction entails an R route."
+    },
+    {
+      "role": "Test",
+      "claim": "Each pair shares an ancestor."
+    },
+    {
+      "role": "Test",
+      "claim": "Any sources reaching b coincide."
+    },
+    {
+      "role": "Test",
+      "claim": "The original existence inference now has uniqueness at b."
+    },
+    {
+      "role": "Test",
+      "claim": "3 directs 1 and 2 upstream of 0."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Each rung takes a higher input and an input from below 2. Rung 2 lacks grounding."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Alternating between 0 and 1 leaves both firsts reaching 2."
+    }
+  ]
+}

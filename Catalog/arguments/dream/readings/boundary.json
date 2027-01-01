@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb8-7316-b109-88bb55364845",
+  "title": "Does a matching dream at each finite depth imply a single dream matching the whole record?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation I, AT VII 18–20, pp. 1–2 and Meditation VI, AT VII 89–90",
+      "role": "Opposes fireside certainty to dreaming and tests coherence with waking life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93baac936d16",
+      "locator": "pp. 553, 556–557 and 559–560, rules of resemblance and attention",
+      "role": "Asks which matching alternatives may be ignored.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0808fe151f",
+      "locator": "Objection 16 and reply, p. 53",
+      "role": "Tests whether apparent continuity in dreams suffices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "All alternatives remain relevant. Checking depth is unbounded in a constructed model."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Every finite sequence can admit a fireless dream even though each such dream eventually diverges. A permanent counterfeit defeats even the ideal record. A past location check and one further test can recover location while leaving wakefulness open."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The ideal record need not be available. The successful repair assumes that a sleeper who recently moved from the hearth fails the next check."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd83-7403-ab00-48fcead58cd5",
+  "title": "Exclude · Can a demand for true premises explain the failure of justified true belief as a test for knowledge?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f00857566e1",
+      "locator": "Example 3, pp. 407–408 and replies, pp. 410–412",
+      "role": "Challenges a general ban on inferences from errors.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2310bb3517",
+      "locator": "pp. 3–5, Handout and KDF (1)–(4). Attribution from self-reference on p. 1. The repository catalog gives a different title.",
+      "role": "Tests direct reliance on an approximate count.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on possible worlds. Acceptance and warrant follow the recorded deductive route. K means justified belief plus truth at every accessible world."
+    },
+    {
+      "role": "Vocabulary · p, q : W → Prop",
+      "claim": "Actual basis and conclusion"
+    },
+    {
+      "role": "Vocabulary · m : Evidence W O",
+      "claim": "A signal in O and favored cases for each observation"
+    },
+    {
+      "role": "Vocabulary · R : W → W → Prop",
+      "claim": "Accessible alternatives include actuality and favored matches and respect the signal."
+    },
+    {
+      "role": "Vocabulary · TrueLemmas",
+      "claim": "Every premise traversed on the route is true here."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Support means truth in all favored matches. A valid accepted step transmits justification."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Try requiring TrueLemmas for every case of knowledge by deduction."
+    },
+    {
+      "role": "Premise",
+      "claim": "Fix Gettier’s actual conclusions and routes, including Smith’s reliance on Jones’s selection and on ownership respectively."
+    },
+    {
+      "role": "Test",
+      "claim": "Full signal matching rules out both conclusions as knowledge."
+    }
+  ]
+}

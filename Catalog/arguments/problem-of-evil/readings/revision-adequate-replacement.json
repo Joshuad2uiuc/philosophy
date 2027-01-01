@@ -1,0 +1,68 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd70-7417-ae61-422bc43d9d21",
+  "title": "Revision · Adequate replacement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8fc4a808d0",
+      "locator": "pp. 335–337, premise (2), clauses (i)–(iii), nn. 1–2",
+      "role": "Qualifies prevention by comparable harms and lost greater goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a73e050776",
+      "locator": "The Problem of Evil, (f₃)–(f₄), pp. 120–121 in the consulted text. Rowe n. 2 cites p. 167.",
+      "role": "Motivates requiring a strictly better substitute for a good.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d72d894c97",
+      "locator": "Discussion of beneficiary and consent constraints after the ranking of goods",
+      "role": "Asks whether the benefit must accrue to the sufferer.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e3e1970292",
+      "locator": "Beneficiary requirement as reported in Draper’s discussion",
+      "role": "Supplies the position reviewed by Draper.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7d72d894c97"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d52d074a31f",
+      "locator": "Accepted manuscript, pp. 12–13 and conclusion",
+      "role": "Applies the constraints to positive benefits of divine withdrawal.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the requirement to prevent a harm whenever a feasible switch leaves no comparable evil and sacrifices no irreplaceable greater good. Compare equally adequate replacement with strictly better replacement."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that two packages of the same rank meet the same need independently of who receives them."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep substitutability at equal rank."
+    },
+    {
+      "role": "Test · other",
+      "claim": "The only plans are A of severity 5 with a positive benefit of rank 8 for another person, or no harm with a distinct benefit of rank 8 for the same other person. The potential sufferer consents. No benefit is conveyed to the sufferer in either plan. The stated test requires prevention of A."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · sufferer",
+      "claim": "Change only the first recipient. A now yields the consenting sufferer a personal benefit of rank 8. The harmless plan still confers its rank 8 benefit on the other person. No other alternative or benefit is available. The stated test requires prevention of A."
+    },
+    {
+      "role": "Answer · sufferer",
+      "claim": "yes"
+    }
+  ]
+}

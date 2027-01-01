@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc6-7372-bd15-a35c6eb6f331",
+  "title": "Can the same diagonal subset return after taking the power set twice?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f1453ed12e",
+      "locator": "pp. 263–265, axioms II–IV and theorem 10, p. 276, theorem 32",
+      "role": "Restricts separation to an existing set and tests successive power sets.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Local power equations and two ordinary diagonal filters in one arbitrary membership relation. Five finite tables test the effect of changing which objects exist."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two power steps alone permit a return. Select from A the singletons that do not belong to their sole member. If that subset and its own singleton exist, the latter enters the final filter while lying outside A. This bars a return even when the two bounds contain each other."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The extra separation and singleton are existence assumptions. The tables only represent selected instances of Zermelo’s axioms."
+    }
+  ]
+}

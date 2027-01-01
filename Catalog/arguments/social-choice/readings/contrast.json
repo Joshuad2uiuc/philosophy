@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd97-765b-8d6c-01d65ddca4b1",
+  "title": "Support in one direction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1e960af66f",
+      "locator": "Author manuscript §§4–6, especially §§4.1–4.2, pp. 3–4",
+      "role": "Tests the displayed independence assumption on one directed comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When a decisive voter is indifferent between two alternatives, may a second voter break the tie?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Use two voters and three alternatives. Simply copying the first voter satisfies both sides. Letting the second voter break the first voter’s ties violates both. The first voter can shift from indifference to opposing the second voter without changing who strictly supports the second voter’s preferred outcome."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The rule respects unanimous strict preferences and lets the set strictly favoring one alternative over another determine whether society strictly favors it, for each ordered pair, if and only if it copies one voter’s entire ranking, ties included, on every profile."
+    }
+  ]
+}

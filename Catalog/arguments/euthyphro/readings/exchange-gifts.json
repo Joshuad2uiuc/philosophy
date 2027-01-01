@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddad-75e0-a473-7fed09611a11",
+  "title": "Gifts · Pious acts are exactly the beloved acts.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24269ae96034",
+      "locator": "15a–c",
+      "role": "Checks the distinction between gratitude and preciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d91f9e38b0",
+      "locator": "§§3 and 13",
+      "role": "Questions whether the later response repeats the rejected definition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order predicate inclusion over acts and gods."
+    },
+    {
+      "role": "Vocabulary · S,J : Act → Prop",
+      "claim": "Service and pleasing."
+    },
+    {
+      "role": "Vocabulary · D : God × Act → Prop",
+      "claim": "Divine love."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Piety iff S. Beloved iff all gods love."
+    },
+    {
+      "role": "Premise",
+      "claim": "S entails J."
+    },
+    {
+      "role": "Premise",
+      "claim": "S entails unanimous love, and conversely. Vary each direction."
+    },
+    {
+      "role": "Test",
+      "claim": "Every approved act then pleases."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A panel divides on a pleasing act."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Even with a positive tribute the converse fails."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One approving god per act fails even the original motive requirement under factivity."
+    }
+  ]
+}

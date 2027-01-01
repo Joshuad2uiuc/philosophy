@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda8-73ea-a660-16140550962b",
+  "title": "Individual · Does a meeting time belong to T?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d57ca188ad",
+      "locator": "pp. 776–777, the shrinking genie",
+      "role": "Questions what fixes the final state after successive changes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cf1d742c0f",
+      "locator": "pp. 14–15",
+      "role": "Challenges explanations of the moving rows by relative distance alone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical rational arithmetic. All assertions of occupancy at a time are restricted to T. Convergence can be assessed in ambient rational time."
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "predicate on rational marks, shared by times and distances"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "positive rational head start"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "speed ratio strictly between zero and one"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "Achilles at time t occupies t"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "rival at t occupies d + qt"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "C(v) means every positive x in T equals tv for some t in T"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A meeting requires some t in T with t = d + qt."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A pass requires t > d + qt for some t in T."
+    },
+    {
+      "role": "Premise",
+      "claim": "d lies in T."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both C(1) and C(q) hold."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The marks admit traversal at 1 and 1/4, yet fail at 3/4."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The doubling rule holds but 1/3 is still missing."
+    }
+  ]
+}

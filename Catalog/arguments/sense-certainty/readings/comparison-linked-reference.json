@@ -1,0 +1,107 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de03-709f-a5d9-b49ab1256e1e",
+  "title": "Comparison · Linked reference",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§95–97",
+      "role": "Revisits a nighttime inscription at noon.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§90, 105–107",
+      "role": "Indicating the present takes time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78ab91cbc92",
+      "locator": "Discussion of sense-certainty, from brother John to turning away from the tree",
+      "role": "Challenges the inference from linguistic limits to failure of sense-certainty.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244580665fc9",
+      "locator": "Manuscript pp. 121–122, 126–131",
+      "role": "Tests availability of a particular for later inference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24479d6208e1",
+      "locator": "p. 15 nn. 6–7",
+      "role": "Connects present reference with later use of then.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A particular occasion may be available for a later inference even when its calendar date cannot be recovered from the words."
+    },
+    {
+      "role": "Standard",
+      "claim": "The disputed inference combines two true reports as premises about the occasion introduced by the first. It is warranted if any further predicate true of the second occasion may be attributed to the first under every history the evidence leaves open. No indicates absence of that guarantee."
+    },
+    {
+      "role": "Assumption",
+      "claim": "All evidence-compatible pairs must transmit every predicate from the second date to the first."
+    },
+    {
+      "role": "Test · night",
+      "claim": "Only a night classification is given. Two separate nights are possible. The reader can identify the date."
+    },
+    {
+      "role": "Answer · night",
+      "claim": "no"
+    },
+    {
+      "role": "Test · noon",
+      "claim": "A new assertion at noon uses now again after the earlier inscription at night. The new assertion can supply a premise about the original occasion."
+    },
+    {
+      "role": "Answer · noon",
+      "claim": "no"
+    },
+    {
+      "role": "Test · then",
+      "claim": "The later use of then refers back to the original now in every live history, with two nights possible. The premises may be combined."
+    },
+    {
+      "role": "Answer · then",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · twice",
+      "claim": "Two reports classify their respective dates as night. They in fact concern different nights. Each could concern either of those two nights for all the evidence shows. The premises may be combined."
+    },
+    {
+      "role": "Answer · twice",
+      "claim": "no"
+    },
+    {
+      "role": "Test · lucky",
+      "claim": "Two unconnected reports in fact concern the same night. The evidence also fits different nights. The premises may be combined."
+    },
+    {
+      "role": "Answer · lucky",
+      "claim": "no"
+    },
+    {
+      "role": "Test · links",
+      "claim": "Two successive uses of then each preserve the preceding reference in all live cases. Either of two nights could be the common date. A predicate of the final occasion can be carried back to the first."
+    },
+    {
+      "role": "Answer · links",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · dated",
+      "claim": "Both reports carry the same reliable unique timestamp. The premises may be combined."
+    },
+    {
+      "role": "Answer · dated",
+      "claim": "yes"
+    }
+  ]
+}

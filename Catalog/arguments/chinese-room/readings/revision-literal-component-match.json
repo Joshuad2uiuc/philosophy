@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dddd-7105-9acb-a41bd2da85f0",
+  "title": "Revision · Literal component match",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6009090065",
+      "locator": "§2 and p. 345, The Chinese Room",
+      "role": "Assigns causal organization to the system facilitated by the operator.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed61c9cb36aa",
+      "locator": "§§3–4, pp. 395–397",
+      "role": "Requires reliable transitions across permissible mappings.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Preserving the relevant causal organization of a competent original can license transfer to the system under the functionalist proposal. Require the same correspondence at every use of a state."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the requirement that a replacement use the original internal state labels. Add a second consumer of the internal signal."
+    },
+    {
+      "role": "Change",
+      "claim": "Use complete on the original chip."
+    },
+    {
+      "role": "Test · decode",
+      "claim": "Use the inherited competent original with a second internal consumer that copies the unit bit to a fixed interface. The replacement inverts the unit bit. Both the reply stage and second consumer decode it by inversion. Grant the necessary power but no independent sufficient basis. Transfer the original understanding to the system."
+    },
+    {
+      "role": "Answer · decode",
+      "claim": "no"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "Keep the same inversion of the unit and reply stage. The second consumer still copies the bit without decoding. Its output labels are fixed. Transfer the original understanding to the system."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "no"
+    }
+  ]
+}

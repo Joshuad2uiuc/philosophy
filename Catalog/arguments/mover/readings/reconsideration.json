@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf9-725d-8171-66219dacbfde",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "X.1, 13–14",
+      "role": "Refers the discussion of fire and fuel back to motion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "Fire and Fuel, pp. 132, 140",
+      "role": "Distinguishes the agent, the fuel and the process of burning.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Two genuinely distinct simultaneous exercises in one frame require two roles. A bearer count needs an additional local restriction."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The two terms of the argument already identify distinct exercises."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Count a second role only when each admissible pair of witnesses is distinct."
+    },
+    {
+      "role": "Effect",
+      "claim": "Disjoint coverage forces two roles. Two fuel labels alone cannot supply that premise."
+    },
+    {
+      "role": "Limitation",
+      "claim": "This assumes two occupied portions at a common site. The designation of a present exercise remains a separate issue."
+    }
+  ]
+}

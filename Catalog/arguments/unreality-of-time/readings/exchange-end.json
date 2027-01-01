@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfb-7138-8311-3fea4acbef3f",
+  "title": "End · A finite explanation exists iff p and s false ≠ s true.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 462–464, especially 463 n. 1",
+      "role": "Contrasts an ordered series with directed succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79de081baca",
+      "locator": "§2.1, p. 3 n. 2",
+      "role": "Motivates betweenness and questions whether reversal changes reality.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of whole profiles. A shared coding rule tests the information carried across orientations."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Bool, positive or reversed direction"
+    },
+    {
+      "role": "Vocabulary · rank",
+      "claim": "Bool → Int → Int, position or its negative"
+    },
+    {
+      "role": "Vocabulary · asOf",
+      "claim": "Bool → Int → Int → Tense, compare event and assessment ranks"
+    },
+    {
+      "role": "Vocabulary · Tense",
+      "claim": "past, present or future"
+    },
+    {
+      "role": "Vocabulary · edge",
+      "claim": "same rule on natural positions"
+    },
+    {
+      "role": "Vocabulary · earlier",
+      "claim": "strict rank inequality"
+    },
+    {
+      "role": "Vocabulary · onceAhead",
+      "claim": "some earlier assessment assigns future"
+    },
+    {
+      "role": "Vocabulary · laterPast",
+      "claim": "some later assessment assigns past"
+    },
+    {
+      "role": "Vocabulary · Setting",
+      "claim": "Bool × Nat, orientation and position"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Bool → Bool, higher signal"
+    },
+    {
+      "role": "Vocabulary · table",
+      "claim": "Setting × Setting → Tense, compare the numerical positions using the sign supplied by the assessment"
+    },
+    {
+      "role": "Vocabulary · represents",
+      "claim": "existence of one rule recovering lower tenses from the higher profile"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "Prop, the higher table is accepted as basic"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A transfer must recover the entire lower table. A basic or static level needs no next step."
+    },
+    {
+      "role": "Premise",
+      "claim": "Only the upper table can be basic. The only available edge leads to it from below."
+    },
+    {
+      "role": "Test",
+      "claim": "The frozen stopping rule requires both separation and acceptance."
+    },
+    {
+      "role": "Test",
+      "claim": "Reject the same identity profile as primitive and finite explanation fails again. Each orientation permits ordinary indexing."
+    },
+    {
+      "role": "Test",
+      "claim": "Negation realizes the report. With an accepted upper table, any such report both stops and determines all earlier comparisons."
+    }
+  ]
+}

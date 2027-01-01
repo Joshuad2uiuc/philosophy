@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd8a-704d-9630-1a21fc1f08a4",
+  "title": "If every available way of raising a hand involves an earlier violation, can the person therefore break a law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6f33b15439",
+      "locator": "pp. 113–121, especially pp. 115–118 and n. 4",
+      "role": "Separates causing a violation from acting where one occurs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241bf0b5f0e6",
+      "locator": "Part III, pp. 192–194",
+      "role": "Tests the inference from falsifying a conjunction to falsifying laws.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One feasible change with two outcomes, six histories, four relations between movement and violation. The comparison distinguishes a self-violating act from an independent simultaneous breach and a caused breach."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An ordinary lift can rule out the actual past and laws together while remaining possible under the same laws with another past. With an independent departure, weak power defeats the law premise. Strong power preserves it but blocks both the earlier conjunction inference and the last transfer under that reading."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Availability, event descriptions and causes are stipulated. Applying Lewis’s senses to the seven lines is a reconstruction. Van Inwagen’s revised rule remains valid."
+    }
+  ]
+}

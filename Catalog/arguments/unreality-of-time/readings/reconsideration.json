@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddff-7678-8274-61bb62c0fd2f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "p. 466, second objection",
+      "role": "Considers independent time series.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Within one temporal series, changing remoteness can witness a change even when the tense label stays fixed."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "All events in the archive belong to the temporal series of the assessed interval."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Remoteness presupposes temporal comparability. Its variation can be secure even with an uncertain offset."
+    },
+    {
+      "role": "Effect",
+      "claim": "A date from an independent series cannot witness a local change merely because its numeral can be subtracted."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison allows translations only. Whether an alignment exists remains a premise."
+    }
+  ]
+}

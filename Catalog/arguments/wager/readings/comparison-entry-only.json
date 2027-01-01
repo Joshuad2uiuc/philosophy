@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd93-7055-b046-785c74a69834",
+  "title": "Comparison · Entry only",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed21d616c572",
+      "locator": "§§2–4, pp. 643–645. His n. 11 reference corresponds to Hájek’s n. 13 in the consulted text.",
+      "role": "Reconsiders remaining choices after a losing draw.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "May the player follow the specified plan all the way through?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes if the plan maximizes expected utility at entry and at every decision reached with positive probability while following it. A loss with no remaining decision does not disqualify the plan. Assume finite possibilities, positive probability of God independent of the draws and survival prospects, one infinite prize, finite other payoffs, and the option of committing at every live decision."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Compare complete strategies before the initial draw."
+    },
+    {
+      "role": "Test · outright",
+      "claim": "Commit now with certainty. The plan is permitted."
+    },
+    {
+      "role": "Answer · outright",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · refuse",
+      "claim": "Refuse outright with no remaining chance of the prize. The plan is permitted."
+    },
+    {
+      "role": "Answer · refuse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · coin",
+      "claim": "Decide by a fair coin. Heads means commitment and tails final refusal. The player learns the result while still able to choose either way. The entire plan can be followed as prescribed."
+    },
+    {
+      "role": "Answer · coin",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · locked",
+      "claim": "The same fair lottery resolves the wager automatically and irrevocably. No decision after the outcome is possible. The entire plan is permitted."
+    },
+    {
+      "role": "Answer · locked",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · delay",
+      "claim": "Wait to commit until a later date if still alive. There is a positive chance of surviving, no intervening signal and no further decision for those who die. The entire plan is permitted."
+    },
+    {
+      "role": "Answer · delay",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · warning",
+      "claim": "As in delay, but before the final date a possible warning reveals that waiting will certainly lose the prize. Immediate commitment is still possible. Unwarned success still has positive probability. The entire waiting plan is permitted."
+    },
+    {
+      "role": "Answer · warning",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · spontaneous",
+      "claim": "As in coin, but even following the instruction not to commit on tails leaves a positive chance of eventual belief sufficient for the prize. There is no further decision. The entire plan is permitted."
+    },
+    {
+      "role": "Answer · spontaneous",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · after",
+      "claim": "Tails has already been learned. A new plan now begins with final refusal, no further chance of belief and commitment still available. This new plan is permitted."
+    },
+    {
+      "role": "Answer · after",
+      "claim": "no"
+    }
+  ]
+}

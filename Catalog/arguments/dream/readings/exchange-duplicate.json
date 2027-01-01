@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddba-7632-8a63-4cf06584a16f",
+  "title": "Duplicate · A matching error dream exists and defeats both knowledge claims under any belief rule.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation I, AT VII 18–20, pp. 1–2 and Meditation VI, AT VII 89–90",
+      "role": "Opposes fireside certainty to dreaming and tests coherence with waking life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94047465c3e0",
+      "locator": "pp. 166–167, 169–170",
+      "role": "Distinguishes knowing one is awake from exhibiting proof.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b9fe82f630",
+      "locator": "p. 7 n. 20",
+      "role": "Considers external warrant without introspective reassurance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical higher-order logic on worlds with all alternatives relevant. Knowledge requires assent, actual truth and truth at every world matching the chosen observation."
+    },
+    {
+      "role": "Vocabulary · obs : W → E",
+      "claim": "The observer’s total signs"
+    },
+    {
+      "role": "Vocabulary · showing : C → E → V",
+      "claim": "Each allowed exhibit maps signs to an audience report"
+    },
+    {
+      "role": "Vocabulary · dream,p : W → Prop",
+      "claim": "Sleep and the target claim, such as being by a fire"
+    },
+    {
+      "role": "Meaning",
+      "claim": "CanShow p holds when some single exhibit leaves p true at every world with the same report."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Two worlds are silent about their difference when every allowed report agrees."
+    },
+    {
+      "role": "Premise",
+      "claim": "The actual observer is awake and p is true. No permitted exhibit settles waking."
+    },
+    {
+      "role": "Premise",
+      "claim": "At least one exhibit exists, any two can be combined at actuality, and a finite list covers all sleepers."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every publicly indistinguishable sleeper shares the whole private observation. Every such private match among sleepers falsifies p."
+    },
+    {
+      "role": "Test",
+      "claim": "The extra hypotheses supply ErrorDream for the original theorem."
+    },
+    {
+      "role": "Test",
+      "claim": "With the appearance alone on display, private knowledge of fire and waking each require that the sleeper fail the connection test."
+    }
+  ]
+}

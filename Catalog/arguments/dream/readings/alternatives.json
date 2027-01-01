@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb8-7316-b109-88b572a8564e",
+  "title": "Which newly attended possibility defeats the fireside attribution?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation I, AT VII 18–20, pp. 1–2 and Meditation VI, AT VII 89–90",
+      "role": "Opposes fireside certainty to dreaming and tests coherence with waking life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93baac936d16",
+      "locator": "pp. 553, 556–557 and 559–560, rules of resemblance and attention",
+      "role": "Asks which matching alternatives may be ignored.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Single addition with the observer’s evidence and belief fixed, whatever the initial relevance relation."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Given prior knowledge, adding one possibility defeats it exactly if that possibility matches the observation and falsifies the claim. Mentioning the matching sleeper suffices. Mentioning reading awake in bed does not."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Other conversational rules could add several possibilities or remove an old one."
+    }
+  ]
+}

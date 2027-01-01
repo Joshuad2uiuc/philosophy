@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de05-74a2-a45e-3ee6ae36632a",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–4, 15, 18–19",
+      "role": "The meeting at noon separates knowing the schedule from locating oneself in time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A warranted reuse of an occasion for arbitrary predications requires its identity across the relevant links."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A demonstrated link between two records suffices to identify their topic with the present of consultation."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Carrying both reports into a present inference requires agreement on all jointly possible triples."
+    },
+    {
+      "role": "Effect",
+      "claim": "A signal can locate the professor in time and can additionally authenticate an ambiguous inscription. Those are separate achievements."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Composition assumes every pairing through a shared middle date is admissible. Further dependence would require richer evidence."
+    }
+  ]
+}

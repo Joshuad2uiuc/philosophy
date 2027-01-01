@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde5-7279-8870-8841cc3d7e0d",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79a5598e627",
+      "locator": "pp. 238–240, thesis (20) and the case of Peter",
+      "role": "Asks whether a phenomenal truth can also be known physiologically.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the full inventory and a gain in judgment about another subject. Test whether an earlier entry presents the same fact."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the assumption that the truth set of an entry settles what property it attributes."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep full mastery and test coverage by a coextensive entry with the same bearer and property."
+    },
+    {
+      "role": "Effect",
+      "claim": "Distinct accompanying properties can change coverage without changing any admitted profile."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The relevant property identity is contested and supplied to the model. An inventory gap alone does not establish nonphysicality."
+    }
+  ]
+}

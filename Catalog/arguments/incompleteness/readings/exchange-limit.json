@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddce-7386-ae9a-92bfbbde6bcb",
+  "title": "Limit · All individual lower proof-to-truth implications hold at the limit.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77dc6defdc2",
+      "locator": "Satz VI, pp. 187–190 and Satz XI, pp. 196–197, n. 63, (23)–(24)",
+      "role": "Requires the implication from consistency to the diagonal sentence inside the theory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a2c861040d",
+      "locator": "§12, pp. 353–354 and nn. 17–18, pp. 372–373",
+      "role": "Tests consistency via true axioms and truth-preserving rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d32e6d501e",
+      "locator": "Abstract only",
+      "role": "Motivates accounting for extra resources in reflection principles.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Evaluate at the stable limit, where B(A) means A at every finite stage."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "a predicate of natural stages equipped with a stable eventual truth value"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "truth tag taking only lower sentences"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "first stage inspected for a proof"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "B(A) at n means A at every j < n"
+    },
+    {
+      "role": "Vocabulary · Bk",
+      "claim": "Bk(A) at n means A at every k ≤ j < n"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "B(⊥) → ⊥"
+    },
+    {
+      "role": "Vocabulary · Ck",
+      "claim": "Bk(⊥) → ⊥"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Limit truth of T(A) is the stable value of A."
+    },
+    {
+      "role": "Test",
+      "claim": "Disquotation and proof-to-truth hold for each lower A. Falsity remains false."
+    },
+    {
+      "role": "Test",
+      "claim": "Limit truth of a higher sentence equals acceptance in some finite tail."
+    }
+  ]
+}

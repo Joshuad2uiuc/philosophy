@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf2-7560-8243-4487aaa7f251",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d4b591b152",
+      "locator": "Letter 64 to Schuller, 29 July 1675, first answer, and letters 65–66, 12 and 18 August, pp. 29–30",
+      "role": "Limits which attributes one human mind can infer or perceive.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An affirmative description must be true of its intended bearer and of no other admitted bearer. Conjunctions of genuine attributes are allowed."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A particular mind can use every attribute true of the bearer in its description."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Identifying a bearer affirmatively for this inquirer requires that one mind can use the identifying marks together. A nonempty description also requires some accessible mark of that bearer."
+    },
+    {
+      "role": "Effect",
+      "claim": "Knowing c and d suffices for cd among these three candidates. The same two marks cannot positively pick out ce. Restricted access concerns the epistemic application and leaves the ontological conditional intact."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Conjoining indefinitely many accessible marks remains a formal idealization. The example concerns candidate descriptions, with no claim that several substances in the model are compatible with Spinoza’s metaphysics."
+    }
+  ]
+}

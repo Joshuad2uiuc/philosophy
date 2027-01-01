@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddcc-74b6-9f1b-d35df4e8f610",
+  "title": "Does preventing both a proof and its opposite require proving a consistency sentence?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77dc6defdc2",
+      "locator": "Satz VI, pp. 187–190 and Satz XI, pp. 196–197, n. 63, (23)–(24)",
+      "role": "Requires the implication from consistency to the diagonal sentence inside the theory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2efeda7a68f7",
+      "locator": "pp. 5–9, definition 2.7, theorems 2.9 and 2.11, §3 propositions 3.1–3.2, corollary 3.3 and §4 theorem 4.2",
+      "role": "Distinguishes consistency formulas and tests changing the proof predicate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Abstract Hilbert systems and a scheme indexed outside the theory."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Banning opposing boxed theorems externally allows consistency to remain unprovable. For the internal implication, its falsity instance alone matches provable consistency under necessitation. Distribution extends the ban to every sentence."
+    },
+    {
+      "role": "Limitation",
+      "claim": "This does not compare a single quantified arithmetic sentence with a proof coding."
+    }
+  ]
+}

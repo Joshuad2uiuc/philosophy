@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddae-72c0-971c-cb2c9fdf8374",
+  "title": "Comparison · From punishment",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2425e80d0ae7",
+      "locator": "4b–e, 7e–8e and 9a–e",
+      "role": "Applies the agreement test to prosecuting Euthyphro’s father.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242f8ce7a0e7",
+      "locator": "pp. 36–38",
+      "role": "Asks what settles competing confident judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the stated agreements supply the unanimous love needed to classify the son's prosecution as pious?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes only for a consequence of the stated divine judgments. The son shares the father's household. Each god loves a prosecution it judges just, including one it considers warranted under an applicable rule. Mere suspension gives no positive support. Treat 9e as a sufficient test for classification while leaving the definition of piety open."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Add prosecution by the son as a consequence of requiring punishment and accepting the father’s guilt."
+    },
+    {
+      "role": "Test · direct",
+      "claim": "All gods love the son's prosecution of his father. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · direct",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · just",
+      "claim": "All gods regard this prosecution as just. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · just",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · law",
+      "claim": "All gods require punishment for unjust killing. Nothing further is known. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · law",
+      "claim": "no"
+    },
+    {
+      "role": "Test · death",
+      "claim": "All gods require punishment for unjust killing and judge this death an unjust killing by the father. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · death",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · hate",
+      "claim": "All gods hate the father's conduct. Their reasons are unspecified. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · hate",
+      "claim": "no"
+    },
+    {
+      "role": "Test · household",
+      "claim": "As in death, with all gods judging that this unjust killing warrants prosecution by this son who shares the household. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · household",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · split",
+      "claim": "All gods require punishment for unjust killing. One judges this an unjust killing, one suspends judgment. Only the first explicitly regards this prosecution as just. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · split",
+      "claim": "no"
+    },
+    {
+      "role": "Test · mixed",
+      "claim": "Two gods judge the death an unjust killing. One approves the son's prosecution. The other endorses prosecution by any member of the shared household in such a case. These are all the gods. The prosecution counts as pious."
+    },
+    {
+      "role": "Answer · mixed",
+      "claim": "yes"
+    }
+  ]
+}

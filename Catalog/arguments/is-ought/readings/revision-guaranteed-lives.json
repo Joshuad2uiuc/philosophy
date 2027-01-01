@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd81-7539-b48c-240612ebf16c",
+  "title": "Revision · Guaranteed lives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c2dd24ee42",
+      "locator": "pp. 115–119, 131–132, 136–137, §§IV.3–4",
+      "role": "Tests detaching advice about the miners under incomplete information.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "An agent must see to a result if each ideal choice secures it and a failure remains possible."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The agent can distinguish the actual location before acting."
+    },
+    {
+      "role": "Change",
+      "claim": "With both locations possible, rank each act by its least successful result."
+    },
+    {
+      "role": "Test · safe",
+      "claim": "Ten miners are in one of two equally plausible shafts. The rescuers cannot locate them. Blocking the occupied shaft saves ten, blocking the other saves none, leaving both open saves nine. Only lives saved matter. The rescuers ought now to leave both open."
+    },
+    {
+      "role": "Answer · safe",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · detach",
+      "claim": "The very same choice. In fact the miners are in A. Were the choice evaluated on that information alone, blocking A would be best. The rescuers lack that information. The rescuers ought now to block A."
+    },
+    {
+      "role": "Answer · detach",
+      "claim": "no"
+    }
+  ]
+}

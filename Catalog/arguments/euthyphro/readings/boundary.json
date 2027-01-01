@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddad-75e0-a473-7fe51d6c2cf4",
+  "title": "Does refusing to cite the gods’ love as its own reason distinguish the property or only the proposed definition?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two acts, two gods, one actual explanatory relation. The modal test holds one act and one responding god fixed."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One asymmetric explanation permits substitution of a stipulated definition while blocking a different description of the same property. To exclude identity of properties, a stronger reading requires that piety could remain without the response."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The property labels are stipulated. A necessarily responsive god could prevent separation even if piety explained the response."
+    }
+  ]
+}

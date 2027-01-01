@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfc-705b-af75-19c572073a43",
+  "title": "Frame · Event offsets move backwards while tense values and relative order agree.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 462–464, especially 463 n. 1",
+      "role": "Contrasts an ordered series with directed succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79de081baca",
+      "locator": "§2.1, p. 3 n. 2",
+      "role": "Motivates betweenness and questions whether reversal changes reality.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of whole profiles. A shared coding rule tests the information carried across orientations."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Bool, positive or reversed direction"
+    },
+    {
+      "role": "Vocabulary · rank",
+      "claim": "Bool → Int → Int, position or its negative"
+    },
+    {
+      "role": "Vocabulary · asOf",
+      "claim": "Bool → Int → Int → Tense, compare event and assessment ranks"
+    },
+    {
+      "role": "Vocabulary · Tense",
+      "claim": "past, present or future"
+    },
+    {
+      "role": "Vocabulary · edge",
+      "claim": "same rule on natural positions"
+    },
+    {
+      "role": "Vocabulary · earlier",
+      "claim": "strict rank inequality"
+    },
+    {
+      "role": "Vocabulary · onceAhead",
+      "claim": "some earlier assessment assigns future"
+    },
+    {
+      "role": "Vocabulary · laterPast",
+      "claim": "some later assessment assigns past"
+    },
+    {
+      "role": "Vocabulary · offset",
+      "claim": "Int, rank of event minus rank of assessment"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Measure the moving event against zero."
+    },
+    {
+      "role": "Premise",
+      "claim": "Fix d for both descriptions."
+    },
+    {
+      "role": "Test",
+      "claim": "Offsets retain rank order at any date, yet a fixed event shifts oppositely as the assessment advances."
+    }
+  ]
+}

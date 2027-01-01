@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddcc-74b6-9f1b-d359accd040b",
+  "title": "An unprovable formula",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77dc6defdc2",
+      "locator": "Satz VI, pp. 187–190 and Satz XI, pp. 196–197, n. 63, (23)–(24)",
+      "role": "Requires the implication from consistency to the diagonal sentence inside the theory.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which properties of a theory’s own account of proof prevent it from proving its consistency sentence?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The system cannot prove its own consistency sentence if and only if it is consistent, meaning that it cannot prove falsity."
+    }
+  ]
+}

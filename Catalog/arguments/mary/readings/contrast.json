@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddde-76cf-9b7f-9fd048819767",
+  "title": "A familiar fact under a new description",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When Mary first sees red, does she learn a new fact about what others experienced before she left the room?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Initially Mary admits a case with the same physical description but a different experience for everyone. Her own experience rules it out. The identity condition already excludes that case from the genuine possibilities."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Seeing red teaches Mary that others experience red. Her physical description already expressed that fact. The physical state fixes the answer across genuine possibilities, so no physical duplicate of the actual case reverses it. Some scenarios left open in the room have no possible counterpart with the same physical state and answer."
+    }
+  ]
+}

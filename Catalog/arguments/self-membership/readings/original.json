@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc5-7319-9978-a2ebd6bba0e9",
+  "title": "One class containing all eligible objects",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What changes if we start with a given set and keep just the members that omit themselves?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No object has as its members exactly those objects that are not members of themselves."
+    }
+  ]
+}

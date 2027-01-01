@@ -1,0 +1,78 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd4-714b-a50c-39a376369883",
+  "title": "Group · Does a mismatch between A and C settle the positive entry under every admissible rule?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ca8901b558",
+      "locator": "p. 50 n. 16",
+      "role": "Reproduces Ayer’s timetable objection and distinguishes isolation from privacy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae61be97767",
+      "locator": "Pitcher reprint p. 256 ff., excerpt in McDougall n. 16",
+      "role": "Questions a regress of independent checks on recognition.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93ca8901b558"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over three episodes A, B, C."
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "one of A, B, C"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "two classes isolating k"
+    },
+    {
+      "role": "Vocabulary · reader",
+      "claim": "A ↦ 0, B and C ↦ 1"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A certified error requires every allowed rule to separate the pair."
+    },
+    {
+      "role": "Premise",
+      "claim": "Training distinguishes A from B."
+    },
+    {
+      "role": "Premise",
+      "claim": "The later C is marked as repeating A."
+    },
+    {
+      "role": "Test",
+      "claim": "Some rule joins any given pair."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Isolating either A or B fits the lesson. The verdict on C reverses."
+    },
+    {
+      "role": "Test",
+      "claim": "Only the rule isolating A supports this comparison universally."
+    },
+    {
+      "role": "Test",
+      "claim": "One grouping yields a useful test. The other is unsafe. Training has not fixed C."
+    }
+  ]
+}

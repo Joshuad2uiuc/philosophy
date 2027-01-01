@@ -1,0 +1,94 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddaa-760e-9b25-05c6a17ba2c2",
+  "title": "Comparison · Elapsed time",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2ab40fa4ec",
+      "locator": "Accepted manuscript pp. 14–16, 28–29 and n. 17",
+      "role": "Links actual division to rest and addresses objections from Bostock and Sorabji.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c6ab088524",
+      "locator": "VIII.8, 262b1–8 and 263a21–30, in Cohoe’s translation and discussion",
+      "role": "Distinguishes passing a midpoint from ending and beginning a motion there.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5c-75e4-940d-ed2ab40fa4ec"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ecd63d2af9",
+      "locator": "Manuscript pp. 22–27, T11 on p. 24",
+      "role": "Separates material boundaries from actual divisions of motion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does repeating the pursuit itself block completion in any finite time?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Ask whether the description rules out completion within any single finite time by requiring unbounded elapsed times for finite prefixes. Achilles runs at speed 1 between stops, starting at 0. His rival starts at 1 and never stops, advancing at speed 1/2. Each pursuit reaches the place the rival occupied at the last departure. Positive rests count separately before the next departure. A no withholds this obstacle to success. It does not assert an actual meeting."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Only an unbounded demand on the clock counts as this obstacle."
+    },
+    {
+      "role": "Test · plain",
+      "claim": "A single race. At the end of every pursuit the slower runner still leads. No rest. Completion in finite time is excluded."
+    },
+    {
+      "role": "Answer · plain",
+      "claim": "no"
+    },
+    {
+      "role": "Test · floor",
+      "claim": "Achilles must halt for at least one unit at every checkpoint, ending each pursuit. Completion in finite time is excluded."
+    },
+    {
+      "role": "Answer · floor",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · short",
+      "claim": "Each leg really ends in a rest. The rest lengths are 1/2, 1/4, 1/8 and so on. Completion in finite time is excluded."
+    },
+    {
+      "role": "Answer · short",
+      "claim": "no"
+    },
+    {
+      "role": "Test · positive",
+      "claim": "Each leg really ends in a positive rest of unspecified length. Completion in finite time is excluded."
+    },
+    {
+      "role": "Answer · positive",
+      "claim": "no"
+    },
+    {
+      "role": "Test · paired",
+      "claim": "Each leg ends in a positive rest. Each successive nonoverlapping pair of rests totals at least one unit. Completion in finite time is excluded."
+    },
+    {
+      "role": "Answer · paired",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · beach",
+      "claim": "Actual boundaries of different grains mark all pursuit points. The runner passes over them without any mandated halt. The crossings exclude completion in finite time."
+    },
+    {
+      "role": "Answer · beach",
+      "claim": "no"
+    }
+  ]
+}

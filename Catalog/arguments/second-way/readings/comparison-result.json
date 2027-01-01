@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb5-75ad-8b9c-39ebff391dbc",
+  "title": "Comparison · Result",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 11 a. 3, third argument, q. 103 aa. 3 and 6, q. 105 aa. 5–6",
+      "role": "Distinguishes a governor’s direction from the contribution of secondary causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419fe6e7c761",
+      "locator": "§4.1, pp. 92–93 and §5, pp. 105–107",
+      "role": "Presents the redundancy objection reported by Suárez and tests unused powers.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the dependence in the stated order license inferring that the specified effect must fail?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes only if loss follows. The actual production is the exercise of the given ordering of causes. A result can be obtained in any of the available ways. Removal disables exactly the specified contributors. Each listed way requires its contributors and all listed ways are available before removal. Treat the list as complete. The endless case tests what follows without any additional demand for a first source."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Permit every available way with this outcome."
+    },
+    {
+      "role": "Test · sole",
+      "claim": "Only a craftsman using a sharp axe can make the cut. Take away the craftsman. The cut is lost."
+    },
+    {
+      "role": "Answer · sole",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · spare",
+      "claim": "A craftsman actually cuts with axe A. Axe B could substitute. Take away A. The actual act of cutting in that order is lost."
+    },
+    {
+      "role": "Answer · spare",
+      "claim": "no"
+    },
+    {
+      "role": "Test · outcome",
+      "claim": "Same alternatives and removal as spare. The cut as a result is lost."
+    },
+    {
+      "role": "Answer · outcome",
+      "claim": "no"
+    },
+    {
+      "role": "Test · common",
+      "claim": "Both axes are available to the same craftsman and require that agent. Take away the craftsman. The cut as a result is lost."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · idle",
+      "claim": "A is actually used and B is a reserve. Take away B alone. The actual production is lost."
+    },
+    {
+      "role": "Answer · idle",
+      "claim": "no"
+    },
+    {
+      "role": "Test · direct",
+      "claim": "The first cause works through a secondary cause, but could produce the outcome directly. Remove the secondary cause. The actual production in that order is lost."
+    },
+    {
+      "role": "Answer · direct",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bypass",
+      "claim": "Same as direct. The outcome is thereby impossible."
+    },
+    {
+      "role": "Answer · bypass",
+      "claim": "no"
+    },
+    {
+      "role": "Test · primary",
+      "claim": "Same two possibilities. Consider withholding first causality throughout. The outcome is lost."
+    },
+    {
+      "role": "Answer · primary",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · endless",
+      "claim": "Every cause has a further indispensable predecessor. Suppose no first cause, with no further restriction on such series. The removal rule alone rules out a present effect."
+    },
+    {
+      "role": "Answer · endless",
+      "claim": "no"
+    }
+  ]
+}

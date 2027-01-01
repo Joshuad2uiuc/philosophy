@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddac-71d0-a0bd-cb86b1b9575f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c7d07f8ea2",
+      "locator": "VI.7, 237b26–33, indexed passage only",
+      "role": "Checks the uniform-speed comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A finite bound on all finite arrival times answers the objection that the schedule itself demands unlimited time."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The runner has a fixed speed while moving."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "The pause bound is enough only where running times already have a bound. Charge both in the general case."
+    },
+    {
+      "role": "Effect",
+      "claim": "Identical lengths and rests allow unbounded costs or a budget of less than two. A positive minimum speed is unnecessary."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison concerns all finite prefixes and leaves the existence of a final arrival open."
+    }
+  ]
+}

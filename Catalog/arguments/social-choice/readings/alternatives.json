@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd98-71a9-a13f-6d8229011ad4",
+  "title": "When two voters can tie, what forces society to consult the second voter on a first-voter tie and stop if both tie?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1e960af66f",
+      "locator": "Author manuscript §§4–6, especially §§4.1–4.2, pp. 3–4",
+      "role": "Tests the displayed independence assumption on one directed comparison.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "All profiles of two complete, transitive rankings with ties, at least three alternatives, and a complete transitive social ranking allowing ties. The comparison covers every social pair at every profile."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Ordinary independence and respect for unopposed strict preferences allow a fixed ranking to break shared ties. Requiring a social tie on every pair when both ballots are completely flat leaves exactly the two voter priority orders. Either order satisfies all three tests."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The two tie requirements add ethical commitments beyond strict Pareto. The result concerns a two-voter reconstruction and does not identify a historically mandated priority."
+    }
+  ]
+}

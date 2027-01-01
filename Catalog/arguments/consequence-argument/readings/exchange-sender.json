@@ -1,0 +1,62 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd8b-7349-aae0-086bd1c139ec",
+  "title": "Sender · Nq follows if one of p, p → q holds strongly and the other weakly.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d20ebcdbc03",
+      "locator": "Accepted manuscript pp. 4–10, especially p. 7 and nn. 12–20",
+      "role": "Combines weak and strong fixity in one transfer argument.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0e6f0ee120",
+      "locator": "p. 119, cited by Gustafsson",
+      "role": "Precedent for mixed transfer principles.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d20ebcdbc03"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78e953ce769",
+      "locator": "Manuscript pp. 7–9",
+      "role": "Questions existence of minimal accessible regions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Counterfactual truth in every outcome of a single available act. The outcome set is nonempty."
+    },
+    {
+      "role": "Vocabulary · out : I × Act → Region",
+      "claim": "Outcomes for a specified person, time and act."
+    },
+    {
+      "role": "Vocabulary · M,N : Region → Prop",
+      "claim": "Strong and weak unavoidability."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Mq iff q is actual and every available act has all outcomes in q."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Nq iff q is actual and no available act guarantees ¬q."
+    },
+    {
+      "role": "Premise",
+      "claim": "M(p → q) and Np, or N(p → q) and Mp."
+    },
+    {
+      "role": "Test",
+      "claim": "A strong premise holds at each outcome of the act, including any witness for the weak premise."
+    }
+  ]
+}

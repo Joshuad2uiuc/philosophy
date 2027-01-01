@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde5-7279-8870-8844f1c13823",
+  "title": "Every property counts toward essence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3ced4f9c94",
+      "locator": "p. 93, fig. 1, A2, D1–D3, T2 and A5, also observation 7",
+      "role": "Presents Scott’s formulation of essence and necessary exemplification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can necessary existence distinguish two individuals in the same world, and how does that bear on Scott’s fifth axiom?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Consider the test that at every world each positive property either holds of some individuals and fails of others or holds of everyone there. This test holds if and only if necessary existence is positive at every world (A5)."
+    }
+  ]
+}

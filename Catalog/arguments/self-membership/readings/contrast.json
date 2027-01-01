@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc5-7319-9978-a2ed0eae0464",
+  "title": "Separate within an existing set",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f1453ed12e",
+      "locator": "pp. 263–265, axioms II–IV and theorem 10, p. 276, theorem 32",
+      "role": "Restricts separation to an existing set and tests successive power sets.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What changes if we start with a given set and keep just the members that omit themselves?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "In the four-object table, A contains the empty object and a self-member. Filtering keeps just the empty object. The object representing that singleton lies outside A and outside itself."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "R belongs neither to itself nor to A."
+    }
+  ]
+}

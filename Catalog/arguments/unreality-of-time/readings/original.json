@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf9-725d-8171-6624bd037d27",
+  "title": "The difficulty recurs",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does giving each tense a date resolve McTaggart’s difficulty, or does it presuppose the succession under dispute?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "An explanation is possible within the given number of steps if and only if some chain of at most that many steps reaches a primitive level, possibly the starting level itself."
+    }
+  ]
+}

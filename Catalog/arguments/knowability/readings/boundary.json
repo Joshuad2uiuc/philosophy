@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda0-7077-8254-b4038b6c00f7",
+  "title": "Can a possible inquiry establish that a fact is actually true and actually unknown without identifying the entire actual history?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "pp. 138–139, theorems 1, 2, 4 and 5, reprinted in Salerno, pp. 24–25",
+      "role": "Distinguishes one knower from everyone across time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f192218fd12",
+      "locator": "Manuscript §§1–2, pp. 3–6",
+      "role": "Questions how an observer identifies the actual situation in Edgington’s account.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5b1e59afad",
+      "locator": "§§2.2–2.3, Comet and the symmetry assumption",
+      "role": "Tests knowledge of facts persisting without inquiry.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Histories are infinite lamp records. Actual observers see a signal. A possible probe reads a finite prefix, either replacing or retaining that signal. The report always concerns the original arrangement."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One observation can establish the actual report when the actual observer had no information. A possible alternative route to knowledge can defeat every finite probe that replaces the original signal. Keeping the signal rescues the report for every fact determined by a finite prefix. Fitch’s obstruction survives when the denial concerns the inquirer’s own knowledge."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The negative case uses a signal depending on the entire record. These constructed inquiries abstract from separate agents and times. Which probes independently identify the relevant actual situation remains open."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfd-757e-a3f9-256757868347",
+  "title": "Comparison · Change of ordinary state",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 459–461",
+      "role": "Tests whether temporal passage itself supplies change.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2efc8bc37352",
+      "locator": "pp. 363–365, 369–374",
+      "role": "Uses local freezes to motivate intervals without change.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Ordinary stationarity leaves room for the very change McTaggart invokes."
+    },
+    {
+      "role": "Standard",
+      "claim": "Grant the positions and assessment dates under discussion. Each test asks what follows under these facts, with a difference in distance from the present counted as a change in temporal position. A pair of event descriptions can differ in date without changing their mutual order. No denotes failure of implication."
+    },
+    {
+      "role": "Assumption",
+      "claim": "A persisting bearer must differ in an ordinary mutable property."
+    },
+    {
+      "role": "Test · fixed",
+      "claim": "The event dates are fixed. The date of assessment moves forward. The earlier of two events thereby becomes the later."
+    },
+    {
+      "role": "Answer · fixed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · passing",
+      "claim": "Ordinary properties stay fixed. A designated event changes from future to present. There is a genuine change."
+    },
+    {
+      "role": "Answer · passing",
+      "claim": "no"
+    },
+    {
+      "role": "Test · anne",
+      "claim": "All ordinary properties stay fixed. Queen Anne’s death is the only recorded event. It remains past on both of two successive days. There is a genuine change."
+    },
+    {
+      "role": "Answer · anne",
+      "claim": "no"
+    },
+    {
+      "role": "Test · color",
+      "claim": "A single persisting ball is green, then blue. There is a genuine change."
+    },
+    {
+      "role": "Answer · color",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · grue",
+      "claim": "The object stays green throughout. A predicate changes its verdict solely because a date has been reached. An ordinary color alteration occurs."
+    },
+    {
+      "role": "Answer · grue",
+      "claim": "no"
+    },
+    {
+      "role": "Test · overlap",
+      "claim": "Every region is inactive for the same interval and no ordinary properties change. A single recorded earlier event recedes from the present. The interval still contains a genuine change."
+    },
+    {
+      "role": "Answer · overlap",
+      "claim": "no"
+    },
+    {
+      "role": "Test · silent",
+      "claim": "There is no visible change on any local clock. It follows that no time passes."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · skipped",
+      "claim": "Only local freezes are directly observed. Their timing fits both the regular law and Shoemaker’s schedule omitting a simultaneous freeze. A simultaneous freeze is deductively established."
+    },
+    {
+      "role": "Answer · skipped",
+      "claim": "no"
+    }
+  ]
+}

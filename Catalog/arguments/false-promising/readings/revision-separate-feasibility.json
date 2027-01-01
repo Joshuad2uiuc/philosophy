@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc4-722b-b182-2e91f095cbc1",
+  "title": "Revision · Separate feasibility",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24083721611b",
+      "locator": "§§3.1–3.3, especially the servant and loan cases",
+      "role": "Requires the proposed use to depend on relevant consent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Success must respect the means and the end specified in the borrower’s plan."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The lender can always prevent a transfer by withholding consent."
+    },
+    {
+      "role": "Change",
+      "claim": "Ask if the agent’s end and the law are separately feasible yet incompatible."
+    },
+    {
+      "role": "Test · ignore",
+      "claim": "A lender genuinely consents to an honest loan and grants access. The borrower can draw even if consent is withdrawn. The borrower draws and would also do so after refusal. Such a draw remains possible under public adoption of this policy. The borrower uses the lender merely as a means."
+    },
+    {
+      "role": "Answer · ignore",
+      "claim": "no"
+    },
+    {
+      "role": "Test · respect",
+      "claim": "Same honest terms, access and genuine consent. The borrower draws but treats refusal as a moral bar to drawing. A draw by consent remains possible under universal adoption. The borrower uses the lender merely as a means."
+    },
+    {
+      "role": "Answer · respect",
+      "claim": "no"
+    }
+  ]
+}

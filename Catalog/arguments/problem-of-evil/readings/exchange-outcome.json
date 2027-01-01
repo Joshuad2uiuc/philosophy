@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6c-7105-8986-44a9585a7053",
+  "title": "Outcome · Does the bridge hold while distinguishing an idle agent from one whose catch prevents a break?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d24e5fa7b0f",
+      "locator": "pp. 223–225, 229, 234",
+      "role": "Tests causal credit in the presence of a backup.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7aa0fcb96aa",
+      "locator": "pp. 90–91, (4)–(9)",
+      "role": "Attempts to restrict Walton’s argument to finite power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ab59adb51f",
+      "locator": "pp. 133–135, (9a), (1′)–(7′)",
+      "role": "Revises the connection between finite prevention and occurrence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order conditionals over two objects. A contradiction tests compatibility of the premises."
+    },
+    {
+      "role": "Vocabulary · x,y : Bool",
+      "claim": "false denotes the single good, omnipotent agent and true the candidate event."
+    },
+    {
+      "role": "Vocabulary · H : Prop",
+      "claim": "The window breaks."
+    },
+    {
+      "role": "Vocabulary · K : Prop",
+      "claim": "The agent receives credit for preventing that break."
+    },
+    {
+      "role": "Vocabulary · B : Bool → Prop",
+      "claim": "Bad event under the selected restriction."
+    },
+    {
+      "role": "Vocabulary · P : Bool × Bool → Prop",
+      "claim": "P(x,y) holds just for the agent and candidate when K."
+    },
+    {
+      "role": "Meaning",
+      "claim": "B(y) iff y is the candidate and H. Step 1 then requires H → K. Step 4 asserts that one agent preventing every B excludes any B."
+    },
+    {
+      "role": "Meaning",
+      "claim": "K iff ¬H. This is the earlier nonoccurrence reading."
+    },
+    {
+      "role": "Premise",
+      "claim": "Steps 2 and 3 grant the agent unlimited power and goodness. Step 1 demands prevention of every bad event within power."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Absence credits an idle agent when there is no throw."
+    }
+  ]
+}

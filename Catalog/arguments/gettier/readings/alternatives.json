@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd82-71ee-a715-84ec1b622b54",
+  "title": "Can an accurate but unused report that Brown is in Barcelona rescue Smith’s inference from apparent Ford ownership?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f188e92c49b",
+      "locator": "Penultimate draft §1, p. 3 and §2, pp. 9–10, (ia) and (ib)",
+      "role": "Compares actuality with a broader set of epistemic alternatives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dc29dd7371",
+      "locator": "§I, p. 170 and pp. 177–178, n. 15",
+      "role": "Asks which similarly formed beliefs count against safety.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2404993be0ac",
+      "locator": "pp. 18–19, G2 and G2′, §5.1, pp. 21–23",
+      "role": "Considers mixed support from adequate and inadequate reasons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A variation of Gettier’s second case with an accurate location readout. Safety is tested for every neighborhood. The comparison of used reasons includes all worlds and two candidate policies."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Matching all evidence protects both routes. If the rental with Brown in Boston is nearby, only the location route is safe. Under a rule requiring one safe reason actually used, the backup helps exactly when Smith relies on it."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Accuracy and actual reliance are supplied. The tests do not decide whether a safe reason suffices when Smith also uses an unsafe one."
+    }
+  ]
+}

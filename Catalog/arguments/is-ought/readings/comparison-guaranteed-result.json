@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7f-74c5-83c7-d5b02f9728bc",
+  "title": "Comparison · Guaranteed result",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.1.1.26–27 (SBN 468–470), 3.1.2.3–4, 3.2.5.10–13, 3.3.1.15–21",
+      "role": "Demands an account of normative transitions and considers sentiment and promising.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b5616fa018",
+      "locator": "§4, theorem 2, p. 614 and §5.5, p. 627. Manuscript §1.1, DM2 and DM7",
+      "role": "Tests variation across moral standards and exceptions involving inability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b0814d437c",
+      "locator": "pp. 42–44, (1)–(2c), (2*), p. 43 n. 1",
+      "role": "Separates denial of a duty from prohibition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2e692d2f9d",
+      "locator": "pp. 592–597, §§4.1–4.3 and 5.3, fig. 13",
+      "role": "Contrasts agency with guarantees and reports objections by Chellas and Geach.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which judgments about an agent’s duty follow from settled facts and an explicitly indicated standard?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Use open histories at one moment and a nonempty set of ideal histories among them. A personal duty to see to q must apply on every ideal history and concern something the agent can secure by a choice that makes a difference against at least one open history. Distinguish seeing to nonoccurrence from refraining, which is seeing to it that one does not see to q. A negative verdict withholds the stated inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "At each ideal history the agent’s entire choice cell must secure the result."
+    },
+    {
+      "role": "Test · unable",
+      "claim": "No open history has q. Any nonempty ideal selection is admitted. The agent has no duty to secure q."
+    },
+    {
+      "role": "Answer · unable",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · opposite",
+      "claim": "No open history has q. Any nonempty ideal selection is admitted. The agent has a personal duty to ensure that q does not happen."
+    },
+    {
+      "role": "Answer · opposite",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · refrain",
+      "claim": "No open history has q. Any nonempty ideal selection is admitted. The agent must genuinely refrain from securing q."
+    },
+    {
+      "role": "Answer · refrain",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · risky",
+      "claim": "One choice leaves q or its failure open. The other guarantees failure. Only the successful history is ideal. There is no personal duty to secure q."
+    },
+    {
+      "role": "Answer · risky",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · riskStop",
+      "claim": "Same risky choices and ideal history. The agent must refrain from securing q."
+    },
+    {
+      "role": "Answer · riskStop",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · fred",
+      "claim": "Fred and Ginger independently choose whether to arrange the dance. It happens if either arranges. Only Fred arranges on the sole ideal history. Fred must see to the dance."
+    },
+    {
+      "role": "Answer · fred",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ginger",
+      "claim": "Same dance. The event described as Fred dancing with Ginger is identical to Ginger dancing with Fred. Ginger likewise has the duty to see to it."
+    },
+    {
+      "role": "Answer · ginger",
+      "claim": "no"
+    },
+    {
+      "role": "Test · stepBack",
+      "claim": "Same dance. Ginger could arrange it herself, but in the ideal history she leaves it to Fred. Ginger must refrain from seeing to it."
+    },
+    {
+      "role": "Answer · stepBack",
+      "claim": "yes"
+    }
+  ]
+}

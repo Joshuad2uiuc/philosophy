@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddcb-70a6-b4c3-e659b3c860e6",
+  "title": "Revision · One provider for each customer",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ddee462626",
+      "locator": "Lecture VII, pp. 354–355",
+      "role": "Transfers the self-application test to the barber.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f30fbbac016",
+      "locator": "pp. 2–3 and 12–13",
+      "role": "Reads the contradiction as excluding a barber with the stated task.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1e528c8a34",
+      "locator": "§§1–2",
+      "role": "Questions the analogy to classes and attribution of the barber story to Russell.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep an exact all-and-only requirement over eligible persons, including every active barber. Service means being shaved by at least one active barber."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the presumption that the entire range of a service must be represented by one person's acts."
+    },
+    {
+      "role": "Change",
+      "claim": "Test the union of the individual client lists with a unique provider per customer. Derive the exact staffing condition."
+    },
+    {
+      "role": "Test · alone",
+      "claim": "One active barber in the population. The service must shave exactly those people who do not shave themselves. Rule out this staffing arrangement as impossible."
+    },
+    {
+      "role": "Answer · alone",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · together",
+      "claim": "Two distinct active barbers in the population. Their combined service must shave exactly the nonselfshavers. Even require each customer to have a single provider. Rule out this staffing arrangement as impossible."
+    },
+    {
+      "role": "Answer · together",
+      "claim": "no"
+    }
+  ]
+}

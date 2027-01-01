@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde0-7329-ad7b-ab7c69ae2b61",
+  "title": "Independent · Can an adverse possibility be replaced by a nonalien adverse one?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c0daaf7285",
+      "locator": "The Ability Hypothesis, manuscript pp. 17–18. Reprint pp. 88–90 and 99–100",
+      "role": "Separates acquired abilities, identifying a sample and excluding mixed alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over worlds with a deletion map"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "World, physical dossier, Mary’s sample, earlier quality in others and alien flag X"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "World → Prop, question about the world"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "World → Prop, genuinely possible worlds"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "World → Prop, prior alternatives for Mary"
+    },
+    {
+      "role": "Vocabulary · Y",
+      "claim": "World → Prop, others experienced the actual quality"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "World → World, set X false and leave the other fields intact"
+    },
+    {
+      "role": "Meaning",
+      "claim": "D leaves physics unchanged and eliminates the only modeled alien feature."
+    },
+    {
+      "role": "Premise",
+      "claim": "Some possible physical duplicate falsifies q."
+    },
+    {
+      "role": "Premise",
+      "claim": "W(s) implies W(Ds). For every s, q(Ds) implies q(s)."
+    },
+    {
+      "role": "Test",
+      "claim": "The result requires q to remain false under deletion."
+    }
+  ]
+}

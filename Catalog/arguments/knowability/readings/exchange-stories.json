@@ -1,0 +1,98 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda2-7504-9c40-8287d376d57c",
+  "title": "Stories · If p holds at x then ¬¬Kp holds at x.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93defc0dc39c",
+      "locator": "§§3–3.1, pp. 112–114, proof 3.1 steps (1)–(11), p. 116",
+      "role": "Supplies the classical derivation. The reconstruction restores a missing negation at (6).",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "p. 139, theorem 5 as reproduced on p. 112",
+      "role": "Moves from an unknown truth to an unknowable one.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93defc0dc39c"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7beb8f9a951",
+      "locator": "pp. 264–265, 270–271",
+      "role": "Restricts knowability to truths consistently known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1cceed5f47",
+      "locator": "pp. 25–30, STORY and (12)–(20)",
+      "role": "Distinguishes logical consistency from metaphysical possibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Local consequence for an abstract knowledge operator. Only the discovery stories use relational knowledge. The reductio keeps the double negation."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "evaluation world in W"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "predicate on W"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowledge operator on predicates"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "relation of possible inquiry from x"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "parity predicate on W"
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "epistemic alternatives between worlds"
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "G(b) = p ∧ (Kp → b) for b equal to e or ¬e"
+    },
+    {
+      "role": "Meaning",
+      "claim": "G(b) holds just when p and the conditional Kp → b hold."
+    },
+    {
+      "role": "Meaning",
+      "claim": "At d-targets, knowledge is factive and projects conjunctions."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A story admits a report if some comparison world knows it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both conditional reports have knowledge witnesses."
+    },
+    {
+      "role": "Premise",
+      "claim": "A true admitted report has a d-target knowing it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every d-target agrees with x on parity."
+    },
+    {
+      "role": "Test",
+      "claim": "u knows pottery and even parity. v knows pottery and odd parity."
+    },
+    {
+      "role": "Test",
+      "claim": "Different destinations require opposite values of one rigid parity."
+    }
+  ]
+}

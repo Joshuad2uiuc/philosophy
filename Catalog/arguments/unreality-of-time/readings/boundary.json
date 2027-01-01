@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfa-7231-8c2a-c62e07802774",
+  "title": "Can an incorrect clock still stop the formal regress?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dec0e769e9",
+      "locator": "pp. 8–9, Facts 2.7–2.8 and n. 8",
+      "role": "Indexes tenses by dates in response to circularity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Integer assessments, a higher clock and a comparison between direct readings and arbitrary decoding."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Given a primitive higher clock, any injective display lets a decoder recover the lower tenses. Even a strictly advancing display can misdate the middle event between calibrated endpoints."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The time order is assumed. Denying all primitives restores the regress even for an accurate display."
+    }
+  ]
+}

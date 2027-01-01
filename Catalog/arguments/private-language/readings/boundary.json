@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd2-75ec-a816-1027649da682",
+  "title": "Can a diarist be sure of a mistake without knowing which entry was wrong?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef617ac7a89",
+      "locator": "§§3.3–3.4, The Second Answer and The Closing Stages",
+      "role": "Questions whether the initial naming has fixed any rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An arbitrary record with a marked anchor admits a completely correct history when only the record is constrained. The competing checks use three dates, two episode kinds and the frozen test for a sound alarm."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, if the later episodes independently count as alike and silence denies recurrence. Opposite entries then conflict, yet either can be correct. If silence can omit a recurrence, that inference fails. A further rule requiring a pressure rise on recurrence can locate a false positive even on this weaker reading."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model grants a determinate private comparison, and the paired test assumes independent grounds for matching the later episodes. Neither assumption follows from another memory of the diary."
+    }
+  ]
+}

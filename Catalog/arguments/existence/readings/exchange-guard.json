@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde8-74d6-b7b0-497db9804260",
+  "title": "Guard · An actual G bearer somewhere accessible.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3ced4f9c94",
+      "locator": "p. 93, fig. 1, A2, D1–D3, T2 and A5, also observation 7",
+      "role": "Presents Scott’s formulation of essence and necessary exemplification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed55c38e0ec0",
+      "locator": "§§2.2.1–2.2.2, p. 240",
+      "role": "Discusses the revisions of essence and Godlikeness due to Anderson and Fitting.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b2661a446e",
+      "locator": "§5.1",
+      "role": "Reopens the charge of assuming existence in thinking possibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical higher-order modal logic with a constant domain. Distinguishes quantification over possible individuals from membership among actual ones."
+    },
+    {
+      "role": "Vocabulary · R : W → W → Prop",
+      "claim": "World access."
+    },
+    {
+      "role": "Vocabulary · P : (I → W → Prop) → W → Prop",
+      "claim": "Positivity."
+    },
+    {
+      "role": "Vocabulary · G : I → W → Prop",
+      "claim": "Possession of every positive property."
+    },
+    {
+      "role": "Vocabulary · e : I → W → Prop",
+      "claim": "Presence."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use only actual bearers when testing whether one property entails another."
+    },
+    {
+      "role": "Premise",
+      "claim": "No property and its complement are both positive."
+    },
+    {
+      "role": "Premise",
+      "claim": "G is positive and restricted entailment preserves positivity."
+    },
+    {
+      "role": "Test",
+      "claim": "Failure at every accessible world would make G entail its own negation on the actual individuals."
+    }
+  ]
+}

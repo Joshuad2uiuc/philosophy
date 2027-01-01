@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddeb-75b4-9daf-01bb179606e6",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "Ideal of Pure Reason §5, A604–609/B632–637, especially A608/B636",
+      "role": "Tests conversion in Kant’s criticism of the cosmological proof.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419b077c2e63",
+      "locator": "pp. 42–45",
+      "role": "Examines existential import and reports Wood’s defense and Nelson’s objection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An instance must satisfy the concept and belong to the inventory of the world. A bearer retains the marks wherever present."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every most real being is necessarily present. This is now the claim to justify."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Retain qualitative marks and require separate grounds to convert the conditional."
+    },
+    {
+      "role": "Effect",
+      "claim": "An existing permanent bearer licenses a particular conversion. A universal converse needs agreement about permanence wherever bearers meet."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A model with two worlds and two individuals distinguishes numerical identity from agreement. The first stage remains unproved."
+    }
+  ]
+}

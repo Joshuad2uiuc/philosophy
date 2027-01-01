@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd9e-761e-bf35-851427d9ce5a",
+  "title": "Revision · Full pairwise independence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6ac13b815b",
+      "locator": "pp. 681–682, conditions III–IV and nn. 7–8",
+      "role": "Requires neutrality and positive responsiveness of a binary decision.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "With strict dictatorship and full independence, the social comparison on b and c during a primary tie depends only on the remaining comparison on b and c."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that a change somewhere on a primary tie suffices for the kind of influence required by the new binary procedure."
+    },
+    {
+      "role": "Change",
+      "claim": "Accept an independent strict dictatorship without a separate influence requirement."
+    },
+    {
+      "role": "Test · tier",
+      "claim": "When the first voter ties, give a priority over b and c. Let the remaining ballot order b and c, including indifference. Consider that ballot moving from silence to favoring c. The procedure meets May’s neutrality and positive responsiveness tests on the designated pair."
+    },
+    {
+      "role": "Answer · tier",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · voice",
+      "claim": "Retain a’s priority. A remaining ballot indifferent on b and c still leaves them tied. Any strict opinion puts b above c. Consider again the change from silence to favoring c. The procedure meets May’s neutrality and positive responsiveness tests on the designated pair."
+    },
+    {
+      "role": "Answer · voice",
+      "claim": "yes"
+    }
+  ]
+}

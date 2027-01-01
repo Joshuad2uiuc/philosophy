@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf8-74a1-b753-69da93df5e62",
+  "title": "Revision · Parcel indexing",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "X.1, 13–14",
+      "role": "Refers the discussion of fire and fuel back to motion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "Fire and Fuel, pp. 132, 140",
+      "role": "Distinguishes the agent, the fuel and the process of burning.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Two genuinely distinct simultaneous exercises in one frame require two roles. A bearer count needs an additional local restriction."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The two terms of the argument already identify distinct exercises."
+    },
+    {
+      "role": "Change",
+      "claim": "Take the parcel number as the exercise number in one fixed frame."
+    },
+    {
+      "role": "Test · separate",
+      "claim": "Two portions are burning in one location, time and respect. Each is served by some exercise. No exercise serves both. Require two exercising roles."
+    },
+    {
+      "role": "Answer · separate",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · together",
+      "claim": "Two distinct portions are burning in that same frame. Each has some exercise. Joint coverage has not been excluded. Require two exercising roles."
+    },
+    {
+      "role": "Answer · together",
+      "claim": "yes"
+    }
+  ]
+}

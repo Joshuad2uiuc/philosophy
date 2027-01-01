@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddeb-75b4-9daf-01c2c2c6e27c",
+  "title": "Can maximality replace possession of every attribute?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "I definitions 3–6 with explanation of 6, axiom 6, propositions 5, 7, 8 scholium 2, 10 scholium, 11 and 14 proof",
+      "role": "Tests coverage by divine attributes and the exclusion of a conceived rival.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2effdf876bf3",
+      "locator": "§II, pp. 34–35, odd integers and n. 1",
+      "role": "Challenges the move from infinitely many attributes to all attributes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Maximal designated profile, necessary presence, P5 and expression. Realizability extends the conclusion to conception."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two disjoint infinite profiles can both be maximal. Under the stated commitments, compatibility with at least one attribute per possible bearer is exactly as strong as uniqueness in every scenario."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Compatibility is a modern proposal requiring independent justification. The test allows unused labels."
+    }
+  ]
+}

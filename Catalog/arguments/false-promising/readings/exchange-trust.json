@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc0-7042-bc54-10700583c6d5",
+  "title": "Trust · No qualifying policy induces a loan.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c06e651b5d",
+      "locator": "§§2.7–2.8, especially PDF p. 14, and part I (C), enforcement and psychologist examples",
+      "role": "Challenges universal knowledge of the maxim and reliance on sincerity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3bed601515",
+      "locator": "§III, p. 20",
+      "role": "Treats belief as necessary to the borrower’s chosen means.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.2.5.13",
+      "role": "Considers binding promises accepted despite signs of deceit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite case analysis on the bank with one eligible lender."
+    },
+    {
+      "role": "Vocabulary · L : Transfer → Prop",
+      "claim": "The applicant gets the loan when offering but would lose it without the offer"
+    },
+    {
+      "role": "Vocabulary · P : Prop",
+      "claim": "A sincere offer fits the lender’s signal"
+    },
+    {
+      "role": "Vocabulary · B : Prop",
+      "claim": "The offered pledge binds"
+    },
+    {
+      "role": "Vocabulary · r : Source",
+      "claim": "No backing, own asset or guarantor"
+    },
+    {
+      "role": "Vocabulary · R : Prop",
+      "claim": "Available resources cover one unit"
+    },
+    {
+      "role": "Meaning",
+      "claim": "L requires a distinct lender. Transfers depend on the signal and offer status."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Signed uptake needs the offer. Credible uptake also requires P."
+    },
+    {
+      "role": "Meaning",
+      "claim": "R iff the sum of own and third-party funds is at least one."
+    },
+    {
+      "role": "Premise",
+      "claim": "All in need make insincere offers. Adoption and need are public in the actual bank."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each induced loan requires P."
+    },
+    {
+      "role": "Test",
+      "claim": "No possible sincerity remains. Every signal-based policy satisfying prudence fails."
+    }
+  ]
+}

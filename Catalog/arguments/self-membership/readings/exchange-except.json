@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc6-7372-bd15-a3696b62401b",
+  "title": "Except · Does Russell’s ordinary self-test still produce both implications for m?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b81df2b200",
+      "locator": "pp. 282–285 and 288–289, Vb, V′ and V′c",
+      "role": "Exempts extensions from their own membership comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edf726b223f",
+      "locator": "Seminar 2b, pp. 8–9",
+      "role": "Reports Quine’s 1955 objection that the revision permits at most one object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Higher-order consequence over all unary predicates. Assess the extension law as a local hypothesis."
+    },
+    {
+      "role": "Vocabulary · U",
+      "claim": "object type"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "function taking each predicate on U to an object"
+    },
+    {
+      "role": "Vocabulary · raw",
+      "claim": "raw(x,y) iff some f with e(f)=y holds of x"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "x≠y and raw(x,y)"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "D(x) iff ¬m(x,x)"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Read membership as m."
+    },
+    {
+      "role": "Premise",
+      "claim": "e(f)=e(g) iff the predicates agree away from e(f) and e(g)."
+    },
+    {
+      "role": "Test",
+      "claim": "D(x) holds while m(x,x) fails."
+    },
+    {
+      "role": "Test",
+      "claim": "One object admits the revision."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd3-73b3-af67-f9a6c607aeb3",
+  "title": "Grounded · Can a noninjective reader ever certify a mistaken mark?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ca8901b558",
+      "locator": "p. 50 n. 16",
+      "role": "Reproduces Ayer’s timetable objection and distinguishes isolation from privacy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae61be97767",
+      "locator": "Pitcher reprint p. 256 ff., excerpt in McDougall n. 16",
+      "role": "Questions a regress of independent checks on recognition.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93ca8901b558"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over two dates. Every pair of episodes is realizable."
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "episode type"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "equivalence relation on E"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "anchor episode"
+    },
+    {
+      "role": "Vocabulary · y",
+      "claim": "later episode"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "E → labels on first reading"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "E → labels on second reading"
+    },
+    {
+      "role": "Meaning",
+      "claim": "On a sincere later mark, Right iff r(x,y). A flag must occur and never flag a right mark."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare the two episodes directly using the same reader."
+    },
+    {
+      "role": "Premise",
+      "claim": "a = b and a is constant on each r-class."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two inputs have distinct labels."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both dates carry sincere marks."
+    },
+    {
+      "role": "Test",
+      "claim": "It triggers for distinct outputs and passes an exact repeat."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same report permits a correct repeat or a mistaken one."
+    }
+  ]
+}

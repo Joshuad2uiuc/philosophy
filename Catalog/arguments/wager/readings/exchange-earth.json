@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd92-747d-85b8-9e54b2fd03b5",
+  "title": "Earth · Does a benefit in this life support the requirement and the motivating example?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed395c29e4f0",
+      "locator": "§3 and §9.1, cases 1–3, nn. 44–46",
+      "role": "Tests stochastic dominance against mixed strategies and the cost of wagering.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Thresholds on bounded finite risks as well as the infinite wager test consistency across the dialogue."
+    },
+    {
+      "role": "Vocabulary · gain",
+      "claim": "The condition f₂ ≥ f₃ in the absence of God"
+    },
+    {
+      "role": "Vocabulary · mean",
+      "claim": "Arithmetic expectation of a finite prospect"
+    },
+    {
+      "role": "Vocabulary · lives",
+      "claim": "Fair gamble for two or three lives versus keeping one"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Test every threshold. Contrast guaranteed benefit with a higher mean allowing loss."
+    },
+    {
+      "role": "Premise",
+      "claim": "For a noisy failure payment use equally likely 9 and 13 versus safe 10. The finite life gamble pays zero on failure."
+    },
+    {
+      "role": "Test",
+      "claim": "At positive p, f₃≤f₂ leaves only certainty permitted."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Mean 11 exceeds 10 on failure yet the tails cross at thresholds 9 and 10 with the same 1% prize chance."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both risks cross the safe prospect at zero and one. Expected lives tie at two and favor play at three."
+    }
+  ]
+}
