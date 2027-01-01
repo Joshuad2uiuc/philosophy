@@ -19,7 +19,8 @@ def temporary : Context (Bool → Prop) := ⟨∅, {on}⟩
 example : retained.premises = temporary.premises := by
   simp [retained, temporary, Context.premises]
 
-example : Context.Support Point (retained.withLocals ∅) on := by
+/- The goal itself is a premise. Support alone cannot exclude circularity. -/
+theorem retained_support : Context.Support Point (retained.withLocals ∅) on := by
   have h : (retained.withLocals ∅).premises = {on} := by
     simp [Context.withLocals, Context.premises, retained]
   constructor
@@ -30,6 +31,28 @@ example : Context.Support Point (retained.withLocals ∅) on := by
     exact (rfl : true = true)
   · rw [h]
     exact consequence_iff.mpr fun {_} hw => hw.models_set (Set.mem_singleton _)
+
+/- Use a derived intermediate claim, then remove the premise that grounds it. -/
+def offExcluded (b : Bool) := b ≠ false
+
+theorem step (c : Context (Bool → Prop)) :
+    Consequence Point (insert on c.premises) offExcluded := by
+  apply consequence_iff.mpr
+  intro w hw
+  have h : w.value = true := hw.models_set (φ := on) (Set.mem_insert _ _)
+  show w.value ≠ false
+  simp [h]
+
+example : Context.Support Point (retained.withLocals ∅) offExcluded :=
+  Context.support_of_discharge retained_support.possible retained_support.follows (step _)
+
+example : ¬ Context.Support Point (temporary.withLocals ∅) offExcluded := by
+  intro support
+  apply Context.not_consequence_of_countermodel (c := temporary.withLocals ∅)
+    (goal := offExcluded) (⟨false⟩ : Point) _ _ support.follows
+  · constructor
+    simp [Context.withLocals, Context.premises, temporary]
+  · exact fun h => h rfl
 
 example : ¬ Consequence Point (temporary.withLocals ∅).premises on := by
   apply Context.not_consequence_of_countermodel (c := temporary.withLocals ∅) ⟨false⟩

@@ -14,7 +14,7 @@ Lean imports organize code. Catalog records link public theorems to readings and
 
 The generated `.lake/inventory.json` records exported declarations, project references in types and bodies, and global axiom dependencies. The standard allowlist is `propext`, `Classical.choice` and `Quot.sound`. Hypotheses must still be read in the statement. A mention in a proof does not establish necessity. Removing a premise and finding a countermodel answers a stronger question.
 
-The check script replays exported public theorem terms through the Lean kernel and Lean4Lean. It checks that all expected names reached the export. The tests use the ordinary Lean build. The local scripts assume a trusted checkout. For stronger assurance on a compatible Linux system with bubblewrap, run `lake check --paranoid` as a separate sandboxed check.
+The check script replays exported public theorem terms through the Lean kernel and Lean4Lean. It checks that all expected names reached the export. The tests use the ordinary Lean build and the same axiom audit. They stay outside the catalog and the second replay. See the [review](Review.md) for tested boundaries. The local scripts assume a trusted checkout. For stronger assurance on a compatible Linux system with bubblewrap, run `lake check --paranoid` as a separate sandboxed check.
 
 ## Intellectual and technical precedents
 

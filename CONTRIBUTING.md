@@ -2,6 +2,21 @@
 
 Small, independently reviewable changes are welcome. A source correction, counterexample, alternative reading or test can be useful even if you do not write Lean.
 
+## Pull requests
+
+Every change to `main` goes through a pull request, including changes by maintainers. Fork the repository if you lack write access, create a topic branch, push it to your fork and open a PR against `main`. Keep it current with `main` and resolve review conversations. The [branch rules](https://github.com/Joshuad2uiuc/philosophy/rules) require both `check` and `contribution`. No second reviewer is required while the project has one maintainer. Identify any independent review that is still needed.
+
+Fill in the [template](.github/pull_request_template.md) under its four headings, in order. Use lower-level headings for subsections. Explain briefly when a section does not apply. You can check a draft locally with `python3 Tools/contribution.py path/to/body.md`. The format check runs again on edits. Reviewers judge whether the answers are adequate.
+
+| Section | What a reviewer needs |
+| --- | --- |
+| What changes? | One question or problem, the affected artifacts and the proposed answer |
+| Evidence | Checks actually run, a boundary case or objection and unresolved limits |
+| Sources and credit | Relevant passages, earlier work, human roles and substantive tool assistance |
+| Impact | Changed assumptions, affected declarations or readings and any required follow-up |
+
+Agents should read [AGENTS.md](AGENTS.md). The [computational hermeneutics skill](skills/computational-hermeneutics/SKILL.md) is also a checklist for human reviewers. Use it for interpretive work.
+
 ## Propose a change
 
 1. Identify the question and the claims or declarations it affects. For a textual proposal, include the work, location and prior scholarship. Say which sources you consulted directly.
@@ -15,7 +30,7 @@ Small, independently reviewable changes are welcome. A source correction, counte
 - Begin with `module`. Import the smallest set of modules you need. Expose the intended API through `Philosophy.lean`. Use scoped notation and local instances for choices that other contributors may dispute.
 - Use Foundation when it helps. An independent semantics may import Lean alone or a different library. Explain assumptions about worlds, domains, connectives and consequence. Show what translations preserve before relying on them.
 - Keep historical and philosophical commitments explicit as parameters or hypotheses. Avoid global axioms, unfinished proofs and unreviewed changes to shared definitions.
-- Add tests in `Tests/`. Pair a successful case with a nearby failure when possible. A tactic failing to find a proof leaves the question open. Use a checked counterexample to establish failure.
+- Add tests in `Tests/` and import each new module in [Tools/Inventory.lean](Tools/Inventory.lean) for the axiom audit. Pair a successful case with a nearby failure when possible. A tactic failing to find a proof leaves the question open. Use a checked counterexample to establish failure.
 - Use parameters for ordinary variations. Give independent definitions, proof methods or alternative readings descriptive names. Avoid numbered trial files in the public API.
 
 ## Review

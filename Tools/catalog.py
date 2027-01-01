@@ -55,12 +55,23 @@ def validate(rows, declarations):
             require(string(row["citation"]), f"{key} needs a citation")
         elif row["kind"] == "reading":
             require(isinstance(row["sources"], list) and row["sources"], f"{key} needs sources")
+            direct = set()
+            intermediaries = set()
             for ref in row["sources"]:
+                require(isinstance(ref, dict), f"{key} needs source link objects")
                 fields = {"source", "locator", "role", "access"}
-                require(isinstance(ref, dict) and set(ref) == fields and all(map(string, ref.values())),
+                if ref.get("access") == "indirect":
+                    fields.add("via")
+                require(set(ref) == fields and all(map(string, ref.values())),
                         f"{key} needs complete source links")
                 link(ref["source"], "source")
                 require(ref["access"] in ("direct", "indirect"), f"{key} needs access status")
+                if ref["access"] == "direct":
+                    direct.add(ref["source"])
+                else:
+                    require(ref["source"] != ref["via"], f"{key} cites itself as intermediary")
+                    intermediaries.add(ref["via"])
+            require(intermediaries <= direct, f"{key} needs direct links for {sorted(intermediaries - direct)}")
             require(isinstance(row["commitments"], list), f"{key} needs a commitments array")
             for claim in row["commitments"]:
                 require(isinstance(claim, dict) and set(claim) == {"claim", "role"}
@@ -71,6 +82,10 @@ def validate(rows, declarations):
             require(string(name) and declarations.get(name) == "theorem",
                     f"{key} refers to an unknown theorem {name}")
     return len(by_id)
+
+
+def eligible_declarations(inventory):
+    return {r["name"]: r["kind"] for r in inventory["declarations"] if not r["generated"]}
 
 
 def main():
@@ -89,7 +104,11 @@ def main():
                for p in (ROOT / "Philosophy").rglob("*.lean")}
     missing = modules - set(inventory["modules"])
     require(not missing, f"missing from Philosophy.lean imports: {sorted(missing)}")
-    declarations = {r["name"]: r["kind"] for r in inventory["declarations"]}
+    tests = {".".join(p.relative_to(ROOT).with_suffix("").parts)
+             for p in (ROOT / "Tests").rglob("*.lean")}
+    missing = tests - set(inventory["tests"])
+    require(not missing, f"missing test imports in Tools/Inventory.lean: {sorted(missing)}")
+    declarations = eligible_declarations(inventory)
     rows = []
     for path in sorted((ROOT / "Catalog").rglob("*.json")):
         require(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", path.stem), f"invalid slug {path}")
@@ -98,7 +117,7 @@ def main():
         except ValueError as error:
             raise ValueError(f"{path}: {error}") from error
     count = validate(rows, declarations)
-    print(f"Checked {len(modules)} library module(s) and {count} catalog records.")
+    print(f"Checked {len(modules)} library module(s), {len(tests)} test module(s) and {count} catalog records.")
 
 
 if __name__ == "__main__":

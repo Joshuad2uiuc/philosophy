@@ -1,0 +1,4 @@
+interface:
+  display_name: "Computational Hermeneutics"
+  short_description: "Test philosophical readings and their assumptions in Lean"
+  default_prompt: "Use $computational-hermeneutics to compare two readings of a passage and test what each entails."
