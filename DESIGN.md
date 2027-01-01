@@ -14,6 +14,8 @@ A reader should be able to accept an inference, dispute its assumptions and reus
 
 Keep imports flowing from applications to their prerequisites. A shared operation should build without the historical studies that motivated it. A translation may depend on both sides. Use the subject index and catalog to make a result discoverable in several places.
 
+The [import check](Tools/architecture.py) reads the compiled module graph. `Philosophy.Foundation` and reusable modules under `Philosophy.Logic` must stay independent of `Arguments`, `Critiques` and `Connections`, even through private dependencies. `Logic.Studies` is a home for applications such as [testing the Barcan schemes against a varying-domain example](Philosophy/Logic/Studies/QuantifiedModal.lean). A new semantics can still choose its own primitives and prerequisites.
+
 ## Decide what to share
 
 The [foundation audit](Docs/Foundations.md) and [family register](Docs/FoundationRegister.md) provide example clients and counterexamples for all hundred studies. After a full build and check, run `python3 Tools/reuse.py --family Chariot` to inspect a family’s matches and existing dependencies.

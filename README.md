@@ -50,7 +50,7 @@ lake build
 ./Tools/check.sh
 ```
 
-The first command downloads selected Mathlib artifacts to speed up the first build. The check script builds the library and tests with warnings treated as errors, audits declarations, validates the catalog and replays exported theorem terms.
+The first command downloads selected Mathlib artifacts to speed up the first build. The check script builds the library and tests with warnings treated as errors, checks public imports, audits axioms and validates the catalog. Both the Lean kernel and Lean4Lean replay all named library and test theorems, including private helpers. [What the checks cover](Docs/Design.md#proof-replay).
 
 To trace a dependency after building the inventory, run
 
