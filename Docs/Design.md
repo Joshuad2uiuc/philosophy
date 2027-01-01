@@ -1,5 +1,7 @@
 # How the pieces fit
 
+For decisions about shared definitions and their clients, see the [library design principles](../DESIGN.md).
+
 ## What travels between contexts?
 
 A formula can be accepted for the sake of one inference or treated as a shared commitment across several inferences. In a semantics that uses sets of premises, moving it between those roles can preserve every consequence in the initial context. Replacing the local premises then exposes the difference.

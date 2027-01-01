@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Relational
 
 /-!
 # Gettier — Justified true belief
@@ -30,11 +31,11 @@ def Entails (p q : Claim W) : Prop := ∀ v, p v → q v
 
 /-- Truth everywhere left open by a relation at a world. -/
 def Box (r : Relation W) (w : W) (p : Claim W) : Prop :=
-  ∀ v, r w v → p v
+  Logic.Relational.box r p w
 
 theorem box_mono {r : Relation W} {w : W} (hp : Box r w p)
     (step : Entails p q) : Box r w q :=
-  fun v hv => step v (hp v hv)
+  Logic.Relational.box_mono hp step
 
 /-! ## What a frame must allow
 

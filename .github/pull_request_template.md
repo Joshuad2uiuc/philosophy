@@ -1,6 +1,6 @@
 ## What changes?
 
-<!-- Name the question, module, reading or tool. Explain why this change helps. -->
+<!-- Name the question, module, reading or tool. Explain why this change helps. Link any related design or roadmap item. -->
 
 ## Evidence
 
@@ -13,4 +13,4 @@ If no outside work was used, say so. Keep private material out. -->
 
 ## Impact
 
-<!-- Which assumptions, declarations or downstream readings change? Explain if none do. -->
+<!-- Which assumptions, declarations or downstream readings change? Explain if none do. Identify changed stability checks and any migration. -->

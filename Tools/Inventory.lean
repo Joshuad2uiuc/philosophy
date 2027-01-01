@@ -1,6 +1,7 @@
 import Lean
 import Philosophy
 import Tests.Agency
+import Tests.ApiStability
 import Tests.BeautyBridge
 import Tests.BeautyCritique
 import Tests.Bilateral
@@ -21,6 +22,7 @@ import Tests.Persistence.All
 import Tests.ReadingExamples
 import Tests.Reasons
 import Tests.ReasonsBridge
+import Tests.Relational
 import Tests.RestrictedCritique
 import Tests.SleepingBeauty
 import Tests.Studies

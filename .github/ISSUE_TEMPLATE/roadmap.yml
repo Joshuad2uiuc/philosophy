@@ -1,0 +1,26 @@
+name: Research roadmap
+description: Coordinate a question that spans several independently reviewable contributions.
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Research question and limits
+      description: Identify the texts, readings, target results and what would remain unresolved.
+    validations:
+      required: true
+  - type: textarea
+    id: starting-point
+    attributes:
+      label: Prior work and credit
+      description: Link sources, related interpretations, existing formalizations and any open proposals.
+  - type: textarea
+    id: sequence
+    attributes:
+      label: Work items and dependencies
+      description: Give each item a short identifier, a deliverable and a check. Link issues and PRs as work proceeds.
+      placeholder: |
+        - [ ] A1 Identify two readings and a case that distinguishes them.
+        - [ ] A2 Formalize the shared operation and test both readings. Depends on A1.
+        - [ ] A3 Compare both results with their sources. Depends on A2.
+    validations:
+      required: true

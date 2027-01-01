@@ -1,6 +1,6 @@
 module
 
-public import Init
+public import Philosophy.Logic.Relational
 
 /-!
 # Knowledge, belief and public announcements
@@ -23,7 +23,7 @@ abbrev Network (A W : Type) := A → Relation W
 
 variable {W A : Type}
 
-def box (r : Relation W) (p : Claim W) (x : W) := ∀ y, r x y → p y
+def box (r : Relation W) (p : Claim W) (x : W) := Relational.box r p x
 
 /-- If all belief alternatives remain possible for knowledge (KB1),
 belief has a witness (D) and the knowledge relation is Euclidean (5),
