@@ -14,8 +14,24 @@ run_cmd do
     | some i => modules[i.toNat]!
     | none => Name.anonymous
   let here (n : Name) := (home n).getRoot == `Philosophy
-  let references (e : Expr) :=
-    (e.getUsedConstants.filter fun n => here n && !n.isInternal).map Name.toString
+  -- A public proof can refer to an earlier theorem only through an auxiliary
+  -- lemma emitted by simp. Follow hidden bodies up to the next public names.
+  -- A visited set bounds the walk even for recursive definitions.
+  let references (e : Expr) : Array String := Id.run do
+    let mut pending := e.getUsedConstants.toList
+    let mut seen : NameSet := {}
+    let mut refs := #[]
+    while !pending.isEmpty do
+      let n := pending.head!
+      pending := pending.tail!
+      if seen.contains n || !here n then continue
+      seen := seen.insert n
+      if n.isInternal || isPrivateName n then
+        if let some body := (env.find? n).bind (fun ci => ci.value? (allowOpaque := true)) then
+          pending := body.getUsedConstants.toList ++ pending
+      else
+        refs := refs.push n.toString
+    return refs
   -- Test imports must never make an omitted library import appear complete.
   let mut library := ({} : NameSet).insert `Philosophy
   for mod in modules.reverse, data in env.header.moduleData.reverse do
@@ -23,6 +39,7 @@ run_cmd do
       for dep in data.imports do
         if dep.module.getRoot == `Tests then throwError "Library imported {dep.module}"
         if dep.module.getRoot == `Philosophy then library := library.insert dep.module
+  let mut listed : NameSet := {}
   let mut rows := #[]
   for mod in modules, data in env.header.moduleData do
     if mod.getRoot != `Philosophy && mod.getRoot != `Tests then continue
@@ -34,14 +51,23 @@ run_cmd do
         unless #[`propext, `Classical.choice, `Quot.sound].contains a do
           throwError "{n} depends on unapproved axiom {a}"
       if !library.contains mod || n.isInternal || isPrivateName n then continue
+      -- Two independent clients can both trigger generation of the same equation
+      -- lemma. Audit the imports above, then report the resolved name just once.
+      if listed.contains n then continue
+      listed := listed.insert n
       let (kind, body) := match info with
         | .thmInfo t => ("theorem", references t.value)
         | .defnInfo d => ("definition", references d.value)
         | _ => ("other", #[])
       let generated ← Elab.Command.liftCoreM <| isAutoDeclOrPrivate_Internal n
+      -- Lean 4.37 generates ofNat_ctorIdx for DecidableEq on enumerations.
+      -- Keep these proofs in replay while excluding them as catalog targets.
+      let enumLemma := match n with
+        | .str typeName "ofNat_ctorIdx" => (env.find? typeName matches some (.inductInfo _))
+        | _ => false
       rows := rows.push <| Json.mkObj [
         ("name", toJson n.toString), ("module", toJson mod.toString),
-        ("kind", toJson kind), ("generated", toJson (generated || env.isProjectionFn n)),
+        ("kind", toJson kind), ("generated", toJson (generated || enumLemma || env.isProjectionFn n)),
         ("axioms", toJson (axioms.map Name.toString)),
         ("typeUses", toJson (references info.type)), ("bodyUses", toJson body)]
   let imports := (modules.filter library.contains).map Name.toString
