@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf56-8a75-76b7-8236-82b1849d7baa",
+  "title": "The formula (A ∧ ¬A) ⊃ B is valid in LP for material ⊃",
+  "reading": "01a2cf54-4502-71d1-a26b-758378785968",
+  "declaration": "Philosophy.Logic.Bilateral.lp_explosion_formula"
+}

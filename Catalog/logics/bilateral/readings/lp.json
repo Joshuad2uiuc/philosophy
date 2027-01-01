@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf54-4502-71d1-a26b-758378785968",
+  "title": "Priest’s Logic of Paradox with a material conditional",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "§§III–V, pp. 222–227, especially the truth tables and the counterexample to modus ponens.",
+      "role": "LP truth tables and the failure of material detachment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f88-74be-86a2-b6bd384c12c5",
+      "locator": "§1, pp. 153–155",
+      "role": "Relational semantics and distinction between the material conditional and entailment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8fab-77d7-a14b-eb9ad81dffd6",
+      "locator": "§1, p. 103, opening prose consulted in transcription",
+      "role": "Earlier calculus permitting both truth values. Priest supplies the comparison of propositional tables.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "locator": "§§1–1.1 and 3.6",
+      "role": "Distinction between a nonexplosive consequence relation and a thesis about true contradictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf58-44a0-770c-b985-4beb0cb48c95",
+      "locator": "§4.4, preprint pp. 34–36, including n. 87",
+      "role": "Same assignment defeating explosion and material detachment. Priest cautions that Asenjo does not explicitly specify designation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Formulas are built from atoms by negation, conjunction and disjunction. Material implication abbreviates ¬A ∨ B.",
+      "role": "language"
+    },
+    {
+      "claim": "A valuation gives each atom truth, falsity or both. Negation exchanges the two components. Conjunction requires both truth components and takes either falsity component. Disjunction does the dual.",
+      "role": "meaning postulate"
+    },
+    {
+      "claim": "Every admissible valuation that gives truth to all premises must give truth to the conclusion. A premise can also be false.",
+      "role": "consequence"
+    },
+    {
+      "claim": "Assign p both truth and falsity and q falsity alone. Compare inferring q from p and ¬p with inferring it from p and ¬p ∨ q.",
+      "role": "test case"
+    },
+    {
+      "claim": "Admitting gluts leaves open whether any actual sentence is both true and false.",
+      "role": "scope"
+    }
+  ]
+}

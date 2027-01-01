@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-de62-75c7-9b1a-f26cfcc94324",
+  "title": "For FDE and every restriction here, a conjunction follows exactly when both conjuncts follow",
+  "reading": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "declaration": "Philosophy.Logic.Bilateral.entails_conj_iff"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-dd90-76f0-a32d-7a0ea5195b50",
+  "title": "LP validates A ∨ ¬A for every formula A",
+  "reading": "01a2cf54-4502-71d1-a26b-758378785968",
+  "declaration": "Philosophy.Logic.Bilateral.lp_excluded_middle"
+}

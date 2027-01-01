@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-de3e-74e7-b5dd-d882963689a6",
+  "title": "Every premise set in this constant-free fragment has an LP model",
+  "reading": "01a2cf54-4502-71d1-a26b-758378785968",
+  "declaration": "Philosophy.Logic.Bilateral.lp_satisfiable"
+}

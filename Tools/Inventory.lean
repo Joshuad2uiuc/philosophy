@@ -1,11 +1,13 @@
 import Lean
 import Philosophy
 import Tests.BeautyBridge
+import Tests.Bilateral
 import Tests.Boolean.All
 import Tests.Cogito
 import Tests.Context
 import Tests.DivineExistence
 import Tests.Independent
+import Tests.LiarBridge
 import Tests.Ontological
 import Tests.Persistence.All
 import Tests.ReadingExamples

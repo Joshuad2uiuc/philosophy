@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf55-1222-774d-bf44-eac9c629dac3",
+  "title": "To recover LP consequence in FDE it suffices to add excluded middle for the atoms of the conclusion",
+  "reading": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "declaration": "Philosophy.Logic.Bilateral.lp_iff_fde_with_conclusion_em"
+}

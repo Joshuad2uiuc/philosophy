@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-ddb2-71a3-8bf6-3d1de0ff9428",
+  "title": "An LP model of p and ¬p can fail to designate q",
+  "reading": "01a2cf54-4502-71d1-a26b-758378785968",
+  "declaration": "Philosophy.Logic.Bilateral.not_lp_explosion"
+}

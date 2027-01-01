@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-dea9-73cd-a9f0-79fc1b862f6d",
+  "title": "FDE also blocks the inference from p and ¬p to an independent q",
+  "reading": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "declaration": "Philosophy.Logic.Bilateral.not_fde_explosion"
+}

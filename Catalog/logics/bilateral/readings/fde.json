@@ -1,0 +1,64 @@
+{
+  "kind": "reading",
+  "id": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "title": "First-degree entailment with gaps and gluts",
+  "sources": [
+    {
+      "source": "01a2cf52-902d-77e7-b093-afa8b41b8f9e",
+      "locator": "§1, pp. 1224–1226, Definitions 1 and 2 and Observation 3",
+      "role": "Formal reconstruction of four values and truth preservation between two formulas.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8feb-7006-835c-54adbcd81933",
+      "locator": "p. 156, as cited in Shramko, p. 1224, reference [11]",
+      "role": "Precedent for assigning subsets of the classical truth values.",
+      "access": "indirect",
+      "via": "01a2cf52-902d-77e7-b093-afa8b41b8f9e"
+    },
+    {
+      "source": "01a2cf52-900b-7513-9cb2-a9772f7c95a9",
+      "locator": "Publisher’s abstract only",
+      "role": "Motivation from reasoning with an inconsistent database.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f88-74be-86a2-b6bd384c12c5",
+      "locator": "§1, pp. 153–155",
+      "role": "LP supplies the contrasting restriction on valuations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf58-44a0-770c-b985-4beb0cb48c95",
+      "locator": "§4.4, preprint p. 36",
+      "role": "Removing the requirement of at least one component yields FDE. The all-gap valuation precludes logical truths.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Each atom may receive any subset of truth and falsity, including the empty set. Two Boolean components encode membership. Negation exchanges them. Conjunction takes both positive components and either negative component. Disjunction reverses those requirements.",
+      "role": "meaning postulate"
+    },
+    {
+      "claim": "Preserve the positive component. Both true only and true together with false count as designated.",
+      "role": "consequence"
+    },
+    {
+      "claim": "Apply the one-premise truth preservation test to arbitrary sets of jointly designated premises, including the empty set.",
+      "role": "extension"
+    },
+    {
+      "claim": "To reproduce LP models, add a premise a ∨ ¬a for every atom a. This excludes gaps and leaves gluts available.",
+      "role": "comparison"
+    },
+    {
+      "claim": "Compare this with adding excluded middle only for atoms of the proposed conclusion. The target here is preservation of consequence, allowing models to change.",
+      "role": "further test"
+    },
+    {
+      "claim": "The language has no truth constants. The all-gap assignment tests validity without premises.",
+      "role": "scope"
+    }
+  ]
+}

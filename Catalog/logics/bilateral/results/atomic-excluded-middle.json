@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-decd-7694-bd21-e4bf2520f05c",
+  "title": "LP consequence equals FDE consequence with excluded middle added for every atom",
+  "reading": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "declaration": "Philosophy.Logic.Bilateral.lp_iff_fde_with_excluded_middle"
+}
