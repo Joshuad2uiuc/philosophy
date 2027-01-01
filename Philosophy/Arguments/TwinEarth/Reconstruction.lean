@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Putnam — Twin Earth
@@ -33,17 +34,8 @@ def KnowsWhich {A B : Type} (cue : C → A) (value : C → B) (u : C) : Prop :=
 
 /-- A decoder needs a default only off the image. -/
 theorem decoder_iff {A B : Type} (cue : C → A) (value : C → B) (defaultValue : B) :
-    (∃ f : A → B, ∀ u, f (cue u) = value u) ↔ Fixes cue value := by
-  classical
-  constructor
-  · rintro ⟨f, spec⟩ u v same
-    exact (spec u).symm.trans ((congrArg f same).trans (spec v))
-  · intro fixes
-    refine ⟨fun i => if h : ∃ c, cue c = i then value h.choose else defaultValue, ?_⟩
-    intro u
-    have yes : ∃ c, cue c = cue u := ⟨u, rfl⟩
-    simp only [dite_eq_left yes]
-    exact fixes _ _ yes.choose_spec
+    (∃ f : A → B, ∀ u, f (cue u) = value u) ↔ Fixes cue value :=
+  Logic.Observation.recovers_iff cue value defaultValue
 
 /-- The cheapest information refinement in the partition order.
     Any successful refinement of the observations distinguishes at least

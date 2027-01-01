@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Basic
 
 /-!
 # Jackson — Mary’s room
@@ -84,20 +85,13 @@ presentation of the fact amounts to invariance across physical duplicates. -/
 theorem physical_copy_iff {physics : S → P} {actual : S} {possible before target : S → Prop}
     (complete : Complete physics actual before) (real : possible actual) (yes : target actual) :
     PhysicalCopy physics possible before target ↔ FixedByPhysics physics possible target := by
+  refine Iff.trans ?_ (Logic.Observation.descends_on_iff physics possible target)
   constructor
-  · rintro ⟨f, _, same⟩ s t hs ht eq
-    apply Iff.trans (same s hs).symm
-    change f (physics s) ↔ target t
-    rw [eq]
-    exact same t ht
-  · intro fixed
-    let f := fun p => ∃ s, possible s ∧ physics s = p ∧ target s
-    refine ⟨f, (completeness_iff _ _ _).mp complete f ⟨actual, real, rfl, yes⟩, ?_⟩
-    intro t ht
-    constructor
-    · rintro ⟨s, hs, eq, yes⟩
-      exact (fixed s t hs ht eq).mp yes
-    · exact fun yes => ⟨t, ht, rfl, yes⟩
+  · rintro ⟨f, _, same⟩
+    exact ⟨f, fun s => (same s.val s.property).symm⟩
+  · rintro ⟨f, same⟩
+    have here : f (physics actual) := (same ⟨actual, real⟩).mp yes
+    exact ⟨f, (completeness_iff _ _ _).mp complete f here, fun s hs => (same ⟨s, hs⟩).symm⟩
 
 theorem new_fact_argument {physics : S → P} {actual : S} {possible before target : S → Prop}
     {own : S → Q} (complete : Complete physics actual before) (real : possible actual)

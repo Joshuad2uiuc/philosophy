@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Observation.Basic
 
 /-!
 # Nāgasena — The chariot and the self
@@ -19,16 +20,11 @@ variable {C B T R : Type}
 use is invariant over realizations of the description. -/
 
 def BasedOn (basis : C → B) (use : C → Prop) :=
-  ∃ rule : B → Prop, ∀ c, use c ↔ rule (basis c)
+  Logic.Observation.Descends basis use
 
 theorem designation_iff (basis : C → B) (use : C → Prop) :
-    BasedOn basis use ↔ ∀ c d, basis c = basis d → (use c ↔ use d) := by
-  constructor
-  · rintro ⟨rule,hr⟩ c d same
-    rw [hr c,hr d,same]
-  · intro stable
-    refine ⟨fun b => ∃ d, basis d = b ∧ use d, fun c => ?_⟩
-    exact ⟨fun h => ⟨c,rfl,h⟩, fun ⟨d,e,h⟩ => (stable _ _ e).mp h⟩
+    BasedOn basis use ↔ ∀ c d, basis c = basis d → (use c ↔ use d) :=
+  Logic.Observation.descends_iff basis use
 
 /-- The three questions read as tests of a candidate made of some
 fixed tokens. The candidate must occur within each inventory, without

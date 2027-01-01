@@ -21,6 +21,8 @@ public import Philosophy.Epistemology.SleepingBeauty.Pust
 public import Philosophy.Examples
 public import Philosophy.Foundation.Context
 public import Philosophy.Logic.Bilateral.Examples
+public import Philosophy.Logic.Observation.Basic
+public import Philosophy.Logic.Observation.Value
 public import Philosophy.Logic.Persistence
 public import Philosophy.Logic.Reasons.Controls
 public import Philosophy.Logic.Relational

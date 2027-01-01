@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Observation.Basic
 
 /-!
 # Van Inwagen — The consequence argument
@@ -1111,18 +1112,11 @@ theorem within_level (prefixOf : H → X) (h : H) (past laws p : Region H)
   exact b _ _ hl (b _ _ hp curried)
 
 def Descends (view : H → A) (p : Region H) : Prop :=
-  ∃ q : Region A, ∀ h, p h ↔ q (view h)
+  Logic.Observation.Descends view p
 
 theorem descends_iff_constant (view : H → A) (p : Region H) :
-    Descends view p ↔ ∀ x y, view x = view y → (p x ↔ p y) := by
-  constructor
-  · rintro ⟨q, h⟩ x y e
-    exact (h x).trans ((congrArg q e).to_iff.trans (h y).symm)
-  · intro h
-    refine ⟨fun a => ∃ x, view x = a ∧ p x, ?_⟩
-    intro y
-    exact ⟨fun hy => ⟨y, rfl, hy⟩,
-      fun ⟨x, hx, hp⟩ => (h x y hx).mp hp⟩
+    Descends view p ↔ ∀ x y, view x = view y → (p x ↔ p y) :=
+  Logic.Observation.descends_iff view p
 
 -- Necessary and sufficient for transferring every observable claim at h.
 -- Each outcome allowed by a coarse prefix needs a matching realization

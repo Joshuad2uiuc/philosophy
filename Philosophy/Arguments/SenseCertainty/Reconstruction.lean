@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Hegel — Sense-certainty
@@ -132,13 +133,11 @@ theorem record_test (P : K → T → Prop) :
       funext fun k => propext (agreement k)
     exact (right s t).symm.trans ((congrArg (decode t) eq).trans (right t t))
   · intro unique
-    classical
-    let decode : T → (K → Prop) → T := fun r reports =>
-      if h : ∃ o, ∀ k, P k o ↔ reports k then h.choose else r
-    refine ⟨decode, ?_⟩
-    intro o r
-    have h : ∃ s, ∀ k, P k s ↔ P k o := ⟨o, fun _ => Iff.rfl⟩
-    exact (dite_eq_left h).trans ((denials P o).mp (unique o) _ h.choose_spec)
+    -- The current date supplies a fallback even without a global inhabitant of T.
+    have recover (r : T) : Logic.Observation.Recovers (fun t k => P k t) (@id T) :=
+      (Logic.Observation.recovers_iff _ _ r).mpr fun s t same =>
+        (denials P t).mp (unique t) s (fun k => iff_of_eq (congrFun same k))
+    exact ⟨fun r => (recover r).choose, fun o r => (recover r).choose_spec o⟩
 
 /-- A report tied to its context needs no description to keep its
     particular referent. The reader may still be unable to recover it. -/

@@ -66,6 +66,24 @@ class CompositionTests(unittest.TestCase):
             self.assert_reuse("Ontological.ScottKB." + shared, "Logic.Scott." + shared)
             self.assert_reuse("Existence." + existence, "Logic.Scott." + shared)
 
+    def test_observation_criteria_and_their_restrictions(self):
+        clients = {
+            "descends_iff": ["Chariot.Reconstruction.designation_iff",
+                             "ConsequenceArgument.Reconstruction.Levels.descends_iff_constant"],
+            "descends_iff_preserved": ["Dream.Reconstruction.test_criterion",
+                                       "MultipleRealizability.Reconstruction.disjunction_iff",
+                                       "ExperienceMachine.Reconstruction.trace_criterion"],
+            "descends_on_iff": ["Mary.Reconstruction.physical_copy_iff"],
+            "recovers_iff": ["TwinEarth.Reconstruction.decoder_iff", "Fission.Comparison.policy",
+                             "FreeSpeech.Reconstruction.answer_iff", "Bulgakov.recovery_iff",
+                             "UnrealityOfTime.Reconstruction.index_criterion",
+                             "SenseCertainty.Reconstruction.record_test", "TheGiven.Revision.discrimination"],
+            "recovers_iff_of_surjective": ["Bat.Reconstruction.decoder_criterion"],
+        }
+        for result, studies in clients.items():
+            for study in studies:
+                self.assert_reuse(study, "Logic.Observation." + result)
+
     def test_dependency_inside_a_simp_lemma(self):
         self.assert_reuse("SleepingBeauty.Revision.actual_only",
                           "SleepingBeauty.Comparison.single_answer")

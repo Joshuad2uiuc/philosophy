@@ -1,6 +1,6 @@
 # Where the hundred arguments can share mathematics
 
-The Gödel–Scott and Kant studies now share [five proofs](../Philosophy/Logic/Scott.lean). A second opportunity spans more subjects. Several studies ask whether observations preserve enough information to recover a claim or a value. Some require an extra assumption to make that recovery possible.
+The Gödel–Scott and Kant studies now share [five proofs](../Philosophy/Logic/Scott.lean). Fourteen other applications use [observation rules](../Philosophy/Logic/Observation/Basic.lean) to test whether a claim or value can be recovered after losing information.
 
 [Find a family and its checked example](FoundationRegister.md) · [Read the design principles](../DESIGN.md) · [Follow existing dependencies](Connections.md)
 
@@ -26,16 +26,24 @@ The [existence reconstruction](../Philosophy/Arguments/Existence/Reconstruction.
 
 **Failure to guard against.** Removing the requirement that an individual have its essence admits the empty property. The [Scott tests](../Tests/Reuse/Scott.lean) check both answers and include a two-world model in which the diagonal holds without one common bearer.
 
-### 2. Share the test for recovering information
+### 2. What survives a loss of information?
 
-Suppose two cases look the same through a view. When must they give the same answer?
+Suppose two cases look the same through a view. When must they give the same answer? The answer depends on the kind of question and which cases are allowed. Both modules use the namespace `Philosophy.Logic.Observation`.
 
-* **A yes/no claim.** The [chariot study](../Philosophy/Arguments/Chariot/Reconstruction.lean) calls the claim `BasedOn` a basis. The [consequence argument](../Philosophy/Arguments/ConsequenceArgument/Reconstruction.lean) calls it `Descends` to a view. `designation_iff` proves `descends_iff_constant` directly. A rule on observations can say that some underlying case with that observation satisfies the claim.
-* **An arbitrary value.** The Twin Earth theorem `decoder_iff` proves Fission’s `policy` criterion. The [Bulgakov critique](../Philosophy/Critiques/Bulgakov/Judgment.lean) has a further proof outside the numbered collection. Mathlib already provides `Function.FactorsThrough` and `extend_apply`. Prefer these before adding a general decoder library.
+| If the question concerns… | Use | What the proof requires |
+| --- | --- | --- |
+| A yes/no claim | `descends_iff` | Indistinguishable cases agree on the claim. |
+| One-way preservation | `descends_iff_preserved` | Equality of observations lets us exchange the cases. |
+| A subset of cases | `descends_on_iff` | Check agreement only inside the subtype of admissible cases. |
+| An arbitrary value | `recovers_iff` | Equal observations give equal values. A fallback fills unused inputs. |
+| A total decoder with possibly empty types | `recovers_iff_function` | Agreement and the existence of some function from observations to answers. |
+| Only realized reports | `recovers_iff_of_surjective` | Every report has a witness. No fallback is required. |
 
-The [observation tests](../Tests/Reuse/Observation.lean) check the two transfers and their limits. If there are no cases and no possible answers, agreement on observed cases is vacuous. A total decoder still cannot map a single unused observation to an answer. Supply a fallback, require an inhabited answer type, or explicitly restrict the decoder to the image. These choices give different interfaces.
+**Claims.** [Basic](../Philosophy/Logic/Observation/Basic.lean) imports only Init. The rule constructed for the [chariot](../Philosophy/Arguments/Chariot/Reconstruction.lean) and the [consequence argument](../Philosophy/Arguments/ConsequenceArgument/Reconstruction.lean) accepts an observation when some case producing it satisfies the claim. Dream and Multiple Realizability use one-way preservation. The experience machine compares pairs of lives. [Mary](../Philosophy/Arguments/Mary/Reconstruction.lean) restricts the view to possible cases before applying the test. Truth at the actual case and a complete dossier still enter her physical-copy theorem separately.
 
-Mary’s study compares only possible cases. The Zombies study fixes the actual duplicate class. The essential indexical fixes a world before comparing its permitted centers. Keep those restrictions at the call sites. Start with the chariot and consequence argument as clients of a common predicate theorem.
+**Values.** [Value](../Philosophy/Logic/Observation/Value.lean) uses Mathlib’s `Function.FactorsThrough` and `extend_apply`. [Twin Earth](../Philosophy/Arguments/TwinEarth/Reconstruction.lean), [Fission](../Philosophy/Arguments/Fission/Comparison.lean) and the [Bulgakov critique](../Philosophy/Critiques/Bulgakov/Judgment.lean) supply explicit defaults. Free Speech assumes an inhabited answer type. The Given uses a Boolean answer, the tense study supplies a profile, and Sense Certainty uses the date passed to the decoder. The [bat study](../Philosophy/Arguments/Bat/Reconstruction.lean) restricts reports to the image. The reader still needs a suitable concept for each experience.
+
+**Boundary.** If there are no cases and no possible answers, agreement is vacuous. A single unused observation prevents a total decoder. With zero observations a total decoder exists. The [examples](../Tests/Reuse/Observation.lean) check both directions, collisions, admissibility and missing concepts. They also compare other uses that keep their own definitions, including the fixed actual class in Zombies and world-relative centers in the essential indexical.
 
 ### 3. Reuse existing operations where the rules agree
 
