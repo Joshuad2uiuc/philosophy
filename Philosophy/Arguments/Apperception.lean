@@ -2,6 +2,7 @@ module
 
 public import Philosophy.Arguments.Apperception.Readings
 public import Philosophy.Arguments.Apperception.Comparison
+import Philosophy.Logic.Paths
 
 /-!
 # Kant — Unity of apperception
@@ -56,10 +57,8 @@ theorem original (d : Episode X) (p : X → X → Prop) (xs : List X)
     licenses (extendsTo d p) .cog True xs ↔ licenses d .cog True xs := by
   rw [transfer,coverage]
   simp only [due,reduceCtorEq,false_or]
-  have link {a b} (h : Includes p a b) : Ground d b → Ground d a := by
-    induction h with
-    | whole => exact id
-    | partOf t l ih => exact fun g => ih (k _ _ l g)
+  have link {a b} (h : Includes p a b) : Ground d b → Ground d a :=
+    Logic.Paths.backward ((Logic.Paths.directed Includes.rec).mp h) k
   constructor
   · intro h a u
     obtain ⟨i,o,b,s,t⟩ := h a u

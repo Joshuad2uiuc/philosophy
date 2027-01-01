@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Mencius — The child at the well
@@ -180,9 +181,8 @@ theorem cultivation (step : Scene → Scene → Prop) (s t : Scene) :
   · intro h
     exact h (Reached step s) (fun _ _ fromX edge => .extend fromX edge) .seed
   · intro path concern close start
-    induction path with
-    | seed => exact start
-    | extend _ edge ih => exact close _ _ ih edge
+    exact Logic.Paths.forward (p := concern) ((Logic.Paths.directed Reached.rec).mp path)
+      (fun a b edge h => close a b h edge) start
 
 theorem root_without_extension :
     Sprout cares kind ∧ Alarm evokesAt kind well ∧ ¬ Alarm evokesAt kind distant := by

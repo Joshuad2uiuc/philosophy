@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Searle — The Chinese Room
@@ -160,10 +161,8 @@ def Refutes (edge : A → A → Prop) (speaker : A)
   ∀ u, Respects edge u → ¬ u speaker → ¬ Suffices runs eligible u
 
 theorem along {edge : A → A → Prop} {u : A → Prop} {x y : A}
-    (law : Respects edge u) (steps : Path edge x y) : u x → u y := by
-  induction steps with
-  | stay => exact id
-  | via e _ ih => exact fun h => ih (law _ _ e h)
+    (law : Respects edge u) (steps : Path edge x y) : u x → u y :=
+  Logic.Paths.forward ((Logic.Paths.from_head Path.rec).mp steps) law
 
 /-- The denial refutes a universal sufficiency thesis just when *some*
 implementation forces *every* eligible subject to transfer to the speaker.

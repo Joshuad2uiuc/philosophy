@@ -1,6 +1,7 @@
 module
 
 public import Philosophy.Arguments.InformativeIdentity.Reconstruction
+import Philosophy.Logic.Paths
 
 /-!
 # Frege — Informative identity
@@ -218,11 +219,8 @@ def live := ∃ f, state R f
 def marked (i : U) := ∃ j, R.assent j ∧ Path R.link j i
 theorem along (f : U → Person) (h : state R f) (i j : U)
     (p : Path R.link i j) : f i = f j := by
-  induction p with
-  | here => rfl
-  | link a => exact h.1 _ _ a
-  | back _ ih => exact ih.symm
-  | via _ _ ih jh => exact ih.trans jh
+  have same : Equivalence (fun a b => f a = f b) := ⟨fun _ => rfl, Eq.symm, Eq.trans⟩
+  exact Logic.Paths.respects (s := fun a b => f a = f b) same h.1 ((Logic.Paths.reversible Path.rec).mp p)
 open Classical in
 noncomputable def basic (i : U) : Person := (decide (marked R i),false)
 

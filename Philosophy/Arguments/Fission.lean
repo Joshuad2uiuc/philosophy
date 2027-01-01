@@ -2,6 +2,7 @@ module
 
 public import Philosophy.Arguments.Fission.Readings
 public import Philosophy.Arguments.Fission.Comparison
+import Philosophy.Logic.Paths
 
 /-!
 # Parfit — Personal identity and fission
@@ -113,10 +114,9 @@ theorem promote (h : History B) {x y : B} (e : edge direct h x y) :
   exact ⟨t,s.1,r,hr,u,by simpa using s.2 r hr⟩
 
 theorem extend_path (h : History B) {x y : B} (p : forward h x y) :
-    Path (particular h) x y := by
-  induction p with
-  | link e => exact .link (promote h e)
-  | next _ e ih => exact .next ih (promote h e)
+    Path (particular h) x y :=
+  (Logic.Paths.nonempty Path.rec).mpr
+    (Relation.TransGen.mono (fun _ _ e => promote h e) x y ((Logic.Paths.nonempty Path.rec).mp p))
 
 def linkAt (rs : List Report) (r : Report) :=
   coherent rs = true ∧ outcome r = true ∧ response r = true

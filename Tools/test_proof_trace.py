@@ -84,6 +84,28 @@ class CompositionTests(unittest.TestCase):
             for study in studies:
                 self.assert_reuse(study, "Logic.Observation." + result)
 
+    def test_studies_use_the_closure_matching_their_path_rules(self):
+        clients = {
+            "directed": [
+                "Apperception.Revision.original", "ChildAtTheWell.Reconstruction.cultivation",
+                "Conceivability.Comparison.round_trip", "Luminosity.Reconstruction.exact_scope",
+                "Naming.Reconstruction.reach_test", "Ontological.ScottKB.Frames.connected_iff",
+                "RealDistinction.Reconstruction.closed_path", "SkepticalTrilemma.Reconstruction.join",
+            ],
+            "from_head": ["ChineseRoom.Reconstruction.along", "SecondWay.Reconstruction.join_routes"],
+            "nonempty": [
+                "Chariot.Exchange.carries", "Fission.Revision.extend_path",
+                "Fission.Reconstruction.transitive", "Preemption.Reconstruction.first_edge",
+            ],
+            "reversible": [
+                "Analyticity.Reconstruction.sound", "Apperception.Reconstruction.carry",
+                "InformativeIdentity.Exchange.along", "MemoryIdentity.Reconstruction.smallest",
+            ],
+        }
+        for rule, studies in clients.items():
+            for study in studies:
+                self.assert_reuse(study, "Logic.Paths." + rule)
+
     def test_dependency_inside_a_simp_lemma(self):
         self.assert_reuse("SleepingBeauty.Revision.actual_only",
                           "SleepingBeauty.Comparison.single_answer")

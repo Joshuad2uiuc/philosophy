@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Williamson — The argument against luminosity
@@ -200,9 +201,8 @@ theorem exact_scope (R : W → W → Prop) (u v : W) : transmits R u v ↔ Path 
     exact valid (Path R u) (Path R u) (Path R u) (fun _ => id) (fun _ => id)
       (fun _ _ edge path => .next path edge) .here
   · intro path c p k lit att mar start
-    induction path with
-    | here => exact start
-    | next _ e ih => exact mar _ _ e (att _ (lit _ ih))
+    exact Logic.Paths.forward (p := c) ((Logic.Paths.directed Path.rec).mp path)
+      (fun x y e h => mar x y e (att x (lit x h))) start
 
 end Reconstruction
 

@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Locke and Reid — Memory and personal identity
@@ -111,12 +112,8 @@ inductive Linked (h : History S) : S → S → Prop where
   | trans {a b c : S} : Linked h a b → Linked h b c → Linked h a c
 
 theorem smallest (e : Equivalence r) (s : ∀ a b, h.recalls a b → r a b)
-    (l : Linked h x y) : r x y := by
-  induction l with
-  | refl => exact e.refl _
-  | step edge => exact s _ _ edge
-  | symm _ i => exact e.symm i
-  | trans _ _ i j => exact e.trans i j
+    (l : Linked h x y) : r x y :=
+  Logic.Paths.respects e s ((Logic.Paths.reversible Linked.rec).mp l)
 
 theorem forced (a : Admissible h r) (l : Linked h x y) : r x y :=
   smallest a.same (fun _ _ => a.sufficient) l

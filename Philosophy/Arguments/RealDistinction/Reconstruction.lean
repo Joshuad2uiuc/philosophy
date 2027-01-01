@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Descartes — The real distinction of mind and body
@@ -81,16 +82,13 @@ def Substance (need : O → O → Prop) (a : O) := ∀ b, need a b → b = a
 variable {need : O → O → Prop}
 
 theorem closed_path {s : O → Prop} (hs : Closed need s) (hx : s x)
-    (h : Reaches need x y) : s y := by
-  induction h with
-  | self => exact hx
-  | step _ edge ih => exact hs _ _ ih edge
+    (h : Reaches need x y) : s y :=
+  Logic.Paths.forward (p := s) ((Logic.Paths.directed Reaches.rec).mp h)
+    (fun a b edge ha => hs a b ha edge) hx
 
 theorem meets_no_other (independent : Substance need x) (p : Reaches need x y) :
-    y = x := by
-  induction p with
-  | self => rfl
-  | step _ edge ih => exact independent _ (ih ▸ edge)
+    y = x :=
+  closed_path (s := fun b => b = x) (fun _ _ eq edge => independent _ (eq ▸ edge)) rfl p
 
 theorem without_iff (required : Respects m need) (power : CanRetain m need)
     (actual : ∃ w, m.existsAt w x) :

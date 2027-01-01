@@ -1,6 +1,7 @@
 module
 
 public import Philosophy.Arguments.Conceivability.Reconstruction
+import Philosophy.Logic.Paths
 
 /-!
 # Anselm and Gaunilo — The greatest conceivable being
@@ -214,10 +215,15 @@ theorem round_trip (r : Frame W) (w : W) (s : serial r) :
     generated r w ↔ ∃ u, Reach r w u ∧ r u w := by
   constructor
   · intro h
-    apply h (fun t => ∃ u, Reach r w u ∧ r u t)
-    intro v hv
-    obtain ⟨y,e⟩ := s v
-    exact ⟨⟨y,e,v,hv,e⟩,.inr fun _ a => ⟨v,hv,a⟩⟩
+    -- A return to w must use at least one edge. Split off the last one.
+    have loop : Relation.TransGen r w w := by
+      apply h (Relation.TransGen r w)
+      intro v hv
+      have path := (Logic.Paths.directed Reach.rec).mp hv
+      obtain ⟨y, e⟩ := s v
+      exact ⟨⟨y, e, .tail' path e⟩, .inr fun _ a => .tail' path a⟩
+    obtain ⟨u, path, edge⟩ := Relation.TransGen.tail'_iff.mp loop
+    exact ⟨u, (Logic.Paths.directed Reach.rec).mpr path, edge⟩
   · rintro ⟨u,a,b⟩ p f
     have h := f u a
     exact (h.2.resolve_left fun t => t h.1) w b

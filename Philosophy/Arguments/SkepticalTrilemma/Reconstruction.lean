@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Agrippa — The skeptical trilemma
@@ -32,15 +33,14 @@ def lower (N : P → P → Prop) (y x : P) : Prop := N x y
 
 variable {N : P → P → Prop} {x y z : P}
 
-theorem join (a : Reach N x y) (b : Reach N y z) : Reach N x z := by
-  induction b with
-  | here => exact a
-  | step _ e ih => exact .step ih e
+private theorem reach_iff : Reach N x y ↔ Relation.ReflTransGen N x y :=
+  Logic.Paths.directed Reach.rec
 
-theorem along (a : Acc (lower N) x) (r : Reach N x y) : Acc (lower N) y := by
-  induction r with
-  | here => exact a
-  | step _ e ih => exact ih.inv e
+theorem join (a : Reach N x y) (b : Reach N y z) : Reach N x z :=
+  reach_iff.mpr ((reach_iff.mp a).trans (reach_iff.mp b))
+
+theorem along (a : Acc (lower N) x) (r : Reach N x y) : Acc (lower N) y :=
+  Logic.Paths.forward (p := Acc (lower N)) (reach_iff.mp r) (fun _ _ e h => h.inv e) a
 
 theorem reaches_stop (a : Acc (lower N) x) : stop N x := by
   induction a with
@@ -57,12 +57,9 @@ theorem no_return (a : Acc (lower N) x) : ∀ y, N x y → ¬ Reach N y x := by
     intro y h r
     have flip : ∀ u v, Reach N u v → u = v ∨ ∃ z, N u z ∧ Reach N z v := by
       intro u v path
-      induction path with
-      | here => exact .inl rfl
-      | step _ e sub =>
-        rcases sub with rfl | ⟨z,hz,rest⟩
-        · exact .inr ⟨_,e,.here⟩
-        · exact .inr ⟨z,hz,.step rest e⟩
+      induction reach_iff.mp path using Relation.ReflTransGen.head_induction_on with
+      | refl => exact .inl rfl
+      | head edge rest _ => exact .inr ⟨_, edge, reach_iff.mpr rest⟩
     rcases flip y x r with rfl | ⟨z,e,rest⟩
     · exact ih y h y h .here
     · exact ih y h z e (.step rest h)
