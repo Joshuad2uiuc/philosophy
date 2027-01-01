@@ -17,6 +17,8 @@ This first release provides formalization tools and tests. The historical argume
 | Work without Foundation | [Independent semantics](Tests/Independent.lean) |
 | Credit an earlier interpretation or link a result | [Catalog format](Catalog/README.md) |
 | Add a module or review a contribution | [Contributor guide](CONTRIBUTING.md) |
+| Work with an agent | [Computational hermeneutics skill](skills/computational-hermeneutics/SKILL.md) |
+| Understand what the checks can miss | [Adversarial review](Docs/Review.md) |
 
 ## Build
 

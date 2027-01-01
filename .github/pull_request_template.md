@@ -1,15 +1,16 @@
 ## What changes?
 
-Identify the claim, module, interpretation or tool and why the change helps.
+<!-- Name the question, module, reading or tool. Explain why this change helps. -->
 
 ## Evidence
 
-Describe the checks, a relevant counterexample or boundary case, and what remains open.
+<!-- What did you check? Give a result, a boundary case and any remaining uncertainty. -->
 
 ## Sources and credit
 
-Where applicable, cite passages, prior interpretations, related formalizations and substantive tool assistance.
+<!-- Credit sources, earlier interpretations, formalizations and substantive AI help.
+If no outside work was used, say so. Keep private material out. -->
 
 ## Impact
 
-List assumptions that changed and downstream claims or readings that need review.
+<!-- Which assumptions, declarations or downstream readings change? Explain if none do. -->

@@ -1,7 +1,7 @@
 """Synthetic records only. No fixtures enter the public catalog."""
 import json
 import unittest
-from catalog import unique_keys, validate
+from catalog import eligible_declarations, unique_keys, validate
 
 
 class CatalogTests(unittest.TestCase):
@@ -12,7 +12,7 @@ class CatalogTests(unittest.TestCase):
             dict(kind="source", id=extra, title="Two", citation="Source B"),
             dict(kind="reading", id=reading, title="Reading", commitments=[], sources=[
                 dict(source=src, locator="§1", role="formulation", access="direct"),
-                dict(source=extra, locator="§2", role="interpretation", access="indirect")]),
+                dict(source=extra, locator="§2", role="interpretation", access="indirect", via=src)]),
             dict(kind="result", id=result, title="Result", reading=reading, declaration="Fixture.ok")
         ]
         self.inventory = {"Fixture.ok": "theorem", "Fixture.data": "definition"}
@@ -30,6 +30,23 @@ class CatalogTests(unittest.TestCase):
     def test_missing_source(self):
         with self.assertRaises(ValueError):
             validate(self.rows[1:], self.inventory)
+
+    def test_indirect_source_requires_consulted_intermediary(self):
+        direct, indirect = self.rows[2]["sources"]
+        for via in (None, "missing", indirect["source"], direct["source"]):
+            with self.subTest(via=via), self.assertRaises(ValueError):
+                ref = dict(indirect)
+                del ref["via"]
+                if via is not None:
+                    ref["via"] = via
+                self.rows[2]["sources"] = [ref] if via == direct["source"] else [direct, ref]
+                validate(self.rows, self.inventory)
+
+    def test_generated_lemma_is_not_a_catalog_result(self):
+        inventory = {"declarations": [
+            dict(name="Fixture.ok", kind="theorem", generated=True)]}
+        with self.assertRaises(ValueError):
+            validate(self.rows, eligible_declarations(inventory))
 
     def test_duplicate_keys(self):
         with self.assertRaises(ValueError):
