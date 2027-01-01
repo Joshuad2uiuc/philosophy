@@ -36,4 +36,18 @@ A result is relative to its specified semantics and assumptions. The default con
 
 A further proof may discharge one premise. An objection may instead exhibit a model in which the premises hold and the conclusion fails. Neither operation by itself establishes how faithfully the model represents a text.
 
-[Foundation](https://github.com/FormalizedFormalLogic/Foundation) provides the default semantics interface and brings in [Mathlib](https://github.com/leanprover-community/mathlib4). Other modules can use different semantics. See [design and research precedents](Docs/Design.md).
+## Acknowledgments and influences
+
+**David Fuenmayor and Christoph Benzmüller** provided the central inspiration for this project. Their paper [*A Computational-Hermeneutic Approach for Conceptual Explicitation*](https://arxiv.org/abs/1906.06582) describes how to move back and forth between a text and its formal reconstruction. When a proof succeeds too easily or a counterexample turns up, the next step may be to reconsider what a term means.
+
+Their [discussion of Rudolf Carnap’s meaning postulates](https://arxiv.org/pdf/1906.06582#page=4) inspired the distinction between shared commitments and local premises in [Context](Philosophy/Foundation/Context.lean). The [LogiKEy framework](https://doi.org/10.1016/j.artint.2020.103348) of Christoph Benzmüller, Xavier Parent and Leendert van der Torre shaped the library’s commitment to logical pluralism.
+
+- [Lean](https://lean-lang.org/) checks the proofs. [Foundation](https://github.com/FormalizedFormalLogic/Foundation) supplies the default semantics interface and brings in [Mathlib](https://github.com/leanprover-community/mathlib4).
+- [OpenAI Mathematics](https://github.com/openai/math/tree/main/lean), [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) and [Anthropic’s Golden Library research](https://www.anthropic.com/research/tools-for-a-golden-library) informed how the project distinguishes proof checking from review of a statement against its sources.
+- [PhilPapers](https://philpapers.org/help/categorization.html) and the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) inspired multiple ways to find related work. [The Stacks Project](https://stacks.math.columbia.edu/tags) inspired the use of permanent identifiers that survive file moves.
+
+See the [design notes](Docs/Design.md) for implementation details and the [catalog guide](Catalog/README.md) for crediting individual interpretations and formalizations.
+
+## License
+
+Philosophy in Lean is licensed under the [Apache License, Version 2.0](LICENSE).
