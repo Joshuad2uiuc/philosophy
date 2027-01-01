@@ -1,0 +1,100 @@
+# Where the hundred arguments can share mathematics
+
+Start with the **Scott lemmas**. Five theorem statements in the Gödel–Scott and Kant studies agree exactly in Lean. A second opportunity spans more subjects. Several studies ask whether observations preserve enough information to recover a claim or a value. Some require an extra assumption to make that recovery possible.
+
+[Find a family and its checked example](FoundationRegister.md) · [Read the design principles](../DESIGN.md) · [Follow existing dependencies](Connections.md)
+
+This audit covers the formalizations at [20f89e5](https://github.com/Joshuad2uiuc/philosophy/tree/20f89e598dd58873c0e61b4f3dffd1cae923725d). It adds comparison proofs in Tests. The public library, its import graph and the catalog claims remain unchanged. The recommendations below are judgments about code reuse. Source fidelity and the warrant for each premise still require independent review.
+
+## What to extract first
+
+### 1. Share the Scott proofs
+
+The [existence reconstruction](../Philosophy/Arguments/Existence/Reconstruction.lean#L16) credits the opening definitions and four lemmas to the Scott study. The search found a fifth matching statement in a later comparison. [These five clients](../Tests/Reuse/Scott.lean) use the Scott proofs directly in the other study’s vocabulary.
+
+| Gödel–Scott | Existence | Shared result |
+| --- | --- | --- |
+| `positive_possible` | `t1` | A positive property can be instantiated under the stated positivity assumptions. |
+| `point_essence` | `point_essence` | The point property is an essence at the given individual and world. |
+| `ne_iff` | `ne_iff` | Necessary existence is equivalent to every accessible world being the current one. |
+| `diagonal` | `diagonal` | The listed axioms and symmetry force accessibility onto the diagonal. |
+| `godlike_essence` | `Exchange.essence` | Under the stated axioms, being Godlike is an essence of each Godlike individual. |
+
+**Proposed change.** Put the common clauses and their supporting proofs in a small subject module that imports neither historical study. Keep the old names and argument order as wrappers. Use the [existing relational clauses](../Philosophy/Logic/Relational.lean) for accessibility. Keep each axiom as an explicit premise. Preserve any independently interesting alternative proof.
+
+**Failure to guard against.** Removing the requirement that an individual have its essence admits the empty property. The last example in [Scott](../Tests/Reuse/Scott.lean) checks both answers. An extraction must preserve that disagreement.
+
+### 2. Share the test for recovering information
+
+Suppose two cases look the same through a view. When must they give the same answer?
+
+* **A yes/no claim.** The [chariot study](../Philosophy/Arguments/Chariot/Reconstruction.lean) calls the claim `BasedOn` a basis. The [consequence argument](../Philosophy/Arguments/ConsequenceArgument/Reconstruction.lean) calls it `Descends` to a view. `designation_iff` proves `descends_iff_constant` directly. A rule on observations can say that some underlying case with that observation satisfies the claim.
+* **An arbitrary value.** The Twin Earth theorem `decoder_iff` proves Fission’s `policy` criterion. The [Bulgakov critique](../Philosophy/Critiques/Bulgakov/Judgment.lean) has a further proof outside the numbered collection. Mathlib already provides `Function.FactorsThrough` and `extend_apply`. Prefer these before adding a general decoder library.
+
+The [observation tests](../Tests/Reuse/Observation.lean) check the two transfers and their limits. If there are no cases and no possible answers, agreement on observed cases is vacuous. A total decoder still cannot map a single unused observation to an answer. Supply a fallback, require an inhabited answer type, or explicitly restrict the decoder to the image. These choices give different interfaces.
+
+Mary’s study compares only possible cases. The Zombies study fixes the actual duplicate class. The essential indexical fixes a world before comparing its permitted centers. Keep those restrictions at the call sites. Start with the chariot and consequence argument as clients of a common predicate theorem.
+
+### 3. Reuse existing operations where the rules agree
+
+The [path tests](../Tests/Reuse/Paths.lean) check ten ordinary reflexive transitive closures, four nonempty transitive closures and four equivalence closures. The same file treats derived edges, bounds and other restrictions separately.
+
+| Question | Existing operation | Small separating case |
+| --- | --- | --- |
+| Can a path have zero steps? | `Relation.ReflTransGen` | A lone vertex with no edges reaches itself. |
+| Must at least one step occur? | `Relation.TransGen` | That vertex has no nonempty path to itself. |
+| Can a step be reversed? | `Relation.EqvGen` | A single one-way edge connects its endpoints in both directions. |
+
+Use translations first. Replacing a local inductive type with an equivalent proposition can break clients that pattern-match on constructors or use a particular induction rule. Check those clients before changing the type. For [modalities](../Tests/Reuse/Modalities.lean), more clients can already use the shared `box` and `dia`. Keep the relation and any frame conditions in the study.
+
+## Other decisions supported by the tests
+
+| Test | What survives the comparison | What can change the answer |
+| --- | --- | --- |
+| [Rankings](../Tests/Reuse/Rankings.lean) | Arrow’s voter rankings with ties and Sen’s admissible profiles translate both ways. | Sen’s social choice requirement allows outputs that no ranking represents. |
+| [Choice](../Tests/Reuse/Choice.lean) | Maximality over a menu also describes supported answers in implicature. | The proposed answer must be on the menu. A greatest value can also fail to exist. |
+| [Uniqueness](../Tests/Reuse/Uniqueness.lean) | Mathlib supplies left, right and two-sided uniqueness. | A unique output when present need never occur. Fusion and fission test different directions. |
+| [Profiles](../Tests/Reuse/Profiles.lean) | Injectivity expresses identity from a complete profile on the chosen domain. | Unary features can miss a binary distinction. |
+| [Order](../Tests/Reuse/Order.lean) | Order conditions describe admissible ballots, comparisons and nested sets of actions. | An asymmetric explanation relation can have a three-cycle. |
+| [Questions](../Tests/Reuse/Questions.lean) | Falsifiability and inquiry use the same interpreter for fixed yes/no replies. | A respondent can change its reply to the same question. |
+| [Inference](../Tests/Reuse/Inference.lean) | Closure rules transfer between the lottery and consequence studies. Several limit tests use Mathlib’s `eventually_atTop`. | The empty policy can reject truth. Eventual correctness allows early mistakes. |
+| [Standards](../Tests/Reuse/Standards.lean) | Violinist and Shallow Pond supply inhabited standards for the Is–Ought clause. | Omitting the witness would let an empty standard require the impossible. |
+| [Bilateral](../Tests/Reuse/Bilateral.lean) | Two support bits preserve evaluation of atoms, denial and conjunction. | A glut and a gap each separate consistency from completeness. |
+| [Negation](../Tests/Reuse/Negation.lean) | Lean rejects a proposition equivalent to its own negation. | Object-language negation on pairs of supports has two fixed points. |
+| [Weights](../Tests/Reuse/Weights.lean) | At unit prize and zero bonus, the Newcomb preference and the ravens confirmation test have the same determinant. | A bonus can reverse the preference. Confirmation can fall short of majority credibility. |
+| [Totals](../Tests/Reuse/Totals.lean) | Lean’s `List.sum` works for holdings, ledgers, lottery draws and expanded populations. | Multiplicity matters. Equal totals do not fix the means of unequal populations. |
+
+## What the search measured
+
+The [numbered register](Arguments.md) identifies 100 families across 422 Lean files. Six supplemental divine-existence files sit outside that count. The search assigns a declaration to its defining module and filters generated declarations using the library inventory.
+
+| At the audited revision | Examined | Members of matching groups | Groups spanning families | Families represented |
+| --- | ---: | ---: | ---: | ---: |
+| Definitions, including abbreviations | 8,572 | 570 | 157 | 86 |
+| Theorem statements | 8,002 | 14 | 7 | 6 |
+
+* **Existing use.** The inventory records public project references in compiled bodies separately from mentions in types. Gettier and Knowability use `Logic.Relational`. No numbered family directly refers to a public body in another numbered family under this filter. Modules outside the hundred refer to seven families. These counts exclude Tests, Lean and dependency packages.
+* **Matching.** [FindReuse](../Tools/FindReuse.lean) normalizes universe parameter names, strips annotations, expands project abbreviations and unfolds up to two further layers of project definitions. It groups similar expressions, then checks original types with the kernel. For definitions it also checks the constants themselves. Confirmed definition representatives can expose more matches on a later pass. For theorems only the statements are compared.
+* **Limits.** The search can miss reordered arguments, different encodings, restricted domains and logically equivalent claims. The largest group consists of 37 names for `Bool × Bool`. Keep those local names when they explain different things. All 14 families with no definition match have a checked comparison in the register.
+* **Review.** Each register entry points to a declaration used in a compiled test. Lean checks the displayed implication, equivalence or counterexample. A use of a declaration does not establish that a premise is necessary or that two interpretations mean the same thing.
+
+## Reproduce the audit
+
+Run from the repository root. The full check rebuilds the inventory and the temporary match groups under `.lake/`, verifies the register against Lean’s reference index, checks the catalog and replays the library proofs.
+
+```sh
+./Tools/check.sh
+python3 Tools/reuse.py
+python3 Tools/reuse.py --family Chariot
+python3 Tools/reuse.py --all
+```
+
+For a focused review, run `lake build Tests.Reuse.Scott Tests.Reuse.Observation --wfail`. After changing Lean source locations, rebuild and refresh the line links before running the full check. Review any changed recommendations by hand.
+
+```sh
+lake build Philosophy Tests --wfail
+lake env lean -DwarningAsError=true Tools/Inventory.lean
+python3 Tools/reuse.py --refresh-links
+```
+
+The comparison method follows the [MathEconLib-inspired design guidance and attribution](../DESIGN.md#attribution). The linked studies and their catalog records credit the sources, interpreters and earlier formalizations. The probes use Lean, Mathlib and the existing project modules. Codex assisted with the scan, comparison proofs and recommendations.

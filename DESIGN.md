@@ -16,6 +16,8 @@ Keep imports flowing from applications to their prerequisites. A shared operatio
 
 ## Decide what to share
 
+The [foundation audit](Docs/Foundations.md) and [family register](Docs/FoundationRegister.md) provide example clients and counterexamples for all hundred studies. After a full build and check, run `python3 Tools/reuse.py --family Chariot` to inspect a family’s matches and existing dependencies.
+
 1. **Start with two uses.** Look in Lean, Foundation, Mathlib and the library. Write down a claim each client needs. A repeated word is weak evidence. A proof that works unchanged in both clients is strong evidence.
 2. **Find the smallest common commitment.** Ask what removing a field would permit and what retaining it would exclude. Keep controversial assumptions visible at their first use. Define an alternative locally when the representations diverge.
 3. **State the scope.** Specify the domain, evaluation point, allowed propositions and consequence relation. Distinguish truth at a world, validity across worlds and provability in a calculus. Say what happens for empty domains, missing witnesses and undefined values.

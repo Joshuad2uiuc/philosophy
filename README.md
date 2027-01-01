@@ -34,6 +34,7 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 | Work without Foundation | [Independent semantics](Tests/Independent.lean) |
 | Credit an earlier interpretation or link a result | [Catalog format](Catalog/README.md) |
 | Reuse a modal proof across two readings | [Compiled example](Tests/Relational.lean) |
+| Find reusable mathematics across all 100 families | [Audit and priorities](Docs/Foundations.md) · [Checked examples by family](Docs/FoundationRegister.md) |
 | Design a shared concept | [Library design](DESIGN.md) |
 | Add a module or review a contribution | [Contributor guide](CONTRIBUTING.md) · [Review guide](Docs/Reviewing.md) |
 | Work with an agent | [Computational hermeneutics skill](skills/computational-hermeneutics/SKILL.md) |
