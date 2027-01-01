@@ -5,7 +5,7 @@ import sys
 import unittest
 from uuid import UUID
 
-from catalog import catalog_records, new_id, random_uuid7
+from catalog import catalog_records, new_id, premise_report, random_uuid7
 from lean_index import definition_line
 from proof_trace import ROOT, INVENTORY, declarations
 from reader import describe, find
@@ -59,6 +59,29 @@ class ReaderTests(unittest.TestCase):
         vector = random_uuid7(1645557742000, bytes.fromhex("fcc358c4dc0c0c07398f"))
         self.assertEqual(str(vector), "017f22e2-79b0-7cc3-98c4-dc0c0c07398f")
         self.assertEqual(UUID(str(new_id())).version, 7)
+
+    def test_premise_report_preserves_both_questions(self):
+        inventory = {"declarations": [
+            {"name": "Lib.p", "module": "Lib", "kind": "theorem", "generated": False},
+            {"name": "Lib.q", "module": "Lib", "kind": "theorem", "generated": True},
+        ]}
+        rows = [{"kind": "result", "declaration": "Lib.p"}] * 2
+        with self.assertRaisesRegex(ValueError, "Rebuild"):
+            premise_report(inventory, rows)
+        inventory["premises"] = {"Lib.p": {"hypotheses": 2, "repeated": [1], "absent": [2]}}
+        text = premise_report(inventory, rows)
+        self.assertEqual(text.count("Lib.p (catalog)"), 1)
+        self.assertIn("premise 1 repeats", text)
+        self.assertIn("premise 2 is absent", text)
+        self.assertNotIn("Lib.q", text)
+
+    @unittest.skipUnless(INVENTORY.is_file(), "Run Tools/Inventory.lean first")
+    def test_premise_report_counts_distinct_theorems(self):
+        targets = {r["declaration"] for r, _ in self.records.values() if r["kind"] == "result"}
+        report = subprocess.run([sys.executable, ROOT / "Tools/catalog.py", "--premises"],
+                                capture_output=True, text=True)
+        self.assertEqual(report.returncode, 0, report.stdout + report.stderr)
+        self.assertIn(f"{len(targets)} distinct theorems have catalog results.", report.stdout)
 
     @unittest.skipUnless(INVENTORY.is_file(), "Run Tools/Inventory.lean first")
     def test_all_catalog_targets_have_a_source_line(self):

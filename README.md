@@ -26,6 +26,7 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 | I want to… | Start with |
 | --- | --- |
 | Start with the same two reports in four logics | [The parcel example](Docs/LogicExamples.md) |
+| Check whether a premise already gives the conclusion | [The Cogito, the happiness of fish and other cases](Docs/Premises.md) |
 | Find a system by its Stanford Encyclopedia entry | [Logic by SEP entry](Docs/Stanford.md) |
 | Try six objections against five ontological readings | [Gaunilo, Kant and Hume](Docs/Comparisons.md#ontological-arguments) |
 | Ask what a philosophical system can derive | [Bulgakov on Fichte, Hegel and Spinoza](Docs/Bulgakov.md) |

@@ -59,9 +59,9 @@ Yes requires truth throughout the relevant alternatives. Use a shared human stan
 
 [Proposed reading](readings/reconsideration.json) — Use a sign of ease only where the available checks exclude withdrawal in the relevant alternatives.
 
-Even a reliable law about ease cannot identify an ambiguous dive. A discriminating check restores the bridge inference.
+Even a reliable law about ease cannot identify an ambiguous dive. The [two checks together](../../../Philosophy/Arguments/HappinessOfFish.lean#L60) identify play in the proposed model. An observer who [also knows the law](../../../Philosophy/Arguments/HappinessOfFish.lean#L89-L92) can then infer joy.
 
-**Limit** — The response model is stipulative. Other motives can invalidate the check.
+**Limit** — In `actual`, play fixes both ease and felt joy by definition. The proof of `returned` therefore gives no independent reason to infer joy from ease. The [pool comparison](../../../Docs/Premises.md#the-happiness-of-fish) lets joy vary while play stays fixed. Other motives can still invalidate the checks.
 
 **Proofs** — [`returned`](results/reconsideration-returned.json)
 

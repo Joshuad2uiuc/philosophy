@@ -16,6 +16,8 @@ Lean imports organize code. Catalog records link public theorems to readings and
 
 The generated `.lake/inventory.json` records exported declarations, project references in types and bodies, and global axiom dependencies. The standard allowlist is `propext`, `Classical.choice` and `Quot.sound`. Hypotheses must still be read in the statement. A mention in a proof does not establish necessity. Removing a premise and finding a countermodel answers a stronger question.
 
+After `./Tools/check.sh`, use `python3 Tools/catalog.py --premises` to find hypotheses that repeat the conclusion or disappear from a proof. The [worked cases](Premises.md) show how to test whether the hypothesis matters elsewhere. These observations are stored separately from declaration dependencies.
+
 The [proof trace](../Tools/proof_trace.py) follows body references. The inventory looks through internal and private helper bodies such as simplification proofs to the next public declarations. This prevents an elaboration detail from making a dependency disappear. A path reports that a proof uses a result, even if a different proof could dispense with it.
 
 ## Public imports

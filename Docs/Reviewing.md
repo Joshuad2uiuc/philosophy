@@ -6,7 +6,7 @@ Start with what a reader would believe after reading the title. Compare that cla
 
 1. **Read the sources.** Check the edition, passage, speaker and intermediary. Attribute the interpretive move to the right person. Label assumptions introduced by the formalizer. A misattributed conclusion warrants correction even if the proof checks.
 2. **Read the statement.** Write the claim in ordinary language. Check quantifier order, domains, background logic and each assumption against the proposed reading. Look for disputed premises hidden inside a definition.
-3. **Challenge the inference.** Can the premises hold together? Would the conclusion follow if a premise disappeared? Prefer a witness or a checked countermodel. Failure to find a proof leaves the question open. For nonclassical systems explain the relevant notion of consequence.
+3. **Challenge the inference.** Can the premises hold together? Would the conclusion follow if a premise disappeared? Prefer a witness or a checked countermodel. See the [worked premise checks](Premises.md) for ways to test the difference. Failure to find a proof leaves the question open. For nonclassical systems explain the relevant notion of consequence.
 4. **Try the public interface.** Import the smallest useful module as an outside reader. Use the theorem in a second setting or explain why reuse would change its meaning. Check affected translations, examples and catalog entries. See the [design guide](../DESIGN.md).
 5. **Inspect verification.** Review changes to scripts, dependencies and workflows before executing them. Run `./Tools/check.sh` in a trusted checkout. Report missing checks. A proof trace shows which derivation was used. It cannot show that every derivation needs the same premise.
 
