@@ -1,0 +1,28 @@
+name: Check library
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Restore selected Mathlib artifacts
+        run: lake exe cache get Foundation.Logic.Semantics
+      - name: Check proofs, inventory and catalog
+        run: ./Tools/check.sh
+      - name: Check the dependency lock
+        run: git diff --exit-code -- lake-manifest.json
