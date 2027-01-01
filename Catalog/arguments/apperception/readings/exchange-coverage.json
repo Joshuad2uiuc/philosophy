@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaf-7144-8c91-5bd4cca48a29",
+  "title": "Coverage · Can one subject combine all positions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite relational consequence over possible acts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Subject → Act → UnitPosition → Prop, availability in a possible combination"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "Same type as m, acknowledgment of the indicated addition"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "UnitPosition → Bool, indicates which additions belonged to the count"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Joint means one possible act covers all positions. Exclusive means no position has two subjects."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Fusion combines two acts for the same subject while retaining the union of what they cover."
+    },
+    {
+      "role": "Premise",
+      "claim": "There are finitely many positions. Each is available. Shared acts connect the positions, and ownership is exclusive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Bare acts fuse."
+    },
+    {
+      "role": "Test",
+      "claim": "Each of three acts has all three units available."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea1-73fc-b9d4-43e7d30d89be",
+  "title": "Does agreement on every unary description require a swap fixing every other object?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a01583355f",
+      "locator": "pp. 156–159",
+      "role": "Challenges the use of names or observers to distinguish symmetric spheres.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee778418af3",
+      "locator": "Manuscript pp. 22–23, Black’s spheres",
+      "role": "Defines weak discernibility by a relation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four corners, symmetric binary distance tests and the frozen language without names or equality."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "In a square a quarter turn preserves every test while swapping just two neighbors breaks adjacency. Opposite corners are substitutable with edge tests alone. Adding diagonal distance defeats substitution while preserving unary agreement."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A counterexample to a bare swap leaves the role of more general permutations open."
+    }
+  ]
+}

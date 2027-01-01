@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6d-71bc-9297-55930592ec20",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6bb3f0f010",
+      "locator": "§§4.2–4.3, pp. 8–10, §5.1, pp. 15–16 and n. 4",
+      "role": "Tests the emergence of a distinct subject and discusses Mørch’s intelligible causation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the modal pattern and the broad test’s demand that an intelligible causal explanation derive its target from a nonempty transparent basis. Compare the narrower demand for constitution."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that a report that both qualities occur already settles whether a macroscopic subject has both."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "The explanatory test must derive the specified attribution of experience. For this existential claim both qualities must belong to one macroscopic subject in each alternative."
+    },
+    {
+      "role": "Effect",
+      "claim": "A basis can determine every listed quality and still leave subject combination open. A claim about a fixed subject can require still more."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Subjects are possible bearers indexed within a two-alternative inquiry. Their identity across alternatives is a further assumption. No mechanism of combination or proof of ideal conceivability is supplied."
+    }
+  ]
+}

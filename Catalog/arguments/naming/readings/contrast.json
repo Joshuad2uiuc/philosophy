@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3a-728b-badd-b61c9a492a5b",
+  "title": "The actual holder of the role",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the description of Alexander’s teacher track Aristotle even in situations where someone else teaches Alexander?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Aristotle is the sole teacher at the chosen world. The rival teaches in the other world. Fixing the description at the first world keeps it aligned with the name even at the second."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At every world the name and this description give the same truth value in every test."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de59-730e-ba60-9a81fbe3a553",
+  "title": "Operation · Each beneficiary persists on enlargement, making double success available given isolated success.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§I, pp. 4–7 and §IV, pp. 21–23",
+      "role": "Compares division, reunion and varying psychological connections.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "pp. 14–15, n. 23",
+      "role": "Discusses Shoemaker’s quasi-memory proposal and the causal link to an earlier experience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79c9856b4d6",
+      "locator": "pp. 68–71",
+      "role": "Casey’s memory tests the role of autobiographical context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "pp. 5, 17 n. 28, 20–21",
+      "role": "Direct psychological connections include intentions for particular successor actions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational consequence. An existential witness keeps content and trace attached to one episode."
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "Memory B E X, recipients B, experiences E, participants X"
+    },
+    {
+      "role": "Vocabulary · quasi",
+      "claim": "B → Prop, apparent recollection with a lived, matching, transmitted experience"
+    },
+    {
+      "role": "Vocabulary · own",
+      "claim": "B → Prop, quasi plus identity with the original"
+    },
+    {
+      "role": "Vocabulary · same",
+      "claim": "Unit → B → Prop, proposed identity relation"
+    },
+    {
+      "role": "Vocabulary · IdentityReading",
+      "claim": "a relation realizable by identity of occupants assigned injectively at each stage"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "B → Prop, successful recipients"
+    },
+    {
+      "role": "Vocabulary · care",
+      "claim": "(B → Prop) → B → Prop, beneficiary relation"
+    },
+    {
+      "role": "Vocabulary · verdict",
+      "claim": "both qualify for concern and the resulting relation cannot represent identity"
+    },
+    {
+      "role": "Vocabulary · ties",
+      "claim": "B → E → Prop, family classifications match for everyone in this episode"
+    },
+    {
+      "role": "Vocabulary · rich",
+      "claim": "B → Prop, quasi witness and ties for that very episode"
+    },
+    {
+      "role": "Vocabulary · op",
+      "claim": "(B → Prop) → Memory B E X, memory evidence after surgery"
+    },
+    {
+      "role": "Vocabulary · qualified",
+      "claim": "operation, roster and recipient ↦ membership and rich status"
+    },
+    {
+      "role": "Meaning",
+      "claim": "PreservesEach means inclusion of beneficiary sets for nested rosters."
+    },
+    {
+      "role": "Premise",
+      "claim": "Earlier recipients retain appearances, causal links and classifications for each episode."
+    },
+    {
+      "role": "Premise",
+      "claim": "Concern iff qualified on that roster."
+    },
+    {
+      "role": "Test",
+      "claim": "The very same episode remains available."
+    },
+    {
+      "role": "Test",
+      "claim": "Psychological invariance does not prescribe the value rule."
+    },
+    {
+      "role": "Test",
+      "claim": "If adding a recipient destroys context, contextual concern has precisely the lone rule’s extension."
+    }
+  ]
+}

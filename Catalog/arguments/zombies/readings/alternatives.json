@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de66-7785-9f72-441466a8c8d8",
+  "title": "Can agreement with actual physical duplicates establish determination across all matching worlds?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2238bd7340",
+      "locator": "pp. 5–7, especially the first reply on pp. 5–6 and n. 15",
+      "role": "Challenges whether a dispositional duplicate counts as a full duplicate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One fixed property over minimal worlds sharing the actual roles, with equality of fillers."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A second filler can occur with and without experience while every actual duplicate agrees. Testing all experience-positive starting worlds against their matches suffices to detect every such failure."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A predicate on filler labels may be chosen using phenomenal facts. Its existence does not establish constitution."
+    }
+  ]
+}

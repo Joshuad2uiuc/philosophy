@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de8b-76af-9298-96d58f4aa697",
+  "title": "Allowed · A candidate reason remains iff an unfinished life admits a completing tail at cost below two.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eaee9f0e0c",
+      "locator": "§§124–126, also §§129–130 on pleasure",
+      "role": "Connects value to sensation and challenges fear of being dead.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0fb260f31d",
+      "locator": "pp. 74–75 and 77–80, especially pp. 78–79",
+      "role": "Locates the subject of possible deprivation and qualifies the symmetry with earlier birth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eb4b129039",
+      "locator": "2–3 and 18–20",
+      "role": "Addresses the limits and duration of pleasure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e8534f25d9",
+      "locator": "nn. 30 and 33",
+      "role": "Compares views of the time needed for completion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of finite lists. Strict value increase tests deprivation relative to one alternative."
+    },
+    {
+      "role": "Vocabulary · l",
+      "claim": "Life, nonempty finite list of integer scores"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "List Int, appended intervals"
+    },
+    {
+      "role": "Vocabulary · Loss",
+      "claim": "Ranking → Life → Life → Prop, the alternative ranks higher"
+    },
+    {
+      "role": "Vocabulary · noGain",
+      "claim": "no finite appended list improves the ranking"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, required duration"
+    },
+    {
+      "role": "Vocabulary · finished",
+      "claim": "Life → Prop, some contiguous run of k ones has occurred"
+    },
+    {
+      "role": "Vocabulary · prize",
+      "claim": "give a completed life 1 and any other life 0"
+    },
+    {
+      "role": "Vocabulary · cost",
+      "claim": "sum of negative magnitudes"
+    },
+    {
+      "role": "Vocabulary · net",
+      "claim": "twice the prize minus cost"
+    },
+    {
+      "role": "Vocabulary · allow",
+      "claim": "List Int → Prop, eligible continuation"
+    },
+    {
+      "role": "Vocabulary · reason",
+      "claim": "importance of the dead condition or a better admitted continuation"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use net and the proposed disjunctive reason test."
+    },
+    {
+      "role": "Premise",
+      "claim": "The experiential policy requires a simultaneous or later effect."
+    },
+    {
+      "role": "Test",
+      "claim": "An allowed and sufficiently cheap first completion is necessary and sufficient."
+    },
+    {
+      "role": "Test",
+      "claim": "Starting at [0], only the second of [1], [−1,1,1] and [−2,1,1] offers a net gain at duration two."
+    }
+  ]
+}

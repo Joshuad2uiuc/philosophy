@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de28-7358-92f9-23f34adabbfa",
+  "title": "Does banning the literal Curry sentence prevent a chosen false fact from being proved?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "pp. 700, 708, sentences (9)–(10)",
+      "role": "Strong Kleene evaluation permits an undefined Liar and indirect self-reference.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two named clauses, an independent Liar, two basic atoms, reusable assumptions and material conditional introduction."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An alias and a conditional can jointly prove the false atom. Redirect the alias to itself and neither atom follows, even with detachment and a Liar."
+    },
+    {
+      "role": "Limitation",
+      "claim": "This separates the two graphs for atomic targets. It gives no general criterion for indirect self-reference or a full account of implication."
+    }
+  ]
+}

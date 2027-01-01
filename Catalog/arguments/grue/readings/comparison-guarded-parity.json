@@ -1,0 +1,123 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4a-715c-8e21-2ff931f66b5a",
+  "title": "Comparison · Guarded parity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. III, pp. 73–75, 79–80",
+      "role": "Equal fit before the cutoff and reversed definitions challenge projection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef3bf1d4a48",
+      "locator": "pp. 4–5, 7–10",
+      "role": "Tests how new predicate names inherit credit and whether avoiding override suffices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. IV, pp. 100–101 and n. 11, 104–105, 108",
+      "role": "The emeruby example distinguishes conflicting forecasts from shared evidence. Unresolved rivals matter for projectibility.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d29ca5a5855",
+      "locator": "ch. 2, p. 101, exercise 5",
+      "role": "Invites scrutiny of projection by absence of override.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2f72ddc0b4",
+      "locator": "p. 14, S1–S3",
+      "role": "Supplies direct instance confirmation for the black raven.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a positive instance license projecting the specified law despite its rivals?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means presumptively projectible, never deductively true. Require support, no violation, unsettled instances and defeat of all eligible conflicting rivals. Use the longer-chain qualification in Goodman p. 101 n. 11. Lists are closed. Except where varied all candidates are eligible. In chains A, B, … only consecutive candidates conflict. Entrenchment increases strictly at each step in one predicate role with the other equal."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Disallow the candidate if an even maximal ascending hierarchy defeats it. Require every rival similarly defeated."
+    },
+    {
+      "role": "Test · only",
+      "claim": "A has a positive case, no violation, an outstanding instance and no rivals. Project A."
+    },
+    {
+      "role": "Answer · only",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · spent",
+      "claim": "A has positive cases only but all its instances have been checked. Project A."
+    },
+    {
+      "role": "Answer · spent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pair",
+      "claim": "An observed green emerald is green and grue. The two laws conflict over the fresh stone. Green has a more entrenched consequent. Project the grue law."
+    },
+    {
+      "role": "Answer · pair",
+      "claim": "no"
+    },
+    {
+      "role": "Test · choice",
+      "claim": "The same pair, with green better entrenched. Project the green law."
+    },
+    {
+      "role": "Answer · choice",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · tie",
+      "claim": "A black raven is a positive instance of black and of black-before-cutoff or white-after. Both rival laws have equal standing and conflict on an outstanding raven. Use the positive instance to license projecting black."
+    },
+    {
+      "role": "Answer · tie",
+      "claim": "no"
+    },
+    {
+      "role": "Test · raven",
+      "claim": "Keep the same rival predictions and observation but give black the more entrenched consequent. License projecting black."
+    },
+    {
+      "role": "Answer · raven",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · three",
+      "claim": "Three-member chain A, B, C. Project A."
+    },
+    {
+      "role": "Answer · three",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · four",
+      "claim": "Four-member chain A through D. Project A."
+    },
+    {
+      "role": "Answer · four",
+      "claim": "no"
+    },
+    {
+      "role": "Test · five",
+      "claim": "Five-member chain A through E. Project A."
+    },
+    {
+      "role": "Answer · five",
+      "claim": "yes"
+    }
+  ]
+}

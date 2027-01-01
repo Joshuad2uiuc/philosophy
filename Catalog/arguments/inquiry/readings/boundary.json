@@ -1,0 +1,57 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6e-7757-a418-361371f6d72d",
+  "title": "Can the boy pick out the line that doubles the area before learning its name?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "80d–81a, especially 80d–e",
+      "role": "Meno asks how to target inquiry and recognize a discovery.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "84d–85d, especially 85a–d",
+      "role": "The boy points to the diagonal and Socrates credits him with true opinions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "83e–84c",
+      "role": "Rejecting the three-foot side reveals ignorance before a solution is available.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "96d–98a, especially 97e–98a",
+      "role": "Distinguishes correct guidance from knowledge secured by an account.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c9cd710ccd",
+      "locator": "I.1–2, 71a1–71b25, especially 71a17–71b8",
+      "role": "A known universal applies to a newly recognized instance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245601334c71",
+      "locator": "ch. 3, pp. 77–126, abstract only",
+      "role": "Challenges the assumption that the diagonal first appears with its solution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite questioning, two presentations of a diagonal and a three-unit proposal, and a separate symmetry test with two correct diagonals."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two rejected guesses yield the word only with the diagonal already among the plan’s possible outputs. Even adding its name cannot locate the line across two rearranged displays. Recognizing opposite corners suffices in this test. The area argument separately depends on counting equal pieces."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model supplies a reliable corner check and area reports. Correct pointing leaves open who supplied the decisive idea and whether the boy can explain it."
+    }
+  ]
+}

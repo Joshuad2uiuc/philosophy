@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de52-751d-a400-181b9562222a",
+  "title": "Comparison · Doing one’s best",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cf5b3b1d5f",
+      "locator": "§IV, pp. 835–837 and nn. 2–3",
+      "role": "Black can guarantee Jones’s choice without intervening.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cefad2f105",
+      "locator": "pp. 4–5 and 10–12, Robustness and Tax Evasion",
+      "role": "Tests whether an effective alternative must be recognizable as a way out of blame.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3060290682",
+      "locator": "pp. 12–14, 17–19, especially p. 19 after n. 15",
+      "role": "Tests whether the best available moral step counts as an alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the case supply a counterexample to the claim that direct blame for this wrongful decision requires a morally significant alternative?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires a granted actual attribution preserved with the device and no qualifying alternative among those specified. No withholds the counterexample. Unless varied, the decision is made for the agent’s own reasons, the device is silent in actuality, and blame is granted. A voluntary route understood to avoid blame counts against the counterexample. Require a change bearing on blame for the wrongful decision under discussion, even when an alternative exists for another omission."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Also count exempting voluntary efforts directed at the right choice when they are the best available and the right choice itself is inaccessible."
+    },
+    {
+      "role": "Test · black",
+      "claim": "No other decision is accessible. A possible involuntary blush would trigger early control, ensuring the same decision and deed. Establish the counterexample."
+    },
+    {
+      "role": "Answer · black",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · late",
+      "claim": "Black can secure only the deed. Jones can knowingly decide to refrain and thereby be blameless for the resulting forced deed. Establish the counterexample."
+    },
+    {
+      "role": "Answer · late",
+      "claim": "no"
+    },
+    {
+      "role": "Test · modes",
+      "claim": "Jones can knowingly choose between two equally culpable means to carry out the same wrong. This changes the detailed decision, with no exemption or reduction of blame. Establish the counterexample concerning the shared wrong."
+    },
+    {
+      "role": "Answer · modes",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · noCredit",
+      "claim": "Black is silent and the decision guaranteed, but there is no basis here for attributing blame independently of the guarantee. Establish the counterexample."
+    },
+    {
+      "role": "Answer · noCredit",
+      "claim": "no"
+    },
+    {
+      "role": "Test · cup",
+      "claim": "A voluntary sip from a second cup would unknowingly disable tax planning and prevent the wrongful decision. Nothing about the choice of drink bears on the reasons governing the decision. Establish the counterexample."
+    },
+    {
+      "role": "Answer · cup",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · attention",
+      "claim": "In Tax Evasion attention to acknowledged moral reasons would activate hidden control and remove blame for the decision while leaving its content unchanged. This voluntary attention is the best ethically relevant step available. Joe has no reason to expect exemption. Establish the counterexample."
+    },
+    {
+      "role": "Answer · attention",
+      "claim": "no"
+    },
+    {
+      "role": "Test · informed",
+      "claim": "As in attention but the agent understands that by attending, compulsion would follow and would innocently excuse the decision. Grant exemption without earlier fault. Establish the counterexample."
+    },
+    {
+      "role": "Answer · informed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · anxiety",
+      "claim": "Moya’s Drowning Boy D. Only taking the rescue reasons seriously is a voluntary morally directed route open to the agent. It would trigger an unforeseen anxiety attack preventing the decision against rescue. He does not expect exemption. Establish the counterexample."
+    },
+    {
+      "role": "Answer · anxiety",
+      "claim": "no"
+    }
+  ]
+}

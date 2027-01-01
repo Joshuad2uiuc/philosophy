@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1a-7321-a9e5-d2b5619cd035",
+  "title": "Revision · Retargeted",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "XVI §§60, 62",
+      "role": "Separates inferring an impression from reporting one directly after training.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The report needs a reliable route understood by the subject and must answer to the right fact."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The object seen externally is always the target of an immediate report."
+    },
+    {
+      "role": "Change",
+      "claim": "Reuse the broad rule with the episode as target and no recalled correction."
+    },
+    {
+      "role": "Test · trained",
+      "claim": "An impression of a red triangle occurs without an external triangle. The trained observer reliably responds to this impression itself, understands this capacity and correctly reports the impression. License an immediate report of an impression."
+    },
+    {
+      "role": "Answer · trained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · theory",
+      "claim": "The same impression occurs without a triangle. The observer can justify a correct claim about the impression only by reasoning from signs within the theory. License the same claim as an immediate report."
+    },
+    {
+      "role": "Answer · theory",
+      "claim": "yes"
+    }
+  ]
+}

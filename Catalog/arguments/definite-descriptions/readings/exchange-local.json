@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de34-768f-97d1-b0eb2aafc585",
+  "title": "Local · Can restriction reproduce direct replies?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "§III, pp. 330–331",
+      "role": "A missing king can prompt rejection of the presupposition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d65e85d2828",
+      "locator": "Smith’s murderer and the subsequent martini question",
+      "role": "A mistaken description can guide identification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eda5a88a64d",
+      "locator": "§1, example (1) and p. 266",
+      "role": "The man meant and the man satisfying the description can receive opposite verdicts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over people and predicates."
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "intended person"
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "tested predicate"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "descriptive condition"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "filter on persons"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require T(F∩C,G) iff G(a) and T(F∩C,¬G) iff ¬G(a)."
+    },
+    {
+      "role": "Premise",
+      "claim": "C is the same for both polarities."
+    },
+    {
+      "role": "Test",
+      "claim": "The match is also necessary."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both constant traits work while happiness fails."
+    },
+    {
+      "role": "Test",
+      "claim": "A singleton restriction suffices if the target qualifies."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de83-72b9-86b0-f50e20387162",
+  "title": "Jonah · Derive the prediction under a settled trigger and test what survives when it is open.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a91534cc9d5",
+      "locator": "Q. I, objection 8 and reply, p. 44, assumptions 3 and 5–6, pp. 46–48 and n. 45",
+      "role": "Separates certain knowledge and conditional revelation from necessity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed699179384a",
+      "locator": "Discussion of Adams and Fischer on Ockhamism",
+      "role": "Questions whether a past record fixes its future implications.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Material implication at each live history specifies compliance with a warning."
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "type of complete histories"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "subset of H sharing the record through date t with selected h"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "H → Bool giving whether the battle occurs"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "H → Bool for a verdict’s content"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "H → Bool for the condition under which d applies"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A reliable conditional requires p(k) = d(k) only when c(k) holds at live k."
+    },
+    {
+      "role": "Premise",
+      "claim": "The disclosed d is fixed on L."
+    },
+    {
+      "role": "Premise",
+      "claim": "The conditional is reliable."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test whether c must hold throughout L."
+    },
+    {
+      "role": "Test",
+      "claim": "Agreement on d and universal activity suffice with accuracy restricted to L and the trigger."
+    }
+  ]
+}

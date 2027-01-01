@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deae-744e-bf76-b9f43f5858f1",
+  "title": "One possible synthesis",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If each pair of representations can be thought together, must one subject be able to combine them all?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some subject can take up all representations together in a single possible act. Any subject with access to every representation, even in separate acts, is that same subject."
+    }
+  ]
+}

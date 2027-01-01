@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de88-77cb-a1e9-8e30aab2d29a",
+  "title": "When does possible deprivation survive every nonempty narrowing of the available futures?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eaee9f0e0c",
+      "locator": "§§124–126, also §§129–130 on pleasure",
+      "role": "Connects value to sensation and challenges fear of being dead.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0fb260f31d",
+      "locator": "pp. 74–75 and 77–80, especially pp. 78–79",
+      "role": "Locates the subject of possible deprivation and qualifies the symmetry with earlier birth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite scored tails attached to one life, total value, arbitrary nonempty restrictions."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Exactly when the initial family is nonempty and each permitted continuation adds strictly positive total value. A mixed family can lose its sole gain."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Admissibility is supplied externally. Neither identity through injury nor the historical choice of comparison rule is settled."
+    }
+  ]
+}

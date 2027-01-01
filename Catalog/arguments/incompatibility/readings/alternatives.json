@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de22-7358-9c76-b36c16fad9c3",
+  "title": "Can one restrict auxiliary challenges to finite sets?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "ch. 5, p. 128 and Appendix 1, pp. 141–142, n. 12 and §1.2",
+      "role": "Introduces conjunction and tests consequence against auxiliary sets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "Appendix 1, pp. 142, 148 and §5",
+      "role": "Raises the scope of context tests and preservation of old inferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Single conclusions, arbitrary premises. Finite challenges may have unbounded size."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Persistence and finite witnesses for newly created clashes suffice. With persistence alone, even the empty premise list can appear to entail zero in every finite test and fail on the positive integers."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The sufficient condition has no converse here. It gives no terminating decision procedure."
+    }
+  ]
+}

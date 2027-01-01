@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7e-7701-8d55-d5c02154e30c",
+  "title": "Mix · Determine exactly when opposition rules out every overlap across stable, answered definitions.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.3–4, 1005b19–22 and 1006a28–1006b34",
+      "role": "Fixes the respect of predication and argues from the definition of human to exclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c5332db7c7",
+      "locator": "Chs. 6–7, 17a25–37 and 17b16–37, including Socrates",
+      "role": "Distinguishes singular and quantified oppositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0347b78688",
+      "locator": "§2",
+      "role": "Questions identifying denial of a universal with a particular negative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning about independent support bits. The object language can have conflicts and gaps."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "cases"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "accessibility relation on cases"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "definition with independent affirmative and negative support bits"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "predicate matching d"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "family of admissible sets of cases"
+    },
+    {
+      "role": "Vocabulary · S",
+      "claim": "a member of F"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A and E respectively require every member of S to have affirmative and negative support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "I and O respectively require some affirmative and some negative witness in S."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Opposition forbids A with O, and E with I, for every admissible S."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each case has at least one sign."
+    },
+    {
+      "role": "Premise",
+      "claim": "Affirmation persists along r."
+    },
+    {
+      "role": "Premise",
+      "claim": "Apply both opposition tests to every member of F."
+    },
+    {
+      "role": "Test",
+      "claim": "Uniform exclusion fails exactly if a persistent affirmative region contains x and every allowed group through x includes someone outside the region and someone else inside it."
+    }
+  ]
+}

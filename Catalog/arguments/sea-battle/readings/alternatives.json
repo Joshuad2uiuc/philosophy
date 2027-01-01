@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de82-73bd-8a52-2a0ccc15d831",
+  "title": "When can selected futures test all predictions in a dated vocabulary?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b7229c4d7f",
+      "locator": "§1, discussions of Aristotle 19a23 and Boethius’s second commentary",
+      "role": "Surveys rival readings of future truth and determinacy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A tested actual history, shared past, observations with decidable equality and every Boolean question about their values."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Covering each live observable value is necessary and sufficient for every Boolean question about that observation. Covering order and outcome separately misses a false necessity of agreement. Adding a disagreement exposes it."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Exactness is relative to the stated vocabulary. Assigning more weight to one outcome leaves both alternatives possible."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de81-70a6-9eae-686dd98aefb8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c17309fa29",
+      "locator": "Ch. 10, 12a26–12b5 and 13a",
+      "role": "Requires a suitable subject and stage of life for blindness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Given an answer to an affirmative and negative pair, test when exclusion suffices to secure exactly one supported alternative."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the identification of the privative term blind with the simple denial of sight. Keep possession of sight contingent."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use privation for a supported absence where possession is due, withhold it under contrary affirmative support."
+    },
+    {
+      "role": "Effect",
+      "claim": "A negative answer before that stage leaves both alternatives unsupported. The new exclusion does not establish general consistency."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The treatment of conflicting support gives priority to possession. Actual absence needs a further account of truth."
+    }
+  ]
+}

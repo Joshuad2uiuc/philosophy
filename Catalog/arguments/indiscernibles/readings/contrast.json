@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea0-77b6-9cb6-c2cf6084b600",
+  "title": "Weak discernibility by distance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee778418af3",
+      "locator": "Manuscript pp. 22–23, Black’s spheres",
+      "role": "Defines weak discernibility by a relation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can distance show that there are two spheres even if no description singles either one out?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Swapping both spheres preserves all tests. Holding one position fixed while changing the other can reduce the distance from two miles to zero."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "If replacing one sphere by another in a single variable preserves every formula under every assignment, the spheres are identical. The spheres still agree on all formulas when every free variable points to the same sphere. A symmetric relation holds between them that holds of neither sphere to itself."
+    }
+  ]
+}

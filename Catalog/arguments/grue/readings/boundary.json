@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de46-7556-a11a-5c5b85294528",
+  "title": "Can a learner treat green and grue symmetrically and still settle on a complete history?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. III, pp. 73–75, 79–80",
+      "role": "Equal fit before the cutoff and reversed definitions challenge projection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c804c6e3ab",
+      "locator": "§§3–5, pp. 4–5, 7–8, Definition 2 and Proposition 11",
+      "role": "Compares eventual learning of a sequence with constraints on changes of hypothesis.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Causal learners either offer a whole binary history or abstain. The target class is all green or one permanent switch to blue. The witness also learns every history obtained by one recoding of that class."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes exactly when the permitted cutoffs have a common upper bound. The learner can withhold a conjecture until the first observation beyond that bound, then project the latest color. Unbounded cutoffs prevent convergence even if neutrality applies only between admissible histories and success is required only on endless green."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Waiting incurs no revision cost here. The neutrality condition is an interpretive test and supplies no account of entrenchment."
+    }
+  ]
+}

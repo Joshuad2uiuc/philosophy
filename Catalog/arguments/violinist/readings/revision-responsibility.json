@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de65-76b0-9bcc-f128627b85da",
+  "title": "Revision · Responsibility",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§2, Smith’s coat",
+      "role": "Tests duties of a third party charged with securing rights.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Needs and feasible ways to help matter. A duty to secure an outcome and a claim on a particular person's service are separate questions."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The person who controls aid need not own the resource or be the sole potential helper. No helper created the danger or personally promised aid."
+    },
+    {
+      "role": "Change",
+      "claim": "Also count culpably creating dependence or injury."
+    },
+    {
+      "role": "Test · office",
+      "claim": "Smith owns the coat Jones is using. Both need it. The coat remains unrestored. This agent is charged with protecting Smith's rights in the case. A capable bystander could also act but has made no arrangement. Intervention requires substantial effort. This agent must see to the recovery of the coat."
+    },
+    {
+      "role": "Answer · office",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bystander",
+      "claim": "Same coat, title, unmet need and feasible intervention. Assess the bystander without that office. The bystander can decline to lay hands on Jones. The responsible agent remains available. This agent must see to the recovery of the coat."
+    },
+    {
+      "role": "Answer · bystander",
+      "claim": "no"
+    }
+  ]
+}

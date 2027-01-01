@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3d-759c-92ab-6f3c05e80c8e",
+  "title": "Comparison · Index at each use",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ede74853f5f",
+      "locator": "pp. 344–345, n. 10",
+      "role": "Tests whether modal agreement carries over to beliefs about Aristotle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Can a description replace Aristotle for the inference at issue?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes licenses substitution across all alternatives in the specified use. Distinguish one utterance across worlds from a rule across contexts and an attribution of belief. Require the relevant presentation to be available in the belief case."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Reset actuality on each utterance and transfer attributions by bearer."
+    },
+    {
+      "role": "Test · infant",
+      "claim": "A alone teaches in the utterance world. Elsewhere A dies in infancy and B teaches. Both are evaluated. Replace the name for A throughout by the unmodified teacher description."
+    },
+    {
+      "role": "Answer · infant",
+      "claim": "no"
+    },
+    {
+      "role": "Test · actual",
+      "claim": "Same worlds. Fix the teacher at the utterance world, where A alone teaches. Replace the name by the actual teacher throughout this evaluation."
+    },
+    {
+      "role": "Answer · actual",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · steady",
+      "claim": "A alone teaches at every evaluated world. Replace the name by the ordinary teacher description on these alternatives."
+    },
+    {
+      "role": "Answer · steady",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · wrong",
+      "claim": "B alone teaches at the utterance world. A remains the inherited bearer. Replace the name by the actual teacher throughout this evaluation."
+    },
+    {
+      "role": "Answer · wrong",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tokens",
+      "claim": "Two contexts preserve inherited bearer A. The unique teacher is A at the first and B at the second. Use actual teacher as a uniform naming rule across both utterances."
+    },
+    {
+      "role": "Answer · tokens",
+      "claim": "no"
+    },
+    {
+      "role": "Test · renew",
+      "claim": "Each context introduces a name afresh for its teacher, A then B. Each retains that bearer in modal evaluation. Use actual teacher for these local stipulations across contexts."
+    },
+    {
+      "role": "Answer · renew",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · remote",
+      "claim": "A is the actual teacher. Modal profiles coincide. In another world a believer judges A a philosopher but lacks access to the original actual state. Carry the attribution to the proposition involving the original actual teacher."
+    },
+    {
+      "role": "Answer · remote",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · connected",
+      "claim": "Same modal match. The believer knows the original actual state, identifies its teacher with A and endorses the philosophical attribution in both presentations. License that substitution for this believer."
+    },
+    {
+      "role": "Answer · connected",
+      "claim": "yes"
+    }
+  ]
+}

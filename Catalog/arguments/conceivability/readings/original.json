@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9a-70b2-ac2d-3e3755ec7e79",
+  "title": "Unsurpassable in thought",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does describing something greater than every actual rival give us a candidate no conceivable rival can surpass?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some maximal eligible candidate is actual."
+    }
+  ]
+}

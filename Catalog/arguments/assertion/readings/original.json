@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0f-75ac-9449-42c6a1948506",
+  "title": "Interpretation in use",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a carpenter’s tool choices and reports always agree, can we tell which supports the other?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Handling has priority when both modes yield the correct answer for every job while linked and only handling still does so when the link is cut. No test using only the decisions attainable while linked can identify handling priority correctly for every set of correct starting decisions."
+    }
+  ]
+}

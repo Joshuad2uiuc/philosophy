@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de87-731d-902b-81fe847623ff",
+  "title": "Revision · Truth on the course",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d338e7a3c88",
+      "locator": "§VI, pp. 334–335",
+      "role": "Tests when Jake can defend a prediction against a challenge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the same claim through assessment, judging necessity by the histories then live. Test what absence of a positive truth verdict licenses in a challenge."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the inference from a missing positive truth verdict directly to an obligation to withdraw a challenged prediction."
+    },
+    {
+      "role": "Change",
+      "claim": "Require withdrawal without positive truth along this course."
+    },
+    {
+      "role": "Test · proof",
+      "claim": "At utterance the battle is open and will in fact take place. A proper challenger conclusively demonstrates the present openness of the event. Require Jake to withdraw the positive prediction under the proposed norm of assertion."
+    },
+    {
+      "role": "Answer · proof",
+      "claim": "no"
+    },
+    {
+      "role": "Test · rumor",
+      "claim": "The same future and the same open moment. A reasonable challenger doubts that the fleet has even sailed. Jake produces the accepted sailing log, meeting this lesser challenge. No proof of openness is offered. Require Jake to withdraw the prediction under the proposed norm."
+    },
+    {
+      "role": "Answer · rumor",
+      "claim": "no"
+    }
+  ]
+}

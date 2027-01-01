@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dead-74a6-9f7a-af6b32eb1af1",
+  "title": "Revision · Independent alarm",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.16–19 and 10.30–31",
+      "role": "Describes wonder, rumour and the influence of a receptive audience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the comparison between event and error after hearing unanimous reports, with every witness equally reliable alone."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the assumption that distinct noncopied reports must be independent once we condition on occurrence or nonoccurrence."
+    },
+    {
+      "role": "Change",
+      "claim": "Use the earlier product channel and compare conditional alarms with the prior."
+    },
+    {
+      "role": "Test · private",
+      "claim": "Prior odds 1 to 95. Given the event three witnesses independently report yes at nine tenths. Without it, nineteen occasions in twenty give independent alarm rates of one tenth. The remaining occasion synchronizes responses through shared enthusiasm with all yes one tenth of the time. We hear all yes. Give the event a strict posterior majority."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · crowd",
+      "claim": "Same individual rates, hit process and observations. Without the event, half the occasions follow independent reporting and half have synchronized responses to common enthusiasm. The synchronized round is unanimously positive one time in ten. Give the event a strict posterior majority."
+    },
+    {
+      "role": "Answer · crowd",
+      "claim": "yes"
+    }
+  ]
+}

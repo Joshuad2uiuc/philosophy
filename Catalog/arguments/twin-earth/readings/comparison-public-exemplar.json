@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de43-752a-9459-dd28b64b7480",
+  "title": "Comparison · Public exemplar",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 226–228, reprint pp. 12–15",
+      "role": "Divides linguistic labor while withholding water experts from the 1750 case.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24675c83e8be",
+      "locator": "Manuscript pp. 22–24",
+      "role": "Separates semantic deference from reliance on a current expert judgment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Two internally alike ordinary speakers apply the term to the same chemical kind across test worlds."
+    },
+    {
+      "role": "Standard",
+      "claim": "Ask whether equality or inequality, as requested in each inference, follows for every completion of the given facts. Both kinds occur in a common test world. A and B are distinct. An ordinary kind term follows the community’s established paradigm. In the absence of experts, take the familiar local samples as the paradigms. No means that the requested inference may fail."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Use the kind exemplified by the governing community even under a mistaken assay. In an expert-free practice use local paradigms."
+    },
+    {
+      "role": "Test · water",
+      "claim": "In 1750 the ordinary paradigms are A and B respectively. Neither community has experts. The extensions differ."
+    },
+    {
+      "role": "Answer · water",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · appearance",
+      "claim": "The same expert-free 1750 cases. The liquids look identical. The extensions coincide."
+    },
+    {
+      "role": "Answer · appearance",
+      "claim": "no"
+    },
+    {
+      "role": "Test · equal",
+      "claim": "Two expert-free communities have different samples of kind A. The extensions coincide."
+    },
+    {
+      "role": "Answer · equal",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · metals",
+      "claim": "Both speakers handle A most often. They defer to different trades with paradigms A and B and corresponding official reports A and B. The extensions differ."
+    },
+    {
+      "role": "Answer · metals",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · error",
+      "claim": "In a trade two local stocks and their respective public paradigms are A and B. Both authorized labs nevertheless issue classification A for their own standard. The extensions coincide."
+    },
+    {
+      "role": "Answer · error",
+      "claim": "no"
+    },
+    {
+      "role": "Test · missed",
+      "claim": "The same trades, standards and reports as in error. The extensions differ."
+    },
+    {
+      "role": "Answer · missed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · uncertain",
+      "claim": "Both speakers handle A. One defers to lab 1. The other could defer to lab 1 or 2. Both labs report A but their paradigms are A and B. The extensions coincide."
+    },
+    {
+      "role": "Answer · uncertain",
+      "claim": "no"
+    },
+    {
+      "role": "Test · agreement",
+      "claim": "The two speakers have local stocks A and B. Their two possible labs both use and report A. Neither allegiance is specified. The extensions coincide."
+    },
+    {
+      "role": "Answer · agreement",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de45-7050-812c-59746edd692c",
+  "title": "Learning the whole sequence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c804c6e3ab",
+      "locator": "§§3–5, pp. 4–5, 7–8, Definition 2 and Proposition 11",
+      "role": "Compares eventual learning of a sequence with constraints on changes of hypothesis.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Should a rule for predicting an emerald’s colour be neutral between green and grue now, or judged by what it eventually learns?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Each sequence eventually settles on one colour, so after observing that stable colour the first rule gets the entire sequence right from then on. On endlessly green stones the second rule misses the very next stone at every stage."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Both rules use only observed colours. Starting with green and continuing the latest colour eventually identifies every allowed sequence. Always forecasting blue for the unseen stones fails on this class."
+    }
+  ]
+}

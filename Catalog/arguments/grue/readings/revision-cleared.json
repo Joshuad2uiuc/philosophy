@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4c-72c6-88f4-1b3e7e9ff4a9",
+  "title": "Revision · Cleared",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. IV, pp. 100–101 and n. 11, 104–105, 108",
+      "role": "The emeruby example distinguishes conflicting forecasts from shared evidence. Unresolved rivals matter for projectibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "An eligible hypothesis can be projected when its live conflicts have been removed."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The conflict relation is independently supplied on a fixed domain of emeralds."
+    },
+    {
+      "role": "Change",
+      "claim": "Also require every eligible conflict to be overridden."
+    },
+    {
+      "role": "Test · ruby",
+      "claim": "At t, examined emeralds are green and examined rubies red. Both samples are nonempty. H7 about red rubies outranks H6 about green emerubies. Only those laws compete over an unexamined ruby. Project red of that ruby."
+    },
+    {
+      "role": "Answer · ruby",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · sapphire",
+      "claim": "No ruby has been examined. Green emeralds and blue sapphires have been examined. The two corresponding hybrid laws have equal standing and alone predict colors of one unexamined ruby. Project green of that ruby from H6."
+    },
+    {
+      "role": "Answer · sapphire",
+      "claim": "no"
+    }
+  ]
+}

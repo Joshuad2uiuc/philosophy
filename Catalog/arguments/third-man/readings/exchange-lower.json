@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de77-7424-a873-c82d876d22d7",
+  "title": "Lower · Can a cumulative tower coexist with a primary?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132a1–b2",
+      "role": "The enlarged survey includes Largeness with the large particulars.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242a1f180524",
+      "locator": "X 596a–597d, especially 597c",
+      "role": "The additional Bed challenges the status of two supposed originals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b8ca559c83",
+      "locator": "§2, pp. 223–224",
+      "role": "Imperfection distinguishes a copy from the primary Form.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245fa7c73163",
+      "locator": "pp. 469–470, especially n. 36",
+      "role": "Analyzes the fourth Bed and restrictions on what counts as a Form.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic with finite surveys. Choice assembles successive answers into an infinite sequence."
+    },
+    {
+      "role": "Vocabulary · large : X → Prop",
+      "claim": "Eligible for a survey."
+    },
+    {
+      "role": "Vocabulary · form : X → Prop",
+      "claim": "Explanatory object for the predicate at issue."
+    },
+    {
+      "role": "Vocabulary · partakes : X → X → Prop",
+      "claim": "The first item depends on the second for this character."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A primary is a Form participating in no distinct Form."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A shared answer is a Form in which all the surveyed items participate."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two distinct eligible items. No Form participates in itself."
+    },
+    {
+      "role": "Premise",
+      "claim": "An eligible Form answers each finite eligible plurality."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test a primary outside eligibility with only the two-primary rule."
+    },
+    {
+      "role": "Test",
+      "claim": "A tower then retains both original participants."
+    },
+    {
+      "role": "Test",
+      "claim": "The sum of the indices plus two supplies one."
+    },
+    {
+      "role": "Test",
+      "claim": "An unnumbered primary covers all ordinary items. Numbered Forms continue the ascent. The mixed rule fails."
+    }
+  ]
+}

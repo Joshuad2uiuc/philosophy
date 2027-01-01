@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea5-7145-97e3-cad5134d6387",
+  "title": "Revision · Fixed witness",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9fdd02bb9b",
+      "locator": "Draft pp. 4–6, Theorems 1–4, especially (7)–(9), and published proof of Theorem 4",
+      "role": "Supplies the finite results and the contested example with shared chain starts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Use a finite formula with one object position. The witnesses are actual objects. Equality and names are absent."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The domain is finite, so distinguishing a witness from each opponent separately always permits one description ruling them all out."
+    },
+    {
+      "role": "Change",
+      "claim": "Hold one witness fixed"
+    },
+    {
+      "role": "Test · shared",
+      "claim": "Only Castor and Pollux see anything. Both see the same finite chain starts. Only Castor sees an additional infinite chain start. There are no other sight edges. A finite unary description distinguishes Castor from Pollux."
+    },
+    {
+      "role": "Answer · shared",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · private",
+      "claim": "Each sees separate copies of every finite initial segment of a sequence of marks. Castor alone sees one further object carrying every mark. Only sight, the marks and role distinctions are available. A finite unary description distinguishes Castor from Pollux."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9a-70b2-ac2d-3e404ee6482c",
+  "title": "Does answering every finite comparison supply one unsurpassable candidate?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44acd7a8a5b0",
+      "locator": "Gaunilo §§2–6 and Reply III, V, VIII–IX",
+      "role": "Presses the lost island comparison and distinguishes actual rivals from conceivable ones.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bbed9032e8",
+      "locator": "IV, opening comparison of natures",
+      "role": "Motivates the question of a single unsurpassable candidate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite rival lists, a fixed menu of possible replies, and a separate three-candidate test of the move from reductio to actuality."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An island can outrank each finite list by changing from list to list. Restrict the answers to a fixed finite menu and classical reasoning recovers a maximal candidate. The archived improvement premises then yield its actuality."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A finite hierarchy of natures need not supply a finite menu of bearers. Constructively the unrestricted move from the archived premises to affirmation has the force of double-negation elimination."
+    }
+  ]
+}

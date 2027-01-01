@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3c-75fb-b3fe-52f0b935c2f3",
+  "title": "Fix · Can a cluster be rigidified at one or more contexts?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3f4afdf1ba",
+      "locator": "pp. 170–172",
+      "role": "A disjunction of descriptive conditions offers a rival to single-role identification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Contextual actualization and modal evaluation."
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "world treated as actual"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "test of profiles"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "same bearer across contexts"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Take the sole person passing Q at c into every world."
+    },
+    {
+      "role": "Premise",
+      "claim": "Hold c fixed through modal evaluation."
+    },
+    {
+      "role": "Test",
+      "claim": "The actual sole achiever can remain the denotation."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Even an arbitrary fixed test fails in the swap."
+    }
+  ]
+}

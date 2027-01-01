@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de07-77f5-a568-2100d46852e5",
+  "title": "Can the lord depend on a worker’s service while being indifferent to the worker’s approval?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§4.2, especially pp. 14–15",
+      "role": "Distinguishes command of a worker from enjoyment of goods.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two tasks, two workers and one claimant. Each worker can perform one task at a time. The general intervention comparison uses arbitrary groups."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Compelled specialists can be individually indispensable even when withdrawing assent changes nothing. Giving both workers both skills removes individual dependence for sequential requests but leaves it for simultaneous tasks. Free peers can supply the same services."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An affirmative response plus competence is assumed to deliver the requested service. This does not establish what would satisfy the lord."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de33-748e-8006-4ad2d6fa227d",
+  "title": "A failed attempt to refer",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "§III, pp. 330–331",
+      "role": "A missing king can prompt rejection of the presupposition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When France has no king, what does denying that its king is bald commit a speaker to?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Two candidates both meet the description, but only one is bald. The verdict is undefined, as it is with no candidate. Keeping only the bald candidate makes the verdict true. Keeping only the other makes it false."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The verdict is true exactly when there is a unique F and it is G, false exactly when there is a unique F and it lacks G, and undefined exactly when there is no unique F."
+    }
+  ]
+}

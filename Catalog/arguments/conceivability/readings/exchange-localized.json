@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9c-724f-968f-b101e6c2a017",
+  "title": "Localized · The chosen maximal candidate x is actual.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44acd7a8a5b0",
+      "locator": "Gaunilo §§2–6 and Reply III, V, VIII–IX",
+      "role": "Presses the lost island comparison and distinguishes actual rivals from conceivable ones.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628",
+      "role": "Separates the content of a concept from the gain to its owner.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244d62f4d444",
+      "locator": "§I",
+      "role": "Focuses the counterfactual on this being.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed330cf1de4f",
+      "locator": "pp. 352–355",
+      "role": "Examines presuppositions of the comparison with actual existence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of presentations with separate predicates for conceivability and actuality."
+    },
+    {
+      "role": "Vocabulary · c : A → P → Prop",
+      "claim": "Object determinations presented."
+    },
+    {
+      "role": "Vocabulary · greater : A → A → Prop",
+      "claim": "Strict superiority of first over second."
+    },
+    {
+      "role": "Vocabulary · asReal : A → A → Prop",
+      "claim": "Second presents the first as real."
+    },
+    {
+      "role": "Vocabulary · actual : A → Prop",
+      "claim": "Reality, independent of being presented as real."
+    },
+    {
+      "role": "Vocabulary · now, would : A → Nat",
+      "claim": "Present and counterfactual scores."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Eligible means conceived in the required class. A maximal eligible item has no eligible superior."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Transport converts a higher counterfactual score for any eligible as-real presentation of x into strict superiority over x in the original comparison."
+    },
+    {
+      "role": "Premise",
+      "claim": "x is maximal."
+    },
+    {
+      "role": "Premise",
+      "claim": "Were x unreal, there would be an eligible as-real presentation with higher counterfactual than current score."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test transport."
+    },
+    {
+      "role": "Test",
+      "claim": "Transport gives the forbidden superior under the supposition of nonactuality."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "An unreal maximum could add 100 to actual holdings if realized. That does not distinguish the ranked presentations."
+    },
+    {
+      "role": "Test",
+      "claim": "A stipulated actual maximum and an unreal one tie. The local conditional has false antecedent."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de28-7358-92f9-23f8189f8cd1",
+  "title": "Can a report that the Liar lacks truth be asserted as its own internal negation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "Concluding discussion of the stronger metalanguage, PDF p. 26",
+      "role": "Locates a report of a gap outside the object language.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A Liar and a sentence affirming its own truth in the frozen language with independent positive and negative support."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Importing an external absence report as an internal negation already requires at least one sign. That selects both signs for the Liar. An exact equivalence also excludes the double sign and leaves no solution."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The absence report uses ordinary negation outside the language. The test does not interpret a speech act of rejection."
+    }
+  ]
+}

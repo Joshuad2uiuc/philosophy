@@ -1,0 +1,93 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de58-753b-9cae-85bc5032fe82",
+  "title": "Self · Direct concern for the personally qualified roster admits an identity interpretation.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§I, pp. 4–7 and §IV, pp. 21–23",
+      "role": "Compares division, reunion and varying psychological connections.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "pp. 14–15, n. 23",
+      "role": "Discusses Shoemaker’s quasi-memory proposal and the causal link to an earlier experience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79c9856b4d6",
+      "locator": "pp. 68–71",
+      "role": "Casey’s memory tests the role of autobiographical context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "pp. 5, 17 n. 28, 20–21",
+      "role": "Direct psychological connections include intentions for particular successor actions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational consequence. An existential witness keeps content and trace attached to one episode."
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "Memory B E X, recipients B, experiences E, participants X"
+    },
+    {
+      "role": "Vocabulary · quasi",
+      "claim": "B → Prop, apparent recollection with a lived, matching, transmitted experience"
+    },
+    {
+      "role": "Vocabulary · own",
+      "claim": "B → Prop, quasi plus identity with the original"
+    },
+    {
+      "role": "Vocabulary · same",
+      "claim": "Unit → B → Prop, proposed identity relation"
+    },
+    {
+      "role": "Vocabulary · IdentityReading",
+      "claim": "a relation realizable by identity of occupants assigned injectively at each stage"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "B → Prop, successful recipients"
+    },
+    {
+      "role": "Vocabulary · care",
+      "claim": "(B → Prop) → B → Prop, beneficiary relation"
+    },
+    {
+      "role": "Vocabulary · verdict",
+      "claim": "both qualify for concern and the resulting relation cannot represent identity"
+    },
+    {
+      "role": "Vocabulary · ties",
+      "claim": "B → E → Prop, family classifications match for everyone in this episode"
+    },
+    {
+      "role": "Vocabulary · rich",
+      "claim": "B → Prop, quasi witness and ties for that very episode"
+    },
+    {
+      "role": "Vocabulary · father",
+      "claim": "B → X → Prop, actual fatherhood in the new situation"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each rich recipient must actually father every recalled family member in this example."
+    },
+    {
+      "role": "Premise",
+      "claim": "At most one recipient fathers the specified child. Both have the full visit representation."
+    },
+    {
+      "role": "Test",
+      "claim": "Unique fatherhood bars two distinct qualifiers. The proof permits an empty roster."
+    }
+  ]
+}

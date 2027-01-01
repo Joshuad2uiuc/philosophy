@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de41-7583-ab43-c76bb2d1ea19",
+  "title": "Kinds · When can equality of labels reproduce every eligible judgment?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 234–235, Indexicality and Rigidity, reprint p. 19",
+      "role": "Considers a common meaning with extension supplied by context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9ec5260130",
+      "locator": "pp. 249–250",
+      "role": "Questions which shared properties matter for sameness of kind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Extensional equality of sets and existential quantification over classifiers."
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "eligible samples"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "standard and specimen acceptance relation"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "specimen to label"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require L(x,z) iff k(x)=k(z) whenever x is eligible."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every eligible x accepts itself."
+    },
+    {
+      "role": "Test",
+      "claim": "This condition also suffices using profiles of acceptance as labels."
+    }
+  ]
+}

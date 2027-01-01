@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-de10-754b-bd9a-20e59418f9f5",
+  "title": "Every strict pair can be detected exactly with full limit coverage.",
+  "reading": "01a2cf62-de10-754b-bd9a-20e3c8c8a382",
+  "declaration": "Philosophy.Arguments.Assertion.Exchange.detect_all"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de93-753d-843b-7f843aec1d16",
+  "title": "A name grounded in parts",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a person be real and distinct from the five aggregates while depending on them?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "In every variant the conventional account supports the ordinary report that the parts are present and joined and the event occurred, for both the chariot and the person. In neither case does this account supply a bearer present in all variants, distinct from each part and collection and unable to exist without parts. The realist account supplies such a bearer for the five aggregates."
+    }
+  ]
+}

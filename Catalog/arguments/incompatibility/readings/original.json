@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de21-771e-ac4e-c2a81a03d12e",
+  "title": "Pairs in the original vocabulary",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a list of incompatible pairs preserve every inference when three claims clash only together?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The original rule and the pair rule agree on whether X entails p for every set X and every sentence p if and only if every set the original rule marks incoherent contains a pair it marks incoherent, allowing repetition."
+    }
+  ]
+}

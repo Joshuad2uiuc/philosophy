@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-de57-7699-a993-55156ed6591e",
+  "title": "Content match and a trace from some other event should fail.",
+  "reading": "01a2cf62-de57-7699-a993-55129759e679",
+  "declaration": "Philosophy.Arguments.Fission.Exchange.mislinked"
+}

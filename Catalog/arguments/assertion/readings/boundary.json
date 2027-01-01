@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de10-754b-bd9a-20d9553c8fc5",
+  "title": "Can two reports from the workshop settle which jobs a hammer will suit without revealing which skill came first?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§44(b), pp. 266–267",
+      "role": "Communication can convey a discovery without first-hand involvement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§35, pp. 211–214, especially p. 212",
+      "role": "Retelling can detach a claim from the original practical setting.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2468b017061d",
+      "locator": "¶¶15–18, especially ¶17",
+      "role": "Relates understanding to conceptual capacities acquired through upbringing.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Whole-number weights and limits, truthful verdicts and the frozen rules for applying and comparing them. A separate test traces speakers reporting a verdict."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A rejection at one limit and acceptance at the next determine a common weight if the rejected hammer was no heavier than the accepted one. Those two reports alone support all later weight decisions about that hammer. A switch of tools can defeat this inference even with truthful reports. Both practical and verbal starting points transmit the same judgments."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A dated chain of reports models provenance. It cannot establish Heidegger’s account of interpretation or identify the tool in a report."
+    }
+  ]
+}

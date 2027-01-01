@@ -1,0 +1,68 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2f-712a-88f7-29310f8fd00f",
+  "title": "Object · Can a direct conjunction be reported even though no single occurrence supports both halves?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 25–27, Aristotle note",
+      "role": "One spelling can express different senses.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f790868d2849",
+      "locator": "Disquotation principle (DP), examples (1)–(3), §§3.1–3.2",
+      "role": "Tests restrictions on disquotation across uses of one name.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed7f099fed9",
+      "locator": "Paderewski example as discussed in examples (1)–(3) of Tarnowski and Głowacki",
+      "role": "Contrasts beliefs about the musician and the politician.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f790868d2849"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over assignments. Persons have a musical bit and one free bit."
+    },
+    {
+      "role": "Vocabulary · render",
+      "claim": "replace occurrences by the same actual person"
+    },
+    {
+      "role": "Vocabulary · direct",
+      "claim": "some accepted presentation renders this content"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Mixed presentations of a conjunction are allowed."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use either live role assignment for the third token."
+    },
+    {
+      "role": "Premise",
+      "claim": "The recital occurrence receives assent and the office occurrence a denial."
+    },
+    {
+      "role": "Test",
+      "claim": "The accepted conjunction uses different tokens. No same-token contradiction is accepted."
+    }
+  ]
+}

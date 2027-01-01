@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2a-704c-91ba-ba22b4090c84",
+  "title": "Comparison · Positive support",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ce314855d4",
+      "locator": "Draft §§4.1–4.2, pp. 12–14",
+      "role": "Distinguishes strict premises from tolerant conclusions when composing inferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Local material detachment and a valid conclusion from the original premises have different requirements."
+    },
+    {
+      "role": "Standard",
+      "claim": "Validity here asks whether strict truth of every premise excludes outright falsity of the conclusion in all compatible assignments. Middle conclusions pass. Universal claims about reuse quantify over arguments in the stated language. No means a failure of inference or a counterexample to the rule."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Both premises and conclusion must have positive support."
+    },
+    {
+      "role": "Test · liar",
+      "claim": "A transparent Liar denies its own truth. The Liar follows from no premises."
+    },
+    {
+      "role": "Answer · liar",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · false",
+      "claim": "Transparent Liar and Curry definitions are available. A false basic fact follows from no premises."
+    },
+    {
+      "role": "Answer · false",
+      "claim": "no"
+    },
+    {
+      "role": "Test · classical",
+      "claim": "A and its material implication to B are given. A is an ordinary two-valued fact. B follows."
+    },
+    {
+      "role": "Answer · classical",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · any",
+      "claim": "A and its material implication to B are premises, with no condition on A. B follows for all A and B."
+    },
+    {
+      "role": "Answer · any",
+      "claim": "no"
+    },
+    {
+      "role": "Test · curry",
+      "claim": "C says that if C is true, a false basic claim follows. C is a permissible conclusion from no premises."
+    },
+    {
+      "role": "Answer · curry",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · last",
+      "claim": "Use C itself as premise with the same definition. The false basic claim follows locally."
+    },
+    {
+      "role": "Answer · last",
+      "claim": "no"
+    },
+    {
+      "role": "Test · compose",
+      "claim": "The two individual inferences in a chain are valid by the same standard. The middle sentence is unrestricted. The combined inference must be valid."
+    },
+    {
+      "role": "Answer · compose",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ordinary",
+      "claim": "The intermediate has only classical values in all models. The two valid inferences compose."
+    },
+    {
+      "role": "Answer · ordinary",
+      "claim": "yes"
+    }
+  ]
+}

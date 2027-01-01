@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de14-7123-9401-15d621232f5d",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§44(b), pp. 266–267",
+      "role": "Communication can convey a discovery without first-hand involvement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§35, pp. 211–214, especially p. 212",
+      "role": "Retelling can detach a claim from the original practical setting.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Test the tool against the current task. A split in the appropriate choices matters even if the original words stay the same."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that the job stays fixed through uptake and that possible decoding alone measures the listener's practical access."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Recoverability of a transmitted judgment suffices for information about its original task. Use a response test to assess a change of task."
+    },
+    {
+      "role": "Effect",
+      "claim": "The informed listener can keep repeating an obsolete verdict. Updating the decision on current evidence avoids that specific failure."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An accurate response could come from a memorized procedure. It cannot establish full appropriation of a practice."
+    }
+  ]
+}

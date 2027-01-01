@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2c-7306-8580-6901ea385a85",
+  "title": "Revision · Common background",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c508ed8220",
+      "locator": "§4.1, pp. 12–13, Fact 6",
+      "role": "Tests extensibility relative to a given position.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The two local inferences must each meet the chosen standard. Test whether all such pairs compose through the specified formula."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Permission to compose in a fixed position must be licensed uniformly across all background positions."
+    },
+    {
+      "role": "Change",
+      "claim": "Require mixed composition under all additions to the stated evidence"
+    },
+    {
+      "role": "Test · affirm",
+      "claim": "Use C ∨ E with C the false-target Curry sentence, E the self-repeating sentence. The background contains E throughout. Ask for reuse relative to this background even with added premises. Composition is safe through this intermediate in the given position."
+    },
+    {
+      "role": "Answer · affirm",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · deny",
+      "claim": "Keep C ∨ E and use ¬E as background throughout. E can be strictly false. Composition is safe through this intermediate in the given position."
+    },
+    {
+      "role": "Answer · deny",
+      "claim": "no"
+    }
+  ]
+}

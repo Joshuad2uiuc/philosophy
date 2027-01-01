@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de94-7686-a675-9ffdba122021",
+  "title": "A real but dependent person",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d497546b27c",
+      "locator": "§2, pp. 94–95",
+      "role": "Uses fire and fuel to explain dependence without eliminating the person.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a person be real and distinct from the five aggregates while depending on them?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Use the eight chariot roles and choose the axle. Whenever the bearer is present, the current axle supplies a token. For any proposed permanent token, a complete chariot can use the opposite version of its role."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Whenever the bearer is present, some token is present. No one token is present whenever the bearer is present."
+    }
+  ]
+}

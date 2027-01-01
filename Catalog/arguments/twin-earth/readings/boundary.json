@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de40-705d-82d8-1e1b0a46c3ce",
+  "title": "What can a later laboratory disagreement establish about the two Oscars in 1750?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 234–235, Indexicality and Rigidity, reprint p. 19",
+      "role": "Considers a common meaning with extension supplied by context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f25a8f76f45",
+      "locator": "§IIa, pp. 77–79",
+      "role": "Tests the contribution of community usage to content.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A deterministic protocol for both centers, equal earlier internal states and a test world containing the first paradigm."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Different reports can reveal an earlier difference even when neither report names the right kind. A common test and preservation of its classifications suffice. Accurate reports on replacement stocks alone do not."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The connection to the earlier standards needs independent historical evidence. A common test fitted after the event would beg the question."
+    }
+  ]
+}

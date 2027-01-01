@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4d-7600-a2ab-fae302e68b3b",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. IV, pp. 100–101 and n. 11, 104–105, 108",
+      "role": "The emeruby example distinguishes conflicting forecasts from shared evidence. Unresolved rivals matter for projectibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An eligible hypothesis can be projected when its live conflicts have been removed."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The conflict relation is independently supplied on a fixed domain of emeralds."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Require clearance of eligible rivals. Derive a clash by a common unexamined object with opposed predictions."
+    },
+    {
+      "role": "Effect",
+      "claim": "The red law can override the hybrid. A second hybrid can block the green forecast without sharing a single positive instance."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The two-law rosters are closed. Distinct colors are assumed incompatible, and comparative standing is given."
+    }
+  ]
+}

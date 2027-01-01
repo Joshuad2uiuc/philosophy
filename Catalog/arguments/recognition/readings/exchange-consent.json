@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de08-7097-9776-5db4966d1348",
+  "title": "Consent · Does honoring refusal as well as the task suffice for confirmation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§4.2, especially pp. 14–15",
+      "role": "Distinguishes command of a worker from enjoyment of goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ad848de78f",
+      "locator": "ch. 1, p. 24",
+      "role": "Reports Pippin’s alternative interpretation of freedom through social conditions for exchanging reasons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over requests for either task or neither and all possible withdrawal sets."
+    },
+    {
+      "role": "Vocabulary · O",
+      "claim": "lord orders work after refusal"
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "override is effective"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "worker acknowledges lord"
+    },
+    {
+      "role": "Vocabulary · S",
+      "claim": "lord acknowledges worker"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "task completed, or none"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "predicate on answer profiles"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Confirmation means some V invariant under changes to unrecognized answers accepts actual responses but rejects responses after the worker withdraws."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assent without withdrawal nominates a task. Absent a nomination, work occurs only under O and E."
+    },
+    {
+      "role": "Premise",
+      "claim": "O is false. The worker can nominate either task."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All tasks and withdrawals yield identical outcomes in two scenes, yet only one admits confirmation."
+    }
+  ]
+}

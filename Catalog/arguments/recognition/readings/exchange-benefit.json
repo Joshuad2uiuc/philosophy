@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de07-77f5-a568-2108eddd5c37",
+  "title": "Benefit · What does preferring command to working alone or equal supply identify?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§4.2, especially pp. 14–15",
+      "role": "Distinguishes command of a worker from enjoyment of goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ad848de78f",
+      "locator": "ch. 1, p. 24",
+      "role": "Reports Pippin’s alternative interpretation of freedom through social conditions for exchanging reasons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparisons of natural-number scores for a single encounter."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "units of current enjoyment"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "assured future access"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "command"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "worker’s project"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "weight on future access"
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "weight on mastery"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "weight on care"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Score equals n + Lr + Mm + Cp. Strictly greater scores are preferred."
+    },
+    {
+      "role": "Premise",
+      "claim": "Mastery gives (1,1,1,0), work alone (1,0,0,0), supply (1,1,0,0) and partnership (1,1,0,1)."
+    },
+    {
+      "role": "Test",
+      "claim": "The comparison detects L>0 or M>0."
+    },
+    {
+      "role": "Test",
+      "claim": "With L=1 and M=C=0 mastery beats working alone but ties partnership."
+    },
+    {
+      "role": "Test",
+      "claim": "The three tests separately detect M>0, C>0, and M>C."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "M=2 with C either zero or one gives the same preference over partnership."
+    }
+  ]
+}

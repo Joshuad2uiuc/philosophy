@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de73-72f9-a8c1-4bda3ad1a0a5",
+  "title": "Comparison · Checking this drawing",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "80d–81a, especially 80d–e",
+      "role": "Meno asks how to target inquiry and recognize a discovery.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "84d–85d, especially 85a–d",
+      "role": "The boy points to the diagonal and Socrates credits him with true opinions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "96d–98a, especially 97e–98a",
+      "role": "Distinguishes correct guidance from knowledge secured by an account.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d48fd84e1a",
+      "locator": "Chapter summaries only, ch. 9 on 82b–85d and ch. 14 on true belief",
+      "role": "Distinguishes the geometry from its interpretation and considers stability of true belief.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cc03a4c45c",
+      "locator": "XII.15.24",
+      "role": "Questions the inference from successful questioning to previous learning.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "The learner can recognize the displayed solution by a true judgment of his own despite initially lacking knowledge."
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes credits present recognition for the inquiry challenge on the actual display. It requires uptake and a way for the learner to discriminate a right proposal from its rival here. Network consequences require their additional antecedents. No withholds an inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "The learner endorses the right proposal and discriminates both proposals on this drawing."
+    },
+    {
+      "role": "Test · point",
+      "claim": "Socrates draws and asks. The learner understands, compares the four and two halves and points correctly before hearing the word. No transfer data. Credit present recognition."
+    },
+    {
+      "role": "Answer · point",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · repeat",
+      "claim": "The learner can recite the right line but does not understand or endorse it. Credit present recognition."
+    },
+    {
+      "role": "Answer · repeat",
+      "claim": "no"
+    },
+    {
+      "role": "Test · trust",
+      "claim": "Socrates names the correct line. The boy sincerely trusts the name, would accept the opposite suggestion as well and cannot check. Credit present recognition."
+    },
+    {
+      "role": "Answer · trust",
+      "claim": "no"
+    },
+    {
+      "role": "Test · chance",
+      "claim": "He sincerely nominates the right line by a guess and has no check. Credit present recognition."
+    },
+    {
+      "role": "Answer · chance",
+      "claim": "no"
+    },
+    {
+      "role": "Test · limited",
+      "claim": "The boy can check either proposed line here, judges correctly despite a false suggestion, but fails when the drawing is rotated. Credit present recognition."
+    },
+    {
+      "role": "Answer · limited",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · fresh",
+      "claim": "The boy newly sees the relation on guided comparison. He checks correctly across presentations. Nothing is said of his earlier possession. His achievement establishes that he already held this true opinion before questioning."
+    },
+    {
+      "role": "Answer · fresh",
+      "claim": "no"
+    },
+    {
+      "role": "Test · account",
+      "claim": "From his own judgment he subsequently works through varied questions, independently derives the doubling from the equal pieces and retains this account across presentations. The resulting achievement meets the later explanatory demand."
+    },
+    {
+      "role": "Answer · account",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · drill",
+      "claim": "He answers varied displays correctly by a stable unaided visual check but can supply no reason for doubling. This establishes the later explanatory demand."
+    },
+    {
+      "role": "Answer · drill",
+      "claim": "no"
+    }
+  ]
+}

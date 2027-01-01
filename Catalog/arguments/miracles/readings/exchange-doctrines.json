@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea9-74e0-b8f3-4422350de3a0",
+  "title": "Doctrines · Does support for opposing doctrines force testimony to the second sign to reduce the credibility of the first sign?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.24, SBN 121–122",
+      "role": "Compares rival religions with conflicting alibis.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2c05c8f7c9",
+      "locator": "§23, pp. 68–70",
+      "role": "Examines when support for a rival counts against a report.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer inequalities on nonnegative weights. Cross multiplication compares odds without rounding."
+    },
+    {
+      "role": "Vocabulary · u : Table",
+      "claim": "Weights a for the first event alone, b for the second alone, both for their conjunction and neither for joint absence."
+    },
+    {
+      "role": "Vocabulary · t : Nat",
+      "claim": "The true-to-false report likelihood ratio is 1+t."
+    },
+    {
+      "role": "Vocabulary · first u : Mass",
+      "claim": "Weights for the first event and its complement."
+    },
+    {
+      "role": "Vocabulary · x,y : Table",
+      "claim": "Event frequencies within the two exclusive doctrines."
+    },
+    {
+      "role": "Vocabulary · reportA u : Mass",
+      "claim": "Weights for a positive or negative first report at the inherited reporting rates."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Pool the two tables to calculate relevance of one sign to the other. Each report depends only on its own sign given the pair."
+    },
+    {
+      "role": "Premise",
+      "claim": "Under the first doctrine, four in ten cases have the first sign and one in ten the second. Under the other doctrine these rates reverse. The doctrines have equal initial weight."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The two aggregate tables (5,5,0,10) and (3,3,2,12) keep all the doctrinal margins. One report lowers the first event's odds and the other raises them."
+    },
+    {
+      "role": "Test",
+      "claim": "At the fixed channel, predictions of a first report decrease exactly when support for its event decreases."
+    },
+    {
+      "role": "Test",
+      "claim": "The paired tables with five joint occurrences per eighty cases preserve margins and yield unchanged odds."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7a-7712-bd1b-460ac371eeab",
+  "title": "Revision · Restricted survey",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242c80bf97cd",
+      "locator": "254d–255b, 255e–256b",
+      "role": "Tests a common explanation of self-identity through participation in the Same.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3265162156",
+      "locator": "nn. 33–34 on 256a7–8",
+      "role": "Excludes the Same itself from the generalization about participation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419eab0286d8",
+      "locator": "pp. 352ff. as discussed in Stough n. 34",
+      "role": "The broader reading allows self-participation.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5c-75e4-940d-ed3265162156"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a81cc624e7",
+      "locator": "Great Kinds discussion and opening of the section on rival explanations",
+      "role": "Tests whether a Form’s nature alone accounts for self-instantiation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A Form covers several subjects if every one of them participates in that very Form."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The right to compare two subjects at a time already includes the right to survey any larger group as a whole."
+    },
+    {
+      "role": "Change",
+      "claim": "As in the distinct-object reading, add no further survey merely from naming an answer."
+    },
+    {
+      "role": "Test · fixed",
+      "claim": "Motion, Rest and Being are each the same as themselves. For any two of these kinds the explanatory Form of Sameness is one fixed referent across all comparisons. One Form of Sameness covers the three together."
+    },
+    {
+      "role": "Answer · fixed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · paired",
+      "claim": "Each pair drawn from the same three kinds has a Form of Sameness in which both participate. We suspend the interpretation that the answer named in each comparison must have the same referent. One Form of Sameness covers the three together."
+    },
+    {
+      "role": "Answer · paired",
+      "claim": "no"
+    }
+  ]
+}

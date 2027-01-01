@@ -1,0 +1,70 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea1-73fc-b9d4-43f450732f7d",
+  "title": "Traveller · Determine what changes if a two-mile path leads back to its origin.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a01583355f",
+      "locator": "pp. 156–159",
+      "role": "Challenges the use of names or observers to distinguish symmetric spheres.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee778418af3",
+      "locator": "Manuscript pp. 22–23, Black’s spheres",
+      "role": "Defines weak discernibility by a relation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a68b5c25f1",
+      "locator": "§§4–6",
+      "role": "Connects indiscernibility with identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244c917f6140",
+      "locator": "pp. 15–16",
+      "role": "Considers a traveller returning to the original sphere.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e05647fb73",
+      "locator": "p. 251",
+      "role": "Motivates the alternative geometry in Adams’s account.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-244c917f6140"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f3f143d0b5",
+      "locator": "Discussion (E)",
+      "role": "Distinguishes path length from metric separation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Modal reports using iron, conjunction, negation and existential movement. No stored endpoint."
+    },
+    {
+      "role": "Vocabulary · iron : X → Prop",
+      "claim": "An iron sphere is encountered."
+    },
+    {
+      "role": "Vocabulary · R : X → X → Prop",
+      "claim": "Specified two-mile relation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Go φ holds if some R successor satisfies φ."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every point has iron and admits a two-mile journey."
+    },
+    {
+      "role": "Test",
+      "claim": "When every point has iron and a move, reports agree everywhere with the one-object loop."
+    }
+  ]
+}

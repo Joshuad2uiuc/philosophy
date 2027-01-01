@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0f-75ac-9449-42c87c28653b",
+  "title": "Learning from a report",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§44(b), pp. 266–267",
+      "role": "Communication can convey a discovery without first-hand involvement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a carpenter’s tool choices and reports always agree, can we tell which supports the other?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "At each limit, acceptance extends to lighter tools and rejection to heavier ones. Either starting mode can supply the other while the link works. Comparison alone cannot give the other mode even its first judgment."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "With the link active, both settings yield every correct decision and assertion, agreeing on every attainable answer. With the link cut, only handling remains complete in the workshop and only assertion remains complete in the manual."
+    }
+  ]
+}

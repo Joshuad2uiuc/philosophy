@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deab-70e1-9201-150b981955dd",
+  "title": "Dominance · Can one doctrine dominate after reports on both sides?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.24, SBN 121–122",
+      "role": "Compares rival religions with conflicting alibis.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2c05c8f7c9",
+      "locator": "§23, pp. 68–70",
+      "role": "Examines when support for a rival counts against a report.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer inequalities on nonnegative weights. Cross multiplication compares odds without rounding."
+    },
+    {
+      "role": "Vocabulary · u : Table",
+      "claim": "Weights a for the first event alone, b for the second alone, both for their conjunction and neither for joint absence."
+    },
+    {
+      "role": "Vocabulary · t : Nat",
+      "claim": "The true-to-false report likelihood ratio is 1+t."
+    },
+    {
+      "role": "Vocabulary · first u : Mass",
+      "claim": "Weights for the first event and its complement."
+    },
+    {
+      "role": "Vocabulary · x,y : Table",
+      "claim": "Event frequencies within the two exclusive doctrines."
+    },
+    {
+      "role": "Vocabulary · reportA u : Mass",
+      "claim": "Weights for a positive or negative first report at the inherited reporting rates."
+    },
+    {
+      "role": "Vocabulary · weight u r s : Nat",
+      "claim": "Reweight each event cell by r for the first event and s for the second."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compute weighted totals for each doctrine after both reports."
+    },
+    {
+      "role": "Premise",
+      "claim": "Doctrine tables are (100,0,0,1) and (0,100,0,1)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare equal multipliers of two to multipliers of 3(k+1) and two."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Equal factors tie. The stronger first factor yields odds exceeding any requested k to one."
+    }
+  ]
+}

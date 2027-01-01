@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7c-74b7-b731-251d7294de0f",
+  "title": "Can a person make incompatible choices across cases while one judgment admits both answers?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.4, 1008b12–31",
+      "role": "Tests discrimination in action by the example of avoiding a well.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Total binary policies indexed by observed cues and two independent supports per case."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, when action answers to a separate safety rule. Binding each support directly to an incompatible move forces consistency. Indistinguishable situations can defeat that policy even for consistent judgments."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The strong policy already imposes opposite demands. The safety criterion is a stipulated counterexample."
+    }
+  ]
+}

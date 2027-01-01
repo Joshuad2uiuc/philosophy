@@ -1,0 +1,116 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9e-7638-8a6a-acd846e4edd0",
+  "title": "Comparison · Generated domain",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "III",
+      "role": "Motivates a modal reading of inconceivable nonexistence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b5aeb19611",
+      "locator": "§§2–3 and 5, pp. 2731–2733 and 2737–2738",
+      "role": "Specifies modal logic T, necessitation and the route from noncontingency to actuality.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c458774dee",
+      "locator": "p. 49 as discussed at Biłat p. 2737",
+      "role": "Supplies a precedent for the modal argument.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5b-702b-aef4-41b5aeb19611"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3ee428ba61",
+      "locator": "§§1 and 3.2, June 2024 postscript, pp. 23–25 and n. 10",
+      "role": "Identifies the reliance on T in passing from premise (2) to (4).",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the possibility of existence and the principle that existence is impossible or necessary imply existence at the designated situation x?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Read the two claims as a priori throughout each displayed model, extending the scope suggested by Biłat §3 to test what remains if T is removed. A yes requires consistent premises and a valid inference for all assignments of the existence claim. All displayed frames are serial. Each listed set of arrows is exhaustive."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require both at the designated situation and every point reachable from it."
+    },
+    {
+      "role": "Test · actual",
+      "claim": "Two situations x and y. From x both are accessible. From y only y is. Existence follows at x."
+    },
+    {
+      "role": "Answer · actual",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · forward",
+      "claim": "The only arrows are x to y and y to y. Existence follows at x."
+    },
+    {
+      "role": "Answer · forward",
+      "claim": "no"
+    },
+    {
+      "role": "Test · cycle",
+      "claim": "Only x to y and y to x. Existence follows at x."
+    },
+    {
+      "role": "Answer · cycle",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · common",
+      "claim": "Only x to y, y to x and y to y. Existence follows at x."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · remote",
+      "claim": "Only x to y, y to y and z to x. Existence follows at x."
+    },
+    {
+      "role": "Answer · remote",
+      "claim": "no"
+    },
+    {
+      "role": "Test · without",
+      "claim": "Only x to y, x to z, y to z and z to y. Existence follows at x."
+    },
+    {
+      "role": "Answer · without",
+      "claim": "no"
+    },
+    {
+      "role": "Test · transfer",
+      "claim": "Give every situation a loop, with any additional arrows. Derive existence at x in Biłat’s T background."
+    },
+    {
+      "role": "Answer · transfer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · omitted",
+      "claim": "Use only x to y and y to y without T. Derive existence at x even without requiring T."
+    },
+    {
+      "role": "Answer · omitted",
+      "claim": "no"
+    }
+  ]
+}

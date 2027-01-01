@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5d-76db-9a6d-f7583573328b",
+  "title": "Protection against unjust killing",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the violinist’s right to life entitle him to continued use of a stranger’s kidneys after a forced connection?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The violinist has a claim to the limited protection of life and no claim to even one hour of support. Immediate disconnection alone is permitted even though the violinist dies, while immediate disconnection with an additional lethal act is forbidden. Providing all n hours and then disconnecting is permitted."
+    }
+  ]
+}

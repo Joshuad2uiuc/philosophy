@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de45-7050-812c-5970b3ce7e11",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 240–241, jade and the return to Twin Earth",
+      "role": "Tests reference when two kinds are plentiful.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "The same underlying chemical kind as an established public exemplar qualifies further tokens."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "One selected specimen exhausts the classes represented in ordinary home use."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Same chemical kind suffices within an established stock. One selected stock need not exhaust a practice."
+    },
+    {
+      "role": "Effect",
+      "claim": "A shared application to the B specimen can coexist with distinct extensions."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The tests stipulate which stocks have standing. They cannot decide when an introduced kind joins ordinary usage."
+    }
+  ]
+}

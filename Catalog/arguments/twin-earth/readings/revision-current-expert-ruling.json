@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de44-75f4-bd6e-37f7601ed269",
+  "title": "Revision · Current expert ruling",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 240–241, jade and the return to Twin Earth",
+      "role": "Tests reference when two kinds are plentiful.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The same underlying chemical kind as an established public exemplar qualifies further tokens."
+    },
+    {
+      "role": "Retraction",
+      "claim": "One selected specimen exhausts the classes represented in ordinary home use."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep just the reported kind."
+    },
+    {
+      "role": "Test · second",
+      "claim": "A and B are both plentiful ordinary water stocks here. The lab keeps an A standard but reports B alone. On Twin Earth only B is in ordinary use and the lab keeps and reports B. A further twin specimen of B qualifies as water here."
+    },
+    {
+      "role": "Answer · second",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · extent",
+      "claim": "Keep both histories and reports. Test in a common domain containing both A and B. The two communities have coextensive words."
+    },
+    {
+      "role": "Answer · extent",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0a-73ae-a142-08828e05fc7a",
+  "title": "Comparison · Free mutual service",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24486e764c49",
+      "locator": "pp. 13–14, especially n. 9",
+      "role": "Links authority to the standing of others to hold one responsible.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does this relation establish independent standing for the director in the given undertaking?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires unforced acknowledgment from a partner the director recognizes and accepts as able to hold the director to that undertaking. The director must undertake it and the worker must actually attribute it. No withholds that basis for standing. Unless varied, both regard each other as independent practical agents, assent is given, voluntary withdrawal would defeat the service, the director commits to payment, and the worker holds the director to that commitment with recognized authority. For the separate question about securing submission use effective compliance alone."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require reciprocal practical standing and a response sensitive to withdrawal."
+    },
+    {
+      "role": "Test · commission",
+      "claim": "The default arrangement. Payment alone is at issue. Establish standing."
+    },
+    {
+      "role": "Answer · commission",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · lord",
+      "claim": "The command is enforced even on withdrawal. The lord recognizes no independent authority of the worker and undertakes no obligation to pay. The worker submits. Establish standing."
+    },
+    {
+      "role": "Answer · lord",
+      "claim": "no"
+    },
+    {
+      "role": "Test · aim",
+      "claim": "As in lord. The lord's only immediate aim is submission. Secure that immediate aim."
+    },
+    {
+      "role": "Answer · aim",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · disregard",
+      "claim": "The worker voluntarily honors the request. The director regards the worker solely as an implement, lacking independent authority. Establish standing."
+    },
+    {
+      "role": "Answer · disregard",
+      "claim": "no"
+    },
+    {
+      "role": "Test · split",
+      "claim": "The director undertakes both payment and materials. The worker attributes both. The director accepts the worker's authority to hold the director to provision of materials alone. Establish standing with respect to payment."
+    },
+    {
+      "role": "Answer · split",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · matched",
+      "claim": "Same arrangement as split. Establish standing with respect to providing materials."
+    },
+    {
+      "role": "Answer · matched",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unused",
+      "claim": "The director accepts the worker's authority over payment, but the worker treats the director’s undertaking to pay as a mere expression of hope and attributes no such commitment. Establish standing with respect to payment."
+    },
+    {
+      "role": "Answer · unused",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · forced",
+      "claim": "Payment is mutually acknowledged and both credit each other with authority, but coercion would secure the work even on withdrawal of assent. Establish standing through this service."
+    },
+    {
+      "role": "Answer · forced",
+      "claim": "no"
+    },
+    {
+      "role": "Test · refuse",
+      "claim": "The worker does refuse and no work is performed. The director aims only at submission. Secure that immediate aim."
+    },
+    {
+      "role": "Answer · refuse",
+      "claim": "no"
+    }
+  ]
+}

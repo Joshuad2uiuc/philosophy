@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de27-7734-bf8e-5832356e6e73",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244943da128d",
+      "locator": "p. 105",
+      "role": "An accidental regularity about pocket coins can support a limited counterfactual.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Test the conclusion against every relevant variation by inclusion of its incompatible challenges."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "One fixed range of additions serves every question at a given starting situation."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Specify what the question permits us to vary before testing incompatibilities. Require a possible selection to predict its result."
+    },
+    {
+      "role": "Effect",
+      "claim": "The pocket supports a prediction across the original stock. Adding a selectable silver coin defeats that prediction."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The available draws are stipulated by the operation. General laws and the sources of counterfactual relevance remain open."
+    }
+  ]
+}

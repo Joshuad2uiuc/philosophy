@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de82-73bd-8a52-2a12000b0da9",
+  "title": "Does a choice that will settle tomorrow’s outcome make it inevitable before deliberation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b7229c4d7f",
+      "locator": "§1, discussions of Aristotle 19a23 and Boethius’s second commentary",
+      "role": "Surveys rival readings of future truth and determinacy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed200d76dfc4",
+      "locator": "pp. 169–170",
+      "role": "Distinguishes choosing to dig from finding treasure by accident.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41afa7ce85a1",
+      "locator": "p. 111",
+      "role": "Illustrates deliberation about uncertain travel.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44f12ac27367",
+      "locator": "§1",
+      "role": "Requires the same action at indistinguishable states.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Binary winds, orders and signals. All policies are feasible. Distinct signals can enable a guarantee only if they supply the information needed to choose an effective order."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. A plan can settle the outcome when recorded although rival plans were available beforehand. Recording the issued order alone can hide both live outcomes. When a battle requires fair wind the commander can guarantee only its absence."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The outcome rules and information records are stipulated. A shared record can omit real differences in the past."
+    }
+  ]
+}

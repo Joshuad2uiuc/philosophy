@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de16-7378-a34f-22e68c0d018d",
+  "title": "Past · Is a first authoritative immediate observation possible under the proposed prior demand?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ee436b3045",
+      "locator": "Manuscript pp. 23–24 and n. 11",
+      "role": "Questions what earlier experiences must supply for later recollection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Discrete chronology."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "natural time → authority of a token"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "natural time → ability to defend the general reliability claim"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Authority requires a current defense."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every defense requires a strictly earlier authoritative observation."
+    },
+    {
+      "role": "Test",
+      "claim": "Defense alone supplies only half the argument."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3c-75fb-b3fe-52eb7e2414ba",
+  "title": "Best · Could any one admissible rule secure substitution?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3f4afdf1ba",
+      "locator": "pp. 170–172",
+      "role": "A disjunction of descriptive conditions offers a rival to single-role identification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantification over rules in the modal model."
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "clues per person and world"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "predicate of profiles"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Adding clues preserves acceptance and an empty profile fails."
+    },
+    {
+      "role": "Premise",
+      "claim": "Clues are fixed before searching for one Q for every world."
+    },
+    {
+      "role": "Test",
+      "claim": "Necessary and sufficient conditions are nonempty bearer profiles and no rival anywhere containing any bearer profile."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Exchanging clues defeats a single test even with a necessary disjunction."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A rival elsewhere copies an earlier winning profile."
+    },
+    {
+      "role": "Test",
+      "claim": "An exclusive clue succeeds. Sharing it allows a tie."
+    }
+  ]
+}

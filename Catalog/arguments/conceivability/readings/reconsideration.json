@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea0-77b6-9cb6-c2ca679712f0",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "IV, fire and water",
+      "role": "Separates inward verbal denial from understanding.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Under reflexivity a genuinely possible noncontingent proposition holds."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Possibility in words and possibility in the understanding automatically have the same witnesses."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep genuine noncontingency. Test a separate verbal possibility against genuine access before using the modal inference."
+    },
+    {
+      "role": "Effect",
+      "claim": "Matching loops recover actuality. One extra verbal edge admits a false conclusion even with both premises imposed everywhere in their respective senses."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison extends chapter IV to affirmative possibility. No translation of its words into a genuine modal witness is established."
+    }
+  ]
+}

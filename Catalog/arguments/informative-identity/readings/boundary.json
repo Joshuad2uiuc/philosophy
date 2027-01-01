@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2e-76cc-ac79-9b44b3a36048",
+  "title": "What if the observer actually denies that the evening star is lit?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two guises, fixed illumination and acceptance across admitted assignments."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Accepting morning illumination and denying evening illumination leaves no assignment after filtering by identity. Revising either identification restores a live possibility. Keeping both repairs open settles identity while leaving illumination unsettled."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The alternative revisions do not explain how the subject chooses which identification to trust."
+    }
+  ]
+}

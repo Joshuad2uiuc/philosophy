@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0f-75ac-9449-42ca0e5408fd",
+  "title": "Does direct experience of unsuitable tools establish practical priority?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§44(b), pp. 266–267",
+      "role": "Communication can convey a discovery without first-hand involvement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dcf52facf4",
+      "locator": "Abstract",
+      "role": "Motivates the priority of practical coping.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2468b017061d",
+      "locator": "¶¶15–18, especially ¶17",
+      "role": "Relates understanding to conceptual capacities acquired through upbringing.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Correct weight judgments, independent repair skills and a proposed local condition on using reports."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An apprentice may independently reject a tool for each task yet depend on reports to accept tools. With task-specific prerequisites, the same complete reporting can guide framing while failing to guide trim."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Task familiarity is represented by one particular learned rejection. This does not establish how equipment becomes intelligible."
+    }
+  ]
+}

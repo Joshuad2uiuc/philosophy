@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1b-70be-beba-b751c0aa324d",
+  "title": "Translating sameness along with the noun",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2e6ae1f9ac",
+      "locator": "pp. 189–190",
+      "role": "Multiple pointings leave room to translate identity with the noun.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If one gesture points to a rabbit’s ear and another to its tail, can two different translations justify counting just one?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Agreement holds for every old interpretation that treats sameness as identity if and only if both conditions hold. Every old object has a representative, and two representatives count as the same exactly when they map to the same object."
+    }
+  ]
+}

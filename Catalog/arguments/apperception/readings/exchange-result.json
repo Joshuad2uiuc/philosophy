@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb1-74a7-bcb6-fbd028b45a3d",
+  "title": "Result · Can awareness of the result be modeled by a summary without certificates for every position?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence on three additions"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "List Bool, newest unit first, true for the subject’s operation"
+    },
+    {
+      "role": "Vocabulary · display",
+      "claim": "List Bool → Nat, the current answer"
+    },
+    {
+      "role": "Vocabulary · work",
+      "claim": "List Bool → Nat, counts the true entries"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A new operation adds one. A receipt supplies the correct total from outside."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A complete count requires every entry true."
+    },
+    {
+      "role": "Premise",
+      "claim": "The true length is available. Work counts only performed additions."
+    },
+    {
+      "role": "Premise",
+      "claim": "The subject can consult this count. Compare ability to continue from the numeral alone."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A received count admits every same continuation. A trustworthy perfect work tally forces proper performance even though some histories with lapses share a tally."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One addition and a borrowed record produce a perfect score."
+    },
+    {
+      "role": "Test",
+      "claim": "The inequality at three forces all three additions without a full record of their order."
+    }
+  ]
+}

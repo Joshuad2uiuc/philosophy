@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5d-76db-9a6d-f7615f101792",
+  "title": "When can a promise of rescue require fewer hours than a promise of personal support?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§5, pp. 59–60 and §§6–7, pp. 64–65",
+      "role": "Considers assumed responsibilities and the possibility of arranging substitute care.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Certain rescue at transfer after k of n hours, no extra harm, binding promises, and whole-hour costs."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "If a substitute can take over partway through, rescue requires exactly the hours until transfer. A personal pledge requires the full term. A one-hour wait may also be morally required without any pledge or directed claim."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The promise types and one-hour cutoff are stipulated. Thomson’s responsibility language alone cannot choose between these readings."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9c-724f-968f-b105f3e96fd7",
+  "title": "Iterate · Every eligible candidate is actual.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44acd7a8a5b0",
+      "locator": "Gaunilo §§2–6 and Reply III, V, VIII–IX",
+      "role": "Presses the lost island comparison and distinguishes actual rivals from conceivable ones.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628",
+      "role": "Separates the content of a concept from the gain to its owner.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244d62f4d444",
+      "locator": "§I",
+      "role": "Focuses the counterfactual on this being.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed330cf1de4f",
+      "locator": "pp. 352–355",
+      "role": "Examines presuppositions of the comparison with actual existence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of presentations with separate predicates for conceivability and actuality."
+    },
+    {
+      "role": "Vocabulary · c : A → P → Prop",
+      "claim": "Object determinations presented."
+    },
+    {
+      "role": "Vocabulary · greater : A → A → Prop",
+      "claim": "Strict superiority of first over second."
+    },
+    {
+      "role": "Vocabulary · asReal : A → A → Prop",
+      "claim": "Second presents the first as real."
+    },
+    {
+      "role": "Vocabulary · actual : A → Prop",
+      "claim": "Reality, independent of being presented as real."
+    },
+    {
+      "role": "Vocabulary · room : A → Nat",
+      "claim": "Remaining capacity for strict gains."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Eligible means conceived in the required class. A maximal eligible item has no eligible superior."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Premium requires every conceived as-real presentation of each unreal eligible item to improve on it."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An actual target of an as-real presentation requires an actual starting subject."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every unreal eligible item admits a conceived as-real presentation. All such presentations stay eligible and improve on it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every strict gain along such a presentation reduces room."
+    },
+    {
+      "role": "Test",
+      "claim": "If actuality returns to the source, induction on remaining room makes every eligible item actual."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A separate actual maximum coexists with indefinitely improving unreal numbered presentations."
+    }
+  ]
+}

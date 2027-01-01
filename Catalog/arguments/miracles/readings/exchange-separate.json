@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaa-7628-8f0c-989c95b31792",
+  "title": "Separate · Recover an adverse effect from opposed signs under a restriction on their joint frequencies.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.24, SBN 121–122",
+      "role": "Compares rival religions with conflicting alibis.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2c05c8f7c9",
+      "locator": "§23, pp. 68–70",
+      "role": "Examines when support for a rival counts against a report.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer inequalities on nonnegative weights. Cross multiplication compares odds without rounding."
+    },
+    {
+      "role": "Vocabulary · u : Table",
+      "claim": "Weights a for the first event alone, b for the second alone, both for their conjunction and neither for joint absence."
+    },
+    {
+      "role": "Vocabulary · t : Nat",
+      "claim": "The true-to-false report likelihood ratio is 1+t."
+    },
+    {
+      "role": "Vocabulary · first u : Mass",
+      "claim": "Weights for the first event and its complement."
+    },
+    {
+      "role": "Vocabulary · x,y : Table",
+      "claim": "Event frequencies within the two exclusive doctrines."
+    },
+    {
+      "role": "Vocabulary · reportA u : Mass",
+      "claim": "Weights for a positive or negative first report at the inherited reporting rates."
+    },
+    {
+      "role": "Vocabulary · separate x : Prop",
+      "claim": "Within table x the joint sign count times total weight equals the product of marginal sign counts."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For a report favoring the second event multiply b and both by 1+t. A direct denial instead multiplies b and neither."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The two doctrines form exclusive and exhaustive strata. Pool them by cellwise addition."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each sign favors its own doctrine. Both doctrines have positive mass."
+    },
+    {
+      "role": "Premise",
+      "claim": "The signs are conditionally independent within each stratum. Use t = 8."
+    },
+    {
+      "role": "Test",
+      "claim": "Under these extra assumptions the rival report reduces the first sign's odds."
+    },
+    {
+      "role": "Test",
+      "claim": "Tables (36,6,4,54) and (6,36,4,54) witness the repaired argument."
+    }
+  ]
+}

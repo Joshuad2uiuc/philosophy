@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de16-7378-a34f-22e87f776cd3",
+  "title": "Shuffle · Does a complete shuffled deck certify that every present positive is a target?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ee436b3045",
+      "locator": "Manuscript pp. 23–24 and n. 11",
+      "role": "Questions what earlier experiences must supply for later recollection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over all histories fitting the remembered sequence."
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "target in a type T"
+    },
+    {
+      "role": "Vocabulary · o",
+      "claim": "trial indices → remembered Boolean responses"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "trial indices → sample in T"
+    },
+    {
+      "role": "Vocabulary · old",
+      "claim": "prior response function T → Bool"
+    },
+    {
+      "role": "Vocabulary · now",
+      "claim": "present response function T → Bool"
+    },
+    {
+      "role": "Meaning",
+      "claim": "defends requires all admissible histories to satisfy now(t) → t = g."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every remembered response satisfies old(p(i)) = o(i)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Persistence means now(t) → old(t) for each t."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every sample type occurs."
+    },
+    {
+      "role": "Premise",
+      "claim": "The target elicited a positive."
+    },
+    {
+      "role": "Premise",
+      "claim": "At most one response was positive."
+    },
+    {
+      "role": "Test",
+      "claim": "The positive slot is taken by the target."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A missed target can trade places with a false positive. A stable identity history is possible too."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A distractor can occupy the single positive slot in a deck without green."
+    }
+  ]
+}

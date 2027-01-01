@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deae-744e-bf76-b9f1e9d4ffd6",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.16–19 and 10.30–31",
+      "role": "Describes wonder, rumour and the influence of a receptive audience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the comparison between event and error after hearing unanimous reports, with every witness equally reliable alone."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the assumption that distinct noncopied reports must be independent once we condition on occurrence or nonoccurrence."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Apply the product rule only across draws independent under each hypothesis."
+    },
+    {
+      "role": "Effect",
+      "claim": "Three affirmative reports suffice privately here and fail in the crowd. A fresh audience can restore warrant."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The frequencies and strict threshold are experimental assumptions. Different mechanisms can change the outcome."
+    }
+  ]
+}

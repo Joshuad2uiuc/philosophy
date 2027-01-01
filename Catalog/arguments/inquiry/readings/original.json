@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6d-71bc-9297-55955b3fb044",
+  "title": "Recognition under complete ignorance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "80d–81a, especially 80d–e",
+      "role": "Meno asks how to target inquiry and recognize a discovery.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a learner already know the answer to recognize it when it turns up?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A single plan can find the correct answer in every possible case if and only if a finite list covers all possible answers and each candidate has its own reliable test. Such a test must say yes in exactly those possible cases where that candidate is correct."
+    }
+  ]
+}

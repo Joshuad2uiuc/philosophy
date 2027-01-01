@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de11-70b6-aaad-40d6da5a07bc",
+  "title": "Return · Does exact recovery of the weight order determine practical priority?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§69(b), pp. 412–413 and translators’ note",
+      "role": "Distinguishes difficulty of use from physical weight.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef0e3f4d242",
+      "locator": "pp. 90–92",
+      "role": "Prior practical understanding can persist as attention narrows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f21ce8a48e",
+      "locator": "p. 3, fig. 1",
+      "role": "Mathematical precedent for the nested rows in the comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence for tasks with integer thresholds."
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "tools"
+    },
+    {
+      "role": "Vocabulary · J",
+      "claim": "jobs"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "T × J → Bool acceptance"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "T → natural weight or score"
+    },
+    {
+      "role": "Vocabulary · l",
+      "claim": "J → natural cutoff"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "handling or report basis"
+    },
+    {
+      "role": "Vocabulary · Reach",
+      "claim": "judgments available by comparison and transfer"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A contrast s ≺ t occurs when one job accepts s and rejects t."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Read acceptance and rejection from linked handling judgments. Priority asks which basis alone covers all jobs."
+    },
+    {
+      "role": "Premise",
+      "claim": "Take the archived workshop and manual with every natural limit and both directions of transfer."
+    },
+    {
+      "role": "Test",
+      "claim": "Both archived bases give the same strict order but opposite priorities."
+    }
+  ]
+}

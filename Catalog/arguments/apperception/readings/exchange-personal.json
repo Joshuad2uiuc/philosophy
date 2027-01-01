@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb1-74a7-bcb6-fbd4da5bb9bc",
+  "title": "Personal · Can the record establish performance by the final bearer throughout?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite comparison of marked histories"
+    },
+    {
+      "role": "Vocabulary · deeds",
+      "claim": "Position → Bool, a genuine addition was made"
+    },
+    {
+      "role": "Vocabulary · memory",
+      "claim": "Position → Bool, a remembered addition"
+    },
+    {
+      "role": "Vocabulary · bearer",
+      "claim": "Position → Bool, underlying subject at each stage"
+    },
+    {
+      "role": "Vocabulary · personal",
+      "claim": "Position → Bool, addition made by the last bearer"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A record supports recognition if it excludes a lapse in every compatible history."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A mark is reliable for a selected history if each remembered addition holds in that history. Persistence means every bearer is the last bearer."
+    },
+    {
+      "role": "Premise",
+      "claim": "All three positions are marked. Compare reliability for deeds with reliability for personal authorship."
+    },
+    {
+      "role": "Test",
+      "claim": "Recognition implies complete deeds given reliability for deeds."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both chains admit recognition. Only the last addition in the succession belongs to the last bearer."
+    }
+  ]
+}

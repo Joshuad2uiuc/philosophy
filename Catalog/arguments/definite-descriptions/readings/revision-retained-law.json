@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de39-747c-861c-76925f5c8632",
+  "title": "Revision · Retained law",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5e48e5c2e4",
+      "locator": "pp. 290–291, (52)–(53), especially (53b)",
+      "role": "Explores whether a general law can support a negative verdict.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "An ordinary rejection after reference failure requires an admissible repair restoring uniqueness and exclusion of the predicate throughout the surviving repairs."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Remove the local assumption of a separate register or inquiry into the specified individual's property. Background constraints on possible ownership may have an independent basis."
+    },
+    {
+      "role": "Change",
+      "claim": "Screen existing repairs for admissible holders and possible ownership under independent constraints."
+    },
+    {
+      "role": "Test · unicorn",
+      "claim": "France has no king. No personal record is available. The parties accept independently that no unicorns exist. Require every owned animal to exist. Either potential king could reign. Reject the ordinary affirmative that the king of France owns a unicorn."
+    },
+    {
+      "role": "Answer · unicorn",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · horse",
+      "claim": "Same vacancy, no personal record and same ownership constraint. Horses exist. No individual holdings are settled. The only basis for excluding a royal horse owner is the vacancy. Reject the ordinary affirmative that the king of France owns a horse."
+    },
+    {
+      "role": "Answer · horse",
+      "claim": "no"
+    }
+  ]
+}

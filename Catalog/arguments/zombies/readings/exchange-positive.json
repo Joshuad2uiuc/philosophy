@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de68-7734-8b4d-bac178257ebe",
+  "title": "Positive · Can the positive conceivability bridge be applied to this gap?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§4 opening and §11(1), The Knowledge Argument",
+      "role": "Tests what Mary’s ignorance can support about conceivability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fbe130dcc1",
+      "locator": "§II(i), pp. 293–295",
+      "role": "Mary’s target includes the experiences of other people.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6a56c329fc",
+      "locator": "Slides headed The Missing-Concept Reply and Combined KA/CA",
+      "role": "Mary* has the concepts but lacks a judgment about their application.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a8da228931",
+      "locator": "The Conceptual Mastery Reply, beginning p. 151",
+      "role": "Separates term use from mastery sufficient for recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over hypotheses and centered worlds"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "Hypothesis with bits for own and other quality and the time"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Hypothesis → Prop, Mary’s starting range"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "Hypothesis → Prop, other people have the actual red experience"
+    },
+    {
+      "role": "Vocabulary · I",
+      "claim": "Hypothesis → Prop, the time bit is actual"
+    },
+    {
+      "role": "Vocabulary · CPplus",
+      "claim": "Every positively conceived sentence has a verifying center"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every hypothesis satisfies the stipulated physical roles P and minimality T."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A demand requires P,T,I and absence of Q. A negative case survives at every stage, possibly with different witnesses. A positive one has one pictured witness throughout."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each stage retains the centered prior. Picture only the Q cases or all cases."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the same shared-response prior in a space without a verifying center for the demand."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A live unpictured inversion supports negative conceivability. CP− fails."
+    },
+    {
+      "role": "Test",
+      "claim": "The closed space can no longer realize every positive case."
+    },
+    {
+      "role": "Test",
+      "claim": "In the closed space CP+ can tolerate the hidden gap. CP− cannot."
+    }
+  ]
+}

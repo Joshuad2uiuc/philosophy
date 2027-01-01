@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea8-72c5-baf3-34168c263b90",
+  "title": "Do independent, individually confirming reports suffice to overcome low prior odds?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Exact integer mass updates under conditional independence."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two streams of increasingly weak independent reports diverge. One never doubles the prior odds. The other multiplies them by the report count plus one. A separate example distinguishes the reported event from a proposed cause."
+    },
+    {
+      "role": "Limitation",
+      "claim": "No historical data establish the channels or the extra cause-specific evidence."
+    }
+  ]
+}

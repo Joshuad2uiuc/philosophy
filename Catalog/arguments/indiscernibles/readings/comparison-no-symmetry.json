@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea4-7147-8086-561c3678d7e7",
+  "title": "Comparison · No symmetry",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a01583355f",
+      "locator": "pp. 156–159",
+      "role": "Challenges the use of names or observers to distinguish symmetric spheres.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1fa678f99f",
+      "locator": "§3, Fig. 2 and definition (4), §4 Theorems 1–3, §5 definition (9)",
+      "role": "Tests the conditions on unnamed witnesses.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a68b5c25f1",
+      "locator": "§§4–6",
+      "role": "Connects indiscernibility with identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9fdd02bb9b",
+      "locator": "Draft pp. 4–6, Theorems 1–4, especially (7)–(9), and published proof of Theorem 4",
+      "role": "Supplies the finite results and the contested example with shared chain starts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A witness favoring a sphere need not underwrite any anonymous description that holds of just that sphere."
+    },
+    {
+      "role": "Standard",
+      "claim": "A description has one object position, no names or parameters, and no identity sign unless stated. Success requires a formula true of one sphere and false of the other in that model. Observers and spheres have distinct types. In the observer examples the only differences allowed beyond those types are the stipulated sight relations and any marks mentioned. No indicates failure to establish such a distinction."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An absence of a structure-preserving permutation carrying one sphere to the other suffices."
+    },
+    {
+      "role": "Test · pair",
+      "claim": "The two iron spheres occupy Black’s symmetric world. Their distance distinguishes the spheres by a description of one."
+    },
+    {
+      "role": "Answer · pair",
+      "claim": "no"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Only by adding a new observer could we say one sphere is on the observer’s left. The observer supplies a distinction in the original world."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    },
+    {
+      "role": "Test · observer",
+      "claim": "One actual observer sees just one of the spheres. The spheres can be distinguished."
+    },
+    {
+      "role": "Answer · observer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · twins",
+      "claim": "One observer sees only the first sphere and a matching observer only the second. The spheres can be distinguished."
+    },
+    {
+      "role": "Answer · twins",
+      "claim": "no"
+    },
+    {
+      "role": "Test · copies",
+      "claim": "Two matching observers see only the first sphere, a third otherwise matching observer only the second. The spheres can be distinguished."
+    },
+    {
+      "role": "Answer · copies",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · count",
+      "claim": "As in copies with explicit identity comparisons admitted. The spheres can be distinguished."
+    },
+    {
+      "role": "Answer · count",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · marked",
+      "claim": "As in twins, but only the observer of the first sphere bears a distinctive mark. The spheres can be distinguished."
+    },
+    {
+      "role": "Answer · marked",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · uniform",
+      "claim": "In a finite model some witness favors one sphere by a definable relation without names. Every witness agreeing with it on all unary descriptions does so in the same direction. There is a description holding of one sphere alone."
+    },
+    {
+      "role": "Answer · uniform",
+      "claim": "yes"
+    }
+  ]
+}

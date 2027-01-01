@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7c-74b7-b731-251bf2ac0504",
+  "title": "A contradiction in one case",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a word keeps the same definition, must every application exclude its denial?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The clear case supports only the affirmation of humanity, the beast only the denial and the disputed case both. Every case related to the disputed animal still counts as a biped."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The term agrees with its definition, differs somewhere from its negation and always receives at least one verdict. Affirmation of the definition persists across related cases. The disputed case receives both verdicts, and its denial has no related case lacking affirmation. The conflict does not occur everywhere."
+    }
+  ]
+}

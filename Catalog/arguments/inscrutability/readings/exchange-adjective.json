@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1d-715e-baa0-ee500d6042ce",
+  "title": "Adjective · Does contextual color alone prevent every spurious white rabbit?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2d0f7b82bc",
+      "locator": "ch. 2, pp. 31–35, especially pp. 32–33",
+      "role": "Sameness judgments constrain the translation manual as a whole.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d186f9ebc8",
+      "locator": "pp. 214–217, especially pp. 214–215, (9) and interpretations (a)–(d)",
+      "role": "The nearby rabbit exposes mismatches between the noun and identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2450cc6588d8",
+      "locator": "pp. 3–4, 18–19",
+      "role": "Reports Evans on color and Fodor on overlapping parts, then tests a response using contextual relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ab7e7f2a8b",
+      "locator": "Example as reported in Williams, pp. 3–4",
+      "role": "The white foot challenges the analysis of a white rabbit.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-2450cc6588d8"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1a0ad41fb5",
+      "locator": "Example as reported in Williams, pp. 3–4",
+      "role": "An ear part also counts as a rabbit part.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-2450cc6588d8"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical existential interpretation over representative parts."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "representative part"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "predicate for ear parts"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "predicate for rabbit parts"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "predicate for whiteness"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "salient grouping of parts"
+    },
+    {
+      "role": "Meaning",
+      "claim": "simple(n,w) means ∃x (n(x) ∧ w(x))."
+    },
+    {
+      "role": "Meaning",
+      "claim": "White at x means every y grouped with x is white."
+    },
+    {
+      "role": "Premise",
+      "claim": "Only the ear is white. Both pieces are rabbit parts."
+    },
+    {
+      "role": "Premise",
+      "claim": "Vary C between equality and common ownership."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same word with whole grouping avoids this result."
+    }
+  ]
+}

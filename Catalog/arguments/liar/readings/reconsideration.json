@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2d-75c9-a1f9-98f5a406101f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c508ed8220",
+      "locator": "§4.1, pp. 12–13, Fact 6",
+      "role": "Tests extensibility relative to a given position.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "The two local inferences must each meet the chosen standard. Test whether all such pairs compose through the specified formula."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Permission to compose in a fixed position must be licensed uniformly across all background positions."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Allow mixed reuse through formulas consistent at each surviving classical setting of E."
+    },
+    {
+      "role": "Effect",
+      "claim": "A standing affirmation licenses the disjunction where a denial does not. Unrestricted Curry composition still fails."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The local criterion uses two isolable settings in this particular bank. Immediate composition can be vacuous."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de74-70b5-b4f8-9f84669328de",
+  "title": "Revision · Find the line",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "83e–84c",
+      "role": "Rejecting the three-foot side reveals ignorance before a solution is available.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Credit present recognition when the learner uses a discrimination of his own on the question at issue."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the presumption that the right side must already be among the proposals he can assess."
+    },
+    {
+      "role": "Change",
+      "claim": "Require recognition of the correct segment."
+    },
+    {
+      "role": "Test · square",
+      "claim": "The boy computes the area nine, recalls the target eight, checks the mismatch himself and agrees the three-foot side fails. He cannot supply a successful line. Credit a supported elimination of this proposal as progress in inquiry."
+    },
+    {
+      "role": "Answer · square",
+      "claim": "no"
+    },
+    {
+      "role": "Test · echo",
+      "claim": "The boy repeats the numbers and sincerely agrees with Socrates’ rejection. He cannot compare the areas and would also agree that nine meets the requirement. He cannot supply a successful line. Credit a supported elimination of this proposal as progress in inquiry."
+    },
+    {
+      "role": "Answer · echo",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2d-75c9-a1f9-98f8aea0920e",
+  "title": "The reported thought matters",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a report of someone’s belief change truth value when we switch between two names for Venus, Morning Star and Evening Star?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Learning that a and b present the same object rules out at least one admitted assignment if and only if some context yields an accepted statement with one mode and an unaccepted statement with the other."
+    }
+  ]
+}

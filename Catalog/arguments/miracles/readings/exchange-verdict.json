@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaa-7628-8f0c-989f6204a9e3",
+  "title": "Verdict · Does an adverse rival report defeat a majority for the first event?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.24, SBN 121–122",
+      "role": "Compares rival religions with conflicting alibis.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2c05c8f7c9",
+      "locator": "§23, pp. 68–70",
+      "role": "Examines when support for a rival counts against a report.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer inequalities on nonnegative weights. Cross multiplication compares odds without rounding."
+    },
+    {
+      "role": "Vocabulary · u : Table",
+      "claim": "Weights a for the first event alone, b for the second alone, both for their conjunction and neither for joint absence."
+    },
+    {
+      "role": "Vocabulary · t : Nat",
+      "claim": "The true-to-false report likelihood ratio is 1+t."
+    },
+    {
+      "role": "Vocabulary · first u : Mass",
+      "claim": "Weights for the first event and its complement."
+    },
+    {
+      "role": "Vocabulary · Credible m : Prop",
+      "claim": "The yes weight exceeds the no weight."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For a report favoring the second event multiply b and both by 1+t. A direct denial instead multiplies b and neither."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each favorable report on the first side multiplies a and both by nine. Allow a fixed rival multiplier or nine to the power n to match n reports."
+    },
+    {
+      "role": "Premise",
+      "claim": "The event has positive prior weight. Reports are independent given the event profile."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the five-report comparison start at (1,1,0,9998) and use t = 8."
+    },
+    {
+      "role": "Test",
+      "claim": "An initially adverse rival remains adverse."
+    },
+    {
+      "role": "Test",
+      "claim": "Reconstruction.eventually applies after the rival update."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Matching reports at the distant alibi weights keep the first side below majority."
+    },
+    {
+      "role": "Test",
+      "claim": "Four lose either way. Five survive the alibi and lose to the denial. The rival matches denial when it exhausts the alternative."
+    }
+  ]
+}
