@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-911d-77c2-85ce-8faa3bdaa769",
+  "title": "If both branches fill a post, is there one applicant whose appointment cannot be ruled out? No. With two applicants present throughout, each loses on one branch. The root forces ¬¬∃x P(x) but fails to force ∃x ¬¬P(x). The reverse implication holds in every model.",
+  "reading": "01a2cfbe-911d-77c2-85ce-8fa81cbf2ab0",
+  "declaration": "Philosophy.Logic.Studies.ConstructiveQuantifiers.Fork.split_decision"
+}

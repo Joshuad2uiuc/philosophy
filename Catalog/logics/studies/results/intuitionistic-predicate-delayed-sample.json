@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-911d-77c2-85ce-8fa9960124cb",
+  "title": "A single sample will test positive later. Is there already a positive sample? No. The first node forces ¬∀x ¬P(x), equivalently ¬¬∃x P(x), while the sample supplies a witness only at the second node. A current witness always implies the negative test.",
+  "reading": "01a2cfbe-911d-77c2-85ce-8fa81cbf2ab0",
+  "declaration": "Philosophy.Logic.Studies.ConstructiveQuantifiers.Delayed.sample"
+}

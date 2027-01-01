@@ -36,4 +36,4 @@ This reconstruction uses the inclusive copying rule from Peirce’s 1906 present
 
 ## Compare
 
-[Classical propositional logic](logic-propositional.md)
+[The calculus of binary relations](algebra-logic-tradition.md) · [Algebraic propositional logic](logic-algebraic-propositional.md) · [Classical propositional logic](logic-propositional.md)

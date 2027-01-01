@@ -4,7 +4,7 @@
 
 A parcel is at the north or the south depot. A scan rules out north. **Must the parcel be at south?** Try the [same evidence in four logics](LogicExamples.md). Then [add a conflicting scan](Logic/repairs.md).
 
-This guide has **309 worked questions**. Every answer links to a Lean theorem, its assumptions and the relevant source passages. The [source index](Stanford.md) covers all 50 entries under [Logic in the Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) as consulted on 1 January 2027. It also includes selected topics elsewhere in the encyclopedia. Some entries describe a tradition, a framework or an application. Each study states which fragment it formalizes.
+This guide has **336 worked questions**. Every answer links to a Lean theorem, its assumptions and the relevant source passages. The [source index](Stanford.md) covers all 50 entries under [Logic in the Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) as consulted on 1 January 2027. It also includes selected topics elsewhere in the encyclopedia. Some entries describe a tradition, a framework or an application. Each study states which fragment it formalizes.
 
 ## Ways in
 
@@ -35,6 +35,7 @@ This guide has **309 worked questions**. Every answer links to a Lean theorem, i
 | Study | Worked question |
 | --- | --- |
 | [Positive and negative free logic](Logic/logic-free.md) | Can a universal claim always be applied to an empty name? |
+| [Intuitionistic predicate logic](Logic/intuitionistic-predicate.md) | When must a witness be available, and which individuals does a universal statement cover? |
 | [Many-sorted quantification](Logic/logic-many-sorted.md) | How can a language with just one domain keep student and adviser quantifiers apart? |
 | [Second-order and higher-order quantification](Logic/logic-higher-order.md) | Which properties must be available to recognize a path or distinguish two predicates? |
 | [Infinitary logic](Logic/logic-infinitary.md) | What changes when a single formula can require countably many conditions? |
@@ -73,6 +74,7 @@ This guide has **309 worked questions**. Every answer links to a Lean theorem, i
 | --- | --- |
 | [Knowledge, belief and pooled information](Logic/logic-epistemic.md) | When do belief and knowledge agree, and what can a group infer that nobody knows alone? |
 | [Public announcement logic](Logic/dynamic-epistemic.md) | Can a truthful announcement change whether its own content is true? |
+| [Action models and product update](Logic/action-models.md) | Can I know that someone learned the answer without knowing the answer myself? |
 | [Justification logic with explicit reasons](Logic/logic-justification.md) | Which conclusions does a particular piece of evidence support? |
 | [The logic of action and the frame problem](Logic/logic-action.md) | When a vase falls, what lets us conclude that the one beside it is still intact? |
 | [Logic of agency (STIT)](Logic/stit.md) | When does guaranteeing an outcome by a choice count as seeing to it that it happens? |
@@ -87,6 +89,7 @@ The [three NMMS examples](LogicExamples.md#reasons-and-defeat) use the calculus 
 | Study | Worked question |
 | --- | --- |
 | [Deontic logic and contrary-to-duty obligations](Logic/logic-deontic.md) | What should Jones tell the neighbors if he fails to go help them? |
+| [Input/output logics](Logic/input-output.md) | If smoke requires an alarm and an alarm requires a call, does a report of smoke require a call? |
 | [Mally’s deontic logic](Logic/mally-deontic.md) | If a borrower misses a deadline, can returning the book on time still be a duty? |
 | [Preference logic and comparisons of outcome sets](Logic/logic-preference.md) | How can a preference between individual outcomes be extended to plans with several possible outcomes? |
 | [What valid arguments require of believers](Logic/logic-normative.md) | If I accept the premises of a valid argument, must I believe its conclusion? |
@@ -97,6 +100,7 @@ The [three NMMS examples](LogicExamples.md#reasons-and-defeat) use the calculus 
 | Study | Worked question |
 | --- | --- |
 | [Strong Kleene logic and its neighbors](Logic/logic-manyvalued.md) | When does an undefined test leave a conclusion open? |
+| [Kleene’s logic of order (KO)](Logic/kleene-order.md) | Which inferences preserve every lower bound on the truth of the premises? |
 | [Bochvar’s weak Kleene logic (B₃)](Logic/bochvar.md) | When can a conclusion introduce a new atom while preserving truth? |
 | [Paraconsistent weak Kleene logic (PWK)](Logic/pwk.md) | Which premises can help rule out a false conclusion when undefined premises count as acceptable? |
 | [Strict–tolerant consequence (ST)](Logic/strict-tolerant.md) | When can the conclusion of a valid inference fail as a premise for the next step? |
@@ -111,6 +115,7 @@ Start with [Priest’s LP and first-degree entailment](LogicExamples.md) or [com
 
 | Study | Worked question |
 | --- | --- |
+| [Quantifiers in LP and first-degree entailment](Logic/quantified-lp.md) | When do conflicting statements about a group force a conflict about the same individual? |
 | [What a second scan can undo](Logic/repairs.md) | Do three ways of recovering “south” still agree once the scans conflict? |
 | [Priest’s minimally inconsistent LP](Logic/minimal-lp.md) | When can we rule out one side of a disjunction even though the evidence can be inconsistent? |
 | [LP with an explicit consistency operator](Logic/formal-consistency.md) | Which consistency checks let us recover classical inferences from disputed reports? |
@@ -128,6 +133,7 @@ Start with [Priest’s LP and first-degree entailment](LogicExamples.md) or [com
 | [Linear logic](Logic/logic-linear.md) | Can the same ticket cover two requests? |
 | [Substructural logics and the Lambek calculus](Logic/logic-substructural.md) | When does the order of the premises decide whether the inference works? |
 | [Relevance logic](Logic/logic-relevance.md) | How can an identity conditional hold at the designated point yet fail inside a larger implication? |
+| [Relevant logic B with Routley star](Logic/routley-star.md) | Can a contradiction coexist with a working rule of modus ponens? |
 | [Connexive logic](Logic/logic-connexive.md) | What makes a denial of a conditional hold now, before its antecedent is established? |
 
 ## Inquiry and change
@@ -149,6 +155,7 @@ Start with [Priest’s LP and first-degree entailment](LogicExamples.md) or [com
 | Study | Worked question |
 | --- | --- |
 | [Semantic evaluation games](Logic/logic-games.md) | When can the verifier turn a true sentence into a winning plan? |
+| [Medieval obligationes and the order of replies](Logic/obligationes.md) | When you accept a supposition for the sake of argument, how far do your later replies bind you? |
 | [Dialogical logic with one challenge per statement](Logic/logic-dialogical.md) | How can a proponent defend a conjunction when each atomic assertion must first come from the opponent? |
 | [Modal logic of extensive games](Logic/logics-for-games.md) | How does the order of moves affect what a player can guarantee? |
 | [Coalition power in normal form games](Logic/logic-power-games.md) | When can two coalitions combine their guarantees? |
@@ -158,10 +165,12 @@ Start with [Priest’s LP and first-degree entailment](LogicExamples.md) or [com
 | Study | Worked question |
 | --- | --- |
 | [Algebraic propositional logic](Logic/logic-algebraic-propositional.md) | When can a truth table forget a distinction between values? |
+| [The calculus of binary relations](Logic/algebra-logic-tradition.md) | When can several routes be combined, reversed or limited by a rule about their endpoints? |
 | [Combining logics by pairing connectives](Logic/logic-combining.md) | Which inferences survive when one connective applies different operations in two components? |
 | [Combinatory logic with S and K](Logic/logic-combinatory.md) | How much can we compute with application and just two combinators? |
 | [The lambda calculus](Logic/lambda-calculus.md) | How can the choice of which function application to reduce first change the cost or prevent termination? |
 | [Church’s simple type theory](Logic/type-theory-church.md) | How can quantifying over properties of functions force every input to use the same number of iterations? |
+| [Ramified types in Principia Mathematica](Logic/principia-mathematica.md) | If two individuals agree on predicative properties, how much else must they have in common? |
 | [Intuitionistic type theory](Logic/type-theory-intuitionistic.md) | What can we compute from a proof that each input has an answer, and what does the program still have to respect? |
 
 ## Logical traditions

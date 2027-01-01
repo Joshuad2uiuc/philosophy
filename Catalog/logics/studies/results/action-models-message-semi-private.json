@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-911c-71de-aae8-8fd6237896bf",
+  "title": "An outsider sees a reader get a truthful answer about p but cannot read it. What does the outsider learn? The actual message says p. The reader now knows p. The outsider knows the reader can tell whether p holds, yet cannot tell whether p holds or conclude that the reader knows p.",
+  "reading": "01a2cfbe-911c-71de-aae8-8fd43fcf6af6",
+  "declaration": "Philosophy.Logic.Studies.Actions.Message.semi_private"
+}

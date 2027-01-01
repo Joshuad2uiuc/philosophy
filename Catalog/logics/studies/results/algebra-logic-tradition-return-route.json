@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9125-736c-b1bc-bddbfeec8ad5",
+  "title": "How do we trace the journey from South to Port backwards? Trace the train back from Port to Red, then the bus back to South. Reversing each leg while retaining the original order fails because no bus arrives at Port.",
+  "reading": "01a2cfbe-9125-736c-b1bc-bddaf84ec038",
+  "declaration": "Philosophy.Logic.Studies.Relations.return_route"
+}

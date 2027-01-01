@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9124-771c-b0d5-b23e9819b759",
+  "title": "Ramified types in Principia Mathematica",
+  "sources": [
+    {
+      "source": "01a2cfbe-9124-771c-b0d5-b23c697b1b32",
+      "access": "direct",
+      "locator": "§4.1.2, The “Ramified” Theory of Types and Propositional Functions, Church’s formulation and comprehension",
+      "role": "Bernard Linsky and Andrew David Irvine explain Alonzo Church’s reconstruction of the distinction between argument types and orders."
+    },
+    {
+      "source": "01a2cfbe-9124-771c-b0d5-b23c697b1b32",
+      "access": "direct",
+      "locator": "§4.1.2, The Axiom of Reducibility, ∗12·1",
+      "role": "Linsky and Irvine distinguish the lowest eligible order in the Introduction from the narrower matrix criterion in ∗12. The fragment has no individual quantifiers, so first-order bodies are quantifier-free."
+    },
+    {
+      "source": "01a2cfbe-9124-771c-b0d5-b23c697b1b32",
+      "access": "direct",
+      "locator": "§4.1.2, Identity in PM, ∗13·01",
+      "role": "The directional test checks whether every predicative property of one individual belongs to another. Lean equality is kept separate."
+    },
+    {
+      "source": "01a2cfbe-9124-771c-b0d5-b23d56ced624",
+      "access": "direct",
+      "locator": "Introduction, chapter II, §§V–VI, pp. 55–60 and ∗12, p. 172",
+      "role": "The hierarchy and the descent argument about identity come from Whitehead and Russell. The two-bit comparison is our construction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "All properties here take one individual as argument. The order of a definition must exceed that of each predicate it quantifies over. Comprehension admits each formula’s extension at its computed order. Reducibility asks for a first-order property true of exactly the same individuals."
+    },
+    {
+      "role": "Scope",
+      "claim": "The language has predicate quantifiers, implication and first-order predicate parameters. It follows the Introduction’s account of predicativity. The comparison concerns these extension families and gives no independence proof for the full Principia system."
+    }
+  ]
+}

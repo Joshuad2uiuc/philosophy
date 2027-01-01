@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9124-771c-b0d5-b23baa9ea895",
+  "title": "Can a class contain exactly the objects that do not contain themselves? With a material biconditional, supporting this existence claim forces a contradiction about self-membership. LP always supports the claim’s denial too. The three-object model matches both signs of the membership rule exactly. A second model supports the same sentence while neither candidate matches both signs throughout.",
+  "reading": "01a2cfbe-9124-771c-b0d5-b238e687ac95",
+  "declaration": "Philosophy.Logic.Studies.QuantifiedLP.Membership.material_limit"
+}

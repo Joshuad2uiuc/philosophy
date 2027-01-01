@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9122-7763-b439-9be1a39fe4b7",
+  "title": "Medieval obligationes and the order of replies",
+  "sources": [
+    {
+      "source": "01a2cfbe-9122-7763-b439-9bded4ff14ac",
+      "access": "direct",
+      "locator": "§3, Walter Burley’s standard theory, rules 1–6, disputation D1 and the useful rule on compossibility",
+      "role": "Mikko Yrjönsuuri presents the rules, the Rome and bishop example and Burley’s claim about what a false supposition can force. We add the reversed order and prove an exact bound in our model."
+    },
+    {
+      "source": "01a2cfbe-9122-7763-b439-9bded4ff14ac",
+      "access": "direct",
+      "locator": "§4, Revisions of the rules, discussion of Roger Swyneshed on positio and contradictory triads",
+      "role": "Yrjönsuuri explains why Swyneshed disregards earlier replies and distinguishes a conflict among three answers from a direct contradiction between two."
+    },
+    {
+      "source": "01a2cfbe-9122-7763-b439-9bdfeb48db7e",
+      "access": "direct",
+      "locator": "§§3.128–3.137, especially §§3.130–3.131 and 3.136–3.137",
+      "role": "Burley treats the case of accepting a disjunction and then facing its parts. His examples allow doubt. We adapt the case of two independent, known false disjuncts."
+    },
+    {
+      "source": "01a2cfbe-9122-7763-b439-9be02ea3d954",
+      "access": "direct",
+      "locator": "pp. 137–139, rules 1–3 and S1–S3, notes 6–9",
+      "role": "Stump compares the two procedures and reproduces passages from Swyneshed. We read his rules through her account and Yrjönsuuri’s discussion."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In a disputation called positio, grant what follows from the accepted position, deny what conflicts with it and otherwise answer according to known fact. For Walter Burley the position includes earlier grants and the opposites of earlier denials. For Roger Swyneshed only the initial supposition counts."
+    },
+    {
+      "role": "Scope",
+      "claim": "We model possible suppositions with a nonempty finite list of situations and assume every ordinary truth value is known. Doubt, changes of meaning and self-reference are outside this fragment. Checking whether one situation fits all replies is our modern test."
+    }
+  ]
+}

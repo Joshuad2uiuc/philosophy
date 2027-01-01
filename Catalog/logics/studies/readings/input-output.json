@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9122-7763-b439-9be6c3d15fb4",
+  "title": "Input/output logics",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548902b9c63f",
+      "access": "direct",
+      "locator": "§6.1, Jörgensen’s Dilemma and Procedural Semantics for Deontic Logic",
+      "role": "Paul McNamara and Frederik Van De Putte explain how directed pairs of claims generate obligations through factual detachment."
+    },
+    {
+      "source": "01a2cfbe-9122-7763-b439-9be5b204442b",
+      "access": "direct",
+      "locator": "§3.1, Examples 1 and 2, §4.1, basic output, and §5.1, reusable outputs",
+      "role": "The four operations follow the authors’ semantic definitions. The fire alarm examples adapt their tests of whether inputs become outputs and whether disjunctive inputs suffice, then add a second duty to test reuse."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Smoke and heat each require an alarm. An alarm requires a call. Starting with the same three norms, out₁ applies the norms to the given facts and their logical consequences. The other operations add reasoning by cases (out₂), reuse of outputs as inputs (out₃) or both (out₄)."
+    },
+    {
+      "role": "Scope",
+      "claim": "The examples use all Boolean assignments to four independent claims. The rules generate duties from facts. They give no priority between conflicting norms and no interpretation of nested duties."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9121-72ba-a5d6-fc6972772e59",
+  "title": "Does “smoke and no smoke” entail “alarm or no alarm”? Yes in KO. The premise reaches at most ½ and the conclusion at least ½. The premise alone cannot force an alarm, and the disjunction can fall below 1 without premises. In FDE the inference fails when smoke has both signs and the alarm has neither.",
+  "reading": "01a2cfbe-9121-72ba-a5d6-fc68e3df92e6",
+  "declaration": "Philosophy.Logic.Studies.KleeneOrder.Examples.split"
+}

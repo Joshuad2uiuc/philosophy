@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-911c-71de-aae8-8fd43fcf6af6",
+  "title": "Action models and product update",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§3.1 Action models describe complex informational scenarios, Figure 3 and the product update definition",
+      "role": "Alexandru Baltag and Bryan Renne describe a completely private announcement. The outsider takes a dummy event that carries no information to be the only possibility."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§3.2 Examples of action models, Figures 4 and 5",
+      "role": "The public action uses one event. The semi-private action uses two truthful reports that the outsider cannot distinguish."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§3.3 The Logic of Epistemic Actions, satisfaction and executability",
+      "role": "The action box requires the postcondition when the actual event can occur."
+    },
+    {
+      "source": "01a2cfbe-911c-71de-aae8-8fd344581ffe",
+      "access": "direct",
+      "locator": "§§2.1–2.2, pp. 11–12, especially equation (2.2)",
+      "role": "The authors combine world and event relations, test preconditions and inherit the valuation. We use the library’s predicate for surviving worlds to represent the restricted product."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A world survives with an event when that event’s precondition held there before the update. An agent considers a pair possible when both its world and its event are possible for that agent. Events leave the underlying facts unchanged."
+    },
+    {
+      "role": "Scope",
+      "claim": "The two message examples start with both agents unsure whether p. The reader distinguishes the events. In the completely private example the outsider rules out the actual event, so we interpret the outsider’s judgments as beliefs. The public comparison covers facts, negation, conjunction and nested individual modalities."
+    }
+  ]
+}

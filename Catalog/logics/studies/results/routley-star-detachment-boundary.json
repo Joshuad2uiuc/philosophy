@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9126-75d2-958b-265e78a04bfd",
+  "title": "Does modus ponens guarantee the formula ((A → B) ∧ A) → B? No. The rule works at all normal points. The formula requires Rwww at every point for all assignments. Combining points by exclusive or sends 1 and 1 to 0, so at 1 we have q → p and q without p. Ordinary Boolean or validates the formula.",
+  "reading": "01a2cfbe-9126-75d2-958b-265c02676503",
+  "declaration": "Philosophy.Logic.Studies.Star.detachment_boundary"
+}

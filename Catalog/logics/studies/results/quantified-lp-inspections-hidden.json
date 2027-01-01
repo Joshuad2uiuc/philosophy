@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9124-771c-b0d5-b23a8884f23a",
+  "title": "One sample passed and a second failed. Can asking whether any passed and whether all passed expose a missing third record? No. Both answers stay fixed whatever the third record says. Asking whether every sample either passed or did not pass detects the gap. FDE can leave that claim unsupported. LP supports it even when the third result conflicts.",
+  "reading": "01a2cfbe-9124-771c-b0d5-b238e687ac95",
+  "declaration": "Philosophy.Logic.Studies.QuantifiedLP.Inspections.hidden"
+}

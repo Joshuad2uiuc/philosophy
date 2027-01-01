@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9125-736c-b1bc-bdd4edabd26e",
+  "title": "Can two definitions apply to exactly the same individuals yet have different orders? Yes. Compare P(x) with the claim that for every first-order Q, Q(x) implies P(x). Taking the always-true Q recovers P(x). The second definition still requires order two.",
+  "reading": "01a2cfbe-9124-771c-b0d5-b23e9819b759",
+  "declaration": "Philosophy.Logic.Studies.Ramification.same_extension"
+}

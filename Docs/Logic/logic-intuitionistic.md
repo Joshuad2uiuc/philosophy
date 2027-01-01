@@ -36,4 +36,4 @@ The derivations are intuitionistic. The proof about linear futures uses classica
 
 ## Compare
 
-[Minimal propositional logic](minimal.md) · [Gödel–Dummett and Jankov intermediate logics](intermediate.md)
+[Intuitionistic predicate logic](intuitionistic-predicate.md) · [Quantified modal logic and the Barcan formulas](quantified-modal.md) · [Minimal propositional logic](minimal.md) · [Gödel–Dummett and Jankov intermediate logics](intermediate.md)

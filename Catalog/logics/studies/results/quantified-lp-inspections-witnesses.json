@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9124-771c-b0d5-b2399e65b44d",
+  "title": "One sample passed and one did not. Is any single result contradictory? The two reports can concern different samples. Replace the second with a denial that any sample passed and the inference changes. Now every sample has negative support, including whichever one passed. Both LP and FDE force a shared witness.",
+  "reading": "01a2cfbe-9124-771c-b0d5-b238e687ac95",
+  "declaration": "Philosophy.Logic.Studies.QuantifiedLP.Inspections.witnesses"
+}

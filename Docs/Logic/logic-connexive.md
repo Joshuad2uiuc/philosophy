@@ -35,4 +35,4 @@ These are semantic results for propositional C, with selected comparisons to Nel
 
 ## Compare
 
-[Linear logic](logic-linear.md) · [Substructural logics and the Lambek calculus](logic-substructural.md) · [Relevance logic](logic-relevance.md)
+[Relevant logic B with Routley star](routley-star.md) · [Relevance logic](logic-relevance.md) · [Linear logic](logic-linear.md) · [Substructural logics and the Lambek calculus](logic-substructural.md)

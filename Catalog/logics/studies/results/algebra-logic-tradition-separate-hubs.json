@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9125-736c-b1bc-bddcbc8bb0d9",
+  "title": "North can reach Port by train and by ferry after a bus ride. Can a rider choose between both at the same transfer stop? No. The train leaves from Red and the ferry from Blue. Composition preserves intersections for every pair of onward services exactly when each starting point has at most one first stop.",
+  "reading": "01a2cfbe-9125-736c-b1bc-bddaf84ec038",
+  "declaration": "Philosophy.Logic.Studies.Relations.separate_hubs"
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9126-75d2-958b-265c02676503",
+  "title": "Relevant logic B with Routley star",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.7, Relevant Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber explain the star operation and the simplified semantics of Priest, Sylvan and Restall."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80237095dc6d",
+      "access": "direct",
+      "locator": "§1, Semantics for Relevant Implication",
+      "role": "Edwin Mares presents Routley and Meyer’s ternary clause and distinguishes detachment as a rule from its expression as a conditional."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80237095dc6d",
+      "access": "direct",
+      "locator": "§2, Semantics for Negation",
+      "role": "Mares credits Richard and Val Routley with the star treatment of negation."
+    },
+    {
+      "source": "01a2cfbe-9126-75d2-958b-265b5f5704c7",
+      "access": "direct",
+      "locator": "§§10.2.4–10.2.8 and §10.4.2, condition C8",
+      "role": "Priest specifies B’s normality condition and gives C8 as an additional constraint on links."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A proposition holds at a set of points. Negation tests for absence at a paired point, and pairing twice returns to the original point. A → B at w requires B at y for each link Rwxy with A at x. At each normal point the linked pairs are exactly those with x = y. Consequence preserves truth at normal points."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is the simplified propositional semantics for B. Two examples connect it to the functional implication study. The general results allow arbitrary links at non-normal points. Completeness and the stronger logic R are outside the study."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9126-75d2-958b-265fadb4040c",
+  "title": "Which of the two tables validates (A → B) → (¬B → ¬A)? Exclusive or does. Its links satisfy C8, which sends Rabc to Ra(c*)(b*). Ordinary or fails this test. At 1 it makes p → q true and ¬q → ¬p false. Contraposition as an inference at normal points survives in both models.",
+  "reading": "01a2cfbe-9126-75d2-958b-265c02676503",
+  "declaration": "Philosophy.Logic.Studies.Star.contraposition_boundary"
+}

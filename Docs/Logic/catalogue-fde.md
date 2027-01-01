@@ -41,4 +41,4 @@ The example tests what the records support. It cannot establish which extract is
 
 ## Compare
 
-[Two questions about a parcel](parcel.md) · [Which depot has the parcel?](parcel-lp.md) · [Strong Kleene logic and its neighbors](logic-manyvalued.md) · [Two reports of a train departure](dispatch-fde.md) · [A lookout today and a sea battle tomorrow](battle-fde.md)
+[Kleene’s logic of order (KO)](kleene-order.md) · [Strong Kleene logic and its neighbors](logic-manyvalued.md) · [Which depot has the parcel?](parcel-lp.md) · [Quantifiers in LP and first-degree entailment](quantified-lp.md) · [Russell’s class and self-membership](russell-lp.md) · [Two questions about a parcel](parcel.md) · [Two reports of a train departure](dispatch-fde.md) · [A lookout today and a sea battle tomorrow](battle-fde.md)

@@ -38,4 +38,4 @@ The ranking is an explicit interpretation of Jones’s duties. The model leaves 
 
 ## Compare
 
-[Mally’s deontic logic](mally-deontic.md) · [Preference logic and comparisons of outcome sets](logic-preference.md)
+[Input/output logics](input-output.md) · [A match that got wet](match-nmms.md) · [Mally’s deontic logic](mally-deontic.md) · [Preference logic and comparisons of outcome sets](logic-preference.md)
