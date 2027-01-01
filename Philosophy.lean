@@ -2,6 +2,7 @@ module
 
 public import Philosophy.Arguments
 public import Philosophy.Foundation.Context
+public import Philosophy.Logic.Persistence
 
 /-!
 # Philosophy

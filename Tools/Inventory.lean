@@ -1,10 +1,12 @@
 import Lean
 import Philosophy
+import Tests.Boolean.All
 import Tests.Cogito
 import Tests.Context
 import Tests.DivineExistence
 import Tests.Independent
 import Tests.Ontological
+import Tests.Persistence.All
 import Tests.ReadingExamples
 
 /- Collect declarations by defining module, including those outside the root namespace.
