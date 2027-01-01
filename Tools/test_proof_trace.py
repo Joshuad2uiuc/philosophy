@@ -55,6 +55,17 @@ class CompositionTests(unittest.TestCase):
         self.assert_reuse("FixedModels.no_fixed_support", "Context.support_of_discharge",
                           "Reasons.Toy.contrasts")
 
+    def test_both_studies_use_the_scott_proofs(self):
+        for shared, existence in [
+            ("positive_possible", "Reconstruction.t1"),
+            ("point_essence", "Reconstruction.point_essence"),
+            ("ne_iff", "Reconstruction.ne_iff"),
+            ("diagonal", "Reconstruction.diagonal"),
+            ("godlike_essence", "Exchange.essence"),
+        ]:
+            self.assert_reuse("Ontological.ScottKB." + shared, "Logic.Scott." + shared)
+            self.assert_reuse("Existence." + existence, "Logic.Scott." + shared)
+
     def test_dependency_inside_a_simp_lemma(self):
         self.assert_reuse("SleepingBeauty.Revision.actual_only",
                           "SleepingBeauty.Comparison.single_answer")

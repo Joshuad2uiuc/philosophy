@@ -157,7 +157,7 @@ theorem example_model : Postulates lang everywhere link (pointed pick) := by
     have same : ∀ x w, p x w ↔ p (pick w) w := by
       intro x u
       have equiv := not_congr (uniform x u)
-      simp [neg] at equiv
+      simp [neg, Logic.Scott.neg] at equiv
       exact equiv
     exact not_congr (hp.2 same w v)
   · exact holds (fun _ _ _ h => h)
@@ -180,7 +180,7 @@ theorem separated :
     simp [mask,guard,fact,pick] at bad
   · intro unif
     have bad := unif false (true,false)
-    simp [mask,neg,guard,fact,pick] at bad
+    simp [mask, neg, Logic.Scott.neg, guard, fact, pick] at bad
   · intro h
     have bad := h.1 (false,true) (false,false) rfl
     simp [guard] at bad

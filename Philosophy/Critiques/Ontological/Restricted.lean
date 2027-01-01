@@ -170,7 +170,7 @@ theorem island_limit :
   · rintro ⟨_, g, rfl⟩
     exact Bool.noConfusion ((flip_g _ _).mp g)
   · intro w
-    exact ⟨⟨!w, by cases w <;> simp [neg, swap]⟩, fun h => h rfl⟩
+    exact ⟨⟨!w, by cases w <;> simp [neg, Logic.Scott.neg, swap]⟩, fun h => h rfl⟩
 
 /-! ## Kant -/
 
