@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec36857bd3fc",
+  "title": "What if we vary Sunday’s value and keep the report whenever either assignment works? For a conjunction of a claim and Sunday’s rain, this recovers the claim exactly when changing Sunday alone never changes its value. Saturday’s rain passes this test. Sunday’s rain itself fails it.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec330ce942a4",
+  "declaration": "Philosophy.Logic.Studies.Propositions.recover_report"
+}

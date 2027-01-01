@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d19c98e4245",
+  "title": "A gate must stay shut until a request, then until clearance. Can the second requirement start one tick after the request? Starting immediately keeps the gate shut until clearance. A one-tick delay permits it to open at the request on tick 1, close at tick 2 and receive clearance only at tick 3.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1750179fcd",
+  "declaration": "Philosophy.Logic.Studies.Time.delayed_handoff"
+}

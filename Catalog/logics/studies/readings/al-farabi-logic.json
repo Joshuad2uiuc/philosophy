@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-9827bc18fd5e",
+  "title": "Al-Fārābī on the reach of a syllogism",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9824a4a60d85",
+      "access": "direct",
+      "locator": "§6.1, Categorical Logic, especially Syllogism 30.3 and Categories 124.14",
+      "role": "Wilfrid Hodges and Therese-Anne Druart connect the third-figure argument later called Darapti to the requirement that the subject of a universal affirmative has a member."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9824a4a60d85",
+      "access": "direct",
+      "locator": "§6.3, Modal Logic, discussion of Ibn Rushd, Maqālāt 129.11–17",
+      "role": "The authors explain why a premise about actual Bs may miss the individuals identified as possible Bs by the other premise."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9825c1eb8ffc",
+      "access": "direct",
+      "locator": "§6, The Categorical Syllogistic, discussion of Baroco and Kitāb al-Maqūlāt 124.14–15",
+      "role": "Chatti quotes the claim about an empty subject and notes a difficulty in applying it consistently."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9826bcf93a12",
+      "access": "direct",
+      "locator": "§2.1, pp. 42–43, and appendix, passages B–D, pp. 66–67",
+      "role": "Hodges translates Ibn Rushd’s report. He distinguishes loss of an immediately evident inference from a claim that no proof is possible."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Terms pick out individuals. We compare “every B” with and without a requirement that some B exists. For a separate modal problem we distinguish current Bs from those who could be Bs."
+    },
+    {
+      "role": "Scope",
+      "claim": "The modal passage survives through Ibn Rushd. This test checks a direct inference between classes. It leaves open other proofs, the meaning of possibility and whether al-Fārābī adopted this reading generally."
+    }
+  ]
+}

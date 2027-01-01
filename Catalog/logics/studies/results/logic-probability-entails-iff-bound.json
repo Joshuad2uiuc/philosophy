@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec1b118a429e",
+  "title": "Can a valid conclusion fail more often than the sum of its premises’ failure rates? No. Every ticket that falsifies the conclusion must falsify a premise. Conversely, a single ticket at a counterexample defeats the bound for any invalid argument.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1a9b59d9d1",
+  "declaration": "Philosophy.Logic.Studies.Probability.entails_iff_bound"
+}

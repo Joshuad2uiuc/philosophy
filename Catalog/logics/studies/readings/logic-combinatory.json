@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-54980ae37ee8",
+  "title": "Combinatory logic with S and K",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54959b0d44e0",
+      "access": "direct",
+      "locator": "§2.1, Reduction, equality and their formalizations, inequational calculus",
+      "role": "Katalin Bimbó gives the S and K rules and closure under application, and distinguishes an extra rule for extensionality."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54959b0d44e0",
+      "access": "direct",
+      "locator": "§2.3, The existence of fixed points and combinatorial completeness",
+      "role": "Bimbó presents Schönfinkel’s basis, alternative identities, self-application and the clauses for bracket abstraction."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-5496baac815c",
+      "access": "direct",
+      "locator": "Definition 1.7 and Fact 1.8, p. 23",
+      "role": "The substitution property motivates our directed proof. Our variant uses S on every application, even a constant one."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-5497926c4b50",
+      "access": "direct",
+      "locator": "§4.2, Reduction strategies",
+      "role": "Jesse Alama and Johannes Korbmacher distinguish reaching a normal form from ensuring a reduction strategy finds it. The example here uses S and K."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "K a b returns a, and S f g a becomes (f a) (g a). A step may contract either side of an application. To eliminate one binder, bracket abstraction marks its variable separately from all free names."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are directed reductions in untyped combinatory logic. The binder example treats one abstraction over a body without further binders. No general normalization or extensional equality theorem is assumed."
+    }
+  ]
+}

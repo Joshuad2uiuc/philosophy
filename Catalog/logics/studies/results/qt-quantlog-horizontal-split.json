@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8014bdcb9ff8",
+  "title": "Does splitting a horizontal ray along two diagonal alternatives recover the ray? No. The diagonals span the plane, but each intersection with horizontal is zero. Splitting along horizontal and vertical instead recovers the horizontal ray.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-801333ee82ec",
+  "declaration": "Philosophy.Logic.Studies.Quantum.horizontal_split"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-9823a5c60582",
+  "title": "Does cutting on a lemma such as p ∧ q let us prove more classical sequents? No. A proof using cut makes its final sequent valid. Decomposing the formulas then yields a cut-free proof. At each atomic leaf some atom must occur on both sides, since otherwise making exactly the left atoms true would refute that leaf.",
+  "reading": "01a2cf9e-97f6-7300-b434-982071230d5e",
+  "declaration": "Philosophy.Logic.Studies.Sequent.eliminate_cut"
+}

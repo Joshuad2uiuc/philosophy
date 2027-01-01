@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-57504d4da63f",
+  "title": "Does p ∧ q entail p? No. Set p to false and leave q undefined. The conjunction is undefined and therefore acceptable in PWK, even though p is false.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574f6a4780dc",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.pwk_projection_fails"
+}

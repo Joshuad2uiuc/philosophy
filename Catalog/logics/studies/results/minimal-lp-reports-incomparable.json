@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81bbf5867ca0",
+  "title": "Suppose either the sensor reports conflict or the switch and battery reports both conflict. Must the sensor reports conflict? No. A model with conflicts just on the switch and battery survives alongside one with a conflict just on the sensor. Neither set of inconsistent atoms contains the other.",
+  "reading": "01a2cf9e-97f2-705a-be72-81b80755d771",
+  "declaration": "Philosophy.Logic.Studies.MinimalLP.Reports.incomparable"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e06804342e2a",
+  "title": "Can we combine the separately supported conclusions that the alarm sounds and the sensor is offline? No. Even though those two facts could both be true, any consistent fragment that establishes the outage admits a silent alarm. No single maximal fragment establishes both.",
+  "reading": "01a2cf9e-97f0-7466-b194-e06512a80b68",
+  "declaration": "Philosophy.Logic.Studies.Discussion.Alarm.no_crossing"
+}

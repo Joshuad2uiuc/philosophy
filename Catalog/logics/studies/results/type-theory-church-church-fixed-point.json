@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-573b63c58a31",
+  "title": "If an iterate fixes exactly one point, must the original function fix that point? Yes. The iterate commutes with the function. Applying the function to the fixed point therefore gives another fixed point of the iterate, which must be the original one.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5739f5eb13ea",
+  "declaration": "Philosophy.Logic.Studies.Types.Church.fixed_point"
+}

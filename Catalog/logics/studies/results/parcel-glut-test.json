@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-07410a66411f",
+  "title": "Given “north or south” and “not north”, must we accept “south”? Exactly when the rules exclude gluts. If north can have both signs, it can support the disjunction and also its own denial while south is false alone.",
+  "reading": "01a2cf9e-97f9-7113-a6f0-073c903bc039",
+  "declaration": "Philosophy.Examples.Parcel.glut_test"
+}

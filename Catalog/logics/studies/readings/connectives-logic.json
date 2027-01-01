@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec330ce942a4",
+  "title": "Sentence connectives and their expressive limits",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e091c35fd361",
+      "access": "direct",
+      "locator": "§4.3, Negation by Iteration (Example 3)",
+      "role": "Lloyd Humberstone asks whether applying a connective twice could give classical negation and discusses four-valued semantics. We test a concrete operation on pairs of bits."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e091c35fd361",
+      "access": "direct",
+      "locator": "§4.4, Logical Subtraction (Example 4)",
+      "role": "Humberstone presents the weekend rain example, Hudson’s conditional proposal and the difficulty with unrestricted cancellation. Our test of forgetting a named letter adds an independence condition."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A Boolean connective sees just the current truth values of its arguments. We compare this constraint with carrying two Boolean coordinates and with evaluating a report under both assignments to a named letter."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are semantic tests. They leave open proof systems for the new connectives and whether adding rules preserves every inference in the original language."
+    }
+  ]
+}

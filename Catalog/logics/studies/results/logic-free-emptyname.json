@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-800c34cdfdd9",
+  "title": "With one existing object, can an empty name be self-identical without an existing witness? Yes in the positive model, where the name picks out an outer object. The negative model makes self-identity false. Both deny that some quantified object equals the named one.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-8009551976a4",
+  "declaration": "Philosophy.Logic.Studies.Quantifiers.emptyName"
+}

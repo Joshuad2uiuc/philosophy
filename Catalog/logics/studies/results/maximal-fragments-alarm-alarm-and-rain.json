@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e0664977b80f",
+  "title": "Can the reports support the combined claim that the alarm sounds and it rains? Yes. The two online reports and the weather report form a maximal consistent subset. The smoke observation triggers the alarm rule, and the weather report supplies rain.",
+  "reading": "01a2cf9e-97f0-7466-b194-e06512a80b68",
+  "declaration": "Philosophy.Logic.Studies.Discussion.Alarm.alarm_and_rain"
+}

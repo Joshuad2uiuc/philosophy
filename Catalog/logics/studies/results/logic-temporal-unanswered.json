@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d18976fcded",
+  "title": "Does the rule that a reply comes now or the quiet wait continues next tick guarantee a reply? No. On a permanently quiet line with no reply, declaring success at every tick satisfies the recursive equation. Strong until excludes that solution by requiring an actual reply.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d1750179fcd",
+  "declaration": "Philosophy.Logic.Studies.Time.unanswered"
+}

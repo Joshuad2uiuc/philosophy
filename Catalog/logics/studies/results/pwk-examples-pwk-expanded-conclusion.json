@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5752a63f6a56",
+  "title": "Do the same premises entail q ∨ (p ∧ ¬p)? Yes. Both premises can be acceptable together only when p is undefined. That value now spreads to the conclusion, even if q is false.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574f6a4780dc",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.pwk_expanded_conclusion"
+}

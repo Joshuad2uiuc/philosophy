@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec228b144660",
+  "title": "Does recording white twice put the probability of the two-white-ball urn above half? Two independent draws with replacement from the selected urn raise it to 4/7. Copying the first draw leaves it at 2/5. Each record taken separately has the same likelihoods in both experiments.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec1f0fe80231",
+  "declaration": "Philosophy.Logic.Studies.Probability.Urn.fresh_or_copy"
+}

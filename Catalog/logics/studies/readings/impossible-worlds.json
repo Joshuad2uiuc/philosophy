@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b7f19e3f6be",
+  "title": "Impossible worlds and limits on inference",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b7d1321a5eb",
+      "access": "direct",
+      "locator": "§5.1 Impossible Worlds in Non-Normal Modal Logics",
+      "role": "Francesco Berto and Mark Jago explain Kripke’s exceptional points and the failure of repeated necessitation. Our example uses a self-implication."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b7d1321a5eb",
+      "access": "direct",
+      "locator": "§5.3 Impossible Worlds in Epistemic Logic",
+      "role": "Berto and Jago describe Rantala’s treatment of complex formulas at open worlds. The restricted record in the final example is our proposed test."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b7e277dcba5",
+      "access": "direct",
+      "locator": "§5.3, pp. 112–114",
+      "role": "Sets out the normal-world test for consequence and the problem of entirely unconstrained records."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Only ordinary worlds count when testing validity. One kind of exceptional point keeps propositional reasoning but makes every box false. A more permissive point uses a record that assigns truth separately to whole formulas."
+    },
+    {
+      "role": "Scope",
+      "claim": "This fragment has atoms, implication, conjunction and a box. We use the box for necessity in the first example and knowledge in the others. The examples test semantic rules without settling what impossible worlds are."
+    }
+  ]
+}

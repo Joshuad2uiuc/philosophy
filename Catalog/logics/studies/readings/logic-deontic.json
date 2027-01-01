@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-548ba181d191",
+  "title": "Deontic logic and contrary-to-duty obligations",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548902b9c63f",
+      "access": "direct",
+      "locator": "§2.3, SDL Semantics",
+      "role": "Paul McNamara and Frederik Van De Putte give the serial Kripke semantics for obligation and permission."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548902b9c63f",
+      "access": "direct",
+      "locator": "§6.3, the inheritance principle and Ross’s paradox",
+      "role": "Alf Ross’s letter example challenges weakening the content of an obligation."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548902b9c63f",
+      "access": "direct",
+      "locator": "§4.1, Chisholm’s Puzzle and SDL, first path",
+      "role": "Roderick Chisholm’s four claims motivate the test of two different placements of the obligation operator."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548902b9c63f",
+      "access": "direct",
+      "locator": "§4.2, Two Types of Detachment and Two Ways of Enriching SDL",
+      "role": "The authors distinguish factual and deontic detachment and present Bengt Hansson’s best-world reading of conditional obligations."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548a0a662374",
+      "access": "direct",
+      "locator": "Example 1.1 and Figure 1, pp. 12–13",
+      "role": "The four outcomes adapt Parent’s example. The Lean construction assigns each a numerical rank."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "At a fixed standpoint, obligation means truth at every acceptable world and permission means truth at some acceptable world. Standard deontic logic requires at least one acceptable world. The dyadic alternative ranks worlds and checks the best ones satisfying the condition."
+    },
+    {
+      "role": "Scope",
+      "claim": "The ranking is an explicit interpretation of Jones’s duties. The model leaves open how to choose that ranking and when an actual violation should change unconditional duties."
+    }
+  ]
+}

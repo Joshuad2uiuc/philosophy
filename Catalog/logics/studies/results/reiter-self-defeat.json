@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e0793106e20b",
+  "title": "Can a single rule leave us with no extension at all? Yes. Suppose p is possible and the only rule concludes ¬p whenever p is consistent with the candidate. Applying it destroys that consistency. Blocking it leaves no basis for ¬p.",
+  "reading": "01a2cf9e-97f0-7466-b194-e0763d5dbd63",
+  "declaration": "Philosophy.Logic.Studies.Extensions.self_defeat"
+}

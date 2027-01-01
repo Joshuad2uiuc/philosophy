@@ -1,0 +1,6 @@
+{
+  "kind": "source",
+  "id": "01a2cf9e-97f2-705a-be72-81aca767fa0b",
+  "title": "Lambda calculus notation with nameless dummies",
+  "citation": "N. G. de Bruijn, Lambda calculus notation with nameless dummies, a tool for automatic formula manipulation, with application to the Church-Rosser theorem (1972). https://lawrencecpaulson.github.io/papers/deBruijn-nameless-dummies.pdf"
+}

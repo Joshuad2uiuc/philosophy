@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-800652e5f627",
+  "title": "Must there be a student for whom the conditional ‘if this student passes, everyone passes’ holds? Yes. A failing student makes the antecedent false. If nobody fails, any student works. The second case uses classical reasoning and an inhabited class.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-80039ce113f0",
+  "declaration": "Philosophy.Logic.Studies.Quantifiers.pivotal"
+}

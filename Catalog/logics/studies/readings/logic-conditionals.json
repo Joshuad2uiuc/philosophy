@@ -1,0 +1,53 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-549fcdccb2c1",
+  "title": "Strict and variably strict conditionals",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549c2481fb18",
+      "access": "direct",
+      "locator": "§3.1, Strict conditionals",
+      "role": "Paul Egré and Hans Rott present strict implication over a fixed accessibility relation."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549c2481fb18",
+      "access": "direct",
+      "locator": "§3.2.1, Main semantics, clauses (VSC)-sf, (VSC)-o-L and (VSC)-o",
+      "role": "Selection, closest worlds and a more general ordering rule supply the three semantic tests. The comparison asks exactly when the two ordering rules agree for every consequent."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549c2481fb18",
+      "access": "direct",
+      "locator": "§3.2.2, Frame correspondence properties, Table 5",
+      "role": "The entry connects conditional excluded middle with the selection of at most one world."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549c2481fb18",
+      "access": "direct",
+      "locator": "§3.3, Logics for conditionals, Table 6 and the discussion of monotonicity",
+      "role": "The comparison of Stalnaker’s C2 and Lewis’s systems motivates separating uniqueness from strengthening the antecedent."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549d19fea084",
+      "access": "direct",
+      "locator": "Selection function, conditions 1–4, especially condition 3",
+      "role": "Selecting one world and selecting the actual world when it satisfies the antecedent motivate separate tests."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549e6abc6191",
+      "access": "direct",
+      "locator": "§1.4, The Limit Assumption, pp. 19–21",
+      "role": "Lewis’s line example motivates the sequence of positive excesses shrinking toward zero."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Fix a base world and the alternatives under consideration. A strict conditional checks every antecedent world. A selection rule checks the chosen antecedent worlds. The ordering comparison tests both the closest worlds and a rule that can work without a closest world."
+    },
+    {
+      "role": "Scope",
+      "claim": "We fix eligibility before ranking the alternatives. All three switch states remain eligible, including the outage. Using the entry’s rule that a world must outrank another to be eligible would exclude the outage under the first ordering and both presses under the tie."
+    }
+  ]
+}

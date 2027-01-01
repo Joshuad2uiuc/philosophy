@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8019cb231cd1",
+  "title": "Question entailment and overlapping answers",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8017e50ce305",
+      "access": "direct",
+      "locator": "§2.1.2, Partition semantics, particularly conditional question (9)",
+      "role": "Floris Roelofsen, writing §2 of the entry with Charles Cross, explains exhaustive answers and the challenge from answers that overlap where the condition fails."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8017e50ce305",
+      "access": "direct",
+      "locator": "§2.3.1, The basic system, closure under unions with a common member",
+      "role": "Roelofsen describes downward closure and coverage in basic inquisitive semantics. We use the necessary condition on overlapping states to rule out a partition."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-801845776f02",
+      "access": "direct",
+      "locator": "§1, p. 214 and §3, pp. 220–221, definition (7)",
+      "role": "Treats an exhaustive question as a partition and interprets refinement as implication between questions."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A state lists the situations still possible. A partition question is settled when those situations agree on one answer. We also allow questions whose resolving states stay resolved as information grows, even if their maximal answers overlap."
+    },
+    {
+      "role": "Scope",
+      "claim": "The train example treats cancellation as dispelling a conditional question. It leaves open the pragmatic difference between dispelling the issue and giving the requested information."
+    }
+  ]
+}

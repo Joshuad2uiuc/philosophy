@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab1ada8d19c5",
+  "title": "Second-order and higher-order quantification",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab18d3587eb6",
+      "access": "direct",
+      "locator": "§3, The Semantics of Second-Order Logic",
+      "role": "Jouko Väänänen gives the full range of relations for second-order variables. The study uses the unary case."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab18d3587eb6",
+      "access": "direct",
+      "locator": "§9.1, General models and Henkin models, definitions 12–13",
+      "role": "Väänänen distinguishes a designated range in a general model from the further requirements on Henkin models."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab18d3587eb6",
+      "access": "direct",
+      "locator": "§12, Higher Order Logic vis-à-vis Type Theory",
+      "role": "The next type level allows properties of sets. The point-evaluation example uses this change of type."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab19f48ecc66",
+      "access": "direct",
+      "locator": "FFL.SecondOrder.Tarski.Struc and Semiformula.EvalAux",
+      "role": "Foundation already evaluates second-order formulas using a designated family of sets. This study independently compares ranges in Lean and adds tests on predicates."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Second-order variables range over a selected family of unary predicates. The full family includes every predicate. At third order a test takes a predicate as its argument."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is an extensional semantic fragment in Lean. The restricted example lacks comprehension and makes no claim to be a Henkin model. There is no proof calculus or completeness result here."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec391b444887",
+  "title": "Does reversing the strict order on the natural numbers change the validity of Löb's principle? Yes. Moving to smaller numbers permits induction on starting height. Moving to larger numbers is still transitive but always allows another step. For p false everywhere, □p fails everywhere, making □(□p → p) true.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec386b1811b2",
+  "declaration": "Philosophy.Logic.Studies.Provability.two_orders"
+}

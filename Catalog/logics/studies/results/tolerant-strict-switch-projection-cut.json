@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d24ba808254",
+  "title": "A report says both that a signal is on and that a second test passed. What if only the signal must be bivalent? Accepting the report now forces the signal to be true. The other test can stay undecided, so the report still fails to entail itself. We can use Cut to conclude that the signal is on or the test passed. TS always permits Cut because strict truth suffices for a tolerant premise.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d211983e6cc",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.Switch.projection_cut"
+}

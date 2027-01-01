@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e30d06a13e83",
+  "title": "Circumscription in logic-based AI",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e30b91bc8b3a",
+      "access": "direct",
+      "locator": "§3.3, The Earliest Formalisms",
+      "role": "Richmond Thomason describes John McCarthy’s circumscription as a method for selecting models by minimizing sets."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e30b91bc8b3a",
+      "access": "direct",
+      "locator": "§4.5, Nonmonotonic Treatments of Inertia and a Package of Problems",
+      "role": "Thomason explains persistence as a default using Reiter’s rules. The door illustration takes up the same question using circumscription."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e30cc1201f0f",
+      "access": "direct",
+      "locator": "A New Version of Circumscription, definition and discussion of parameters",
+      "role": "McCarthy distinguishes symbols that can vary during minimization from parameters held fixed. The illustrations use a fixed-domain model comparison."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Compare candidate models that agree on designated fixed data. One improves another if its set of exceptions is a proper subset of the other’s. A prediction must hold in every model that survives this comparison."
+    },
+    {
+      "role": "Scope",
+      "claim": "This fragment minimizes one predicate on a common domain. Which facts remain fixed and which changes count as exceptions must be chosen for each problem."
+    }
+  ]
+}

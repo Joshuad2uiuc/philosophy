@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-982071230d5e",
+  "title": "Single and multiple conclusions in sequent calculus",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-981e4aaeed0b",
+      "access": "direct",
+      "locator": "§4, Natural deduction and sequent calculus",
+      "role": "Jan von Plato explains Gerhard Gentzen's restriction on the number of conclusions and the role of cut in combining derivations."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-981e4aaeed0b",
+      "access": "direct",
+      "locator": "§7, Sequent Calculus, later developments and applications",
+      "role": "Von Plato describes Oiva Ketonen's invertible rules. Our left conjunction rule exposes both conjuncts at once."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-981fe14b73c6",
+      "access": "direct",
+      "locator": "Section III, §§1–2, especially 1.21–1.22 and the Hauptsatz",
+      "role": "Gentzen gives the structural rules, negation rules and cut elimination theorem. We use a smaller language and a semantic proof of cut elimination."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A sequent lists assumptions on the left and alternative conclusions on the right. The single-conclusion version allows at most one formula on the right throughout the derivation. Each version has rules for atoms, negation, conjunction and exchange, with cut available as an option."
+    },
+    {
+      "role": "Scope",
+      "claim": "The cut elimination result covers the multiple-conclusion propositional fragment. It reconstructs a proof from validity and gives no bound on the size of that proof."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-549aa0e709b2",
+  "title": "Can S and K implement a binder that uses its input twice? Yes. Compiling λx. y (x x) and applying it to a reduces to y (a a). The proof gives substitution for every body in this fragment, including those that ignore the input.",
+  "reading": "01a2cf9e-97ee-7540-858e-54980ae37ee8",
+  "declaration": "Philosophy.Logic.Studies.Combinators.bracket_applied"
+}

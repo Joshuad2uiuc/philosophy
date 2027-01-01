@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-982823276e1b",
+  "title": "If every B is an A and every B is a C, must some C be an A? Yes if there is a B. One such individual witnesses both descriptions. For this inference to work across all choices of A and C, that existence requirement is exact. If B is empty, even two disjoint, nonempty classes can satisfy both inclusions.",
+  "reading": "01a2cf9e-97f6-7300-b434-9827bc18fd5e",
+  "declaration": "Philosophy.Logic.Studies.Syllogisms.Farabi.darapti_iff"
+}

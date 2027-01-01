@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8009551976a4",
+  "title": "Positive and negative free logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80071997e939",
+      "access": "direct",
+      "locator": "§2.1, Meinongian Semantics, definitions 3–4",
+      "role": "Norbert Gratzl, Edi Pavlović and John Nolt distinguish the domain of quantification from the larger domain available to atomic formulas."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80071997e939",
+      "access": "direct",
+      "locator": "§2.3, Negative Semantics, definitions 11–12",
+      "role": "The negative valuation requires denoting terms for a true relation or identity statement."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8008e15b6234",
+      "access": "direct",
+      "locator": "Abstract, p. 117",
+      "role": "The authors identify self-identity as a test separating the two approaches."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In the positive interpretation, names can pick out objects beyond the inner domain of the quantifiers. In the negative interpretation, a name can lack a value, in which case any atom containing it is false."
+    },
+    {
+      "role": "Scope",
+      "claim": "The two readings use object assignments in place of substitution by standard names. The tests cover identity and binary relations, leaving out descriptions, function terms and truth-value gaps."
+    }
+  ]
+}

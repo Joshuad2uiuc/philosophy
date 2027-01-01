@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2281c74ace",
+  "title": "With cutoffs 2, 3 and 4, does largeness at size 2 imply largeness at 3? Can we reverse the implication? Every cutoff validates the forward implication. Cutoff 3 defeats the reverse. K3 gives both material implications a gap because both sizes are borderline.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab2069506c42",
+  "declaration": "Philosophy.Logic.Studies.Indeterminacy.Vague.direction_matters"
+}

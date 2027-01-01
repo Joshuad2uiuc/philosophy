@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec2d915c1607",
+  "title": "Can either policy keep running forever? Exactly when the queue starts nonempty and idling is allowed. Repeated idling keeps the guard true, while mandatory sending consumes one item per round.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec2a01be15b7",
+  "declaration": "Philosophy.Logic.Studies.Programs.Queue.stalls_iff"
+}

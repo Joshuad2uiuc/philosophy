@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72d02cf3ccdf",
+  "title": "An operator leaves a gate on its timer and the gate opens. Did the operator refrain from ensuring it opened? Only if the manual override worked. The timer could have left the gate closed. With a working override the operator passed up a guaranteed opening. With a dead override no move could guarantee it.",
+  "reading": "01a2cf9e-97ed-7065-b831-72cef3607e2c",
+  "declaration": "Philosophy.Logic.Studies.Agency.Gate.timer_release"
+}

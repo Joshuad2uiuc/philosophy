@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-81a843c24362",
+  "title": "Public announcement logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§2.1 Public Announcement Logic",
+      "role": "Alexandru Baltag and Bryan Renne explain public restriction and its truth condition, following work by Plaza."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§2.2.1 Common knowledge",
+      "role": "Gives the interpretation of common knowledge through reachable worlds."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a602818bcb",
+      "access": "direct",
+      "locator": "§2.3 Moore sentences",
+      "role": "Provides the rain example and explains why announcing ignorance can destroy it."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a7cf7a88a0",
+      "access": "direct",
+      "locator": "§4, Muddy Children, pp. 212–215, especially Figure 2 on p. 213",
+      "role": "Their analysis of three children motivates this two-child reconstruction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Everyone trusts the public message. We keep precisely the worlds where the message was true before it was uttered. Facts about the scene persist, and claims about knowledge are evaluated again on the surviving worlds."
+    },
+    {
+      "role": "Scope",
+      "claim": "These examples cover truthful public communication. The children see one another but cannot see themselves, and their simultaneous responses are public."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8016cef3f57f",
+  "title": "Can a card listing one outcome for each test evaluate every meet as Boolean conjunction? The card works within each test. Its two chosen rays are both marked true yet intersect at zero, defeating any extension of the Boolean meet rule to every pair.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-801333ee82ec",
+  "declaration": "Philosophy.Logic.Studies.Quantum.outcome_choices"
+}

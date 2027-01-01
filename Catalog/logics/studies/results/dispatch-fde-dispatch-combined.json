@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-575db06cdc87",
+  "title": "Can the pool support a claim neither source supports alone? Yes. The conductor reports departure but says nothing about the signal. The observer denies departure and reports green. The pool both supports and opposes “the train left and the signal was green”. Evaluating that claim separately and then pooling gives opposition alone.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-57594b4179c6",
+  "declaration": "Philosophy.Examples.Information.Dispatch.combined"
+}

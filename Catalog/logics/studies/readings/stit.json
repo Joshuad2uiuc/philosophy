@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72cef3607e2c",
+  "title": "Logic of agency (STIT)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72ccece228ec",
+      "access": "direct",
+      "locator": "§1.2, The stit saga",
+      "role": "Krister Segerberg, John-Jules Meyer and Marcus Kracht explain choice partitions, historical necessity and the Chellas and deliberative readings of seeing to it that an outcome holds."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72cd0a054ed9",
+      "access": "direct",
+      "locator": "pp. 592, 596 (Figure 5), 603–604 and 636 (Lemma 3)",
+      "role": "Horty and Belnap test the inference from a conjunction to a conjunct, discuss Belnap and Perloff’s account of refraining and use the simultaneous availability of choices. The three scenarios and the test of independence using all predicates on histories are our constructions."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "At one moment, each move groups together the possible histories in which the agent makes it. Chellas STIT requires the outcome throughout the group for the actual move. Deliberative STIT also requires a history at that moment where the outcome fails."
+    },
+    {
+      "role": "Scope",
+      "claim": "The model isolates a single moment and tests independence for two agents. The linked switches deliberately violate independence. These guarantees alone say nothing about intention or responsibility."
+    }
+  ]
+}

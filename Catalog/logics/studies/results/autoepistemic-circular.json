@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e07ebe340077",
+  "title": "A default needs p to conclude p, provided p remains possible. Can translating the rule into a statement about belief introduce a new answer? Yes. With no facts Reiter’s rule leaves every world open. Its translation says that believing p while allowing p implies p. Moore’s criterion admits both the original state and an additional expansion accepting p.",
+  "reading": "01a2cf9e-97f0-7466-b194-e07bd9f7efe2",
+  "declaration": "Philosophy.Logic.Studies.Extensions.circular"
+}

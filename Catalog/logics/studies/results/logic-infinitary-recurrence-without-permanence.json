@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2f825aa02e",
+  "title": "If a signal returns in every tail of a sequence, must it eventually stay on? An alternating signal returns in every tail but never stays on. The reverse implication holds for all sequences. The two conditions exchange the order of countable conjunction and disjunction.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab2cd5accda0",
+  "declaration": "Philosophy.Logic.Studies.Infinitary.recurrence_without_permanence"
+}

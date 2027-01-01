@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574f6a4780dc",
+  "title": "Paraconsistent weak Kleene logic (PWK)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values: gaps and gluts",
+      "role": "João Marcos, Adam Přenosil and Paul Egré describe the weak Kleene tables and the PWK consequence rule associated with Halldén."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-574a839e7c92",
+      "access": "direct",
+      "locator": "Table 1, p. 167, and Theorem 14, p. 172",
+      "role": "Ciuni and Carrara give the truth tables and characterize PWK using classical entailment, tautologies and a sufficient subset of premises."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d39a94ae74",
+      "access": "direct",
+      "locator": "Definition 10 and Example 11, p. 8",
+      "role": "The authors identify PWK with left variable inclusion for classical logic. We prove the subset test and the equivalent test using all premises that pass the atom restriction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "An undefined atom makes every formula containing it undefined. PWK preserves nonfalsity, so both true and undefined premises count. Keep the premises whose atoms all occur in the conclusion and test whether those premises classically entail it."
+    },
+    {
+      "role": "Scope",
+      "claim": "The test covers single conclusions built with negation, conjunction and disjunction. It allows an empty set of retained premises, in which case the conclusion must be a classical tautology."
+    }
+  ]
+}

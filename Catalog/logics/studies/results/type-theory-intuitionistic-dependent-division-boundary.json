@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5740ac0c7962",
+  "title": "What does the division proof return for 17 divided by 5? The extracted program returns 3 and a remainder of 2 with evidence for the equation. For every positive divisor the quotient brackets the dividend between consecutive multiples. A zero divisor leaves no possible bounded remainder.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-573fec5c745e",
+  "declaration": "Philosophy.Logic.Studies.Types.Dependent.division_boundary"
+}

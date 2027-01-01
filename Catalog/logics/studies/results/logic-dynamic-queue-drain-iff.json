@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec2c0ea89ddd",
+  "title": "If a service round can idle instead of sending the next item, does the set of possible final counts change? No. Both policies can finish. Every exit empties the queue and leaves the sent count equal to the original sum of waiting and sent items.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec2a01be15b7",
+  "declaration": "Philosophy.Logic.Studies.Programs.Queue.drain_iff"
+}

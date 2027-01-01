@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-81addb3abd63",
+  "title": "The lambda calculus",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-5497926c4b50",
+      "access": "direct",
+      "locator": "§2.1, Variables, bound and free",
+      "role": "Jesse Alama and Johannes Korbmacher explain why beta substitution must prevent free variables from becoming bound."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-5497926c4b50",
+      "access": "direct",
+      "locator": "§4.2, Reduction strategies",
+      "role": "Alama and Korbmacher contrast leftmost and rightmost reduction on K I Ω and distinguish termination from optimality. We track the initial reducible applications K I and Ω explicitly."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81aca767fa0b",
+      "access": "direct",
+      "locator": "§§6–7, substitution and shifting",
+      "role": "De Bruijn gives simultaneous substitution with shifts across binders. Our version starts the indices at zero."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Terms contain variables, abstractions and applications. A variable’s index records its distance from the binder. At each step the evaluator searches even beneath abstractions and chooses the first or last reducible application in a traversal that visits the root, function and argument in that order."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is untyped beta reduction without sharing. The examples count contractions and prove one infinite run. They leave general normalization, confluence and optimality open."
+    }
+  ]
+}

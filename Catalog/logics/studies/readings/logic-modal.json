@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b690a212a00",
+  "title": "Normal modal logic from K to S5",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81bc159043b9",
+      "access": "direct",
+      "locator": "§2, Modal Logics",
+      "role": "James Garson presents distribution and necessitation in K, named for Saul Kripke."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81bc159043b9",
+      "access": "direct",
+      "locator": "§6, Possible Worlds Semantics",
+      "role": "Garson gives the accessibility interpretation of necessity and possibility."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81bc159043b9",
+      "access": "direct",
+      "locator": "§7, Modal Axioms and Conditions on Frames",
+      "role": "Garson relates axiom schemes to conditions on accessibility. We use T for the scheme he calls M."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A box requires truth at every accessible world. A diamond requires a witness among those worlds. Varying the proposition over all sets of worlds tests whether an inference depends on the frame alone."
+    },
+    {
+      "role": "Scope",
+      "claim": "The proofs characterize individual schemes D, T, B, 4 and 5 and their combination T with 5 for S5. They leave deductive completeness open."
+    }
+  ]
+}

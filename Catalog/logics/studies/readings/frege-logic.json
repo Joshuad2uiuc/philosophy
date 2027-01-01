@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ec-7141-8e8b-ea79fe41dde6",
+  "title": "Frege’s Basic Law V for concept extensions",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea7601b21754",
+      "access": "direct",
+      "locator": "§3.3.5, Basic Law V",
+      "role": "Roy Cook explains Frege’s law for value-ranges in Grundgesetze §20 and distinguishes the modern restriction to concepts."
+    },
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea77f1e3d88b",
+      "access": "direct",
+      "locator": "§1.2.5, Russell’s Paradox",
+      "role": "Neil Tennant reconstructs Russell’s contradiction via the concept of non-self-membership."
+    },
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea78a6b0f190",
+      "access": "direct",
+      "locator": "Opening discussion and note 1, p. 1 of the author’s PDF",
+      "role": "Heck states the concept version of V and examines the role of comprehension. The finite-roster restriction here is our own."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Basic Law V identifies extensions exactly when their concepts apply to the same objects. We test a domain of natural-number labels with finite concepts represented by lists without repeats, then ask what happens when every predicate is available."
+    },
+    {
+      "role": "Scope",
+      "claim": "Frege’s original law includes arbitrary functions. This study treats concept extensions alone and makes no consistency claim for a predicative calculus."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72e11d9b4545",
+  "title": "Informal logic of appeals to expert opinion",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72dfa888d013",
+      "access": "direct",
+      "locator": "§4.4, Argument(ation) Schemes, full version of the argument from authority",
+      "role": "Leo Groarke distinguishes answering critical questions in context from making the answers requirements of the scheme. We adopt the latter approach and specify a joint consistency test."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e0cae7a700",
+      "access": "direct",
+      "locator": "§2.3, Argumentation Schemes and Fallacies, manuscript p. 14, CQ1–CQ6 on expert opinion",
+      "role": "Walton and Macagno distinguish six questions and explain how a challenge can shift the burden of proof. The archive scenario is our own."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "We turn the critical questions into requirements for accepting an appeal. The expert’s statement must be possible and entail the proposed claim, which must also fit the other relevant expert reports jointly."
+    },
+    {
+      "role": "Scope",
+      "claim": "Expertise, credibility, trust and evidential backing are supplied judgments. This test cannot establish the actual date, assess the sources independently or model the dialogue over who must answer an objection."
+    }
+  ]
+}

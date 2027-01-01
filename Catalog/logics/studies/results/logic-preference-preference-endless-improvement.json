@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54947b88a206",
+  "title": "Can an unbounded set of scores beat itself? Coverage says yes because every natural number has a larger successor. Halpern’s rule blocks self-comparison because every proposed witness can itself be beaten.",
+  "reading": "01a2cf9e-97ee-7540-858e-5491e4044b0e",
+  "declaration": "Philosophy.Logic.Studies.Choice.Preference.endless_improvement"
+}

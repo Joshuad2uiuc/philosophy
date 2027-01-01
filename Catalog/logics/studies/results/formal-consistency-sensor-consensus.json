@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54a705dc2d80",
+  "title": "Two instruments report power or signal and no power or signal. Must we settle the disputed power reading to infer a signal? No. Checking each whole report suffices even with conflicting power records. Checking only the signal allows an absent signal with both reports disputed. More generally, checking every premise recovers exactly classical consequence in the original language.",
+  "reading": "01a2cf9e-97ee-7540-858e-54a46fe540a8",
+  "declaration": "Philosophy.Logic.Studies.Consistency.Sensor.consensus"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81b9d94e1f66",
+  "title": "Either the sensor or the switch failed. The sensor did not fail. Must the switch have failed? LPm says yes. A consistent model satisfies both premises, so every surviving model is classical. Ordinary LP also admits a counterexample where the sensor both failed and did not fail while the switch worked.",
+  "reading": "01a2cf9e-97f2-705a-be72-81b80755d771",
+  "declaration": "Philosophy.Logic.Studies.MinimalLP.Reports.switch_inference"
+}

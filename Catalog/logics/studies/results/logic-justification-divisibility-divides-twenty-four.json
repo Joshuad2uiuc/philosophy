@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-819efc0fdfbf",
+  "title": "How can a certificate that 12 divides 24 justify that 3 divides 24? Apply a rule for passing from divisibility by 12 to divisibility by 6, then another from 6 to 3. The initial computation and rules are true, so every term generated from them supports only truths.",
+  "reading": "01a2cf9e-97f2-705a-be72-819d10c9c01f",
+  "declaration": "Philosophy.Logic.Studies.Justification.Divisibility.divides_twenty_four"
+}

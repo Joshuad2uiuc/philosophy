@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-819fe188d240",
+  "title": "Can we add the two rules and apply the sum just once? One use gives divisibility by 6. The second rule needs that intermediate result, so a second application is necessary in this model. Reversing the order of rule and argument also fails.",
+  "reading": "01a2cf9e-97f2-705a-be72-819d10c9c01f",
+  "declaration": "Philosophy.Logic.Studies.Justification.Divisibility.toolbox"
+}

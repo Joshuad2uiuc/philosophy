@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-575aa2eb28c1",
+  "title": "A conductor reports departure and a platform observer denies it. What does “or” lose? It loses the denial. Pooling retains both answers, whereas “or” gives a yes alone. The two operations agree exactly when the reports agree on whether there is negative evidence.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-57594b4179c6",
+  "declaration": "Philosophy.Examples.Information.Dispatch.merge_eq_disjunction_iff"
+}

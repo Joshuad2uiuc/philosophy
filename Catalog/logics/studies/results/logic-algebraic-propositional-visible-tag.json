@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72d7d08eb94e",
+  "title": "What if negation reads the tag? Both tagged versions of true still pass. Negating now accepts the version with a false tag and rejects the one with a true tag, so merging them loses a distinction.",
+  "reading": "01a2cf9e-97ed-7065-b831-72d4f398b32f",
+  "declaration": "Philosophy.Logic.Studies.Algebras.visible_tag"
+}

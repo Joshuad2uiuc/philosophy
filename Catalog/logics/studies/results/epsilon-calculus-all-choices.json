@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e074a0442b7f",
+  "title": "Every reader who borrowed a book read it. Does that cover every borrowed book? One choice can hide an unread book. Requiring the sentence under every choice function gives exactly the strong reading, since any borrowed book can have first priority. Two readers who borrowed the same pair and read opposite books each have a witness, yet no single shared selection works for both.",
+  "reading": "01a2cf9e-97f0-7466-b194-e071e0236597",
+  "declaration": "Philosophy.Logic.Studies.Epsilon.all_choices"
+}

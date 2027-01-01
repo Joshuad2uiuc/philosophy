@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec3466979695",
+  "title": "Can two applications of the same operation negate a claim? No unary Boolean function works. With two bits, move the second into the first position and put the complement of the old first bit second. Two steps flip both bits. The first step needs information hidden from anyone seeing only the first bit.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec330ce942a4",
+  "declaration": "Philosophy.Logic.Studies.Propositions.demi_negation"
+}

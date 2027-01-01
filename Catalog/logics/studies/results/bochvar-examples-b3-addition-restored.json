@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-574d7d859e58",
+  "title": "What if q ∨ ¬q is also a true premise? Now p ∨ q follows. For q ∨ ¬q to be true, q must have a Boolean value. Either value lets the truth of p settle the disjunction.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574b58e03c57",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.Examples.b3_addition_restored"
+}

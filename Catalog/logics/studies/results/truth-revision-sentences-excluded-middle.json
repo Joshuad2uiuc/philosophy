@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5736138671eb",
+  "title": "Does agreement across all classical revisions guarantee a value at a Strong Kleene fixed point? No. The claim that the Liar is true or is not true becomes true at the first revision from every hypothesis. It remains undecided at every Strong Kleene fixed point of the very same system.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d3b533a96f2",
+  "declaration": "Philosophy.Logic.Studies.Truth.Sentences.excluded_middle"
+}

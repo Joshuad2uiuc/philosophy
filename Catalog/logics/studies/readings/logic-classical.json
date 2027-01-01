@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-80039ce113f0",
+  "title": "Classical first-order quantification",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-800153e44750",
+      "access": "direct",
+      "locator": "§4, Semantics",
+      "role": "Stewart Shapiro and Teresa Kouri Kissel describe Tarskian satisfaction, including how a quantifier varies an assignment."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8002eccdcf9a",
+      "access": "direct",
+      "locator": "FFL.FirstOrder.Tarski.Struc, Semiterm.val and Semiformula.Eval",
+      "role": "Foundation already provides first-order structures and a term and formula evaluator. This study uses an independent language to vary quantifier ranges and denotation."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "All variables range over one nonempty domain. Names denote, equality is identity and binary relations can be arbitrary. Each new binder takes the first slot in the assignment."
+    },
+    {
+      "role": "Scope",
+      "claim": "The fragment includes constants and binary relations. It leaves out function symbols of positive arity and makes no claim about proof-system completeness."
+    }
+  ]
+}

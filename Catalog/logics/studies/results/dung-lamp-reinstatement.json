@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72e81d36dab6",
+  "title": "Can a lighting log restore the inference that a red-looking sample is red? A claim about tinted light initially defeats the inference. Once the log is taken to apply to this viewing, it challenges the tint claim. The log is unopposed, so the grounded extension now includes the original inference.",
+  "reading": "01a2cf9e-97ed-7065-b831-72e7892cbd75",
+  "declaration": "Philosophy.Logic.Studies.Attack.Lamp.reinstatement"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b983e1450f1",
+  "title": "When can the two predicates be interchanged? For a conservative determiner, symmetry is equivalent to depending only on the intersection. Conservativity lets us discard members of the second predicate outside the first. Symmetry lets us repeat that reduction on the other side.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b9719a03de8",
+  "declaration": "Philosophy.Logic.Studies.Plurality.Determiner.symmetry_iff_intersection"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e3135856cf08",
+  "title": "Can a filter reject a record whose test never returns? Yes. Absence from the index makes the conjunction false. If the record is indexed, the conjunction remains undefined. Even “passes or fails” can lack a designated value.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e3125a4a8f52",
+  "declaration": "Philosophy.Logic.Studies.Degrees.Partial.filter"
+}

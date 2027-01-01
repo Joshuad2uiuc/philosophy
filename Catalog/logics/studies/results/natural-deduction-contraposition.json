@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e306ec3beddb",
+  "title": "Can we run contraposition in both directions? From p → q, assume ¬q and then p. The resulting contradiction lets us discharge both assumptions to get ¬q → ¬p. The converse fails when p holds now and q arrives only on both later branches.",
+  "reading": "01a2cf9e-97ee-7540-858e-54b04f92b604",
+  "declaration": "Philosophy.Logic.Studies.Deduction.contraposition"
+}

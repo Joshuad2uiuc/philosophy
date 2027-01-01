@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d1750179fcd",
+  "title": "Temporal logic on runs and branching trees",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d15bd9a2dd2",
+      "access": "direct",
+      "locator": "§4.3, The linear time temporal logic LTL, fixed point and leastness rules for until",
+      "role": "Valentin Goranko and Antje Rumberg present Pnueli’s linear time setting and distinguish the unfolding equation for until from the rule selecting its least solution."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d15bd9a2dd2",
+      "access": "direct",
+      "locator": "§5.4, The computation tree logics CTL and CTL*, path quantifiers and next time",
+      "role": "The authors describe Emerson and Clarke’s CTL, where successive temporal operators can quantify over different paths."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d1677c91577",
+      "access": "direct",
+      "locator": "pp. 5–6, definitions 4–7",
+      "role": "The semantics distinguish a property of an infinite word from path quantification at a node of a labeled tree."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Time advances in discrete ticks. Strong until requires a goal at some tick, possibly now, and a condition at every preceding tick from now on. Branching examples let either of two inputs occur at each step and expose only a red or green light."
+    },
+    {
+      "role": "Scope",
+      "claim": "The comparison concerns observations of the light alone. It checks the next-step fragment of CTL on two controllers and makes no claim about observations of hidden settings."
+    }
+  ]
+}

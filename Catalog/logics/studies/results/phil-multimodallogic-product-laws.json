@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b753d03ce19",
+  "title": "Can a horizontal move followed by a vertical move be reversed in order on a product? Yes. Choose the same final coordinates in the other order. The same construction joins any two first moves along different coordinates, so the Church–Rosser law holds as well.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b74acdf73a9",
+  "declaration": "Philosophy.Logic.Studies.Modal.product_laws"
+}

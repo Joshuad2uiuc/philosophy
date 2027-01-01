@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-8022d3e9ca2c",
+  "title": "If a reader borrows a book, do they get a receipt for it? On the strong reading, every borrowing pair must be covered by a receipt. One reader borrows books 1 and 2 and gets a receipt for book 1 alone. Every borrower has some receipt, yet the conditional fails.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-801f3ced1d24",
+  "declaration": "Philosophy.Logic.Studies.Questions.Discourse.missed_receipt"
+}

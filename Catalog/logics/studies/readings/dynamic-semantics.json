@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-801f3ced1d24",
+  "title": "Dynamic predicate logic and pronoun reference",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-801d9147df27",
+      "access": "direct",
+      "locator": "§2.2, Specifying Dynamic Predicate Logic",
+      "role": "Rick Nouwen, Adrian Brasoveanu, Jan van Eijck and Albert Visser present atomic resets, sequential conjunction and negation as a test of failure."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-801d9147df27",
+      "access": "direct",
+      "locator": "§2.3, Example, donkey sentences",
+      "role": "The authors explain how two pronouns can track the individuals in each pair introduced by a conditional antecedent. The library example adapts that reading."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-801ef288cb6e",
+      "access": "direct",
+      "locator": "§§3.1–3.2, Definitions 2–3, pp. 54–55",
+      "role": "Supplies the relational semantics, the universal test over antecedent outputs and truth as the existence of a successful output."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A discourse relates input and output assignments of individuals to variables. Introducing an individual can reset a variable. Tests leave the assignment alone, and sequencing passes an output to the next clause."
+    },
+    {
+      "role": "Scope",
+      "claim": "The examples stipulate which variables the pronouns use. The loan conditional checks every borrowing pair and leaves other readings of natural language quantification open."
+    }
+  ]
+}

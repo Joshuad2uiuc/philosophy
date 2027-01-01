@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5753c14f2eaf",
+  "title": "A disputed catalogue entry",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber present the Logic of Paradox (LP) and Dunn’s four-valued semantics for first-degree entailment (FDE)."
+    },
+    {
+      "source": "01a2cf52-902d-77e7-b093-afa8b41b8f9e",
+      "access": "direct",
+      "locator": "§1, pp. 1224–1226, Definitions 1 and 2 and Observation 3",
+      "role": "Yaroslav Shramko presents the four values and a test for preserving truth from one premise. Here the test applies to all premises taken together."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In first-degree entailment (FDE), a field can have a yes, a no, both or neither. A match needs two yes answers or two no answers across the catalogue and shelf fields. A mismatch needs opposite answers."
+    },
+    {
+      "role": "Scope",
+      "claim": "The example tests what the records support. It cannot establish which extract is accurate or where the book is."
+    }
+  ]
+}

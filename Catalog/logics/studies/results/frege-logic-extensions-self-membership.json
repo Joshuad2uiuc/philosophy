@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ec-7141-8e8b-ea7b1208f34d",
+  "title": "Can an extension belong to itself under Basic Law V? Yes. Swapping two extension labels makes the extension of the singleton containing 0 a member of itself. Both assignments satisfy V and both exclude the Russell concept.",
+  "reading": "01a2cf9e-97ec-7141-8e8b-ea79fe41dde6",
+  "declaration": "Philosophy.Logic.Studies.Abstraction.Extensions.self_membership"
+}

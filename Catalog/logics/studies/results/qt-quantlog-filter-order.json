@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f5-75e4-9a5a-80152ae35d90",
+  "title": "Does reversing two confirmed filters change the final ray? Yes. With horizontal and rising diagonal, Sasaki projection gives the last confirmed ray in each order, despite zero intersection. Confirming vertical after horizontal gives zero.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-801333ee82ec",
+  "declaration": "Philosophy.Logic.Studies.Quantum.filter_order"
+}

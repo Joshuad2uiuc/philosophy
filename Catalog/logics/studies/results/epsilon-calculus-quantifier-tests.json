@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e072c8f19cb4",
+  "title": "How can one test decide whether anyone or everyone qualifies? For existence, choose someone who qualifies if possible and test that person. For universality, ask for someone who fails and test whether that person qualifies. Both reductions work exactly when the choice function satisfies the critical formula. Always taking the first person can miss the only witness or the only exception.",
+  "reading": "01a2cf9e-97f0-7466-b194-e071e0236597",
+  "declaration": "Philosophy.Logic.Studies.Epsilon.quantifier_tests"
+}

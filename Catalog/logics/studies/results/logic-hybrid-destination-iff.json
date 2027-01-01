@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b716704d095",
+  "title": "When can □p at the named destination j guarantee that i can reach j with p true there? For all choices of names and propositions this works exactly when every destination has a self-loop. At a dead end even a box around a contradiction holds, so the inference can fail.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b6fea57f676",
+  "declaration": "Philosophy.Logic.Studies.Modal.destination_iff"
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-54a46fe540a8",
+  "title": "LP with an explicit consistency operator",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.5, Logics of Formal Inconsistency",
+      "role": "The tradition initiated by Newton da Costa motivates expressing consistency in the language, gentle explosion and classical recovery. The specific semantics here is LP°."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest’s LP supplies the three values, connective tables and designation rule."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§1.1, Dialetheism",
+      "role": "Priest, Koji Tanaka and Zach Weber distinguish a claim about consequence from the thesis that some contradictions are true."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a3fe408d10",
+      "access": "direct",
+      "locator": "§2.2, Definitions 11–13 and 16, Proposition 17, manuscript pp. 9–10",
+      "role": "Picollo supplies the interpretation of ○ and tests all three pairs of premises with the same two atoms. The examples here use semantic consequence."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In the Logic of Paradox a sentence may have positive support, negative support or both. Consequence preserves positive support. The added formula ○A is true exactly when A has just one kind of support."
+    },
+    {
+      "role": "Scope",
+      "claim": "The proof covers propositional LP° with negation, conjunction and disjunction. Classical recovery concerns premises and conclusions written without ○. Whether any contradiction is actually true remains open."
+    }
+  ]
+}

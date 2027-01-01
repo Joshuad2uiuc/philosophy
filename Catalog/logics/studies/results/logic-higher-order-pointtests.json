@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab1d04728f50",
+  "title": "Can a third-order test distinguish two predicates that agree at every individual? No. Under propositional and functional extensionality, pointwise agreement makes the predicates equal. Testing each point is as discriminating as allowing every property of predicates.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab1ada8d19c5",
+  "declaration": "Philosophy.Logic.Studies.HigherOrder.pointTests"
+}

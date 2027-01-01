@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e08051933b73",
+  "title": "Modal logic of extensive games",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e07f454ae9fe",
+      "access": "direct",
+      "locator": "§2.4, Modal Logic of Extensive Games",
+      "role": "Johan van Benthem and Dominik Klein relate the box and diamond clauses to winning strategies and explain the complementary goals behind finite determinacy."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Two players move on a finite binary tree with perfect information. A player needs a winning continuation on some branch at their own turn and on every branch at the other player's turn."
+    },
+    {
+      "role": "Scope",
+      "claim": "The trees have no hidden moves, simultaneous turns or chance nodes. A guarantee concerns a terminal goal and makes no prediction about preferences."
+    }
+  ]
+}

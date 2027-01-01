@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d2fa1a31974",
+  "title": "Dignāga’s wheel of reasons",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d2ddcb6fb3c",
+      "access": "direct",
+      "locator": "§4.1, Dignāga, canonical argument, wheel of reasons and audibility objection",
+      "role": "Brendan Gillon presents the sound, pot and space argument identified by Shoryu Katsura, the two accepted distributions and the challenge of a reason confined to sound."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d2eb77ce88a",
+      "access": "direct",
+      "locator": "Wheel of reasons, translated verses 4c–5b following Figure 1",
+      "role": "Peckhaus reproduces Vijay Bharadwaja’s translation distinguishing positions 2 and 8 from the central case. The verses were consulted through this reproduction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In this reconstruction of a Buddhist debate about sound, the reason must hold of the subject, occur in at least one other case with the target property and occur in no contrasting case. We test the unrestricted generalization separately."
+    },
+    {
+      "role": "Scope",
+      "claim": "This fragment covers the two favorable distributions in the wheel. It leaves open how the examples and the generalization become known and how to interpret the full argument historically."
+    }
+  ]
+}

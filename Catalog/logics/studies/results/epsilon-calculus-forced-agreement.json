@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e0738ad3f6ef",
+  "title": "Must two descriptions that fit exactly the same objects select the same one? A shared choice function guarantees agreement. With independent functions and two eligible objects, opposite priorities give different answers. For a nonempty set, agreement across every pair of functions holds exactly when there is a unique eligible object.",
+  "reading": "01a2cf9e-97f0-7466-b194-e071e0236597",
+  "declaration": "Philosophy.Logic.Studies.Epsilon.forced_agreement"
+}

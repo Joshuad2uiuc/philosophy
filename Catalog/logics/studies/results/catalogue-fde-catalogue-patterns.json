@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5754354cae37",
+  "title": "If the shelf check returns one answer, can it support both a match and a mismatch? Yes. If the book is on the shelf, one extract matches and the other disagrees. A negative check swaps their roles. Either comparison has support exactly when the shelf field has at least one answer.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5753c14f2eaf",
+  "declaration": "Philosophy.Examples.Information.Catalogue.patterns"
+}

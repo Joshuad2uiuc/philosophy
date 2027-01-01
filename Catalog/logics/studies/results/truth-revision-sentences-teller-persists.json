@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-57351cf720fb",
+  "title": "Does every starting guess eventually give the same answer for the Truth Teller? No. Each run preserves its first guess at every finite step. The two possible starting values therefore give two different stable answers.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d3b533a96f2",
+  "declaration": "Philosophy.Logic.Studies.Truth.Sentences.teller_persists"
+}

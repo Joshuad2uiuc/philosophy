@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e30a7bb9d96b",
+  "title": "If the preferred deliveries are punctual and one is in the evening, can an evening booking still defeat the prediction? Yes. Suppose only the morning delivery outranks a late evening run. An evening booking removes that competitor, so the late run survives alongside a punctual one. Giving both punctual runs the same better rank preserves the prediction.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e308a40986bc",
+  "declaration": "Philosophy.Logic.Studies.Defaults.Delivery.evening_evidence"
+}

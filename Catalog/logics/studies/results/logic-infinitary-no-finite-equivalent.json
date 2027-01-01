@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2e0ae1c791",
+  "title": "Can one finite formula express that every switch is on? No. Every finite formula depends on a bounded initial segment. Turning off just one switch beyond that segment preserves its verdict while changing the countable conjunction.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab2cd5accda0",
+  "declaration": "Philosophy.Logic.Studies.Infinitary.no_finite_equivalent"
+}

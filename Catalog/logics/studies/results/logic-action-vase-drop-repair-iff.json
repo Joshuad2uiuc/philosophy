@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec25d9385bd5",
+  "title": "When can I drop a vase and then repair it, ending with an intact vase? I must hold the vase. Given that, the plan works exactly when the vase is fragile or already broken. An intact sturdy vase survives the drop, leaving the repair unavailable.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec246ae5c472",
+  "declaration": "Philosophy.Logic.Studies.Programs.Vase.drop_repair_iff"
+}

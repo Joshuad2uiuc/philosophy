@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f0-7466-b194-e06ad9503cbd",
+  "title": "Preservationist forcing by minimum consistent covers",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.3, Preservationism",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber present Ray Jennings and Peter Schotch’s level and forcing relation using the minimum number of consistent groups."
+    },
+    {
+      "source": "01a2cf9e-97f0-7466-b194-e069fefba558",
+      "access": "direct",
+      "locator": "p. 645",
+      "role": "Brown gives the version requiring a supporting group in every minimum partition. The concrete witnesses here are partitions, and the positive proof covers overlapping groups too."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "The four premises are an online smoke report, an online report that smoke implies an alarm, an outage report and a rain report. Each minimum cover must have some group that classically entails the proposed conclusion. The group can vary with the cover."
+    },
+    {
+      "role": "Scope",
+      "claim": "The example keeps each compound report intact. The proof allows overlapping groups and the counterexamples use disjoint groups. This test concerns finite covers without information transfer between groups."
+    }
+  ]
+}

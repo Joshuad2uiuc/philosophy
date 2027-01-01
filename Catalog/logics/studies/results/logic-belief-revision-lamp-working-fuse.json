@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-981ce9850c15",
+  "title": "At equal costs, what if the report says both that the lamp is dark and that the fuse works? Only the broken-bulb explanation survives. Because one best explanation of darkness already has a working fuse, we can simply filter those best explanations by the extra information.",
+  "reading": "01a2cf9e-97f6-7300-b434-981aef3eb815",
+  "declaration": "Philosophy.Logic.Studies.Revision.Lamp.working_fuse"
+}

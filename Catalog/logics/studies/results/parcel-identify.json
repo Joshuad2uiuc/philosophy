@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-0744cf61e837",
+  "title": "Could two different restrictions give the same pair of answers? No. The first answer settles whether gaps are allowed and the second settles whether gluts are allowed. The other two values are available by assumption.",
+  "reading": "01a2cf9e-97f9-7113-a6f0-073c903bc039",
+  "declaration": "Philosophy.Examples.Parcel.identify"
+}

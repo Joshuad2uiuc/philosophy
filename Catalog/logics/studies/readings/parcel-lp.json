@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f9-7113-a6f0-0738f98dcd1b",
+  "title": "Which depot has the parcel?",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "access": "direct",
+      "locator": "§IV, pp. 226–227, disjunctive syllogism and non-contradiction",
+      "role": "Priest explains why disjunctive syllogism can fail in LP even though the usual law of non-contradiction remains valid."
+    },
+    {
+      "source": "01a2cf9e-97f9-7113-a6f0-07370aeedbba",
+      "access": "direct",
+      "locator": "§11.4, Validity in LP, pp. 183–184, truth table for disjunctive syllogism",
+      "role": "Simonelli identifies the case where “P is both true and false and Q is just false.” We give the two claims a parcel-tracking interpretation."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber give the tables for LP and discuss reading values in terms of commitments."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Read each report as a claim with positive support. In LP the same claim can also have negative support. An inference succeeds if the conclusion has positive support whenever all the premises do."
+    },
+    {
+      "role": "Scope",
+      "claim": "The model checks what follows from the reports. Establishing that a particular scan is reliable requires independent evidence."
+    }
+  ]
+}

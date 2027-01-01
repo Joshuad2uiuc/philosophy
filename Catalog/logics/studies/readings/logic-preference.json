@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-5491e4044b0e",
+  "title": "Preference logic and comparisons of outcome sets",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-548fe07bc84a",
+      "access": "direct",
+      "locator": "§3.3, Preference lifting, first displayed formulas and the account of Halpern’s relation",
+      "role": "Fenrong Liu and Leon van der Torre set out alternatives for lifting comparisons between worlds to comparisons between sets."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-549033ba6bb2",
+      "access": "direct",
+      "locator": "§2, Example 2.2 and Definition 2.3, p. 5",
+      "role": "The infinite ascending example and the requirement that a better witness dominate the rival set come from Halpern’s treatment of relative likelihood."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Use a strict better-than relation. The all-pairs rule requires every outcome of the first plan to beat every rival outcome. The coverage rule lets each rival outcome have its own better match. Halpern’s rule also requires a nonempty first plan and matches unbeaten by any rival."
+    },
+    {
+      "role": "Scope",
+      "claim": "The direction follows the opening quantified formulas of §3.3. The later modal paraphrase there exchanges the roles of the two sets. These tests concern strict comparisons without probabilities, expected utility or changes of preference."
+    }
+  ]
+}

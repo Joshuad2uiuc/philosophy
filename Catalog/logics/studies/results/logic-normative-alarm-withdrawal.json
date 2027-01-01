@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b8651f231e0",
+  "title": "A sensor reportedly fired. If it fired, the alarm sounded. Must someone accepting both premises believe the alarm sounded? The narrow rule would require that belief, so this assessment fails it. The wide rule holds here and allows two responses. One accepts the premises and conclusion together. The other suspends judgment on the report and rejects the conclusion.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b854e4073a9",
+  "declaration": "Philosophy.Logic.Studies.Norms.Alarm.withdrawal"
+}

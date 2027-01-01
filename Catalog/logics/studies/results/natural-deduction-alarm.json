@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e3053233361f",
+  "title": "Either sensor fired. Can we infer that the alarm sounded? Yes if each sensor triggers the alarm. The two subproofs end with the same conclusion. Remove the second wiring rule and the second sensor alone can fire in silence.",
+  "reading": "01a2cf9e-97ee-7540-858e-54b04f92b604",
+  "declaration": "Philosophy.Logic.Studies.Deduction.alarm"
+}

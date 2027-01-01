@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec386b1811b2",
+  "title": "Provability logic GL",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec372204eda5",
+      "access": "direct",
+      "locator": "§2.1, Axioms and rules",
+      "role": "Rineke (L.C.) Verbrugge gives the axiom of GL corresponding to Martin Löb's theorem."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec372204eda5",
+      "access": "direct",
+      "locator": "§3.1, Characterization and modal soundness",
+      "role": "Verbrugge states the characterization using transitivity and converse well-foundedness. We express the latter with Lean's induction principle."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec372204eda5",
+      "access": "direct",
+      "locator": "§2.2, The fixed point theorem",
+      "role": "Verbrugge's example of a sentence asserting its own unprovability supplies the particular fixed point equation."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "We read the provability box as truth at every successor. Löb's principle holds for every valuation exactly when accessibility is transitive and its converse is well-founded, so a proof about a world may use the result at each successor."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a modal frame characterization and one fixed point calculation. It leaves the general fixed point theorem, deductive completeness and the arithmetical interpretation of provability open."
+    }
+  ]
+}

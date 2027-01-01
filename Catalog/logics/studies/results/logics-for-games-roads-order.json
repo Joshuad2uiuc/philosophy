@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e08113518378",
+  "title": "Can the courier guarantee passage when a guard blocks one of two roads? Yes if the guard chooses first. The courier can then take the other road. When the courier moves first, the guard can block the chosen road.",
+  "reading": "01a2cf9e-97f0-7466-b194-e08051933b73",
+  "declaration": "Philosophy.Logic.Studies.Games.roads_order"
+}

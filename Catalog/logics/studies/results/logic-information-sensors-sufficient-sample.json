@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-5488453031a5",
+  "title": "Must the bench include every field reading to verify all implications between its two labels? No. Adding the jammed sensor covers every combination of labels found in the field. Day and night alarms have identical labels, so the night reading can be omitted. The enlarged sample now exposes the false implication.",
+  "reading": "01a2cf9e-97ee-7540-858e-5485f44b899f",
+  "declaration": "Philosophy.Logic.Studies.Channels.Sensors.sufficient_sample"
+}

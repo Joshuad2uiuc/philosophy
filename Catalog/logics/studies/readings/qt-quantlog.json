@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-801333ee82ec",
+  "title": "Quantum logic with two polarization tests",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8011d4fa8864",
+      "access": "direct",
+      "locator": "§1.2, The “Logic” of Projections, Lemma 1.1",
+      "role": "Alexander Wilce relates projection order to subspace inclusion and commuting projections to a common Boolean algebra."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8011d4fa8864",
+      "access": "direct",
+      "locator": "§3.2, Test Spaces",
+      "role": "Wilce’s account of states on tests motivates selecting one outcome in each of two disjoint tests."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8011d4fa8864",
+      "access": "direct",
+      "locator": "§5.1, Conditioning and the Covering Law",
+      "role": "Wilce gives the Sasaki projection as a candidate for the state after confirmation."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-80126a5e31f7",
+      "access": "direct",
+      "locator": "§10, The distributive identity",
+      "role": "Their counterexample uses a proposition and its complement to show failure of distributivity. We adapt the pattern to four rays."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Six events form a finite orthomodular lattice. Four rays represent two orthogonal pairs in a plane. Meet represents intersection, join represents span and consequence follows inclusion. Each test supplies a Boolean block."
+    },
+    {
+      "role": "Scope",
+      "claim": "The model takes incidence rules as given. It does not derive the geometry from Hilbert space, assign Born probabilities or rule out one definite outcome per test."
+    }
+  ]
+}

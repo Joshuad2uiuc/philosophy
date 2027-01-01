@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2069506c42",
+  "title": "Supervaluation and vagueness",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab1eb857f7a3",
+      "access": "direct",
+      "locator": "§5, Supervaluationism",
+      "role": "Roy Sorensen explains how sharpening a vague predicate preserves excluded middle and why a boundary can exist without a definite location."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values: gaps and gluts",
+      "role": "João Marcos, Adam Přenosil and Paul Egré give Kleene’s three-valued operations. Here negation fixes the gap and disjunction takes the maximum in the order false, gap, true."
+    },
+    {
+      "source": "01a2cf9e-97f1-72a6-b1dc-ab1fc069642a",
+      "access": "direct",
+      "locator": "pp. 269–273, three-valued connectives and complete admissible specifications",
+      "role": "Fine’s discussion motivates testing whether shared constraints on admissible interpretations can distinguish compounds whose parts receive the same three-valued verdicts."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each admissible cutoff makes every size at or above it large. A claim is supertrue when it holds at every cutoff. Strong Kleene logic (K3) starts with the same atomic verdicts and combines them using three-valued truth tables."
+    },
+    {
+      "role": "Scope",
+      "claim": "The examples assume one monotone scale and a specified interval of integer cutoffs. The question of which precisifications are admissible in ordinary speech remains open. The boundary example quantifies over sizes in Lean."
+    }
+  ]
+}

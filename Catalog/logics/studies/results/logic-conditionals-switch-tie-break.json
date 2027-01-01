@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54a042b84b63",
+  "title": "Must one of these predictions hold, that pressing the switch would light the lamp or that pressing it would leave the lamp dark? With a unique closest press, one of the two conditionals holds. If a powered press and an outage press tie, neither conditional holds. Both rankings still put the actual unpressed world strictly first.",
+  "reading": "01a2cf9e-97ee-7540-858e-549fcdccb2c1",
+  "declaration": "Philosophy.Logic.Studies.Conditionals.Switch.tie_break"
+}

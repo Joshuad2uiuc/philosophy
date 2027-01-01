@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec2605f0370c",
+  "title": "Can a long sequence of drops and repairs of other vases change this vase’s condition? No. Each permitted step preserves both damage and intactness for this vase, so every finite sequence does too.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec246ae5c472",
+  "declaration": "Philosophy.Logic.Studies.Programs.Vase.untouched"
+}

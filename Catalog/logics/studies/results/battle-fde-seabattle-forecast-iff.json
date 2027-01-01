@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f9-7113-a6f0-072dcfbfea77",
+  "title": "When does the record support “there will be a battle or there will be no battle”? Whenever the forecast has at least one answer. Conflicting predictions also suffice, so this test cannot certify a unique answer.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-575e7c6ed375",
+  "declaration": "Philosophy.Examples.Information.SeaBattle.forecast_iff"
+}

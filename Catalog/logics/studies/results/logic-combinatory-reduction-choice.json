@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-549ba751b99f",
+  "title": "Can one choice finish a computation while another keeps it running? Yes. Write I for S K K and D for S I I. In K K (D D) the outer K immediately returns K. Reducing D D first leads back to the starting term by a nonempty cycle.",
+  "reading": "01a2cf9e-97ee-7540-858e-54980ae37ee8",
+  "declaration": "Philosophy.Logic.Studies.Combinators.reduction_choice"
+}

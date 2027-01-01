@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f7-729b-918d-0d22445055fa",
+  "title": "Without constants or restrictions on the atoms, can any formula entail itself? No. Assign every atom the middle value. Every formula stays in the middle, so every premise is acceptable and every conclusion fails. The same valuation defeats every TS inference in this fragment.",
+  "reading": "01a2cf9e-97f7-729b-918d-0d211983e6cc",
+  "declaration": "Philosophy.Logic.Studies.Tolerance.baseTS"
+}

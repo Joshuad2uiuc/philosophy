@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-54a20fa0239a",
+  "title": "Can a possible antecedent have no closest world? Yes. Suppose the line is longer by 1/n for some positive integer n. A larger n always gives a closer match. Testing only minima then accepts even a contradiction, while the ordering rule requires a genuine antecedent witness at each cutoff and rejects it.",
+  "reading": "01a2cf9e-97ee-7540-858e-549fcdccb2c1",
+  "declaration": "Philosophy.Logic.Studies.Conditionals.Length.shrinking_excess"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f2-705a-be72-81a218859006",
+  "title": "Knowledge, belief and pooled information",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a16bd63525",
+      "access": "direct",
+      "locator": "§2.6 Principles of Knowledge and Belief, KB1–KB3 and the collapse argument",
+      "role": "Rasmus Rendsvig, John Symons and Yanjing Wang discuss the principles credited to Hintikka and Lenzen and the results of Voorbraak, Kraus and Lehmann, and van der Hoek."
+    },
+    {
+      "source": "01a2cf9e-97f2-705a-be72-81a16bd63525",
+      "access": "direct",
+      "locator": "§3.2 Notions of Group Knowledge",
+      "role": "Defines distributed and common knowledge by two different constructions on the individual relations."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Knowledge and belief each require truth at every alternative allowed by their own relation. Pooling observations intersects the agents’ relations. Common knowledge requires truth along every finite chain of their combined alternatives."
+    },
+    {
+      "role": "Scope",
+      "claim": "The interaction principles are optional. The group examples use two ideal observers whose observations partition the possible scenes."
+    }
+  ]
+}

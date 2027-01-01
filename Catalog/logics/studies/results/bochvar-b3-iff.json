@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfa4-171a-73a0-b27b-c92bedf0dea9",
+  "title": "Bochvar consequence is classical consequence plus inclusion of conclusion atoms whenever the premises have a Boolean model.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-574b58e03c57",
+  "declaration": "Philosophy.Logic.Studies.WeakKleene.b3_iff"
+}

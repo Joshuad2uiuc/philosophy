@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72e7892cbd75",
+  "title": "Dung’s abstract argumentation",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§3.3, Argument-based approaches",
+      "role": "Christian Strasser and G. Aldo Antonelli present Dung’s attack graphs and two skeptical tests attributed to Henry Prakken. The lamp adapts their discussion of John Pollock’s red-light objection. The road example uses their four-argument diagram."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e695152485",
+      "access": "direct",
+      "locator": "§§2.1–2.2, Definitions 5–7, 13, 16 and 20, Lemma 15 and Remark 26",
+      "role": "Dung defines defense, admissibility and three extension semantics. He explains why every stable extension is preferred and why agreement across preferred extensions can exceed grounded acceptance."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A set defends an argument by attacking every attacker. A set is admissible if it is conflict-free and defends all its members. Preferred extensions are maximal under inclusion among the admissible sets. A stable extension is a conflict-free set that attacks every outsider. The grounded extension is the smallest set containing exactly the arguments it defends."
+    },
+    {
+      "role": "Scope",
+      "claim": "We supply the attacks and say which arguments support each claim. The graph alone cannot tell us which objections are sound. Acceptance in some preferred extension is credulous. Acceptance in every preferred extension is skeptical and can go beyond grounded acceptance."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f5-75e4-9a5a-802ac2d7fb9c",
+  "title": "Connexive logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8029283c322e",
+      "access": "direct",
+      "locator": "Introduction, schemata AT, AT′, BT and BT′",
+      "role": "Heinrich Wansing presents the modern schemata called Aristotle’s and Boethius’ theses and discusses the history of their attribution."
+    },
+    {
+      "source": "01a2cf9e-97f5-75e4-9a5a-8029283c322e",
+      "access": "direct",
+      "locator": "§4.5.1, FDE-based constructive connexive logic",
+      "role": "Wansing gives his system C, the contrasting N4 falsification clause and the example of a valid conditional whose denial is also valid."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In Wansing’s constructive system C, evidence for and against a claim persists as information grows. The denial of A → B requires evidence against B at every extension with evidence for A. Negation swaps the two kinds of evidence."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are semantic results for propositional C, with selected comparisons to Nelson’s N4 and material implication. Other connexive systems can use different clauses or reject contradictions."
+    }
+  ]
+}

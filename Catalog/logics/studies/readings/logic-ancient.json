@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f7-729b-918d-0d291edac4ec",
+  "title": "Aristotelian syllogisms and Stoic alternatives",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d25da34c79c",
+      "access": "direct",
+      "locator": "§2.4, Non-modal Syllogistic",
+      "role": "Susanne Bobzien describes the term positions and categorical sentence forms in Aristotle’s syllogistic."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d265da08281",
+      "access": "direct",
+      "locator": "§5.2, Methods of Proof, discussion of conversion",
+      "role": "Robin Smith identifies the nonempty terms assumed in the move from a universal affirmative to its particular converse."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d265da08281",
+      "access": "direct",
+      "locator": "§5.4, The Deductions in the Figures",
+      "role": "Smith lists Barbara in the first figure and Darapti in the third."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d2715554127",
+      "access": "direct",
+      "locator": "I.4 and I.6, first universal affirmative arguments",
+      "role": "In I.6 Aristotle gives a proof by picking an instance of the middle term. This motivates the explicit witness."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d25da34c79c",
+      "access": "direct",
+      "locator": "§5.2, Syntax and Semantics of Complex Propositions",
+      "role": "Bobzien describes necessary exclusivity for Stoic disjunction and reports a later inclusive variant."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d25da34c79c",
+      "access": "direct",
+      "locator": "§5.4, Stoic Syllogistic",
+      "role": "Bobzien distinguishes the fourth and fifth indemonstrables by which additional premise is given."
+    },
+    {
+      "source": "01a2cf9e-97f7-729b-918d-0d2810c831fd",
+      "access": "direct",
+      "locator": "VII.72 and VII.81",
+      "role": "Reports the Stoic use of disjunction and the two basic inferences from it."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "For Aristotle’s examples we let terms pick out classes and state existence separately. For one Stoic inference we take two whole claims as alternatives when exactly one holds in every situation considered."
+    },
+    {
+      "role": "Scope",
+      "claim": "These modern tests cover two categorical forms and a pair of disjunctive inferences. They leave the ancient accounts of necessity and proof reduction open."
+    }
+  ]
+}

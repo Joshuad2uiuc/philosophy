@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e3099a505392",
+  "title": "What happens to a commuter’s expected arrival time after a train stoppage and then news of a replacement bus? The usual train arrives on time. After the stoppage, waiting ranks ahead of the alternatives and predicts a delay. Once a bus is confirmed, a direct ride outranks a detour, restoring the prediction of an on-time arrival.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e308a40986bc",
+  "declaration": "Philosophy.Logic.Studies.Defaults.Commute.disrupted_service"
+}

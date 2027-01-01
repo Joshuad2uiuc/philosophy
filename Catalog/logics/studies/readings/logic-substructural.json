@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f6-7300-b434-981470d3270c",
+  "title": "Substructural logics and the Lambek calculus",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9812c58a13aa",
+      "access": "direct",
+      "locator": "§2.3, The Lambek Calculus",
+      "role": "Greg Restall explains Joachim Lambek’s use of ordered string composition and the loss of exchange."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-9812c58a13aa",
+      "access": "direct",
+      "locator": "§3, Proof Theory",
+      "role": "Restall relates conditional introduction and elimination to residuation, here checked by language inclusion."
+    },
+    {
+      "source": "01a2cf9e-97f6-7300-b434-98131eec6d4c",
+      "access": "direct",
+      "locator": "§1, Linguistic introduction",
+      "role": "The authors give the two division clauses, the transitive verb type and the modifier problem when the empty word is admitted. The length countermodel here is our construction."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A type denotes a language of words. Combining premises concatenates their words, and consequence is inclusion. Left and right division test what can complete a phrase on each side."
+    },
+    {
+      "role": "Scope",
+      "claim": "This associative language model treats one family of substructural inferences. It allows the empty word except in the explicit comparison with restricted division. No general completeness claim is made."
+    }
+  ]
+}

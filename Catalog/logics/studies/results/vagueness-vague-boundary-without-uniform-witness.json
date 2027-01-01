@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f1-72a6-b1dc-ab2314d31f7f",
+  "title": "If every cutoff is positive, must all precisifications agree on where largeness begins? No. Each positive cutoff c puts the switch between c − 1 and c. Two different admissible cutoffs therefore rule out any shared pair.",
+  "reading": "01a2cf9e-97f1-72a6-b1dc-ab2069506c42",
+  "declaration": "Philosophy.Logic.Studies.Indeterminacy.Vague.boundary_without_uniform_witness"
+}

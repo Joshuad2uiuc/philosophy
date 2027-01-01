@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec3be2ce7c88",
+  "title": "On a frame validating Löb's principle, which proposition satisfies p ↔ ¬□p everywhere? The proposition ¬□⊥ works. Applying Löb's principle to falsity shows that any solution must agree with it at every world.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec386b1811b2",
+  "declaration": "Philosophy.Logic.Studies.Provability.fixed_point"
+}

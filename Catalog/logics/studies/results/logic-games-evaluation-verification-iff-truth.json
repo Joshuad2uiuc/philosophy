@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e31e1a4eff44",
+  "title": "Does every true sentence in this two-object fragment have a winning verification plan? Yes, and every winning plan implies truth. At each universal move the verifier prepares both continuations. At an existential move the verifier records a witness and the plan that works for it.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e31d954c1a23",
+  "declaration": "Philosophy.Logic.Studies.Dialogue.Evaluation.verification_iff_truth"
+}

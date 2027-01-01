@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f4-7369-a08c-ec31e4d688dd",
+  "title": "Both p and q happen to be true. Can their present values tell us whether p entails q? No. The pairs p, p and p, q give the same two inputs. The first entailment holds. For distinct letters a second assignment makes p true and q false, defeating the second entailment.",
+  "reading": "01a2cf9e-97f4-7369-a08c-ec2f859955e8",
+  "declaration": "Philosophy.Logic.Studies.Propositions.no_row_test"
+}

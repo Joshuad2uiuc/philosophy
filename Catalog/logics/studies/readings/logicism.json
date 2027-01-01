@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72c393016c19",
+  "title": "Finite Hume’s principle and the logicist program",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea77f1e3d88b",
+      "access": "direct",
+      "locator": "§1.2.2, Hume’s Principle and the Caesar Problem",
+      "role": "Neil Tennant presents Frege’s criterion for number identity and the problem of identifying an arbitrary individual with a number."
+    },
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea77f1e3d88b",
+      "access": "direct",
+      "locator": "§1.2.4, Frege’s treatment of the natural numbers",
+      "role": "Tennant describes zero, immediate succession and induction. Our construction adjoins the preceding roster’s number at each step."
+    },
+    {
+      "source": "01a2cf9e-97ec-7141-8e8b-ea77f1e3d88b",
+      "access": "direct",
+      "locator": "§4.3, Execution",
+      "role": "Tennant discusses Heck’s restriction of Hume’s principle to finite extensions, motivating the scope of the examples."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72c247445fbf",
+      "access": "direct",
+      "locator": "p. 2 of the author’s PDF",
+      "role": "Heck distinguishes proving Hume’s principle from using it to establish laws of arithmetic."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Hume’s principle identifies the numbers of two finite concepts exactly when a table pairs every member on one side with exactly one on the other, without omissions or repeats. The resulting objects can enter further counts."
+    },
+    {
+      "role": "Scope",
+      "claim": "The proofs use Lean’s natural numbers and induction in the metatheory. They leave open whether Hume’s principle is logical and whether arithmetic reduces to pure logic."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-5739f5eb13ea",
+  "title": "Church’s simple type theory",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-57378fb6c46e",
+      "access": "direct",
+      "locator": "§1.2.2, Examples, example 3",
+      "role": "Christoph Benzmüller and Peter Andrews give the higher-order definition ITERATE+ and the fixed-point problem THM15B."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-57378fb6c46e",
+      "access": "direct",
+      "locator": "§2, Semantics",
+      "role": "Benzmüller and Andrews distinguish full function domains from the restricted domains allowed by Henkin semantics."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-57381a7b24af",
+      "access": "direct",
+      "locator": "THM15B, pp. 1–2 of the PDF",
+      "role": "Andrews reports the use of commutation between a function and its iterate in the automated proof."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Individuals have type A. Endomaps have type A → A. An iterate belongs to every predicate on endomaps that contains the original function and is closed under one more application. A weaker comparison tests orbits separately at each input."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a shallow reading using all Lean predicates at the indicated types. The pointwise alternative is our control. It makes no claim about general Henkin models, proof search or completeness."
+    }
+  ]
+}

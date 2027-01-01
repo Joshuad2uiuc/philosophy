@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81afc72379a9",
+  "title": "Can a term with a normal form run forever? Yes. In K I Ω the function K I discards its argument. Leftmost reduction reaches the identity in two steps. Rightmost reduction repeatedly contracts Ω, reproducing the entire starting term after any number of steps.",
+  "reading": "01a2cf9e-97f2-705a-be72-81addb3abd63",
+  "declaration": "Philosophy.Logic.Studies.Lambda.strategy_boundary"
+}

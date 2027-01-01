@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ee-7540-858e-5487c7b08883",
+  "title": "If every alarm on the test bench indicates a high temperature, does the rule hold in the field? The first sample includes a quiet reading and a genuine alarm. It misses a jammed sensor that sounds an alarm at a normal temperature, so the rule fails in the field.",
+  "reading": "01a2cf9e-97ee-7540-858e-5485f44b899f",
+  "declaration": "Philosophy.Logic.Studies.Channels.Sensors.missing_fault"
+}

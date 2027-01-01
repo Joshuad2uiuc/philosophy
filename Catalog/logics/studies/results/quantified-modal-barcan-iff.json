@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfa4-1717-77a7-bd0b-fbfd2ebb2dbc",
+  "title": "The Barcan formula is valid exactly when no new individuals appear along an accessible step.",
+  "reading": "01a2cf9e-97f5-75e4-9a5a-7ffdb19722fb",
+  "declaration": "Philosophy.Logic.Studies.QuantifiedModal.barcan_iff"
+}

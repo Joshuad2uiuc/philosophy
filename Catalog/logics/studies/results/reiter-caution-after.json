@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e078ad037839",
+  "title": "Now add the already supported disjunction p ∨ q as a fact. Must every extension still accept p? No. The original extension remains, and the disjunction now enables the competing rule from the start. A rival extension accepts ¬p and q. This is a failure of cautious monotony.",
+  "reading": "01a2cf9e-97f0-7466-b194-e0763d5dbd63",
+  "declaration": "Philosophy.Logic.Studies.Extensions.Caution.after"
+}

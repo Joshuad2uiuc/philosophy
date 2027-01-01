@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f2-705a-be72-81aef9aef0a0",
+  "title": "What happens if we apply λx.λy.x y to a free y, then to z? The answer is y z. Substitution shifts the incoming variable across the inner binder, keeping it free. Letting that binder capture y would instead give z z.",
+  "reading": "01a2cf9e-97f2-705a-be72-81addb3abd63",
+  "declaration": "Philosophy.Logic.Studies.Lambda.capture_boundary"
+}

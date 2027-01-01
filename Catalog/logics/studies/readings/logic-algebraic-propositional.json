@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ed-7065-b831-72d4f398b32f",
+  "title": "Algebraic propositional logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d2efbb0749",
+      "access": "direct",
+      "locator": "§6, Logical matrices, especially the characterization of the Leibniz congruence",
+      "role": "Ramon Jansana presents Tarski’s matrix consequence and the congruence associated with Blok and Pigozzi."
+    },
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72d39a94ae74",
+      "access": "direct",
+      "locator": "Preliminaries, p. 4, compatibility and the Leibniz congruence",
+      "role": "Supplies the condition that a congruence must respect designated values."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A logical matrix assigns operations to negation and a binary connective. A conclusion follows if every assignment designating all the premises also designates the conclusion."
+    },
+    {
+      "role": "Scope",
+      "claim": "The replacement argument covers this signature. The reduction example uses a specific projection and does not classify algebraizable logics."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ed-7065-b831-72ca187c50fc",
+  "title": "Either the sensor or the switch failed. Either the battery or the switch failed. Both sensor and battery failures are denied, and at least one of those two records conflicts. Must the switch have failed? Minimal Abnormality says yes. Either isolated conflict leaves the other route to the switch intact. Reliability allows both conflicts together, so the switch can be working. That model loses under minimization because a single conflict suffices.",
+  "reading": "01a2cf9e-97ed-7065-b831-72c8ab671791",
+  "declaration": "Philosophy.Logic.Studies.Adaptive.Equipment.two_routes"
+}

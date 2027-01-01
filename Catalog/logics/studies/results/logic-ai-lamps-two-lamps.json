@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97ef-7416-90b1-e30f90be0ceb",
+  "title": "When two lamps go dark, must their shared power supply have failed? No. A failed supply and two blown bulbs give two minimal sets of faults. Neither set contains the other. Minimizing the number of faults adds a preference that selects a supply failure.",
+  "reading": "01a2cf9e-97ef-7416-90b1-e30d06a13e83",
+  "declaration": "Philosophy.Logic.Studies.Defaults.Lamps.two_lamps"
+}

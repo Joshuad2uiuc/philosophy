@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ee-7540-858e-54b04f92b604",
+  "title": "Natural deduction",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54ae6cd4dff5",
+      "access": "direct",
+      "locator": "§2.1, Gentzen and Jaśkowski",
+      "role": "Francis Jeffry Pelletier and Allen Hazen describe the early proof systems of Gerhard Gentzen and Stanisław Jaśkowski."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54ae6cd4dff5",
+      "access": "direct",
+      "locator": "§2.2, Modern Versions of Jaśkowski’s Method",
+      "role": "Pelletier and Hazen distinguish rules using previous formulas from rules using subproofs. We encode the latter by changing the list of open assumptions."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§2.2, Alternative formalisms, and the deduction theorem",
+      "role": "Joan Moschovakis relates implication introduction to the deduction theorem. Here we prove both directions for propositional proof trees."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54af51790bfa",
+      "access": "direct",
+      "locator": "Part I, §3 on NJ inference figures in the natural deduction section, pp. 293–294",
+      "role": "Gentzen explains which assumptions remain after implication introduction and reasoning by cases. We track this dependency using lists and prove weakening."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Proof trees record their open assumptions. A temporary premise enters the context for a subproof. Implication introduction and reasoning by cases discharge such premises. Soundness connects every derivation to persistent Kripke models."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is one intuitionistic propositional calculus with reusable assumptions. We leave normalization and the distinct rules of classical systems open."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97fa-77bb-ac9a-111c6c6691f7",
+  "title": "Which cases must support motion when the operator reports pressing at least one button? Exactly three checks are needed with power present. Raising must support motion, lowering must support motion, and pressing both must support motion. The first two checks pass on every panel.",
+  "reading": "01a2cf9e-97fa-77bb-ac9a-111bbc3ad84e",
+  "declaration": "Philosophy.Examples.Reasons.Curtain.three_cases"
+}

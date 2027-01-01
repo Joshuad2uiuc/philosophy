@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97fa-77bb-ac9a-111bbc3ad84e",
+  "title": "Two buttons and a stage curtain",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§1, Dealing with the dynamics of defeasible reasoning",
+      "role": "Christian Strasser and G. Aldo Antonelli introduce the possibility that adding a premise defeats an inference. Here the extra premise reports a second button press."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Chapter 3, §§3.1.2–3.1.3, pp. 109–110 and 115, rule L∨, proof tree and invertibility",
+      "role": "Ulf Hlobil’s rule for disjunction among premises tests each alternative separately and both together. Invertibility makes all three tests necessary."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Assume the curtain has power. Each button separately supports motion on all three control panels. The word ‘or’ allows both buttons to be pressed together. Only the evidence about that joint press changes between panels."
+    },
+    {
+      "role": "Scope",
+      "claim": "The panels are invented examples of inference in NMMS. The conclusion concerns motion alone, so the proof leaves its direction open."
+    }
+  ]
+}

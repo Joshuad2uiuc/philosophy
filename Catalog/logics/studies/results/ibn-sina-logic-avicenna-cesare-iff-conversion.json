@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f6-7300-b434-982fd2db9fec",
+  "title": "Suppose no A is always B. If every C is B at least once, must it follow that no C is always A? For every choice of C, this works exactly when the negative premise can be reversed to say that no B is always A. A single B that is always A supplies a counterexample by itself.",
+  "reading": "01a2cf9e-97f6-7300-b434-982d797de59e",
+  "declaration": "Philosophy.Logic.Studies.Syllogisms.Avicenna.cesare_iff_conversion"
+}

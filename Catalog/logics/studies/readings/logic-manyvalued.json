@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e3125a4a8f52",
+  "title": "Strong Kleene logic and its neighbors",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values",
+      "role": "João Marcos, Adam Přenosil and Paul Egré give the strong Kleene tables and explain how Kleene’s undefined result and Priest’s glut support different consequence relations."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e31127c769a4",
+      "access": "direct",
+      "locator": "Figure 1 and discussion on p. 11",
+      "role": "Přenosil obtains K3 and LP from the Belnap–Dunn matrix by dropping different values."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "K3 restricts four-valued evidence to true only, false only and neither. Only true counts as designated. The formulas use negation, conjunction and disjunction, with one conclusion at a time."
+    },
+    {
+      "role": "Scope",
+      "claim": "The partial computations illustrate the semantics. Lean does not decide whether an arbitrary program halts."
+    }
+  ]
+}

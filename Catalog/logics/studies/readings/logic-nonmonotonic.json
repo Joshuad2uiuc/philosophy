@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97ef-7416-90b1-e308a40986bc",
+  "title": "Preferential and ranked nonmonotonic logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72e57e956da6",
+      "access": "direct",
+      "locator": "§3.6, Selection semantics, especially §§3.6.1–3.6.3",
+      "role": "Christian Strasser and G. Aldo Antonelli explain preferential consequence, its core rules and the stronger rule of rational monotony for ranked structures."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e307de53021a",
+      "access": "direct",
+      "locator": "§5.2, Preferential Models, Definition 16",
+      "role": "The authors require a smooth strict partial order on states. Here predicates give the truth conditions at each state directly."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A conclusion follows by default if it holds in every surviving state that no survivor outranks. Smoothness requires each defeated state to have an undefeated one above it. A numerical ranking also compares every pair of states or ties them."
+    },
+    {
+      "role": "Scope",
+      "claim": "The ordering comes from the modeler. Ranking can preserve a prediction by supplying a comparison that the evidence alone leaves open."
+    }
+  ]
+}

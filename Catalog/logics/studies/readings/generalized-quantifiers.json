@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b9719a03de8",
+  "title": "Generalized quantifiers and strict majorities",
+  "sources": [
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b956fa24212",
+      "access": "direct",
+      "locator": "§11, Conservativity, (22)–(23)",
+      "role": "Dag Westerståhl states when the second argument may be restricted to the first without affecting truth."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b956fa24212",
+      "access": "direct",
+      "locator": "§13, Symmetry and Monotonicity, (27), Fact 7 and discussion after (28)",
+      "role": "Westerståhl relates symmetry to dependence on the intersection and distinguishes the two argument positions of most."
+    },
+    {
+      "source": "01a2cf9e-97f3-7382-9f3c-1b968dc2e3c9",
+      "access": "direct",
+      "locator": "§1, p. 152, and §4 before Theorem 4.1",
+      "role": "The strict comparison for most follows the Barwise and Cooper approach presented by Westerståhl."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A determiner relates two predicates, the group under discussion and the property attributed to it. On a finite roster without repetitions, most requires strictly more group members with the property than without it."
+    },
+    {
+      "role": "Scope",
+      "claim": "The structural result concerns one domain and decidable predicates. The counts use finite rosters and a strict majority, so ties fail."
+    }
+  ]
+}

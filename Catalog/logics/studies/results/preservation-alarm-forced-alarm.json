@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f0-7466-b194-e06b6212229a",
+  "title": "Does every minimum cover force an alarm? Yes. Two groups suffice, and the outage rules out one group for each online report. Both online reports must therefore share the other group, where smoke triggers the alarm rule.",
+  "reading": "01a2cf9e-97f0-7466-b194-e06ad9503cbd",
+  "declaration": "Philosophy.Logic.Studies.Discussion.Alarm.forced_alarm"
+}

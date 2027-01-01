@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f3-7382-9f3c-1b77c690350e",
+  "title": "If the diamonds commute, must the Church–Rosser law hold? No. A hub leads to two separate destinations where the only move is to stay. Give the second relation an extra option to wait at the hub. Either order yields the same possible endpoints, but choosing different exits first prevents a meeting.",
+  "reading": "01a2cf9e-97f3-7382-9f3c-1b74acdf73a9",
+  "declaration": "Philosophy.Logic.Studies.Modal.commute_without_convergence"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f4-7369-a08c-ec246ae5c472",
+  "title": "The logic of action and the frame problem",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ed-7065-b831-72ccece228ec",
+      "access": "direct",
+      "locator": "§4.1, Representing and reasoning about actions, successor state axiom and vase example",
+      "role": "Krister Segerberg, John-Jules Meyer and Marcus Kracht present McCarthy and Hayes’s frame problem and illustrate Reiter’s solution with dropping and repairing a vase."
+    },
+    {
+      "source": "01a2cf9e-97f4-7369-a08c-ec23976293b3",
+      "access": "direct",
+      "locator": "§3.1, Successor State Axioms, especially equation (16)",
+      "role": "The successor rule combines causes of a property with persistence in the absence of a terminating cause. The examples here use one action at a time."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each vase can be held or broken, and its fragility is fixed. Dropping requires holding, ends the hold and breaks a fragile vase. Repair requires damage. A successor rule specifies exactly when an object is broken after each action."
+    },
+    {
+      "role": "Scope",
+      "claim": "This adaptation treats the listed preconditions as necessary and sufficient. It tracks holding as a changeable property and excludes effects on neighboring objects unless the rule is weakened."
+    }
+  ]
+}

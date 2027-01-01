@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf9e-97f8-77ea-b5c9-573cb03e18a4",
+  "title": "What breaks if we test only one input at a time, or drop uniqueness? Flipping a Boolean can reach false from either input, but its constant-false candidate needs different counts and wrongly predicts a fixed point of the flip. Flipping twice really does give the identity, whose two fixed points leave uniqueness unavailable.",
+  "reading": "01a2cf9e-97f8-77ea-b5c9-5739f5eb13ea",
+  "declaration": "Philosophy.Logic.Studies.Types.Church.flip_boundary"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf9e-97f8-77ea-b5c9-57594b4179c6",
+  "title": "Two reports of a train departure",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber present the Logic of Paradox (LP) and Dunn’s four-valued semantics for first-degree entailment (FDE)."
+    },
+    {
+      "source": "01a2cf9e-97f8-77ea-b5c9-57587e8ebb57",
+      "access": "direct",
+      "locator": "§2, The Four Valued Case, author’s PDF pp. 3–4, Figure 1 and discussion of the two joins",
+      "role": "Fitting explains Belnap’s separate orderings by information and by truth. Pooling in this example uses the information ordering."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each report can support a claim, oppose it, do both or say nothing. Pooling keeps every sign of support or opposition. In first-degree entailment (FDE), “or” takes support from either side and opposition only from both."
+    },
+    {
+      "role": "Scope",
+      "claim": "The records carry no ranking of sources. Keeping every report does not resolve which one to trust."
+    }
+  ]
+}
