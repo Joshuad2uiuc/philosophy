@@ -1,6 +1,7 @@
 module
 
 public import Philosophy.Logic.Studies.Abstraction
+public import Philosophy.Logic.Studies.Actions
 public import Philosophy.Logic.Studies.Adaptive
 public import Philosophy.Logic.Studies.Agency
 public import Philosophy.Logic.Studies.Algebras
@@ -11,6 +12,7 @@ public import Philosophy.Logic.Studies.Choice
 public import Philosophy.Logic.Studies.Combinators
 public import Philosophy.Logic.Studies.Conditionals
 public import Philosophy.Logic.Studies.Consistency
+public import Philosophy.Logic.Studies.ConstructiveQuantifiers
 public import Philosophy.Logic.Studies.Deduction
 public import Philosophy.Logic.Studies.Defaults
 public import Philosophy.Logic.Studies.Degrees
@@ -27,6 +29,7 @@ public import Philosophy.Logic.Studies.Infinitary
 public import Philosophy.Logic.Studies.Intensions
 public import Philosophy.Logic.Studies.Intermediate
 public import Philosophy.Logic.Studies.Justification
+public import Philosophy.Logic.Studies.KleeneOrder
 public import Philosophy.Logic.Studies.Knowledge
 public import Philosophy.Logic.Studies.Lambda
 public import Philosophy.Logic.Studies.Mally
@@ -34,22 +37,28 @@ public import Philosophy.Logic.Studies.MinimalLP
 public import Philosophy.Logic.Studies.Modal
 public import Philosophy.Logic.Studies.ModalAlternatives
 public import Philosophy.Logic.Studies.Norms
+public import Philosophy.Logic.Studies.Obligations
 public import Philosophy.Logic.Studies.Ontology
+public import Philosophy.Logic.Studies.Outputs
 public import Philosophy.Logic.Studies.Plurality
 public import Philosophy.Logic.Studies.PortRoyal
 public import Philosophy.Logic.Studies.Probability
 public import Philosophy.Logic.Studies.Programs
 public import Philosophy.Logic.Studies.Propositions
 public import Philosophy.Logic.Studies.Provability
+public import Philosophy.Logic.Studies.QuantifiedLP
 public import Philosophy.Logic.Studies.QuantifiedModal
 public import Philosophy.Logic.Studies.Quantifiers
 public import Philosophy.Logic.Studies.Quantum
 public import Philosophy.Logic.Studies.Questions
+public import Philosophy.Logic.Studies.Ramification
+public import Philosophy.Logic.Studies.Relations
 public import Philosophy.Logic.Studies.Relevance
 public import Philosophy.Logic.Studies.Repairs
 public import Philosophy.Logic.Studies.Resources
 public import Philosophy.Logic.Studies.Revision
 public import Philosophy.Logic.Studies.Sequent
+public import Philosophy.Logic.Studies.Star
 public import Philosophy.Logic.Studies.Syllogisms
 public import Philosophy.Logic.Studies.Teams
 public import Philosophy.Logic.Studies.Time
