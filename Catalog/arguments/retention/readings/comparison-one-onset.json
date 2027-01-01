@@ -1,0 +1,124 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e002-757b-88c7-a6565da78cab",
+  "title": "Comparison · One onset",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d017adeeb9",
+      "locator": "§§1.1, 4.1–4.2 and 5.1–5.2, especially fig. 5.2",
+      "role": "Contrasts retention and direct overlap, separating shared experience from direction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dcebcf06f2",
+      "locator": "p. 233, last item d, checked in OCR",
+      "role": "Sharing a present need not be transitive.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5823351980",
+      "locator": "n. 34",
+      "role": "Quotes Dainton on the numerical identity of the shared middle content.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d1ff1b14ae",
+      "locator": "pp. 399–400, quoted in Cassaghi n. 34",
+      "role": "Motivates treating a shared phase as a single occurrence.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5c-75e4-940d-ed5823351980"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "What does the recurrence of a note in two successive short experiences permit one to infer about hearing it again?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes licenses the indicated inference about the sampled appearances. Count a fresh sensory presentation of a tone phase once. A later retention can have the same object in a different phase of consciousness. Keep pitch, occurrence, experiential phase and temporal role distinct. No withholds the inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Keep distinct acts indexed by phase. Only the presentation at onset counts as fresh."
+    },
+    {
+      "role": "Test · once",
+      "claim": "A, B, C occur once each. The two directed spans are AB and BC with the very same B occurrence. One initial sensory hearing of B suffices for the shared occurrence."
+    },
+    {
+      "role": "Answer · once",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · twice",
+      "claim": "As in once. The two spans require two fresh sensory hearings of their common B."
+    },
+    {
+      "role": "Answer · twice",
+      "claim": "no"
+    },
+    {
+      "role": "Test · same",
+      "claim": "As in once. Ask about the two presentations of B in their respective spans. The same numerical experiential part presents B in each span."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "no"
+    },
+    {
+      "role": "Test · echo",
+      "claim": "After the loud violin tone there is a new faint sensory aftersound of the same pitch. The aftersound supplies an additional sensed phase."
+    },
+    {
+      "role": "Answer · echo",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pitch",
+      "claim": "Two consecutive directed spans have the same pitch at the end of one and start of the next. No identity of occurrences is supplied. They share one occurrence at that pitch."
+    },
+    {
+      "role": "Answer · pitch",
+      "claim": "no"
+    },
+    {
+      "role": "Test · continuity",
+      "claim": "Each of AB and BC presents just two successive notes in order and B is one occurrence in an unbroken melody. Hearing continuity across those spans requires sharing an identical experiencing of B."
+    },
+    {
+      "role": "Answer · continuity",
+      "claim": "no"
+    },
+    {
+      "role": "Test · chain",
+      "claim": "AB and BC are the only two spans and contain the same B. A and C must be presented together in a single span."
+    },
+    {
+      "role": "Answer · chain",
+      "claim": "no"
+    },
+    {
+      "role": "Test · symmetric",
+      "claim": "Three distinct pitches form one chain of two overlaps. Only symmetric co-presence and the assignment of pitches are supplied. The direction of the last step is thereby fixed."
+    },
+    {
+      "role": "Answer · symmetric",
+      "claim": "no"
+    },
+    {
+      "role": "Test · oriented",
+      "claim": "Exactly the above chain. Its terminal occurrence is now identified. The direction of its final step is fixed."
+    },
+    {
+      "role": "Answer · oriented",
+      "claim": "yes"
+    }
+  ]
+}

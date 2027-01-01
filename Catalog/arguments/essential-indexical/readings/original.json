@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df81-71a4-b4f4-706585604cac",
+  "title": "Recognizing oneself as the shopper",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the shopper be sure the sugar is spilling from his own cart before it makes sense to inspect it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For any cue, the supported claims about the world alone stay the same and the strict preference switches from following to inspecting if and only if three conditions hold. The cue keeps at least one original location per initially possible world, inspection could initially fail, and it succeeds in every remaining possibility."
+    }
+  ]
+}

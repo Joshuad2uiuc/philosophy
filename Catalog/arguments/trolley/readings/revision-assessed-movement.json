@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df93-7007-aeb6-41f9982a2c0c",
+  "title": "Revision · Assessed movement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d575ed4c700",
+      "locator": "§§V–VI, pp. 367–372",
+      "role": "Reconsiders bystander permission and contrasts Alfred’s unavoidable choice between two killings.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Holding other objections aside, a permissible rescue must pass a test on how the threat is diverted."
+    },
+    {
+      "role": "Retraction",
+      "claim": "With the route fixed, a favorable verdict about the means suffices for entitlement independently of what the agent does by default."
+    },
+    {
+      "role": "Change",
+      "claim": "Promote an acceptable means verdict to entitlement"
+    },
+    {
+      "role": "Test · alfred",
+      "claim": "Alfred's brakes fail. His car will kill five unless he steers right, killing one. There is no third route. He would refuse self-sacrifice if he could choose it. He can decently regard himself as entitled to steer right."
+    },
+    {
+      "role": "Answer · alfred",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · onlooker",
+      "claim": "A passerby can turn the trolley onto a spur killing one or let it kill five. There is no third route. He too would refuse self-sacrifice if he could choose it. He can decently regard himself as entitled to turn."
+    },
+    {
+      "role": "Answer · onlooker",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfab-771f-8bd2-f558d970b8d1",
+  "title": "Can a fair lottery distinguish priority for the worse off from equal counting on a different happiness scale?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cbb1574eb7",
+      "locator": "pp. 81–83, 101 and §§IX–X, pp. 104–106",
+      "role": "An equal benefit may count more at a lower absolute level of welfare.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Natural levels, a common conversion from reports to happiness, fixed population size and fair swaps scored by expected social score. With anonymous scoring the lottery test recovers the frozen transfer condition."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "The same nonlinear conversion for everyone makes summation imitate priority on every reported allocation. It even reproduces priority’s lottery verdicts. Holding the actual increment fixed at two units breaks the agreement. The sum ties and priority favors the worse off."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Personal rankings cannot identify the scale. A fair draw can also conceal unequal fixed weights if anonymity is dropped."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfab-771f-8bd2-f553a2023401",
+  "title": "Does equal value for a unit given to any recipient require constant numerical gains across populations?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cbb1574eb7",
+      "locator": "pp. 81–83, 101 and §§IX–X, pp. 104–106",
+      "role": "An equal benefit may count more at a lower absolute level of welfare.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite lists of natural levels and natural scores. Ranking comparisons hold population size fixed."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Equal resulting scores from any recipient choice on the same base are equivalent to transfer neutrality. Squaring the total satisfies this test and changes gains across starting totals."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Comparable units and transfer neutrality are substantive assumptions. Strictly increasing scores alone allow priority."
+    }
+  ]
+}

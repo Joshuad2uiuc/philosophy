@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb9-7654-8c28-d20d7377fe3b",
+  "title": "Excluding self-interested motives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, Gongsun Chou I, the child at the well and four beginnings",
+      "role": "Excludes self-interested motives, including fear of disrepute on this reading.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When a passerby sees a child about to fall into a well, does observing alarm alone establish compassion?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every fitting set contains a caring motive if and only if there is a positive scene where every motive it evokes is either caring or also evoked by some negative scene."
+    }
+  ]
+}

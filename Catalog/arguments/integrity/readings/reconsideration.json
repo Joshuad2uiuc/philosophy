@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc5-73e7-a846-eefe2e50a579",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419cf8c1eb3d",
+      "locator": "Discussion of Foot’s Rescue II after the pedestrian example, Jones and Smith",
+      "role": "A dispatcher’s recall raises the question of which harmful sequence is underway.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241edcf1afcf",
+      "locator": "Oxford abstract only",
+      "role": "Gives the distinction at issue. The detailed case comes from Norcross.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Require authorization only when every undefeated option involves it. Deliberately imposing death on someone otherwise safe raises a separate objection to a strict requirement."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Refusing the offer is the only way for Jim to avoid arranging a killing."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Fate under refusal sets the comparison only if refusal is the sole way to avoid participating in a killing, or every threatened person still dies under the other such responses."
+    },
+    {
+      "role": "Effect",
+      "claim": "Equal totals with different survivors can justify different answers. Counting an order to kill someone else as nonparticipation would alter the justification offered for Jim."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model stipulates the role of the dispatcher. It cannot by itself distinguish merely permitting a fatal sequence from participating in it."
+    }
+  ]
+}

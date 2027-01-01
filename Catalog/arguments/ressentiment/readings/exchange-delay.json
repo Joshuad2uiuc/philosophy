@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e017-776f-8024-9f2140a49cf2",
+  "title": "Delay · Does restraint after the message ceases reveal a lasting change in allegiance?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Propositional conditions on two occasions."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · assents",
+      "claim": "acceptance of a general ban when taught"
+    },
+    {
+      "role": "Vocabulary · need",
+      "claim": "persons for whom force is required"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "persistence of the search for blame"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "memory of a message"
+    },
+    {
+      "role": "Meaning",
+      "claim": "An earlier accusation operates later when trusted and remembered by someone still seeking blame."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare separate memories of the prohibition and accusation. Keep ability and the defensive motive fixed in each comparison."
+    },
+    {
+      "role": "Test",
+      "claim": "Neither target receives blame if the search ends or was absent."
+    },
+    {
+      "role": "Test",
+      "claim": "Inward blame survives exactly with initial inward blame, persistence of the search and memory."
+    },
+    {
+      "role": "Test",
+      "claim": "Without defense, a capable initial seeker can also refrain because the search ceased."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All three forgo the strike. The captive continues to blame outwardly."
+    },
+    {
+      "role": "Test",
+      "claim": "With a continuing search, ability and no defense, either remembered accepted message suffices."
+    }
+  ]
+}

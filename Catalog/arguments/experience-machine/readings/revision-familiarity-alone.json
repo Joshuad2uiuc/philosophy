@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa9-7554-86e4-2d2b9ba243b1",
+  "title": "Revision · Familiarity alone",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4f6efd48ad",
+      "locator": "pp. 25–26 and n. 6",
+      "role": "Familiarity may reduce imagined machine risk despite a stated guarantee.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "If all influences apart from the stable ranking weakly favor staying, strictly choosing reality from a simulated life indicates a positive gap."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The chooser fully believes the stipulated equivalence of the felt histories."
+    },
+    {
+      "role": "Change",
+      "claim": "The comparison uses the stipulated lives and gives staying a nonnegative advantage."
+    },
+    {
+      "role": "Test · balanced",
+      "claim": "A familiar simulation and a real life are stipulated to feel alike. The respondent strictly chooses to leave. Wording is controlled. Any familiarity advantage favors staying. The perceived experiential loss from mishaps is the same on both sides. The respondent strictly prefers reality when the imagined risks are removed."
+    },
+    {
+      "role": "Answer · balanced",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · worry",
+      "claim": "Same choice and stipulated lives. The respondent fears a greater experiential loss from future machine failure than from mishaps outside. No upper bound is given. The respondent strictly prefers reality when the imagined risks are removed."
+    },
+    {
+      "role": "Answer · worry",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8f-761f-8a0b-a56fd8fdc5ad",
+  "title": "Does the Mayor’s promise bind only the Mayor, and must the diner have relied on it?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5625ae6246",
+      "locator": "pp. 1397–1398, 1402–1403, 1408–1412, especially §VIII and n. 14, and p. 1414",
+      "role": "The loop, nail file and mayor’s guarantee test a provisional distinction between redirecting threats and infringing rights.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d553e705f52",
+      "locator": "pp. 210–211, cases i–iii",
+      "role": "An earlier account compares the special claim of the promised diner with each competing claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4adea50d7c",
+      "locator": "Promissory Rights and the Value of Assurance, Guido, Aldo and Octavio cases",
+      "role": "Distinguishes reliance, entitlement to performance and authority to release a promisor.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A dead-end siding, one convalescent, five others, clear access, and all switch operators acting as bystanders."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Six stringent readings agree on both of Thomson’s original switch cases. Distinguishing them requires an employee and a visitor facing a reliant diner, and a Mayor facing a diner who would have eaten there anyway. Giving the five matching claims separates a comparative rule from a stringent veto."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The employee, visitor and matched claims are probes. The obligations of the City and the conditions for releasing a guarantee remain open."
+    }
+  ]
+}

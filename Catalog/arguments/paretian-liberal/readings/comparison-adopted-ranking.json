@@ -1,0 +1,123 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe5-7134-be22-a50152ea715b",
+  "title": "Comparison · Adopted ranking",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed38602b6841",
+      "locator": "§§4–5, pp. 10–14 and n. 7",
+      "role": "Compares empathy, tolerance and residual unanimity, including Pattanaik’s objection as reported by List.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed36a09ceb75",
+      "locator": "Manuscript p. 13, minimal liberalism and theorem",
+      "role": "Distinguishes weakening unanimity from limiting admissible preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed353001112b",
+      "locator": "pp. 18–19",
+      "role": "Questions guarantees dependent on citizens’ favorable preferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which rankings can close the cycle, and what would settle this particular book case?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Write X for the first reader reading, Y for the second, Z for neither. Orders run best to worst. The original orders ZXY and XYZ give the two personal comparisons Z above X and Y above Z. Keep these rights in force. Apply strict unanimity to the orders actually endorsed after reflection, retaining an unchanged order when no revision was adopted. Compatibility means a social ranking honors both rules with an unbeaten option on every nonempty menu."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Use the revised order only if the reader actually adopts it."
+    },
+    {
+      "role": "Test · book",
+      "claim": "The original orders ZXY and XYZ stand unchanged. Rights and strict unanimity force a cycle."
+    },
+    {
+      "role": "Answer · book",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · wish",
+      "claim": "The second reader rates the alternative YZX morally higher but retains XYZ. The first reader keeps ZXY. The expressed approval of a revision suffices for compatibility."
+    },
+    {
+      "role": "Answer · wish",
+      "claim": "no"
+    },
+    {
+      "role": "Test · one",
+      "claim": "Only the second reader adopts YZX in place of XYZ. The first reader keeps ZXY. Rights and strict unanimity are compatible for this profile."
+    },
+    {
+      "role": "Answer · one",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · veto",
+      "claim": "The same single adoption. The initial satisfactions remain unchanged. Strict unanimity still requires society to place X above Y."
+    },
+    {
+      "role": "Answer · veto",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reverse",
+      "claim": "Starting at ZXY and YZX, the second reader adopts XYZ. The first reader keeps ZXY. Rights and strict unanimity force a cycle."
+    },
+    {
+      "role": "Answer · reverse",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · agree",
+      "claim": "From the original orders both readers adopt YZX. Strict unanimity itself requires Y above X."
+    },
+    {
+      "role": "Answer · agree",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "Only the second reader adopts YZX from the original profile. Both readers now agree on both protected pairs."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "no"
+    },
+    {
+      "role": "Test · guarantee",
+      "claim": "The original profile is permitted. The second reader is encouraged to adopt YZX and may decline. The policy guarantees compatibility across all possible outcomes of that discussion."
+    },
+    {
+      "role": "Answer · guarantee",
+      "claim": "no"
+    },
+    {
+      "role": "Test · clear",
+      "claim": "The initial orders are both YZX and neither changes. Both rules admit a ranking with Y unbeaten on the full menu."
+    },
+    {
+      "role": "Answer · clear",
+      "claim": "yes"
+    }
+  ]
+}

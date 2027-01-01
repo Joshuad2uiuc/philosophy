@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa3-7169-85b9-da4d486c561d",
+  "title": "Reluctance to leave a familiar life",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does declining a simulated life reveal that actually doing something matters, or could the same person also decline to leave the machine?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The equal scores leave a difference of zero. The bonus makes the novelist’s margin plus one outside and minus one inside. No intrinsic preference for either life is needed."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Experience alone can represent the underlying ranking. The choice favors the novelist’s life when outside the machine and favors the machine when already inside."
+    }
+  ]
+}

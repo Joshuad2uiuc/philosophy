@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfed-72a0-9f4d-238d28949a43",
+  "title": "Revision · Public classification",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 334c–335b and 339c–340e, compared with II 359c–360d",
+      "role": "Apparent advantage and errors of identification challenge inferences from endorsement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Reflective approval of a known grave breach for gain conflicts with a commitment to central limits."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The evaluator and the acting ruler automatically agree about the facts that make a transaction a breach."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply the central veto according to actual ownership."
+    },
+    {
+      "role": "Test · informed",
+      "claim": "A ruler approves taking a large estate solely for personal gain. Reliable records tell him the estate belongs to the subject whose livelihood is taken. The deprivation is acknowledged as a grave breach. Exclude commitment to the central limit on using others for gain."
+    },
+    {
+      "role": "Answer · informed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mistaken",
+      "claim": "The same deprivation and gain occur. The ruler approves the same transfer solely for the gain. Forged records convince him that he owns the estate outright. No approval upon correction is established. Exclude commitment to the same central limit."
+    },
+    {
+      "role": "Answer · mistaken",
+      "claim": "yes"
+    }
+  ]
+}

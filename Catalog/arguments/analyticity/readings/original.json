@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7a-744c-95f8-c76d09348c39",
+  "title": "The limits of substitution",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§§I–III, pp. 23–31, especially p. 26 and (4)–(5)",
+      "role": "Accidental agreement survives extensional substitution while necessity risks presupposing analyticity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can substitution tell us which words are synonymous, or must the designer of a language first specify which meanings go together?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Any two stable synonymy relations agree on every pair of names if and only if no two distinct names apply to exactly the same objects in the given reading."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df86-7783-8fd1-ea1550a007fb",
+  "title": "Comparison · Ordinary performance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d144d172f4",
+      "locator": "handbook draft §§5–7, pp. 8–13",
+      "role": "Al and Betty share a goal yet have different reasons for curling up.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eea1aa1bf72",
+      "locator": "manuscript pp. 12–15, Explanation and the bear case",
+      "role": "Tests when a reason to act transfers between agents.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a shared reason for wanting the mess stopped license predicting another shopper’s own inspection?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires transfer under the stipulated deliberative conditions. Assume competent reasoning and sufficient motivation when the desired result is assigned to the agent’s own action and no better alternative is given. In all normal cases, keep the desires and background for this deliberation fixed. Withhold conclusions about execution unless compliance and opportunity are supplied."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Combine the relative rule with compliance in normal unobstructed circumstances."
+    },
+    {
+      "role": "Test · name",
+      "claim": "Two normal shoppers know that John’s bag is leaking and both want the leak stopped. One is John, the other knows she is not. Only inspection by the owner is believed effective. The second is thereby motivated to inspect her own bag."
+    },
+    {
+      "role": "Answer · name",
+      "claim": "no"
+    },
+    {
+      "role": "Test · each",
+      "claim": "In separate occurrences two normal shoppers each take themselves to be the one whose inspection would stop the leak. They are different people. Predict motivation in each to inspect their own cart."
+    },
+    {
+      "role": "Answer · each",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mistake",
+      "claim": "The second is in that first-person state but mistaken about whose bag is leaking. She is still motivated to inspect her own bag."
+    },
+    {
+      "role": "Answer · mistake",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · success",
+      "claim": "Same mistake. Her bag is intact, and checking unloads nothing in another cart. Her inspection stops the leak."
+    },
+    {
+      "role": "Answer · success",
+      "claim": "no"
+    },
+    {
+      "role": "Test · normal",
+      "claim": "As in each, under normal conditions without separately specifying execution. Both actually perform their own inspection."
+    },
+    {
+      "role": "Answer · normal",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ready",
+      "claim": "As in each. Each acts on the decisive motivation with full opportunity. Both perform their own inspection."
+    },
+    {
+      "role": "Answer · ready",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · blocked",
+      "claim": "As in each. The second person is physically prevented from inspecting. Both perform their own inspection."
+    },
+    {
+      "role": "Answer · blocked",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bear",
+      "claim": "Al and Betty both want the bear to leave. Both take Al’s curling up to be the sole effective move and identify themselves correctly. This motivates Betty to curl up."
+    },
+    {
+      "role": "Answer · bear",
+      "claim": "no"
+    },
+    {
+      "role": "Test · relative",
+      "claim": "In separate cases each of Al and Betty takes their own curling up as the sole effective move toward the shared goal. Both deliberate normally. Predict motivation in each to curl up."
+    },
+    {
+      "role": "Answer · relative",
+      "claim": "yes"
+    }
+  ]
+}

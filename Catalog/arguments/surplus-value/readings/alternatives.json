@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e005-75a2-a281-615577c3525f",
+  "title": "Do complete books for both supplier and spinner locate the source of a three-shilling gain?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "chs. 5–9 and 19, especially ch. 5 on wine and corn and ch. 7 §2 on twenty pounds of yarn",
+      "role": "Exchange at value links the spinner’s gain to the twelve-hour day. Unequal exchange can shift gains.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b2c5ea079a",
+      "locator": "§2, manuscript pp. 7–8, on Capital I ch. 5",
+      "role": "Distinguishes creating surplus from appropriating it through prices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two closed stages with no stocks, matching intermediate trade, wages and outside trades at value, and positive rates."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "The intermediate price gap cancels across the two books. Positive combined cash requires excess hours somewhere, yet identical journals and total hours permit every rational split of the three shillings between stages."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Stage-specific hours vary. A common valuation of the entire intermediate output is an assumption."
+    }
+  ]
+}

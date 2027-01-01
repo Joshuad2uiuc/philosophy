@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e015-7457-906f-69f36c85fc85",
+  "title": "Does the clash about restraint survive preserving social context, and can changed adoption alone alter its effects?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "Preface §6, I §§10–14 and II §§10, 12",
+      "role": "Forgetting, mercy and incapacity complicate inferences from restraint and self-praise to reactive valuation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243178449d1b",
+      "locator": "§2, discussion of the slave revolt",
+      "role": "Adoption by the nobles helps explain how the reversal becomes effective.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two settings, one trait per setting and a three-person audience for the outside prescription. Only the guard needs force. The captive cannot strike."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "For this portrait the clash appears only after settings are merged. With need fixed, adoption by different able recipients reverses the protective verdict. Adoption by everyone gives mixed results."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Reactive inversion and the protection score are imposed. The model does not explain how targets of condemnation come to endorse the teaching."
+    }
+  ]
+}

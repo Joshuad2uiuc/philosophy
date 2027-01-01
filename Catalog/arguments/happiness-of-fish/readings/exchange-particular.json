@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00e-74b0-89c4-afc48f46527d",
+  "title": "Particular · Which matched differences entail ¬K z p at w?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a55752208a",
+      "locator": "§2.2 and concluding discussion of roaming",
+      "role": "Compares the companions’ activity with the fishes’ and questions the parallel judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Factive knowledge over equivalence classes of scenes with equal signals"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene in a nonempty type W"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "W → H, Huizi’s signal"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "W → Z, Zhuangzi’s signal"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "W → Prop, joy"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "K a q w iff q holds everywhere agreeing with w on a"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "W → F, state of the fish"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Z → F, proposed matching"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A mirror at w bijects the z values left open by h with the f values left open by z, sending z(w) to f(w)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The value of f determines the truth of p."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An exception arises when a different z value still possible for Huizi maps to the state of a fish without joy."
+    },
+    {
+      "role": "Premise",
+      "claim": "There is a mirror at w."
+    },
+    {
+      "role": "Premise",
+      "claim": "The fish is joyful at w."
+    },
+    {
+      "role": "Test",
+      "claim": "For a joyful fish, a single exception characterizes Zhuangzi’s ignorance under stable joy and a mirror."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "An actual exception at the eddy does not give Huizi knowledge because the smooth water remains possible."
+    }
+  ]
+}

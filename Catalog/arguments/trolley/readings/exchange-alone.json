@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8f-761f-8a0b-a57c3c599171",
+  "title": "Alone · Can either impact classification reproduce the loop and bridge verdicts?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5625ae6246",
+      "locator": "pp. 1397–1398, 1402–1403, 1408–1412, especially §VIII and n. 14, and p. 1414",
+      "role": "The loop, nail file and mayor’s guarantee test a provisional distinction between redirecting threats and infringing rights.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241f3b11eb67",
+      "locator": "PDF pp. 1–3 and 5–6, cave, steering driver and judge",
+      "role": "Tests which injuries are means and whether a conflict over inflicting injury is unavoidable.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Exhaustive Boolean interventions and three routes in a deterministic plan."
+    },
+    {
+      "role": "Vocabulary · p : Plan",
+      "claim": "Switch or push, rejoining track, impact and fatality stopping mechanisms"
+    },
+    {
+      "role": "Vocabulary · b : Basis",
+      "claim": "Diversion, collision or death"
+    },
+    {
+      "role": "Vocabulary · W : Plan → Basis → Prop",
+      "claim": "A sufficient route works"
+    },
+    {
+      "role": "Vocabulary · c,m,u : Bool",
+      "claim": "Count impact as prohibited use, consent to movement, consent to use"
+    },
+    {
+      "role": "Vocabulary · R : Prop",
+      "claim": "Fewer deaths and either a turn or authorized movement"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Diversion works on a nonreturning switch. Collision and death work with their respective stopping devices."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Dependence means some basis works and all working bases share the feature."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An accepted route has use authorization or avoids death as basis and avoids collision when c is true."
+    },
+    {
+      "role": "Premise",
+      "claim": "Five lives at stake. No authorization."
+    },
+    {
+      "role": "Test",
+      "claim": "The loop and bridge both use collision."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Counting collision agrees with the bridge restriction and rejects the loop. Ignoring it reverses the match."
+    }
+  ]
+}

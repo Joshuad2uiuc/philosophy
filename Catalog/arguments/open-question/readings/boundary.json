@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df95-7194-8f12-cf505e46541f",
+  "title": "If wanting to want something tracks its goodness, does the same test work on the wish itself?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2441a6677afe",
+      "locator": "§4.1, pp. 324–326",
+      "role": "Divergent conceptions can share a referent without an analytic definition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fda68a58c0",
+      "locator": "manuscript pp. 7–9, 15–17 and 19–21, OQA-1, OQA-3 and OQA-5",
+      "role": "Separates complexity, doubt and a disputed inference against property identity reported through Sturgeon.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Each application shifts the subject by two orders of desire. The last comparison admits exact-depth questions, one for each level, and uses finite decision trees."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "For any chosen number of successful substitutions, the next one can fail. Allow a separate question identifying each level. The full replies now distinguish every level, but a finite rule works only if judgments eventually stop changing when all desire answers stay fixed."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The opposed verdicts are constructed suppositions. Meaningful doubt alone does not establish their admissibility. Uniform agreement cannot establish synonymy."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e005-75a2-a281-615a323977c0",
+  "title": "Can identical clock time and output tell us how much labour counts toward surplus?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b2c5ea079a",
+      "locator": "§2, manuscript pp. 7–8, on Capital I ch. 5",
+      "role": "Distinguishes creating surplus from appropriating it through prices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2, ch. 12, pp. 222–224 in the PDF, and ch. 17 §2, closing paragraphs",
+      "role": "Productivity and changes in normal intensity complicate inference from clock hours.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Rational six-hour shifts at half a shilling per standard hour, with twelve shillings of means per lot. A separate twelve-hour comparison checks the pioneer’s sale between individual and social benchmarks and the risk of counting the extra gain twice."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "In a six-hour illustration, doubling output through an established improvement in technique gives no gain at the original reproduction cost. Double effort against an unchanged standard gives three shillings. Resetting the standard to that effort, or doubling the reproduction cost, removes the gain."
+    },
+    {
+      "role": "Limitation",
+      "claim": "These are constructed comparisons. The model neither measures exertion nor derives a social standard, fair prices or the effect of productivity on the worker’s consumption basket."
+    }
+  ]
+}

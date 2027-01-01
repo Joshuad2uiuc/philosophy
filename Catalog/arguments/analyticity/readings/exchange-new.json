@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7b-71aa-af2b-9f7ab962784c",
+  "title": "New · Does introducing a new sign affect old tests?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§§I–III, pp. 23–31, especially p. 26 and (4)–(5)",
+      "role": "Accidental agreement survives extensional substitution while necessity risks presupposing analyticity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245938d990cf",
+      "locator": "§2, pp. 67–69, P1, P2 and definition 6",
+      "role": "Stipulated exclusions in a constructed language test how much follows about synonymy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245a00983983",
+      "locator": "pp. 35, 38–40",
+      "role": "Tests speakers’ classifications of possible cases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edd32c5922a",
+      "locator": "pp. 15–17",
+      "role": "Empirical discrimination can leave the objection of circular explanation intact.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical unary predicate logic with quantifiers and necessity over a fixed range."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "range of old readings"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "old reading to extension"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "expanded reading"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The restriction of v to old predicates belongs to A. The new sign has the extension f assigns there."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A full test compares truth under every context and assignment."
+    },
+    {
+      "role": "Premise",
+      "claim": "The actual reading belongs to A."
+    },
+    {
+      "role": "Test",
+      "claim": "The new sign leaves no further choice."
+    },
+    {
+      "role": "Test",
+      "claim": "Even contexts using the new sign cannot split a previously interchangeable pair."
+    },
+    {
+      "role": "Test",
+      "claim": "Full substitution licenses the new sign."
+    }
+  ]
+}

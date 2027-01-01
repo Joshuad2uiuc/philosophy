@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00d-7616-b85d-f1fce26a804d",
+  "title": "Concession · If Huizi cannot settle whether Zhuangzi knows, does the retort defeat Huizi’s assertion even when its content is true?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a55752208a",
+      "locator": "§2.2 and concluding discussion of roaming",
+      "role": "Compares the companions’ activity with the fishes’ and questions the parallel judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Factive knowledge over equivalence classes of scenes with equal signals"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene in a nonempty type W"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "W → H, Huizi’s signal"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "W → Z, Zhuangzi’s signal"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "W → Prop, joy"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "K a q w iff q holds everywhere agreeing with w on a"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Cannot settle means neither K h (K z p) nor K h (¬K z p)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Entitlement here requires and suffices for knowledge under the added norm."
+    },
+    {
+      "role": "Premise",
+      "claim": "Grant this two-sided uncertainty to test the strongest concession."
+    },
+    {
+      "role": "Test",
+      "claim": "Huizi admits one informed scene and one scene of ignorance."
+    },
+    {
+      "role": "Test",
+      "claim": "Huizi lacks complete access and cannot claim knowledge of either answer under the optional norm."
+    }
+  ]
+}

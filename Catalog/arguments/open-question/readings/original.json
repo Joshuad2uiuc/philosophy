@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df94-743d-b814-afb64820afc2",
+  "title": "A test of meaning",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If it still makes sense to ask whether something we desire to desire is good, what does that tell us about goodness?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No finite test reproduces the verdict on all admissible cases if and only if, for every nonnegative integer n, there are two admissible cases that agree on the first n facts but differ in verdict."
+    }
+  ]
+}

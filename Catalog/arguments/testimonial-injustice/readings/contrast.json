@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff4-7369-877a-07f03c5278f1",
+  "title": "Acceptance as the test",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, p. 17, accent example",
+      "role": "A credibility change can leave acceptance unchanged, testing the threshold criterion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Could a hearer still accept a witness’s testimony while prejudice denies the witness some of the recognition due?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Use two possible responses, one starting at rating one and another at rating two. A complete list exists. Ratings two and three already give the same responses."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No such rule can make the loss of at least one response coincide in every episode with the actual rating falling below both comparison ratings."
+    }
+  ]
+}

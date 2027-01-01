@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd4-7336-863e-138576dc3a57",
+  "title": "Incentive · Can fans prefer collective abstention although buying is best for each?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "pp. 153–154, definition 3 and conditions P, L and L*",
+      "role": "Tests social priority for individual choices on restricted menus.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural number inequalities and comparisons of unilateral deviations."
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "private benefit net of ticket cost"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "harm per payment to each fan"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "number of fans"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "pair of yes or no ticket decisions"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "fan score 3 for own seat plus 2 per unsold ticket"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "strict relation over pairs of decisions"
+    },
+    {
+      "role": "Meaning",
+      "claim": "With k other buyers an additional purchase gives b and costs its purchaser d. Abstention by all beats universal attendance if b < nd."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use b=3, d=2 for the two-person example."
+    },
+    {
+      "role": "Test",
+      "claim": "This condition is necessary and sufficient."
+    },
+    {
+      "role": "Test",
+      "claim": "Some integer b works exactly when d+1 < nd."
+    },
+    {
+      "role": "Test",
+      "claim": "Both buy at the unique stable outcome. Both prefer neither buying."
+    }
+  ]
+}

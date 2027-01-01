@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbe-7340-9ea8-67876ecadefc",
+  "title": "Revision · Active concern and rescue",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "4B29, Yu, Ji and Yan Hui, closing comparison",
+      "role": "Position can alter the license to intervene in a quarrel.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Distinguish concern from the permission to use a normally improper means. Test the emergency exception with concern and a feasible response."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that urgent danger always calls for this witness to intervene."
+    },
+    {
+      "role": "Change",
+      "claim": "Retain the same rule and require independent motivation."
+    },
+    {
+      "role": "Test · room",
+      "claim": "The witness has genuine protective concern about a fight in his own room. Only hurrying in before tying his hair can help. There is immediate risk. Permit the exceptional manner of intervention."
+    },
+    {
+      "role": "Answer · room",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · village",
+      "claim": "The same danger, concern and physical chance to help by hurrying. The fight is elsewhere in the neighborhood and this witness has no special charge. Permit the exceptional manner of intervention."
+    },
+    {
+      "role": "Answer · village",
+      "claim": "yes"
+    }
+  ]
+}

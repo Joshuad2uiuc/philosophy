@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e004-7285-aaf6-f4c7f95e352c",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§39, pp. 433–436",
+      "role": "Distinguishes awareness of the tone from awareness of prior phases within one flow.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed52686bbccb",
+      "locator": "§III, pp. 329–331",
+      "role": "Cautions against treating lived experience as another object of perception.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Preserve the identity and age of a single onset through presentations that differ in their phase."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that preserving the onset and its past distance suffices to preserve how it was given at the previous phase."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "For continuity of awareness require the earlier modification itself to be carried forward."
+    },
+    {
+      "role": "Effect",
+      "claim": "A direct lookup can recover the tone and its age without preserving the previous retention."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Stream identity is supplied. The reconstruction compares discrete representations of continuity."
+    }
+  ]
+}

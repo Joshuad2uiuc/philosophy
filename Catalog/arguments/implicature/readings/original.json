@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df73-76e1-9cd7-3d7b0b200159",
+  "title": "Limits on what the speaker can say",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When an editor says she read some reports, what entitles a listener to infer that she left one unread?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Hearing p rules out r if and only if every world w where both p and r hold passes this test. Some available alternative strictly stronger than p must hold in every world where p holds and the designated questions have the same answers as at w."
+    }
+  ]
+}

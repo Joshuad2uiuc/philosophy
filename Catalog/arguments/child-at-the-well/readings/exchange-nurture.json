@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbb-722d-b5d6-956c311ac751",
+  "title": "Nurture · When do native and acquired sources respond identically?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, 1A7, King Xuan’s ox and sheep, and 6A8, Niu Mountain",
+      "role": "Tests extension of concern and suppression of native tendencies.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a950fbcb733",
+      "locator": "ch. 23, first reply to Mengzi",
+      "role": "The distinction between nature and effort motivates a learned-response alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ed9e0592a3",
+      "locator": "draft pp. 8–10 and discussion of 2A6 and 6A10",
+      "role": "Interprets the development of an initial desire to save.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantification over source sets and binary histories. Concern for the child is granted."
+    },
+    {
+      "role": "Vocabulary · s : History",
+      "claim": "Access to danger, instruction, imitation and suppression"
+    },
+    {
+      "role": "Vocabulary · h : Source → Prop",
+      "claim": "Present sources, native or acquired"
+    },
+    {
+      "role": "Vocabulary · I,T : History → Prop",
+      "claim": "Intact encounter and relevant training"
+    },
+    {
+      "role": "Vocabulary · B : History → Prop",
+      "claim": "Developmental support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Pure native response iff I and B. Pure acquired response iff I and training by either route."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare both sources on the same tested histories."
+    },
+    {
+      "role": "Test",
+      "claim": "The two pure sources agree exactly when support and training agree throughout tested intact cases."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The untrained case is silent. Support independent of training restores the contrast."
+    }
+  ]
+}

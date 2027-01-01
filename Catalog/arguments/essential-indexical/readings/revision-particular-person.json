@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df87-731d-bea3-3bdb95efd650",
+  "title": "Revision · Particular person",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 4–5 and 18, the professor",
+      "role": "Knowing a meeting starts at noon leaves open whether to depart now.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Require that the deliberator take the relevant move to be their own. Distinguish motivation from execution."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that the appropriate instant for the agent's move is fixed across the represented centers."
+    },
+    {
+      "role": "Change",
+      "claim": "Carry over the rule requiring a named effective person."
+    },
+    {
+      "role": "Test · bell",
+      "claim": "The professor identifies himself as due to attend, knows the appointment at noon and learns that it is starting now. He wants to set off at the start. Infer motivation to depart now under the decisive means assumption."
+    },
+    {
+      "role": "Answer · bell",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · agenda",
+      "claim": "Same professor, self-identification, clock time, schedule and desires. He still thinks it may be earlier and has no other indication that the meeting is beginning. Infer the same decisive motivation to depart now."
+    },
+    {
+      "role": "Answer · agenda",
+      "claim": "yes"
+    }
+  ]
+}

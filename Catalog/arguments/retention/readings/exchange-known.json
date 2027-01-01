@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dffd-734c-8700-705fc4be2f7a",
+  "title": "Known · Exactly when is one represented phase recoverable? When can the report settle a final rise?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed510169e407",
+      "locator": "Discussion of the C–D–E sequence and episodic memory",
+      "role": "Distinguishes ongoing retention from a new act of recollection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed41b050b466",
+      "locator": "Husserl chapter, agreement between retained and reproduced contents",
+      "role": "Living retention can independently corroborate reproduction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal comparison across histories on a fixed age map"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Nat → Pitch, represented phases in chronological order"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, final sample of the act of recalling"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "Nat, final represented phase"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "Nat → Nat, represented age for each age of the present act"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Channel of retained ages with marks"
+    },
+    {
+      "role": "Vocabulary · Same",
+      "claim": "Two reports admit a bijection preserving pitch and mark, including multiplicities"
+    },
+    {
+      "role": "Vocabulary · hit",
+      "claim": "An observed age j in the current act has q(j) equal to a designated represented age"
+    },
+    {
+      "role": "Vocabulary · Rise",
+      "claim": "Report equality entails agreement on whether the last represented pitch exceeds its predecessor"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Sample j phases back in the act of recalling presents pitch s(t−q(j)). The map starts at age zero, is nondecreasing and stays within represented bounds."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A clear report gives each surviving age a distinct mark. A horizon h keeps precisely ages below h with their own labels."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep q fixed. Give surviving current phases distinct marks. Use at least two pitches and a valid target age."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the rise comparison take natural-number pitches and t at least one."
+    },
+    {
+      "role": "Test",
+      "claim": "For each target, occurrence is necessary and sufficient with a clear channel."
+    },
+    {
+      "role": "Test",
+      "claim": "Each represented phase must be covered, and this suffices."
+    },
+    {
+      "role": "Test",
+      "claim": "With distinct surviving marks and fixed map their joint coverage is necessary and sufficient."
+    }
+  ]
+}

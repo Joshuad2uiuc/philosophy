@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8f-761f-8a0b-a56952c6a14a",
+  "title": "Can the trolley plan and permission from the exposed worker settle whether the means respect rights?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5625ae6246",
+      "locator": "pp. 1397–1398, 1402–1403, 1408–1412, especially §VIII and n. 14, and p. 1414",
+      "role": "The loop, nail file and mayor’s guarantee test a provisional distinction between redirecting threats and infringing rights.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241f3b11eb67",
+      "locator": "PDF pp. 1–3 and 5–6, cave, steering driver and judge",
+      "role": "Tests which injuries are means and whether a conflict over inflicting injury is unavoidable.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One preexisting threat and a stipulated separate authorization requirement for a nonfatal access harm."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A separate unauthorized access harm can reverse the modeled verdict with the trolley plan and worker consent unchanged. Consent to moving the worker can also leave disagreement with the bystander priority test."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The outcome table excludes access harms. The ethical force of this additional veto remains contested."
+    }
+  ]
+}

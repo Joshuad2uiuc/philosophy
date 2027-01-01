@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfaa-76d5-864c-63dc1dc25780",
+  "title": "Equal weight for equal quantities",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If every person’s happiness counts, must one unit of happiness have the same social value whoever receives it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The social score ranks all populations of equal size exactly as total happiness does, including ties, if and only if transferring one unit of happiness between any two adjacent people in a list always leaves the score unchanged."
+    }
+  ]
+}

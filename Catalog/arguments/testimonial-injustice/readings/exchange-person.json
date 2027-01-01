@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff6-7560-891e-eb5a35f329e8",
+  "title": "Person · When does the evidence force a loss for the first speaker?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c061fa9c94",
+      "locator": "§§1–2 and 4–6, equivalent CVs",
+      "role": "Observed differences may reflect excess credit elsewhere and leave individual causes open.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1d41d0a747",
+      "locator": "§4.4.2",
+      "role": "Precedent for deriving the proportion helped under a monotonicity assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal quantification over assignments of the observed total."
+    },
+    {
+      "role": "Vocabulary · ds",
+      "claim": "ordered list of Boolean warrants"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "number warranted"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "length of list"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "number reaching three under repair"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "number whose recognition is both due and restored"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Treat the first report as a fixed named case and range over assignments matching every warrant and the restoration count."
+    },
+    {
+      "role": "Premise",
+      "claim": "All actual grades are two. A restoration may be unwarranted."
+    },
+    {
+      "role": "Test",
+      "claim": "A specified speaker is forced exactly when deserving and every report gains the response."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "If the first two deserve credit, two restorations can reach both, just the first or just the second of them. One restoration can yield no loss."
+    }
+  ]
+}

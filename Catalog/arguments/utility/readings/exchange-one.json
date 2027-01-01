@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfac-7551-bee3-2a5f014e2b44",
+  "title": "One · When do counting and neutrality force T(n) for every such score?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9402265263ac",
+      "locator": "§§40, 43",
+      "role": "Challenges the move from desire to value and the treatment of means as parts.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5dd825e3dc",
+      "locator": "§2.11",
+      "role": "Distinguishes fallible evidence from an independent commitment to impartial concern.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Order comparisons on nonnegative integer lists and finite counting."
+    },
+    {
+      "role": "Vocabulary · f : List Nat → Nat",
+      "claim": "Social score of a happiness distribution"
+    },
+    {
+      "role": "Vocabulary · G : Nat → Prop",
+      "claim": "Happiness is good for this person"
+    },
+    {
+      "role": "Vocabulary · T(n) : Prop",
+      "claim": "Score comparisons at length n agree with total happiness, including ties"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Counting requires each one-unit gain for a G recipient to raise f, other levels fixed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Neutrality requires a unit transfer between adjacent entries to leave f unchanged."
+    },
+    {
+      "role": "Premise",
+      "claim": "The score meets counting and neutrality."
+    },
+    {
+      "role": "Premise",
+      "claim": "n is positive. Test whether at least one position i<n satisfies G."
+    },
+    {
+      "role": "Test",
+      "claim": "Equal lengths and sums imply equal scores."
+    },
+    {
+      "role": "Test",
+      "claim": "Concentrating all units on the good position turns counting into strict growth."
+    },
+    {
+      "role": "Test",
+      "claim": "Necessity holds for nonempty sizes. A score flat only at the tested length witnesses failure."
+    }
+  ]
+}

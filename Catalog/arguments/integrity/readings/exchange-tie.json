@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc1-73ec-831e-094cc6d81296",
+  "title": "Tie · When does the extra consideration leave every comparison unchanged?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Strict pairwise comparison within one policy."
+    },
+    {
+      "role": "Vocabulary · a : Move",
+      "claim": "Decline or select one of twenty captives"
+    },
+    {
+      "role": "Vocabulary · p : Policy",
+      "claim": "Pedro’s response to refusal and release decision per victim"
+    },
+    {
+      "role": "Vocabulary · L(p,a) : Nat",
+      "claim": "Deaths"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Refusal costs twenty if Pedro proceeds and zero if he relents. Acceptance costs one if release is honored and twenty otherwise."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare by deaths first and favor Jim’s abstention at ties."
+    },
+    {
+      "role": "Premise",
+      "claim": "Fix a policy, varying across all specified possibilities."
+    },
+    {
+      "role": "Test",
+      "claim": "All comparisons agree iff a policy proceeding on refusal honors every acceptance."
+    },
+    {
+      "role": "Test",
+      "claim": "For a policy proceeding on refusal, one honored victim suffices and is necessary for identical winners."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Honoring only selection zero leaves the same winners but breaks a comparison. Honoring none changes the winners."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff1-7046-b990-bab432c2c4e9",
+  "title": "Comparison · Extinction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eefb87d706f",
+      "locator": "pp. 510–511, 515–516 and 528–529",
+      "role": "Discusses Burbidge on thinking and defends a stable result against Stekeler as reported in this reply.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d45ad851d37",
+      "locator": "p. 485",
+      "role": "Continuing thought challenges identification with vanishing pure being.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "If pure being vanishes while thinking continues, must their bearers be distinct?"
+    },
+    {
+      "role": "Standard",
+      "claim": "License strict nonidentity only when the predicates of persistence cannot hold of one and the same bearer. Distinguish standing independently, remaining present in any capacity and continuing as an activity. Standing independently or continuing as an activity each implies presence. Presence need not imply either stronger status. Compare at one logical stage unless otherwise stated. Grant no prior distinction of bearers. The indicators test the structure of the objection, without interpreting every continuation as temporal."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Presence requires independent standing."
+    },
+    {
+      "role": "Test · same",
+      "claim": "Being B lacks independent standing. Thinking T has independent standing. B and T differ."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · bothGone",
+      "claim": "B and nothing N both lose independent standing. B and N differ on this evidence."
+    },
+    {
+      "role": "Answer · bothGone",
+      "claim": "no"
+    },
+    {
+      "role": "Test · moment",
+      "claim": "B loses independent standing. N remains present as a moment. B and N differ on this evidence."
+    },
+    {
+      "role": "Answer · moment",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · absent",
+      "claim": "B is entirely absent. N stands independently. B and N differ."
+    },
+    {
+      "role": "Answer · absent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · active",
+      "claim": "B is entirely absent. T continues as an activity. B and T differ."
+    },
+    {
+      "role": "Answer · active",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · objection",
+      "claim": "B disappears as an independent term. T continues as an activity. B and T differ."
+    },
+    {
+      "role": "Answer · objection",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · strict",
+      "claim": "B is entirely absent. T remains present. B and T differ."
+    },
+    {
+      "role": "Answer · strict",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reverse",
+      "claim": "B remains present. T does not continue as an activity. B and T differ."
+    },
+    {
+      "role": "Answer · reverse",
+      "claim": "no"
+    }
+  ]
+}

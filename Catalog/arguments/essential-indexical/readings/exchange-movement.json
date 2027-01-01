@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df83-71ad-8a8e-aad1fd08da9d",
+  "title": "Movement · When can a name be converted into the right movement?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d57e44e581",
+      "locator": "opening and Action Inventory Model, Stobs example p. 4",
+      "role": "An intention may match an available action without explicit self-location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b21894886d",
+      "locator": "manuscript pp. 16–18",
+      "role": "Ahab’s navigation tests how an agent selects a usable movement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Worst-case inspection with a uniquely correct move per possibility."
+    },
+    {
+      "role": "Vocabulary · o",
+      "claim": "observable signal"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "movement"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "nonempty state of world and person pairs"
+    },
+    {
+      "role": "Meaning",
+      "claim": "An instruction selects one move per observation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "It succeeds when the chosen move equals the required one in every live pair."
+    },
+    {
+      "role": "Premise",
+      "claim": "There is a default movement for unused signals."
+    },
+    {
+      "role": "Premise",
+      "claim": "Following costs strictly between success and failure."
+    },
+    {
+      "role": "Test",
+      "claim": "For a single correct move in each case this is sufficient too."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df73-76e1-9cd7-3d7871a5c288",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5c084d4ab6",
+      "locator": "pp. 2–3 and Back to Two Readings and Indeterminacy, formulas 45–46",
+      "role": "The injured pianist and concert tour distinguish present from counterfactual ability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Intelligent use need not await another intelligent performance. Distinguish grasp of a technique from executing it now."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Any suitable occasion for exercising a grasped method belongs to the practical circumstances currently under assessment."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Distinguish the conditions under which a technique is retained from the conditions under which an agent can presently use it."
+    },
+    {
+      "role": "Effect",
+      "claim": "The adapted attribution commits us to a possible performance on tour. Retaining the former fingering does not."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The occasions represent suitable circumstances. The model does not derive which circumstances legitimately count as possible."
+    }
+  ]
+}

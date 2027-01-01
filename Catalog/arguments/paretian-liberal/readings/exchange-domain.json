@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe2-7568-aa2d-872218246384",
+  "title": "Domain · Does a single restrained reader protect menu choice against every ranking of the other?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed38602b6841",
+      "locator": "§§4–5, pp. 10–14 and n. 7",
+      "role": "Compares empathy, tolerance and residual unanimity, including Pattanaik’s objection as reported by List.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantification over the other reader’s possible orders."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "first reader reads"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "second reader reads"
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "neither reads"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "two strict preference relations from weak orders"
+    },
+    {
+      "role": "Vocabulary · join",
+      "claim": "social relation on A, B and N"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Exclude N>own>other and other>own>N for the designated reader. Preserve every unanimous strict comparison."
+    },
+    {
+      "role": "Premise",
+      "claim": "The other reader may hold any weak order."
+    },
+    {
+      "role": "Test",
+      "claim": "Restraint by the first reader is necessary and sufficient for this rule to work against all second ballots."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At N>B>A and A>B>N both personal comparisons face dissent. The first reader meets the restriction and the rule still permits a choice."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At N>A>B and N>B>A each reader violates the restriction. Both prefer closing the book."
+    },
+    {
+      "role": "Test",
+      "claim": "The first reader ranks A>B>N, the second N>B>A. The rule still permits a choice."
+    }
+  ]
+}

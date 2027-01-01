@@ -1,0 +1,65 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc1-73ec-831e-094943779b53",
+  "title": "Personal · Can each guarantee at most one death without directly killing anyone?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Keep the guarantee order and add a predicate about each agent’s own deed."
+    },
+    {
+      "role": "Vocabulary · a : Move",
+      "claim": "Decline or select one of twenty captives"
+    },
+    {
+      "role": "Vocabulary · p : Policy",
+      "claim": "Pedro’s response to refusal and release decision per victim"
+    },
+    {
+      "role": "Vocabulary · L(p,a) : Nat",
+      "claim": "Deaths"
+    },
+    {
+      "role": "Vocabulary · C : Policy → Prop",
+      "claim": "Admissible responses"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Refusal costs twenty if Pedro proceeds and zero if he relents. Acceptance costs one if release is honored and twenty otherwise."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Jim can guarantee bound k iff ∃a ∀p in C, L(p,a) ≤ k. Pedro can guarantee it iff ∃p in C ∀a, L(p,a) ≤ k."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Jim kills nobody iff he declines. On a kept release term Pedro kills only after refusal with execution."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both refusal plans, release kept for all victims."
+    },
+    {
+      "role": "Test",
+      "claim": "Within kept offers both avoid killing together exactly at zero deaths."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Pedro can relent. Jim’s refusal permits twenty deaths. Pedro cannot guarantee Jim’s abstention."
+    }
+  ]
+}

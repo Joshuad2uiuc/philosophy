@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb1-7530-8cd7-881c59b8038f",
+  "title": "Objection · Can a sharp level avoid both the suffering comparison and an overwhelming number of low lives?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§142–148, especially pp. 420, 425–426 and 431–436",
+      "role": "A single large addition above a threshold permits further fixed-size comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c231d29b7f",
+      "locator": "pp. 15–16, Non-Sadism Condition",
+      "role": "Compares adding worthwhile lives with adding a life below neutrality.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d21197d0834",
+      "locator": "§§1–2, pp. 4–7, Personal Critical-Range View",
+      "role": "Distinguishes uncertainty about a level from incomplete ranking and reclassification of good lives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical integer comparisons for all admissible totals."
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "number of people"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "sum of welfare in integer half units"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "natural critical level in whole units"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "adjusted total in half units"
+    },
+    {
+      "role": "Meaning",
+      "claim": "V(c) = W − 2cN."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The suffering comparison ranks adding one at −d/2 above adding some m at ½ on each fixed base for every d>0."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The large population comparison ranks some larger population at ½ above any given base, beyond any specified size bound."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare populations using the same c and use a common background for both additions."
+    },
+    {
+      "role": "Test",
+      "claim": "Exactly c>0 permits the specified suffering comparison."
+    },
+    {
+      "role": "Test",
+      "claim": "Exactly zero permits the stated size comparison."
+    }
+  ]
+}

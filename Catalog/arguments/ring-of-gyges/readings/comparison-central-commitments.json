@@ -1,0 +1,116 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfec-766f-bc4e-88ff37f49f19",
+  "title": "Comparison · Central commitments",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "II 357a–358a and 359b–360d",
+      "role": "Glaucon’s two rings test what action and approval reveal about motives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2615bc7e68",
+      "locator": "§§1–3, reconstruction (1)–(7), n. 3 and pp. 5–6",
+      "role": "Distinguishes reflective endorsement of grave injustice from yielding to temptation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f02178e3dfd",
+      "locator": "pp. 173 and 175 as reported in Paytas and Baima §1",
+      "role": "A positive intrinsic value could be outweighed.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f2615bc7e68"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed44418e9dbf",
+      "locator": "pp. 76–77 and 79–80",
+      "role": "The degrees objection concerns the comparison of lives. Its transfer to the ring follows Paytas and Baima.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f27226236ef",
+      "locator": "§IV.D, pp. 3–4",
+      "role": "Clarifies the scope of approval needed by the reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the record exclude valuing justice as part of the agent’s own good?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Approve means endorse on reflection. Use the limiting requirement to test reflective approval of a clear central violation for wealth or power alone. Distinguish action from endorsement and leave unstated judgments open. In the paired tests the conclusion concerns both of these agents."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Forbid reflective approval of a clear central violation solely for profit or power."
+    },
+    {
+      "role": "Test · profit",
+      "claim": "The formerly just person secretly takes a large sum, and nothing is said about considered judgment. His conduct excludes valuing justice intrinsically."
+    },
+    {
+      "role": "Answer · profit",
+      "claim": "no"
+    },
+    {
+      "role": "Test · regret",
+      "claim": "He takes that sum and condemns his act on reflection. His conduct excludes valuing justice intrinsically."
+    },
+    {
+      "role": "Answer · regret",
+      "claim": "no"
+    },
+    {
+      "role": "Test · throne",
+      "claim": "He approves killing the king solely for the gain of power and wealth, despite recognizing this as a grave injustice. This approval excludes valuing justice intrinsically."
+    },
+    {
+      "role": "Answer · throne",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · child",
+      "claim": "An agent approves a departure from ordinary fairness solely to protect a child in immediate danger. He cannot value justice for its own sake."
+    },
+    {
+      "role": "Answer · child",
+      "claim": "no"
+    },
+    {
+      "role": "Test · defiance",
+      "claim": "He reflectively approves a clear, grave violation solely for personal gain for every positive rational amount, however small. He cannot value justice intrinsically."
+    },
+    {
+      "role": "Answer · defiance",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rings",
+      "claim": "Both ring holders act unjustly. Only the first is known to approve a grave violation solely for wealth. Neither values justice intrinsically."
+    },
+    {
+      "role": "Answer · rings",
+      "claim": "no"
+    },
+    {
+      "role": "Test · private",
+      "claim": "Each privately endorses the grave action for power despite public praise of justice. Neither values justice intrinsically."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · scoff",
+      "claim": "Both privately mock anyone refusing every opportunity. Treat each as accepting at least one breach, possibly a minor one. Neither values justice intrinsically."
+    },
+    {
+      "role": "Answer · scoff",
+      "claim": "no"
+    }
+  ]
+}

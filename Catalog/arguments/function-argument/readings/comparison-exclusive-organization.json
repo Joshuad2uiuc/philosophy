@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8c-752f-add1-8c27121bcc32",
+  "title": "Comparison · Exclusive organization",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "X.7–8, 1177a12–1178b35",
+      "role": "Divine contemplation tests human distinctiveness and the role of civic virtue.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44eb5f14dd99",
+      "locator": "pp. 396–397 and n. 5",
+      "role": "More than one activity might distinguish humans among the chosen kinds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3ac990c2ed",
+      "locator": "pp. 130–132 and 142–144",
+      "role": "Reports Nozick’s joke objection and considers how powers organize a form of life.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Reason emerges from the comparison with nutrition and perception as a basis for judging a whole life."
+    },
+    {
+      "role": "Standard",
+      "claim": "A candidate is eligible if its exercise can structure an entire human way of living distinctive among the earthly kinds compared. Eligibility is a necessary starting point for the good life judgment. No means that the inference lacks support from these facts."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require distinctiveness from all compared kinds as well as direction of ends and means."
+    },
+    {
+      "role": "Test · food",
+      "claim": "The assimilation of food sustains humans, plants and beasts. Nutrition as such qualifies."
+    },
+    {
+      "role": "Answer · food",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sight",
+      "claim": "A person and a horse can both see. Plants cannot. Seeing as such qualifies."
+    },
+    {
+      "role": "Answer · sight",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reason",
+      "claim": "Only humans among the three kinds can organize life through reason. Only these three kinds are at issue in this inference. A life exercising reason qualifies."
+    },
+    {
+      "role": "Answer · reason",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rival",
+      "claim": "Two ways of organizing a whole life are available only to humans. Both pass the same comparison. The test identifies one of these as the sole function."
+    },
+    {
+      "role": "Answer · rival",
+      "claim": "no"
+    },
+    {
+      "role": "Test · craft",
+      "claim": "Among all the named kinds humans alone can carve a lyre. The craft fulfills only one part of a life. That property suffices to qualify the craft as the function of humanity."
+    },
+    {
+      "role": "Answer · craft",
+      "claim": "no"
+    },
+    {
+      "role": "Test · civic",
+      "claim": "A settled rational civic practice organizes a human life. No other named kind has the relevant practical occasions. It qualifies for comparison."
+    },
+    {
+      "role": "Answer · civic",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · study",
+      "claim": "Theorizing can organize a human life. Plants and beasts cannot do it, but the gods contemplate too. A life organized by contemplation remains eligible for the argument of X.8."
+    },
+    {
+      "role": "Answer · study",
+      "claim": "no"
+    },
+    {
+      "role": "Test · ranking",
+      "claim": "The two candidates of civic and study are available. No ordering principle is given. Distinctiveness alone establishes the superiority of study."
+    },
+    {
+      "role": "Answer · ranking",
+      "claim": "no"
+    }
+  ]
+}

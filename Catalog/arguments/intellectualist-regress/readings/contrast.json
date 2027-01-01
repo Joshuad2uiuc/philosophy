@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6a-75af-8bd5-51c789576316",
+  "title": "Using knowledge automatically",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a known rule guides an intelligent action, must the agent first think intelligently about that rule?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The practical user needs no separate act of reflection. With no such act, the condition on its intelligence holds vacuously. A pull sign exposes the difference in competence."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "In the practical case every intelligent act applies an appropriate known rule. The opening is intelligent. The requirement that any guiding reflection be intelligent holds, but the demands for explicit prior reflection and for a prior intelligent guide both fail. The other user agrees on every rule known and on the push response, yet fails the test of intelligent opening."
+    }
+  ]
+}

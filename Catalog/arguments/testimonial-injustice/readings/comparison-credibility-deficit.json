@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff7-7483-b81c-6b0fc629be42",
+  "title": "Comparison · Credibility deficit",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e9382308e0",
+      "locator": "pp. 489–492, compulsory representation",
+      "role": "Excess authority can impose an unwanted role on a speaker.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When is the evidence sufficient for an identity-prejudicial testimonial injustice against this speaker?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Use 2 as the acceptance threshold. Compare each claim separately, treating changes from removing the prejudice as established. 'From' and 'instead of' give the repaired grade where the contrast is attributed to identity prejudice. Allow an injustice either through a resulting shortfall relative to warrant or through prejudicial excess that denies the speaker participation as an individual by imposing a representative role. Mere overestimation and practical disadvantage alone are insufficient. Treat listed effects as complete."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require a grade reduced by prejudice and below warrant on the same contribution."
+    },
+    {
+      "role": "Test · accent",
+      "claim": "An identity prejudice about accent reduces credit from 3 to 2. The report warrants 3 and is accepted. This hearing exhibits a testimonial injustice."
+    },
+    {
+      "role": "Answer · accent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reject",
+      "claim": "Same prejudice, credit 1 instead of the warranted and repaired 3. The report is rejected. This hearing exhibits a testimonial injustice."
+    },
+    {
+      "role": "Answer · reject",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · evidence",
+      "claim": "A weak report warrants 1. It receives 1 with or without prejudice. The rejection exhibits a testimonial injustice."
+    },
+    {
+      "role": "Answer · evidence",
+      "claim": "no"
+    },
+    {
+      "role": "Test · flattery",
+      "claim": "An identity stereotype raises a speaker's credit to 3 from the warranted 2. The speaker gains prestige without any restriction on participation. The excess constitutes a testimonial injustice."
+    },
+    {
+      "role": "Answer · flattery",
+      "claim": "no"
+    },
+    {
+      "role": "Test · burden",
+      "claim": "An expert with credit 3 instead of the warranted and repaired 2 is overestimated because of an identity prejudice. Extra requests cost time, but the expert can decline and contribute on any relevant topic. The excess constitutes a testimonial injustice."
+    },
+    {
+      "role": "Answer · burden",
+      "claim": "no"
+    },
+    {
+      "role": "Test · token",
+      "claim": "Credit rises to 3 from a warranted 2. Identity prejudice makes this speaker an interchangeable authority for a group. This inflated expectation displaces her right to offer an individual account, restored on repair. The excess constitutes a testimonial injustice."
+    },
+    {
+      "role": "Answer · token",
+      "claim": "no"
+    },
+    {
+      "role": "Test · both",
+      "claim": "In one hearing the speaker is credited at 3 instead of 2 as spokesperson, and at 2 instead of 3 on her own research. Both changes reflect identity prejudice. Both claims are accepted. The hearing exhibits a testimonial injustice."
+    },
+    {
+      "role": "Answer · both",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unrelated",
+      "claim": "The speaker receives credit 2, due 3. Repairing an identity prejudice leaves credit 2, because the shortfall comes entirely from an unrelated calculation error. The hearing exhibits the identity-based testimonial injustice under consideration."
+    },
+    {
+      "role": "Answer · unrelated",
+      "claim": "no"
+    }
+  ]
+}

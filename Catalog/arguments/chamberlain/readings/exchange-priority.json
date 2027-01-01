@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd4-7336-863e-1389ff81b5bb",
+  "title": "Priority · Can social priority for individual purchases coexist with strict unanimity and choice?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "pp. 153–154, definition 3 and conditions P, L and L*",
+      "role": "Tests social priority for individual choices on restricted menus.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite strict comparisons and menu choice."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "pair of yes or no ticket decisions"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "fan score 3 for own seat plus 2 per unsold ticket"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "strict relation over pairs of decisions"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Where only one act changes, give that actor’s better outcome strict social priority."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both fans prefer abstention by all. Strict unanimity requires R to respect that comparison. Include the menu of neither, first fan alone and both."
+    },
+    {
+      "role": "Test",
+      "claim": "Priority adds the two edges favoring purchases. Unanimity closes the cycle."
+    },
+    {
+      "role": "Test",
+      "claim": "Sum ranking respects fan unanimity alone among those two demands. Attendance respects priority and also strict unanimity if the player strictly prefers more tickets sold."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe8-720c-a6cc-17925d690c9e",
+  "title": "Later · Can a fully effective correction still leave innocence strictly better?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 331c–332b, II 359b–361d, IV 442e–444b, IX 591a–e and Shorey n. 230",
+      "role": "Tests withholding a deposit and links the value of correction to the Gorgias.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24277d092ed5",
+      "locator": "478c–479e, pp. 34–35, and 525b–c, pp. 78–79",
+      "role": "Distinguishes avoiding vice, curing it and punishment that only warns others.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4a30bf28d2",
+      "locator": "pp. 147–148 n. 143, consulted in transcription",
+      "role": "Highlights the shift from weapons to a deposit of gold.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural arithmetic with a fixed example and variable rewards"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Soul with natural reserve R equal to reason plus its allies minus its rivals and unruly appetite, floored at zero."
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "Episode with appetite gain a and defection b bounded here by the available allies. Initial load L = a + 2b."
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Treatment taming t units and rallying q allies. Residual load D = max(a − t, 0) + 2 max(b − q, 0)."
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "Function from the three courses A abstain, M amend and H hide to natural rewards."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Final reserves for A, M and H are R, max(R − D, 0) and max(R − L, 0)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Higher score wins, then greater F. Best means no course beats this one. Only A avoids the initial wrong."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Score equals final reserve."
+    },
+    {
+      "role": "Premise",
+      "claim": "R = 5, L = 3, D = 0."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test a sanction F(M) < F(A), its removal and an advantage F(M) > F(A)."
+    },
+    {
+      "role": "Test",
+      "claim": "M beats H. A beats M exactly when its reward exceeds M's. Both are best on a tie."
+    }
+  ]
+}

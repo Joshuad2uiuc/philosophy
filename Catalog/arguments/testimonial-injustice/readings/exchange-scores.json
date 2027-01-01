@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff5-77cb-b536-d59f0346f91c",
+  "title": "Scores · Does a higher comparison score establish a prejudicial deficit?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c061fa9c94",
+      "locator": "§§1–2 and 4–6, equivalent CVs",
+      "role": "Observed differences may reflect excess credit elsewhere and leave individual causes open.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1d41d0a747",
+      "locator": "§4.4.2",
+      "role": "Precedent for deriving the proportion helped under a monotonicity assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Compare episodes with identical visible ratings."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Boolean warrant for grade three"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "Boolean restoration of grade three"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Boolean grade-three comparison"
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "target factor is identity prejudice"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "speaker wronged as an informant"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The comparison report is a separate record. A loss requires d and r for the original report."
+    },
+    {
+      "role": "Premise",
+      "claim": "The original report gets two and the comparison gets three. Warrant and restoration may vary independently."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same comparison fits a warranted restoration, excess on repair or no change on repair."
+    },
+    {
+      "role": "Test",
+      "claim": "Warrant and the comparison together now identify the loss for each named report."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "For any positive roster size, all or none can lose with the same comparisons and warrants."
+    }
+  ]
+}

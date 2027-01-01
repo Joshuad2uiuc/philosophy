@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfa4-7694-b3d1-e8465679868a",
+  "title": "An unused controller should leave the actual appraisal intact.",
+  "reading": "01a2cf62-dfa4-7694-b3d1-e845ca31bfa8",
+  "declaration": "Philosophy.Arguments.ExperienceMachine.Exchange.actual"
+}

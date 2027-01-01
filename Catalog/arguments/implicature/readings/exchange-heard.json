@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df75-716f-86d2-e9170f93de78",
+  "title": "Heard · When does the detour remain unresolved?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5903ac9254",
+      "locator": "§1, pp. 1–3 n. 4, §3, pp. 10–11, (34)–(37), §§5.1–5.2, (50)–(56) and n. 28",
+      "role": "Symmetry and structural substitution test whether relevance can select stronger alternatives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4847dab6dc",
+      "locator": "§§2.1–2.2",
+      "role": "Indirect answers can serve the questioner’s practical purpose.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Inverse inference through a fixed successful code."
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "received message"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "town"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "state to message function"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Town p survives m if some state compatible with p sends m."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The trip is open if surviving towns differ on detour feasibility."
+    },
+    {
+      "role": "Premise",
+      "claim": "The code transmits three-way advice without error."
+    },
+    {
+      "role": "Test",
+      "claim": "Among these states, an open trip after decoding is equivalent to an ignorant sender."
+    }
+  ]
+}

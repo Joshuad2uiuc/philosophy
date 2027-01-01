@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e007-7313-9191-84da2b10521d",
+  "title": "Charge · Can the same terms of exchange hold under alternative savings?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2 and ch. 9 §§2–3, especially final reply to Senior and n. 10",
+      "role": "Allocation by value differs from shortening the day. The online English text gives ten hours beside inconsistent figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d626c1928ca",
+      "locator": "ch. 7 §3, p. 241",
+      "role": "The German reading of ten and a half hours fits the figures. The discrepancy’s origin is unresolved.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ba74c8a0db",
+      "locator": "Preface and pp. 12–13",
+      "role": "Connects annual sales and costs with profit attributed to the last hour.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f783850e8c44",
+      "locator": "23 May 1837, pp. 31–32",
+      "role": "Questions estimates of profits, contingencies and interest.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2460a9609060",
+      "locator": "Accepted manuscript, PDF pp. 22 and 42",
+      "role": "Documents disputes about fixed costs and the response of productivity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Algebra over rational amounts."
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "transferred value per hour"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "new value per hour"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "hours needed to replace the wage"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "duration"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "time removed"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "reduction in input payment"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Hourly output sells for m+v. The daily wage remains vn."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Charge used inputs to the batch. Compare an alternative that assigns every paid expense to transferred value."
+    },
+    {
+      "role": "Premise",
+      "claim": "All yarn sells at unchanged unit prices. Vary the avoidable payment."
+    },
+    {
+      "role": "Test",
+      "claim": "Only saving me fits the stipulated value transferred at unchanged input use per hour."
+    },
+    {
+      "role": "Test",
+      "claim": "At the same selling price, me−s remains with the other parties under that account."
+    },
+    {
+      "role": "Test",
+      "claim": "With constant hourly output a shorter day above necessary time spreads the wage over fewer units while retaining a gain."
+    }
+  ]
+}

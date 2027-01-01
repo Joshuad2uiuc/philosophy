@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa5-7235-82f5-b3b7d92d895a",
+  "title": "Joint · When can the ranking depend only on experience?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d035be2ac4",
+      "locator": "§IV, pp. 835–837 and n. 3",
+      "role": "Black’s unused intervention tests whether agency needs an available alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite cases. Compare integer scores with a reflexive, transitive ordering."
+    },
+    {
+      "role": "Vocabulary · s : Setting",
+      "claim": "Free action, standby intervention, delegation or fixed publication"
+    },
+    {
+      "role": "Vocabulary · b,w : Bool",
+      "claim": "Prediction of approval and actual will"
+    },
+    {
+      "role": "Vocabulary · O,V : Prop",
+      "claim": "Own willing performance in the actual case, possible refusal with no publication"
+    },
+    {
+      "role": "Vocabulary · d,c,j : Int",
+      "claim": "Value of direct execution, value of veto, interaction"
+    },
+    {
+      "role": "Meaning",
+      "claim": "At b=w=true everyone publishes. Free action follows will. Standby forces publication on a negative signal and otherwise leaves the act alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Delegation follows the will through a machine. Fixed publication always intervenes."
+    },
+    {
+      "role": "Meaning",
+      "claim": "O requires approval without takeover. V requires an admitted negative will that stops publication."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assign d for O, c for V, and j for both together. Experience alone requires a ranking on the common trace."
+    },
+    {
+      "role": "Premise",
+      "claim": "Accurate signals and unrestricted integer weights."
+    },
+    {
+      "role": "Test",
+      "claim": "The four scores decompose into indicators and their interaction."
+    },
+    {
+      "role": "Test",
+      "claim": "Under accurate signals experience alone suffices exactly when d=c=j=0."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Weights (1,0,0) and (1,1,−1) agree on the other three settings."
+    },
+    {
+      "role": "Test",
+      "claim": "The free and standby gap is c+j. The delegation and fixed gap is c."
+    }
+  ]
+}

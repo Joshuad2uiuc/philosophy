@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff6-7560-891e-eb5d99c530f8",
+  "title": "Eligible · When does a higher total locate the speaker?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c061fa9c94",
+      "locator": "§§1–2 and 4–6, equivalent CVs",
+      "role": "Observed differences may reflect excess credit elsewhere and leave individual causes open.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1d41d0a747",
+      "locator": "§4.4.2",
+      "role": "Precedent for deriving the proportion helped under a monotonicity assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural counts of paired observations on a list."
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "pair of Boolean actual and repaired grants"
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "number of cases changing from refusal to grant"
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "identity prejudice premise"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "ethical verdict"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use only reports warranting grade three. Keep means each prior grant survives. A gain replaces a refusal with a grant."
+    },
+    {
+      "role": "Premise",
+      "claim": "Allow actual grades two and three. Compare a roster with two initial refusals to one with only a single candidate for a gain."
+    },
+    {
+      "role": "Test",
+      "claim": "Exactly the changes from refusal to grant register a withheld response."
+    },
+    {
+      "role": "Test",
+      "claim": "The revised total equals the original plus g exactly when all prior grants survive. It never exceeds that sum."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same initial roster and totals can accompany one restoration or none."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One of two initially refused reports gains. Both assignments take the total from one to two."
+    },
+    {
+      "role": "Test",
+      "claim": "Any strict increase now forces a gain for that individual."
+    },
+    {
+      "role": "Test",
+      "claim": "The unique candidate is wronged under the identity and respect premises."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "An always-negative judgment conflicts with universal attribution plus respect. Without any attribution that judgment is compatible with the rule."
+    }
+  ]
+}

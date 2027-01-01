@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfcd-7159-ac48-50f78d5ae5c1",
+  "title": "A satisfactory guarantee",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When choosing institutions without knowing your place, should you protect the worst position or give each person’s position an equal chance?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The robust and maximin rankings agree on every pair of bounded plans if and only if, for each position and each positive integer k, some permitted lottery assigns all other positions combined a probability below 1/k."
+    }
+  ]
+}

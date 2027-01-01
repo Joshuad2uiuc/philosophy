@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb3-74d0-a3d3-085769d31615",
+  "title": "Avoid · Does a range that blocks the two strict objections meet the weak non-sadism condition?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§142–148, especially pp. 420, 425–426 and 431–436",
+      "role": "A single large addition above a threshold permits further fixed-size comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c231d29b7f",
+      "locator": "pp. 15–16, Non-Sadism Condition",
+      "role": "Compares adding worthwhile lives with adding a life below neutrality.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d21197d0834",
+      "locator": "§§1–2, pp. 4–7, Personal Critical-Range View",
+      "role": "Distinguishes uncertainty about a level from incomplete ranking and reclassification of good lives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer comparisons on a common background at every sharp level and in their intersection."
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "number of people"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "sum of welfare in integer half units"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "natural critical level in whole units"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "adjusted total in half units"
+    },
+    {
+      "role": "Vocabulary · l",
+      "claim": "least admissible c"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "greatest admissible c"
+    },
+    {
+      "role": "Meaning",
+      "claim": "V(c) = W − 2cN."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use the asymmetric part of unanimous weak comparisons."
+    },
+    {
+      "role": "Premise",
+      "claim": "l≤h. Fix additions at ½ and −d/2 for d>0."
+    },
+    {
+      "role": "Test",
+      "claim": "This strict comparison is available for every background and suffering level exactly when l>0."
+    },
+    {
+      "role": "Test",
+      "claim": "On [0,h] with h positive neither disjunct holds uniformly. Neither holds for the incomplete ranking."
+    },
+    {
+      "role": "Test",
+      "claim": "At 1 they tie. Over [0,2] neither weak ranking holds. Over [1,2] the negative addition strictly wins in the incomplete ordering but fails to win strictly everywhere."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e018-725e-bdaf-656b028eaa91",
+  "title": "Comparison · Public opposition",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "Preface §6, I §§10–14 and II §§10, 12",
+      "role": "Forgetting, mercy and incapacity complicate inferences from restraint and self-praise to reactive valuation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24307699101a",
+      "locator": "Discussion around nn. 7–10 and next two paragraphs",
+      "role": "Strategic advocacy can coexist with sincere adoption by a different audience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed269e10ea14",
+      "locator": "pp. 13–14, especially n. 12",
+      "role": "A speaker can sense and evade a motive while believing the proclaimed value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When has a participant actually come to value restraint in the way Nietzsche describes?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes if the record entails the specified attribution. For a group ask if any one participant undergoes the change. A person's own powerless hostility must lead to condemning the enemy and thence to accepting one's restraint as merit. Believing one's own self-deceptive story counts. A public declaration establishes what was said. Unknown conviction remains open."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Publicly opposing the trait to the condemned enemy suffices."
+    },
+    {
+      "role": "Test · speaker",
+      "claim": "A powerless speaker nurses injury, condemns the enemy from this grievance and sincerely credits restraint by opposition, without any awareness of the motive. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · speaker",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · avoid",
+      "claim": "As in speaker, except the believer senses the vengeful motive and avoids acknowledging it even to herself. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · avoid",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · cynic",
+      "claim": "A powerless, resentful speaker cunningly promotes the full contrast as revenge without believing it. Nobody adopts it. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · cynic",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · priest",
+      "claim": "A calculating priest promotes the contrast. A powerless hearer adopts it because it makes sense of his own grievance, with no awareness of that motive. The hearer's evaluation exhibits the reversal."
+    },
+    {
+      "role": "Answer · priest",
+      "claim": "no"
+    },
+    {
+      "role": "Test · author",
+      "claim": "Same as priest. The priest does not believe the contrast. The priest's evaluation exhibits the reversal."
+    },
+    {
+      "role": "Answer · author",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · applause",
+      "claim": "A resentful speaker promotes the contrast without belief. A hearer with no grievance accepts both judgments. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · applause",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · sign",
+      "claim": "A powerless, resentful speaker boasts about being humble and condemns the enemy. There is no further evidence about belief or awareness. The speaker's evaluation exhibits the reversal."
+    },
+    {
+      "role": "Answer · sign",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reverse",
+      "claim": "A person already convinced of restraint's worth later condemns a powerful enemy from a grievance, without reconsidering the grounds for restraint. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · reverse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · quiet",
+      "claim": "A powerless person senses hostility and avoids acknowledging it. In private the person believes restraint virtuous by contrast with the enemy condemned from that very hostility. A reactive reversal has occurred."
+    },
+    {
+      "role": "Answer · quiet",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfcd-7159-ac48-50f9f6f2a2f8",
+  "title": "An equal chance of each life",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When choosing institutions without knowing your place, should you protect the worst position or give each person’s position an equal chance?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Mixtures can put arbitrarily high weight on the first position, bringing the second plan’s average as close to one as desired. With equal chances that average is eight against six."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Allowing every rational mixture with a positive chance of each position strictly favors (6, 6). Allowing only equal chances strictly favors (1, 15)."
+    }
+  ]
+}

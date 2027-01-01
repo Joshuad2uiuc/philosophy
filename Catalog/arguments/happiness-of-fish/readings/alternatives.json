@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00d-7616-b85d-f1e30c384402",
+  "title": "Can Huizi know Zhuangzi’s ignorance in turbulent water if calm swimming reliably indicates joy?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Fixed enjoyment as target. Zhuangzi sees ease and calm, Huizi sees ease. Both observers share a restricted set of possible scenes."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Even when the fish enjoy swimming and Zhuangzi cannot tell, Huizi may be unable to infer that ignorance. Admitting one unhappy calm swimmer restores the inference."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Neither the extra cue nor the reliable connection is established by the dialogue."
+    }
+  ]
+}

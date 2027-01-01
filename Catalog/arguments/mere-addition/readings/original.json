@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb0-76d5-9d00-f9fcedc34b99",
+  "title": "One step by strict transitivity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§131, 142–145, pp. 388, 420 and 425–426",
+      "role": "Strict improvement through Divided B supports a local reductio using transitivity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If each population change avoids making things worse, can two changes together leave a worse population?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Population B is not worse than population A."
+    }
+  ]
+}

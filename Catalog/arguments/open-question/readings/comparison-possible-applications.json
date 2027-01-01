@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df98-76df-8170-cc519ea757ee",
+  "title": "Comparison · Possible applications",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fda68a58c0",
+      "locator": "manuscript pp. 7–9, 15–17 and 19–21, OQA-1, OQA-3 and OQA-5",
+      "role": "Separates complexity, doubt and a disputed inference against property identity reported through Sturgeon.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eec58cacbca",
+      "locator": "pp. 116–117",
+      "role": "A later explanation of error can undermine evidence from reflective doubt.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed299e384dd4",
+      "locator": "pp. 52–54, especially example 5",
+      "role": "The circle example tests whether an alleged conceptual component is necessary.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When may a speaker reject the particular desire analysis of good, and may a critic then reject a synthetic property identity?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes licenses the specified rejection on the evidence given. For a proposed meaning this may be defeasible evidence after scrutiny. For property identity require a counterexample in an admissible world. Unless specified, no other evidence is available and all relevant world answers agree. In each test compare candidate and verdict for the same subject."
+    },
+    {
+      "role": "Assumption",
+      "claim": "A rejection requires divergent applications in an admitted world."
+    },
+    {
+      "role": "Test · words",
+      "claim": "The replacement question has more words. No one doubts either direction of the proposed equivalence. Reject the analysis."
+    },
+    {
+      "role": "Answer · words",
+      "claim": "no"
+    },
+    {
+      "role": "Test · resolved",
+      "claim": "A competent speaker suspects the desire test might be satisfied without goodness. Unpacking the condition resolves the doubt and exposes an omitted clause. No counterexample remains. Reject the analysis."
+    },
+    {
+      "role": "Answer · resolved",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reflect",
+      "claim": "A competent speaker still understands how one could deny goodness while granting the candidate condition after checking each clause, relevant facts and implications. No error is identified. No independent certification of the supposition is available. Reject the analysis provisionally."
+    },
+    {
+      "role": "Answer · reflect",
+      "claim": "no"
+    },
+    {
+      "role": "Test · converse",
+      "claim": "The same considered and unanswered doubt concerns whether something good must satisfy one necessary component of the proposed analysis. No actual mismatch is known. Reject the full analysis provisionally."
+    },
+    {
+      "role": "Answer · converse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · instance",
+      "claim": "An admissible world has a subject satisfying the candidate but failing to be good. That world is admitted independently of anyone’s doubt. Reject the analysis."
+    },
+    {
+      "role": "Answer · instance",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · same",
+      "claim": "The considered doubt in reflect persists. The two predicates agree on all admissible worlds. Reject identity of the properties."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "no"
+    },
+    {
+      "role": "Test · apart",
+      "claim": "Retain the actual discrepancy in instance. Reject identity of the properties."
+    },
+    {
+      "role": "Answer · apart",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reach",
+      "claim": "Only the given candidate has a counterexample as in instance. A second, different candidate has no mismatch or recorded doubt. Reject the second candidate too."
+    },
+    {
+      "role": "Answer · reach",
+      "claim": "no"
+    }
+  ]
+}

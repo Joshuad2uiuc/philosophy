@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfaa-76d5-864c-63d951509c74",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4f6efd48ad",
+      "locator": "pp. 25–26 and n. 6",
+      "role": "Familiarity may reduce imagined machine risk despite a stated guarantee.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "If all influences apart from the stable ranking weakly favor staying, strictly choosing reality from a simulated life indicates a positive gap."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The chooser fully believes the stipulated equivalence of the felt histories."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Infer a positive stable gap from departure under controlled wording when the perceived excess loss of simulation does not exceed its familiarity advantage."
+    },
+    {
+      "role": "Effect",
+      "claim": "A familiarity-related fall in perceived loss can preserve nesting of the votes even when repeated real votes do not reveal the risk-free ranking."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The additive loss model is proposed. The argument does not establish how a person prices imagined risks or whether personal preference measures welfare."
+    }
+  ]
+}

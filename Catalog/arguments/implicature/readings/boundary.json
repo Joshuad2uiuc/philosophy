@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df74-703d-8eba-9c2241c7bf02",
+  "title": "When can a hearer discard an alternative that would answer the question, even if the speaker knows no single stronger detail?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5903ac9254",
+      "locator": "§1, pp. 1–3 n. 4, §3, pp. 10–11, (34)–(37), §§5.1–5.2, (50)–(56) and n. 28",
+      "role": "Symmetry and structural substitution test whether relevance can select stronger alternatives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f23fbafadfe",
+      "locator": "pp. 7–9, (43)–(49)",
+      "role": "Challenges unrestricted derivation of competing answers.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Overlapping possibilities, two toy grammars, a relevance test on the assertion and one retained claim, and nonempty speaker states in the frozen hearing model."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Among three names, testing relevance after excluding Mary lets the hearer drop Sue and Tom separately. A single substitution creates Sue or Tom and blocks that restriction. For a yes or no purpose, requiring a supported reply to settle whatever the speaker can decide is equivalent to offering both answers conjoined with the report."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The useful replies need not be expressible alternatives. Full competence can make a weak report impossible, leaving no evidence for a negative conclusion."
+    }
+  ]
+}

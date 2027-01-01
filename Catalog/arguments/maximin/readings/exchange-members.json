@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfce-74ed-9773-ab7d84940106",
+  "title": "Members · Which weights on roles reproduce a draw over people?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§16, pp. 81–85, §27, pp. 142–143 and §28, pp. 150–151",
+      "role": "Role labels, population shares and the unity of prospects complicate equiprobability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d22de93be85",
+      "locator": "Abstract only",
+      "role": "Direct challenge to the use of maximin.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison by rational thresholds on ticket averages."
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "persons"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "social roles"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "function from P to R"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "plan paying each role a natural number"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "set of finite ticket lists"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Count each ticket once even after replacing it by its holder’s role. Compare the sums on any fixed nonempty list."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each person's score is u(f(person))."
+    },
+    {
+      "role": "Test",
+      "claim": "For any nonempty list, replacing each person by their role preserves the comparison."
+    },
+    {
+      "role": "Test",
+      "claim": "For two roles, agreement on all plans requires and suffices for equal counts."
+    },
+    {
+      "role": "Test",
+      "claim": "Ann and Cy favor the wager. Adding Bea to Ann's role defeats it."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd3-7381-b411-72450bd03597",
+  "title": "Gifts within limits",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10 and 16, discussion of gifts and limits on departures",
+      "role": "Tests limits on payments and on already wealthy recipients.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a fan’s right to spend a quarter imply a right to give away the last quarter in the account?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "At a reserve of two, (3, 3) can legally become (4, 2). Moving from (3, 2) to (4, 1) is possible but breaches the reserve."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Starting both accounts one above the reserve permits the transfer. If the first starts one above and the second exactly at the reserve, both meet the initial floor and the transfer is possible, but it is unlicensed."
+    }
+  ]
+}

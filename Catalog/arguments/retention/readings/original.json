@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dffb-7532-b999-323319db2a34",
+  "title": "Earlier phases recede in order",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§11, pp. 390–391, compare §§7, 12 and 19",
+      "role": "Earlier phases recede through ordered modifications of retention.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Would knowing which pitch sounds now and which pitches have already sounded suffice to hear the direction of the last step?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Any two melodies that look the same through the channel agree in pitch at every phase through t if and only if the channel keeps every age from zero through t and gives different ages in that range different marks."
+    }
+  ]
+}

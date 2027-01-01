@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfdc-7453-bcad-3b0426ab70d7",
+  "title": "Comparison · Instigation without further review",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5dd825e3dc",
+      "locator": "§§3.3, 3.5–3.6",
+      "role": "Presses the limits of accuracy alone and distinguishes harm from offense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed54e5430c84",
+      "locator": "§III, corn dealer discussion and n. 30",
+      "role": "Tests the scope of the incitement exception against Mill’s note on tyrannicide.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When can Mill's protection for a dissident opinion be withdrawn for this particular use?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Hold the informational contribution fixed. Assume the bystander can learn a missing truth and the opinion could be expressed independently in print. Yes on local probes means ordinary immunity against coercion can lapse. Yes on the note means retrospective punishment is eligible for consideration by the specified authority. No probe asserts a duty to punish. Assume no justification or defense beyond those specified."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Use the loss of immunity for specific instigation directly as eligibility for punishment."
+    },
+    {
+      "role": "Test · press",
+      "claim": "The charge of starvation is printed for general public discussion. Persuasion harms merchants' interests but creates no immediate danger. The expression can lose ordinary immunity on these facts."
+    },
+    {
+      "role": "Answer · press",
+      "claim": "no"
+    },
+    {
+      "role": "Test · crowd",
+      "claim": "At a merchant's house the allegation is delivered orally to an excited crowd as an instigation to immediate violence. This use can lose ordinary immunity despite its contribution to a bystander."
+    },
+    {
+      "role": "Answer · crowd",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · placard",
+      "claim": "Same crowd, danger and instigation. A printed placard conveys the charge. This use can lose ordinary immunity."
+    },
+    {
+      "role": "Answer · placard",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · risk",
+      "claim": "An accurate, dispassionate public report creates an immediate serious danger to the merchant from hostile listeners. The speech itself does not urge or instigate misconduct. This use can lose ordinary immunity just for creating that danger."
+    },
+    {
+      "role": "Answer · risk",
+      "claim": "no"
+    },
+    {
+      "role": "Test · doctrine",
+      "claim": "An author discusses the morality of tyrannicide as a general doctrine. No instigation to a specific act occurs. The assailed government can consider punishing that advocacy on this ground alone."
+    },
+    {
+      "role": "Answer · doctrine",
+      "claim": "no"
+    },
+    {
+      "role": "Test · attempt",
+      "claim": "A specific instigation creates immediate danger. No overt act follows. The assailed government can consider retrospective punishment for instigation under the note."
+    },
+    {
+      "role": "Answer · attempt",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · remote",
+      "claim": "After specific instigation and immediate danger an overt act follows. No probable connection is established. The assailed government can consider punishment under this note."
+    },
+    {
+      "role": "Answer · remote",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · foreign",
+      "claim": "After specific dangerous instigation an overt act follows with a probable connection. A foreign government would punish. That government is eligible to punish under the note."
+    },
+    {
+      "role": "Answer · foreign",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · linked",
+      "claim": "After specific dangerous instigation an overt act follows with a probable connection. The assailed government would act in self-defense. That government can consider punishment under the note."
+    },
+    {
+      "role": "Answer · linked",
+      "claim": "yes"
+    }
+  ]
+}

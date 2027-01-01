@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df89-76ff-b44b-c374bfaa5bb4",
+  "title": "Bonus · Test the same necessity and happiness claims when fortune breaks the tie.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.8, 1099a31–1099b8, and I.10, 1100b22–1101a21",
+      "role": "External goods and reversals of fortune can affect opportunities to act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2440145c9b38",
+      "locator": "§2 on 1099a31–b6 and 1153b17–19, §10, Three Lives Compared",
+      "role": "Interprets external goods as removing obstacles and ranks contemplative, mixed and political lives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee13dde912f",
+      "locator": "letter 85, §§19–22 and 30–34",
+      "role": "The preference argument and the pilot defend virtue’s sufficiency against adverse fortune.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d293dc9e14",
+      "locator": "VII.127–128",
+      "role": "Records ancient disagreement over whether virtue suffices for happiness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal comparison over four lives and two phases."
+    },
+    {
+      "role": "Vocabulary · x : Life",
+      "claim": "Dormant, Brief, Steady or Lucky"
+    },
+    {
+      "role": "Vocabulary · C,K : Life → Prop",
+      "claim": "Complete achievement, complete skilled exercise"
+    },
+    {
+      "role": "Vocabulary · W : Life → Life → Prop",
+      "claim": "Strictly better whole life"
+    },
+    {
+      "role": "Vocabulary · H : Life → Prop",
+      "claim": "Life counted happy"
+    },
+    {
+      "role": "Meaning",
+      "claim": "C requires excellent rational achievement in both phases. Each life is available unless restricted."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Best means available with no available superior. Promotion rewards gaining an excellent phase while losing none."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Bonus places Lucky above Steady. Both satisfy C."
+    },
+    {
+      "role": "Premise",
+      "claim": "A complete life is available."
+    },
+    {
+      "role": "Premise",
+      "claim": "W promotes gains."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both rankings preserve C for winners. Only merit admits the exchange rules with H=C."
+    },
+    {
+      "role": "Test",
+      "claim": "The revised class coincides with bonus winners and includes Lucky."
+    }
+  ]
+}

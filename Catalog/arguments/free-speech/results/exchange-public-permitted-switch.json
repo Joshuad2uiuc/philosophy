@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfdc-7453-bcad-3afdc56cbc44",
+  "title": "Allow switching only when the initial reply fails.",
+  "reading": "01a2cf62-dfdc-7453-bcad-3afcc7430ef6",
+  "declaration": "Philosophy.Arguments.FreeSpeech.Exchange.permitted_switch"
+}

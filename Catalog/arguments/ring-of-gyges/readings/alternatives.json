@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe7-7208-9158-9fd3d1e2add3",
+  "title": "How much must inner order outweigh capped public gains?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "II 359b–362c, IV 441e–444e and IX 588b–591e, especially 591a–e",
+      "role": "Escaping correction may worsen the soul even when wrongdoing brings wealth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Independent whole-number rewards, integer reserves, and justice supplied independently for each course."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "All optimal choices are just under every bounded schedule exactly when each unjust choice has a rival whose priced reserve advantage exceeds the cap. Equality permits a tie. A unit price above the cap reproduces absolute priority."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An omission can tie performance of a duty when neither changes reserve. The model provides no psychological basis for excluding such omissions."
+    }
+  ]
+}

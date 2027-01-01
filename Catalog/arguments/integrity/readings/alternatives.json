@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbf-709c-b3af-aa9c8f5afde5",
+  "title": "What survives if Pedro’s promise depends on Jim’s choice of victim?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Deterministic counts, an attained minimum and a uniform natural-number charge."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One choice that saves nineteen preserves the refusal threshold while removing indifference among acceptances. Counting deaths first and breaking ties against direct killing separates three rules that the ordinary choice cannot distinguish together."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A numerical ordering captures choices without explaining the agent’s integrity. Doubling the score unit removes the integer obstruction."
+    }
+  ]
+}

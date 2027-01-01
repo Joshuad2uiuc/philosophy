@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df83-71ad-8a8e-aacf0475efa8",
+  "title": "Public · Can changing only possible identities reverse the availability of a successful public plan?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d57e44e581",
+      "locator": "opening and Action Inventory Model, Stobs example p. 4",
+      "role": "An intention may match an available action without explicit self-location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b21894886d",
+      "locator": "manuscript pp. 16–18",
+      "role": "Ahab’s navigation tests how an agent selects a usable movement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Worst-case choice over nonempty states with equal world projections."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "world"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "possible subject"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "possible pairs"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "revised pairs"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The observation and success of each move depend on w alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Inspection is preferred only when guaranteed to work."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every world-only claim is preserved."
+    },
+    {
+      "role": "Premise",
+      "claim": "Following costs strictly between success and failure."
+    },
+    {
+      "role": "Test",
+      "claim": "The same plans meet the success condition after every world is retained."
+    }
+  ]
+}

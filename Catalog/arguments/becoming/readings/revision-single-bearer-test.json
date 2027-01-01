@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff3-7700-99a9-4eb43a41dc3b",
+  "title": "Revision · Single bearer test",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a46fcdd3e1",
+      "locator": "Sensuous Certainty §§95–97 and 107, pp. 62 and 65",
+      "role": "Reassessing a nighttime inscription and comparing minutes test changing reference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a75eefc140",
+      "locator": "Notes on §§95–96",
+      "role": "Questions a shift between identifying the time and identifying the subject of the expression.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "At a fixed assessment the same bearer cannot have and lack presence in the same respect."
+    },
+    {
+      "role": "Retraction",
+      "claim": "An unchanged designation guarantees the same assessment and bearer."
+    },
+    {
+      "role": "Change",
+      "claim": "Treat the contrast as a difference of presence assessed once for either subject."
+    },
+    {
+      "role": "Test · times",
+      "claim": "A fresh use of now at night and another at noon each indicate the current time. At noon the first time is past and the second current. The times indicated are different."
+    },
+    {
+      "role": "Answer · times",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · use",
+      "claim": "The same two applications with the same change of indicated time. The only evidence is the contrast between the first referent having passed and the second being current. The two uses must employ different rules for indicating time."
+    },
+    {
+      "role": "Answer · use",
+      "claim": "yes"
+    }
+  ]
+}

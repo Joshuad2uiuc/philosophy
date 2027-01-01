@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfac-7551-bee3-2a63daa05d74",
+  "title": "Report · A higher hit count entails a positive case even when some desires fail.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9402265263ac",
+      "locator": "§§40, 43",
+      "role": "Challenges the move from desire to value and the treatment of means as parts.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5dd825e3dc",
+      "locator": "§2.11",
+      "role": "Distinguishes fallible evidence from an independent commitment to impartial concern.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Order comparisons on nonnegative integer lists and finite counting."
+    },
+    {
+      "role": "Vocabulary · g,h : Nat → Bool",
+      "claim": "Good verdicts in the desire and comparison panels"
+    },
+    {
+      "role": "Vocabulary · hits(g,n) : Nat",
+      "claim": "Number of true entries below n"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Both panels contain n indexed observations."
+    },
+    {
+      "role": "Premise",
+      "claim": "hits(g,n)>hits(h,n)."
+    },
+    {
+      "role": "Test",
+      "claim": "A positive count is equivalent to an indexed success."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At three positions the last alone qualifies. Universal evidence fails and the inference at size two fails."
+    }
+  ]
+}

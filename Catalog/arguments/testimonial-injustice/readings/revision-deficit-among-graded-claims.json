@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff9-769b-a4b0-9813a253b10d",
+  "title": "Revision · Deficit among graded claims",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "pp. 23–26, especially pp. 24–25",
+      "role": "Robinson’s expression of sympathy conflicts with a social taboo.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cb3f961643",
+      "locator": "pp. 3–4",
+      "role": "Reports Medina on Robinson and distinguishes an unintelligible motive from an untrusted speaker.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5370817eb4",
+      "locator": "Abstract only",
+      "role": "Supports a contextual approach. The reading of Robinson comes through Yap.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "For the same speaker and contribution, identify a response owed and restored on removal of identity prejudice but actually withheld."
+    },
+    {
+      "role": "Retraction",
+      "claim": "An invited speaker can lose standing only through a change in the credit assigned after a claim is assessed."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply the earlier deficit test only to assessed claims."
+    },
+    {
+      "role": "Test · taboo",
+      "claim": "The witness’s factual report receives grade 3, warranted and retained on repair. Her further account of acting out of sympathy fits the evidence. The hearer records it but excludes it from consideration solely because the social hierarchy makes such sympathy unthinkable. Removing this prejudice admits it for consideration. Identity prejudice denies this speaker due consideration of the account of motive."
+    },
+    {
+      "role": "Answer · taboo",
+      "claim": "no"
+    },
+    {
+      "role": "Test · excluded",
+      "claim": "The same factual report receives 3 throughout. Independent records conclusively rule out the proposed motive. The explanation is excluded from consideration with or without the prejudiced background assumption. Identity prejudice denies this speaker due consideration of the account of motive."
+    },
+    {
+      "role": "Answer · excluded",
+      "claim": "no"
+    }
+  ]
+}

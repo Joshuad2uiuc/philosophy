@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00c-7781-959a-07b6e7a01612",
+  "title": "A claim about another’s ignorance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can Huizi know that Zhuangzi lacks knowledge of the fish’s joy while conceding that he does not know Zhuangzi?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Huizi knows that Zhuangzi does not know the claim if and only if, for every scene v matching Huizi’s current signal, there is a scene where the claim is false and Zhuangzi gets the same signal as in v."
+    }
+  ]
+}

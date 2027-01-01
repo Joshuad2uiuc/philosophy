@@ -1,0 +1,107 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd1-70bc-ad41-e7757ffd8e1e",
+  "title": "Comparison · Average realized minimum",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§11, representative persons and life prospects",
+      "role": "Provides the institutional setting for a constructed lottery comparison.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7915e377751",
+      "locator": "§§1–4, pp. 2–3, 10–11 and 17–18, axiom 9",
+      "role": "Separates expected minima from protection across all outcomes and discusses rank stability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240d32ee3e0a",
+      "locator": "pp. 765–766, transcript with disrupted columns on p. 766",
+      "role": "A lottery may treat the second person more fairly by giving them a chance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the first institution improve strictly on the second under the specified protection of the least advantaged?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Each pair gives scores for two fixed positions. When two results are listed for a policy a fair public coin selects between them. Identity has no assigned probability. Protect the poorer of the two life prospects before the public draw, with each prospect measured by expected score under that draw. Only strict improvement licenses the comparison."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Take the minimum within each realization before averaging under the public lottery."
+    },
+    {
+      "role": "Test · safe",
+      "claim": "Certain (6,6) against certain (1,15). Prefer (6,6)."
+    },
+    {
+      "role": "Answer · safe",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · gain",
+      "claim": "Certain (1,15) against certain (6,6). Prefer (1,15)."
+    },
+    {
+      "role": "Answer · gain",
+      "claim": "no"
+    },
+    {
+      "role": "Test · swap",
+      "claim": "Coin between (1,15) and (15,1) against certain (6,6). Prefer the coin."
+    },
+    {
+      "role": "Answer · swap",
+      "claim": "no"
+    },
+    {
+      "role": "Test · secure",
+      "claim": "Certain (6,6) against the same coin between (1,15) and (15,1). Prefer certainty."
+    },
+    {
+      "role": "Answer · secure",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · common",
+      "claim": "Coin between (1,1) and (15,15) against certain (6,6). Prefer the coin."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · chance",
+      "claim": "Coin between (1,15) and (15,1) against fixed (1,15) already determined by an earlier fair draw. Compare from now. The new draw is strictly better."
+    },
+    {
+      "role": "Answer · chance",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dependence",
+      "claim": "Coin between (1,1) and (15,15) against coin between (1,15) and (15,1). Strictly prefer the common fate."
+    },
+    {
+      "role": "Answer · dependence",
+      "claim": "yes"
+    }
+  ]
+}

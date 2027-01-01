@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff6-7560-891e-eb51cab5ff2d",
+  "title": "Totals · Which counts of warranted losses are compatible with the evidence?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c061fa9c94",
+      "locator": "§§1–2 and 4–6, equivalent CVs",
+      "role": "Observed differences may reflect excess credit elsewhere and leave individual causes open.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1d41d0a747",
+      "locator": "§4.4.2",
+      "role": "Precedent for deriving the proportion helped under a monotonicity assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction on finite rosters and natural counts."
+    },
+    {
+      "role": "Vocabulary · ds",
+      "claim": "ordered list of Boolean warrants"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "number warranted"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "length of list"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "number reaching three under repair"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "number whose recognition is both due and restored"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Count a loss at the intersection of warranted and restored responses. Permute only restorations."
+    },
+    {
+      "role": "Premise",
+      "claim": "Everyone actually gets two. Keep the warrant list fixed and observe a feasible total r."
+    },
+    {
+      "role": "Test",
+      "claim": "The warrant count cannot exceed the roster size."
+    },
+    {
+      "role": "Test",
+      "claim": "The overlap is at most each count and at least d+r−n."
+    },
+    {
+      "role": "Test",
+      "claim": "Every count meeting all three inequalities is attainable."
+    },
+    {
+      "role": "Test",
+      "claim": "The possible k are precisely the integers from max(0,d+r−n) through min(d,r)."
+    },
+    {
+      "role": "Test",
+      "claim": "Every list of episodes gives a feasible pair of counts."
+    },
+    {
+      "role": "Test",
+      "claim": "Records exist with exactly the given warrant list, repaired total and overlap."
+    },
+    {
+      "role": "Test",
+      "claim": "All r up to roster size can occur."
+    },
+    {
+      "role": "Test",
+      "claim": "This holds exactly if d+r exceeds n."
+    }
+  ]
+}

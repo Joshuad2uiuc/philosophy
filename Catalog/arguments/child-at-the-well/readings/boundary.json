@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfba-70eb-975b-54be4b4d8934",
+  "title": "Can a costly choice to protect the child reveal what moved the witness at first sight?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, Gongsun Chou I, the child at the well and four beginnings",
+      "role": "Excludes self-interested motives, including fear of disrepute on this reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ca873289bf",
+      "locator": "pp. 43–45, especially n. 23, and pp. 101–102",
+      "role": "Distinguishes a reflexive startle from apprehending danger to the child and wanting to help.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a35dd5ea42",
+      "locator": "2A6 and nn. 2–5, 1A7",
+      "role": "Reads the disputed exclusion as aversion to cries and shows how visibility affects concern.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2853a43ffd",
+      "locator": "pp. 291–293, table 1 and p. 292 n. 1",
+      "role": "Escape conditions and hidden rewards complicate inference from costly help.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One person, a fixed list of active motives, binary cues and an additional choice between protection and private escape. Both paths can tie. The exact threshold is for this model."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Alarm and the urge to help can share a source in aversion to one's own distress. In a choice model even costly rescue identifies an initial caring motive only when its minimum personal cost exceeds the combined bounds on private relief, duty and later growth in concern."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The reaction reports add no identifying power to the choice threshold. The bounds and the link to initial care need independent support. Other motives can still suffice. No universal or developmental claim follows."
+    }
+  ]
+}

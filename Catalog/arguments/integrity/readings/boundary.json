@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbf-709c-b3af-aaa132fd6b31",
+  "title": "When Jim expects to save more lives, does each prisoner have better prospects?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d85ce41429",
+      "locator": "p. 115, Dust",
+      "role": "Distinguishes a real chance from ignorance of a predetermined victim.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Twenty prisoners and equal-weight scenarios. Refusal releases everyone or nobody. Acceptance releases nineteen or nobody. A successful draw is one on which Pedro honors the offer."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Under an equal lottery with equal compliance rates, a gain in expected survivors benefits everyone before the draw. If compliance depends on the name drawn, the same expected gain can leave one prisoner worse off. Once the choice is made, the person Jim shoots cannot gain from that choice."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison is about prospects before selection. It does not justify the lottery or settle the significance of Jim’s participation. Counts are unnormalized and comparisons presume a common denominator."
+    }
+  ]
+}

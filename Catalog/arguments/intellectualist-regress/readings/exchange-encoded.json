@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6e-76b6-944d-2f601e6e2961",
+  "title": "Encoded · Is there a proper part joining both capacities and can subdivision continue?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b374655ad6",
+      "locator": "pp. 2–3, arguments 1–2, and pp. 6–7",
+      "role": "Subdividing an intermediary differs from a pupil’s failure to draw a conclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c3628b9b0b",
+      "locator": "§1.2, pp. 17–18",
+      "role": "Examines the causal role of thought in action.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bbe2304aeb",
+      "locator": "§3 and pp. 16–18",
+      "role": "Distinguishes regresses and contests Schroeder’s reading of understanding a rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite case analysis and a proper part relation"
+    },
+    {
+      "role": "Vocabulary · Device",
+      "claim": "Two functions encode a Boolean directive and map the code plus a signal to a Boolean movement"
+    },
+    {
+      "role": "Vocabulary · obey",
+      "claim": "Device → Prop, move with the signal on directive false and opposite it on true"
+    },
+    {
+      "role": "Vocabulary · readsCode",
+      "claim": "Device → Prop, changing directive changes code"
+    },
+    {
+      "role": "Vocabulary · changesMove",
+      "claim": "Device → Prop, changing code changes movement at either signal"
+    },
+    {
+      "role": "Vocabulary · inert",
+      "claim": "Device → Prop, changing directive never affects movement"
+    },
+    {
+      "role": "Vocabulary · joins",
+      "claim": "Device → Piece → Prop, directly accesses the rule and affects the overt response at its interface"
+    },
+    {
+      "role": "Vocabulary · localPart",
+      "claim": "Piece → Piece → Prop, sensor and muscle are the two proper parts of the pair"
+    },
+    {
+      "role": "Vocabulary · encoded",
+      "claim": "Device → Piece → Prop, the code distinguishes directives and the piece can control movement"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Count access to a faithful code as sufficient access to the directive. The motor has no proper part in this analysis."
+    },
+    {
+      "role": "Premise",
+      "claim": "The device obeys both directives on both signals."
+    },
+    {
+      "role": "Test",
+      "claim": "Injectivity of the code supplies the input. The demand fails at the motor."
+    }
+  ]
+}

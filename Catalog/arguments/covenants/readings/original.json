@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc6-7062-881e-fa1a85d6b2e3",
+  "title": "Security against breach",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0c3dfec9c1",
+      "locator": "XIII–XVII, especially XIV.18–20, XV.3–5 and XVII on sufficient numbers, also XXVII.8, 16",
+      "role": "Fresh fear, effective power and the Foole’s prospects after breach distinguish first performance from reply.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the person who delivers first be safe against every rational reply, or can sufficiently favorable odds justify delivery?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Delivery is at least as good as withholding against every highest-scoring reply in every scenario under consideration if and only if every sequentially rational pair in every such scenario consists of delivery and honor."
+    }
+  ]
+}

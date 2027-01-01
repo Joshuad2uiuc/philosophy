@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfdc-7453-bcad-3afcc7430ef6",
+  "title": "Public · Can the public tell whether the given reply succeeds?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed42cf66117c",
+      "locator": "§§1–2, especially pp. 157–158",
+      "role": "Public discussion can enable knowledge without guaranteeing success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cd5e8d5f48",
+      "locator": "PDF pp. 119–120, indexed text only",
+      "role": "Distinguishes a lay listener’s testimonial warrant from an expert’s grounds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite comparison of public records and their hidden causes."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "one defective reply among a, b and c"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "proposed reply"
+    },
+    {
+      "role": "Vocabulary · flag",
+      "claim": "Boolean test that a fails"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare any two hearings with identical reports. Require agreement on whether the submitted reply is sound."
+    },
+    {
+      "role": "Premise",
+      "claim": "A private challenge addresses a. A public review addresses the reply actually given. The latter may miss defects."
+    },
+    {
+      "role": "Test",
+      "claim": "The public can now assess the final reply given the original challenge. Its label alone still fails."
+    },
+    {
+      "role": "Test",
+      "claim": "With no false objections, the public can assess soundness exactly when every error is flagged in this domain."
+    },
+    {
+      "role": "Test",
+      "claim": "Reliable flagging works and constant silence fails. A consistently inverted signal still permits a decoding rule."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The approved answer a can conceal whether b would work."
+    }
+  ]
+}

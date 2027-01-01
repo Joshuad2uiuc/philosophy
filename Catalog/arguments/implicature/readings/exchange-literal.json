@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df74-703d-8eba-9c34d7f18daf",
+  "title": "Literal · When can a speaker who must give a maximally informative supported answer give the region?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5903ac9254",
+      "locator": "§1, pp. 1–3 n. 4, §3, pp. 10–11, (34)–(37), §§5.1–5.2, (50)–(56) and n. 28",
+      "role": "Symmetry and structural substitution test whether relevance can select stronger alternatives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4847dab6dc",
+      "locator": "§§2.1–2.2",
+      "role": "Indirect answers can serve the questioner’s practical purpose.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical entailment over four towns, all in the south."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "one town or all four possible"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "truth throughout the evidence set"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "claim that the town is southern"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every exact town is an available stronger alternative."
+    },
+    {
+      "role": "Premise",
+      "claim": "Answering p requires K(p) and no supported stronger competitor."
+    },
+    {
+      "role": "Test",
+      "claim": "A supported exact place defeats the broad claim."
+    }
+  ]
+}

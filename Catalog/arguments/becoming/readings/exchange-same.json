@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfef-7055-ac63-f50101e09d98",
+  "title": "Same · When does a test depend on its input only through the selected content?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628, especially A599/B627",
+      "role": "The hundred thalers distinguish conceptual content from possession in a particular fortune.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical equality in a fixed context isolates substitution."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "domain of roles"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "X → D for a content type D"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "type of contexts"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "X × C → Prop for contextual endorsement"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Respect for v means f(x,c) ↔ f(y,c) whenever v(x) = v(y) for a fixed c."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Representation requires one g with f(x,c) ↔ g(v(x),c)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Evaluate contexts separately."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare equality of contents with equality of x and y."
+    },
+    {
+      "role": "Test",
+      "claim": "The converse defines the test on a content by existentially choosing a satisfying representative."
+    },
+    {
+      "role": "Test",
+      "claim": "Kant’s example varies possession, so no violation of equality follows."
+    }
+  ]
+}

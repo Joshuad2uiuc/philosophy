@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e015-7457-906f-69efbeaf5f25",
+  "title": "A practice can change its use",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "Preface §6 and Second Essay §12",
+      "role": "The succession of purposes in punishment motivates separating origin from present use.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does an origin in ressentiment establish about the worth of teaching restraint today?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Teaching the verdict improves on silence for one assignment of who should strike, and silence improves on teaching it for another, if and only if the history praises the trait and someone able and inclined to strike accepts the teaching."
+    }
+  ]
+}

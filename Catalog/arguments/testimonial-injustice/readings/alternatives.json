@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff4-7369-877a-07f2cef068fb",
+  "title": "When does removing one prejudice reveal a loss that joint repair exposes?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–21, especially n. 14",
+      "role": "Contrasts credibility deficits, excess and acceptance without assuming a fixed pool of credit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2412d13738c1",
+      "locator": "§5.1, weakly active routes",
+      "role": "Overdetermination motivates comparing joint and individual removal of biases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two targeted repairs, an ordinal threshold rule and a separate numerical bound on their combined gain."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two capped and additive examples agree on acceptance and joint repair. Only the additive example restores recognition at grade three after either single repair. Neither single repair reaches four. An exact order test characterizes when individual repairs cover every jointly lost threshold."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Relabeling 2, 3, 4 as 2, 3, 9 preserves threshold crossings and breaks the numerical gain bound. A moral obligation requires separate justification."
+    }
+  ]
+}

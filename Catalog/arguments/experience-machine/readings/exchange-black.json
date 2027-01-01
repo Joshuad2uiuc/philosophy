@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa4-7694-b3d1-e845ca31bfa8",
+  "title": "Black · Preserve an actual assessment under standby while removing the refusal option.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d035be2ac4",
+      "locator": "§IV, pp. 835–837 and n. 3",
+      "role": "Black’s unused intervention tests whether agency needs an available alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite Boolean possibilities under an explicit signal constraint."
+    },
+    {
+      "role": "Vocabulary · s : Setting",
+      "claim": "Free action, standby intervention, delegation or fixed publication"
+    },
+    {
+      "role": "Vocabulary · b,w : Bool",
+      "claim": "Prediction of approval and actual will"
+    },
+    {
+      "role": "Vocabulary · O,V : Prop",
+      "claim": "Own willing performance in the actual case, possible refusal with no publication"
+    },
+    {
+      "role": "Vocabulary · J : Bool³ → Prop",
+      "claim": "Assessment on takeover, will and publication"
+    },
+    {
+      "role": "Meaning",
+      "claim": "At b=w=true everyone publishes. Free action follows will. Standby forces publication on a negative signal and otherwise leaves the act alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Delegation follows the will through a machine. Fixed publication always intervenes."
+    },
+    {
+      "role": "Meaning",
+      "claim": "O requires approval without takeover. V requires an admitted negative will that stops publication."
+    },
+    {
+      "role": "Premise",
+      "claim": "J holds for unforced willing publication."
+    },
+    {
+      "role": "Premise",
+      "claim": "First require b=w. Then allow a missed warning."
+    },
+    {
+      "role": "Test",
+      "claim": "Under accurate signals standby leaves O intact and removes V."
+    },
+    {
+      "role": "Test",
+      "claim": "A standby veto exists exactly when a positive prediction can accompany refusal."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6c-73cd-9130-fcba13c35106",
+  "title": "Nested · Can every mixed process have a further mixed component?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b374655ad6",
+      "locator": "pp. 2–3, arguments 1–2, and pp. 6–7",
+      "role": "Subdividing an intermediary differs from a pupil’s failure to draw a conclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c3628b9b0b",
+      "locator": "§1.2, pp. 17–18",
+      "role": "Examines the causal role of thought in action.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bbe2304aeb",
+      "locator": "§3 and pp. 16–18",
+      "role": "Distinguishes regresses and contests Schroeder’s reading of understanding a rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction on a part relation"
+    },
+    {
+      "role": "Vocabulary · mixed",
+      "claim": "A → Prop, responsive to the rule and able to influence behavior"
+    },
+    {
+      "role": "Vocabulary · part",
+      "claim": "A → A → Prop, component relation"
+    },
+    {
+      "role": "Vocabulary · Divide",
+      "claim": "Every mixed process has a mixed component"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Classifying the process as mixed does not classify it as an intelligent act."
+    },
+    {
+      "role": "Premise",
+      "claim": "At least one mixed process has a well-founded part relation below it. Compare with an unrestricted relation."
+    },
+    {
+      "role": "Test",
+      "claim": "Accessibility of a single mixed process suffices to block perpetual subdivision."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Each positive number can have a greater number as a component even though every temporal predecessor chain terminates."
+    }
+  ]
+}

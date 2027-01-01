@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7b-71aa-af2b-9f6dd8bfe697",
+  "title": "Can an inhabited population make exclusion look like synonymy?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§§I–III, pp. 23–31, especially p. 26 and (4)–(5)",
+      "role": "Accidental agreement survives extensional substitution while necessity risks presupposing analyticity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245938d990cf",
+      "locator": "§2, pp. 67–69, P1, P2 and definition 6",
+      "role": "Stipulated exclusions in a constructed language test how much follows about synonymy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Unary predicates with the stipulated population requirements. Fewer than two individuals admit no reading."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With both categories inhabited and bachelors required to be men, analytic equivalence holds exactly when the domain lacks three distinct individuals. The two-person case is substantive. The three-person counterexample allows actual coextension."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The example isolates a population effect without establishing ordinary synonymy."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e003-74fe-b83b-4ef8923a2480",
+  "title": "Revision · Distinct presentations",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§39, pp. 433–436",
+      "role": "Distinguishes awareness of the tone from awareness of prior phases within one flow.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed52686bbccb",
+      "locator": "§III, pp. 329–331",
+      "role": "Cautions against treating lived experience as another object of perception.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Preserve the identity and age of a single onset through presentations that differ in their phase."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that preserving the onset and its past distance suffices to preserve how it was given at the previous phase."
+    },
+    {
+      "role": "Change",
+      "claim": "Accept distinct phases of the same onset as sufficient."
+    },
+    {
+      "role": "Test · trace",
+      "claim": "At the third phase the first tone phase is retained at age two. Its earlier presentation at age one is itself retained as the immediately preceding modification of that same onset. Credit the representation with preserving both the onset and the intervening retention of that onset."
+    },
+    {
+      "role": "Answer · trace",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · table",
+      "claim": "At the third phase the same onset, age, pitch and present modification are recovered from the onset alone. References all point directly to the original impression. The former retention has dropped out. Credit the representation with preserving both the onset and the intervening retention of that onset."
+    },
+    {
+      "role": "Answer · table",
+      "claim": "yes"
+    }
+  ]
+}

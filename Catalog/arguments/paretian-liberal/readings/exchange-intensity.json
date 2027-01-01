@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe2-7568-aa2d-872029d785e7",
+  "title": "Intensity · What restriction on one order could prevent a cycle?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed38602b6841",
+      "locator": "§§4–5, pp. 10–14 and n. 7",
+      "role": "Compares empathy, tolerance and residual unanimity, including Pattanaik’s objection as reported by List.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Ordinal interval containment."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "first reader reads"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "second reader reads"
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "neither reads"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "two strict preference relations from weak orders"
+    },
+    {
+      "role": "Vocabulary · join",
+      "claim": "social relation on A, B and N"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Call a reader restrained if their own reading never lies strictly between the other two outcomes in their ranking."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each reader’s personal pair shares the endpoint N with the other pair."
+    },
+    {
+      "role": "Test",
+      "claim": "Under that restriction the original rule always permits a choice."
+    }
+  ]
+}

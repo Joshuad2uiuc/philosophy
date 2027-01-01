@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dffb-7532-b999-323596135ba9",
+  "title": "Just present and past",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§16, pp. 397–398",
+      "role": "The melody and its individual tones motivate a deliberately weaker present–past distinction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Would knowing which pitch sounds now and which pitches have already sounded suffice to hear the direction of the last step?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Compare pitches 0, 2, 1 with 2, 0, 1. Each has 1 now and 0 and 2 in the past. Their last pairs differ, but retaining only a last pair loses the first note in general."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Two sequences can give the same first report and current pitch while one ends in a fall and the other in a rise. The second report distinguishes them, although it cannot recover every three-note sequence."
+    }
+  ]
+}

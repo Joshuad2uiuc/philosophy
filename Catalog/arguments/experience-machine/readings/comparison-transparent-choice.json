@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa7-74ac-815c-b9a2ca2a88b0",
+  "title": "Comparison · Transparent choice",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed50def538bb",
+      "locator": "pp. 527–529, fig. 2 and table 1",
+      "role": "Advice to a stranger changes whose preferences the comparison tracks.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f9bfbbc9b3",
+      "locator": "p. 282 and Experiment 2",
+      "role": "Separates the effects of perspective and mode of enhancement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which responses force a stable preference for actual writing or demonstrate choosing it under both descriptions?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Only strict responses count. Compare real authorship R with a simulated experience S. A paired comparison uses the same two lives and the same individual, with familiarity reversed. Call a ranking intrinsic here when familiarity is removed. An intrinsic ranking of R above S cannot be inferred from a mere choice with a possible favorable influence. A question about choosing R twice asks only about observed overlap under every pairing compatible with the facts. A claim about every experience-only ranking is limited to that subject’s ranking."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Strict answers directly track the stable gap."
+    },
+    {
+      "role": "Test · decline",
+      "claim": "R is familiar. One person declines S. The lives have equal felt histories. Familiarity could favor R. The person intrinsically ranks R above S."
+    },
+    {
+      "role": "Answer · decline",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · exit",
+      "claim": "S is familiar. One person strictly chooses R. Equal felt histories, no favorable influence toward R, and familiarity can only favor S. The person intrinsically ranks R above S."
+    },
+    {
+      "role": "Answer · exit",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · stay",
+      "claim": "The same person stays in R when R is familiar and in S when S is familiar. Equal felt histories and possible nonnegative familiarity costs. The underlying ranking ties R with S."
+    },
+    {
+      "role": "Answer · stay",
+      "claim": "invalid"
+    },
+    {
+      "role": "Test · matched",
+      "claim": "A strict welfare ranking, independent of presentation and moral duties, places R above S despite exactly equal felt histories. An experience-only account of that welfare ranking fails."
+    },
+    {
+      "role": "Answer · matched",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · quality",
+      "claim": "A presentation-independent welfare ranking places R above S. R also has a more pleasurable felt history. The same refutation of experience-only welfare follows."
+    },
+    {
+      "role": "Answer · quality",
+      "claim": "no"
+    },
+    {
+      "role": "Test · counts",
+      "claim": "The same five people answer both frames. Four choose R with R familiar and three choose R with S familiar. Only the totals are known and wording may differ. A strict majority of the five chose R both times."
+    },
+    {
+      "role": "Answer · counts",
+      "claim": "invalid"
+    },
+    {
+      "role": "Test · large",
+      "claim": "Same five and two differently worded frames. Four choose R in each. A strict majority chose R both times."
+    },
+    {
+      "role": "Answer · large",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · separate",
+      "claim": "Two disjoint groups of five each give four choices of R under their assigned frames. Some respondent is demonstrated to choose R under both frames."
+    },
+    {
+      "role": "Answer · separate",
+      "claim": "no"
+    }
+  ]
+}

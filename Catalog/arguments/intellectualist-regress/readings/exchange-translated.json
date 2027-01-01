@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6e-76b6-944d-2f5b188eca5f",
+  "title": "Translated · Does the universal subdivision demand entail the universal earlier-planning demand?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b374655ad6",
+      "locator": "pp. 2–3, arguments 1–2, and pp. 6–7",
+      "role": "Subdividing an intermediary differs from a pupil’s failure to draw a conclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c3628b9b0b",
+      "locator": "§1.2, pp. 17–18",
+      "role": "Examines the causal role of thought in action.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bbe2304aeb",
+      "locator": "§3 and pp. 16–18",
+      "role": "Distinguishes regresses and contests Schroeder’s reading of understanding a rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Relational implication and interpretation in two practices"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Practice on acts A and propositions P"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "A → A → Prop, permitted relation of guide to performance"
+    },
+    {
+      "role": "Vocabulary · Via",
+      "claim": "D r a plus intelligence of r and consideration by r of an appropriate known proposition used by a, with r steering a"
+    },
+    {
+      "role": "Vocabulary · Require",
+      "claim": "For each intelligent act a some r guides a in this specified sense"
+    },
+    {
+      "role": "Vocabulary · Acc",
+      "claim": "Accessibility, any chain followed back by the specified relation terminates"
+    },
+    {
+      "role": "Vocabulary · mixed",
+      "claim": "A → Prop, responsive to the rule and able to influence behavior"
+    },
+    {
+      "role": "Vocabulary · part",
+      "claim": "A → A → Prop, component relation"
+    },
+    {
+      "role": "Vocabulary · Divide",
+      "claim": "Every mixed process has a mixed component"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The same proposed guide must satisfy the relation, intelligence, consideration and steering conditions."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each mixed performance contains a further mixed part, and every intelligent performance is mixed."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every mixed part of an intelligent performance intelligently steers it by considering a suitable applied rule. Every part precedes its whole."
+    },
+    {
+      "role": "Test",
+      "claim": "The mixed part required by subdivision supplies precisely the earlier intelligent operation."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Each mixed part has the required steering role. With no earlier acts the temporal conclusion fails."
+    },
+    {
+      "role": "Test",
+      "claim": "In the frozen endless example every act has an earlier guide and reversed natural order allows unlimited subdivision."
+    },
+    {
+      "role": "Test",
+      "claim": "Using all component relations as temporal ones now satisfies the translation premises and the legend."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd0-771d-ac24-50922d53224d",
+  "title": "Movement · Does one fixed draw over roles still represent the personal draw across assignments?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§16, pp. 81–85, §27, pp. 142–143 and §28, pp. 150–151",
+      "role": "Role labels, population shares and the unity of prospects complicate equiprobability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d22de93be85",
+      "locator": "Abstract only",
+      "role": "Direct challenge to the use of maximin.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of sums for a fixed nonempty list."
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "assignment under the first plan"
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "assignment under the second"
+    },
+    {
+      "role": "Vocabulary · xs",
+      "claim": "fixed list of people"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "role plan"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Evaluate each citizen at the role occupied under the relevant assignment."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each ticket represents one person. Both assignments have the same ticket holders."
+    },
+    {
+      "role": "Test",
+      "claim": "Map the same ticket list through each assignment before comparing sums."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Moving Bea into the high role raises the sum while the lowest utility stays at 1. One fixed role lottery compares the plan with itself."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbf-709c-b3af-aa98955df7e9",
+  "title": "Responsibility for preventable deaths",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does saving nineteen prisoners settle what Jim should do, or must he also consider what it means to kill one himself?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At zero extra cost, accepting is optimal whichever prisoner Jim chooses, and declining is not optimal. For any extra cost that is the same for every choice of prisoner, declining is optimal if and only if that cost is at least 19."
+    }
+  ]
+}

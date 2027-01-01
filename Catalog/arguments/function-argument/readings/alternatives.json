@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df88-72ad-8197-08236df8a0f6",
+  "title": "Should a blocked opportunity and a poorly used opportunity count alike?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.8, 1099a31–1099b8, and I.10, 1100b22–1101a21",
+      "role": "External goods and reversals of fortune can affect opportunities to act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2440145c9b38",
+      "locator": "§2 on 1099a31–b6 and 1153b17–19, §10, Three Lives Compared",
+      "role": "Interprets external goods as removing obstacles and ranks contemplative, mixed and political lives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three substantial phases and a two-tier ranking with all lives available."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Both lives have the same excellent phases. A threshold requiring two opportunities and excellence at each available opportunity permits the blocked life to tie with uninterrupted excellence. This gives up strict improvement for every extra excellent phase."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The threshold and the assumption of exercise whenever possible are modeling choices."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd9-7668-a837-9a40de3d8c71",
+  "title": "Speech as incitement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "III, opening paragraph, pp. 103–104",
+      "role": "The corn dealer example makes incitement depend on circumstances.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does helping a listener get the answer right settle whether a speaker should be free to speak in a particular setting?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Following the report scores ten before costs and eight after costs. The silent guess earns nine. Checking both answers in each situation shows that no rule can exceed ten before costs."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Allowing the speaker makes a correct answer possible in both situations. After the cost of the event, every answer rule earns less than silently guessing the first situation."
+    }
+  ]
+}

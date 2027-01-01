@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd5-77f7-acea-6d746e478564",
+  "title": "Pact · Will the fans adhere to a convention to abstain?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "pp. 153–154, definition 3 and conditions P, L and L*",
+      "role": "Tests social priority for individual choices on restricted menus.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer comparison for unilateral deviations."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "pair of yes or no ticket decisions"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "fan score 3 for own seat plus 2 per unsold ticket"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "strict relation over pairs of decisions"
+    },
+    {
+      "role": "Vocabulary · fee",
+      "claim": "natural cost of violating the agreement"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Deduct the fee from a buyer’s score. Stability means that no individual improves by changing their act."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use the same scores before fees. Both are subject to the same charge."
+    },
+    {
+      "role": "Test",
+      "claim": "At zero both buy, at one all pairs are stable and above one only neither buying is stable."
+    }
+  ]
+}

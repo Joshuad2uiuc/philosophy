@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff0-7725-a81a-430b7fac8f91",
+  "title": "Separate · Can the same response still distinguish with the empty descriptions alone?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628, especially A599/B627",
+      "role": "The hundred thalers distinguish conceptual content from possession in a particular fortune.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Combine joint invariance with substitution in one position at a time."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "distinct roles B and N, being and nothing"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "map from X to contents"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "predicate of endorsement on X"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "comparison context in X"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "response X × X → Prop"
+    },
+    {
+      "role": "Vocabulary · o",
+      "claim": "exchange of B and N"
+    },
+    {
+      "role": "Meaning",
+      "claim": "f factors through the blank description in the first slot if f(x,c) ↔ g(v(x),c) for some g."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both v values coincide."
+    },
+    {
+      "role": "Premise",
+      "claim": "Assume simultaneous exchange preserves f."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require such a g."
+    },
+    {
+      "role": "Test",
+      "claim": "Given joint exchange, a response factors through blank content precisely when constant."
+    },
+    {
+      "role": "Test",
+      "claim": "The test naming one context respects blank content. The test naming one argument violates it."
+    }
+  ]
+}

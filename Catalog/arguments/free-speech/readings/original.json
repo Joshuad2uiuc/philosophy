@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd9-7668-a837-9a3e432eaf0a",
+  "title": "What dissent reveals",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 96–98",
+      "role": "The impartial listener and the four grounds for discussion motivate the epistemic test.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does helping a listener get the answer right settle whether a speaker should be free to speak in a particular setting?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A single rule defined on all evidence records can answer correctly in every situation if and only if, whenever two situations have the same initial information but different correct answers, at least one permitted speaker contributes something different."
+    }
+  ]
+}

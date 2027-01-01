@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e006-72ad-8cbc-9542addd0267",
+  "title": "Day · Does the portion priced at the surplus take as long to produce as the surplus itself?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2 and ch. 9 §§2–3, especially final reply to Senior and n. 10",
+      "role": "Allocation by value differs from shortening the day. The online English text gives ten hours beside inconsistent figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d626c1928ca",
+      "locator": "ch. 7 §3, p. 241",
+      "role": "The German reading of ten and a half hours fits the figures. The discrepancy’s origin is unresolved.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ba74c8a0db",
+      "locator": "Preface and pp. 12–13",
+      "role": "Connects annual sales and costs with profit attributed to the last hour.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f783850e8c44",
+      "locator": "23 May 1837, pp. 31–32",
+      "role": "Questions estimates of profits, contingencies and interest.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2460a9609060",
+      "locator": "Accepted manuscript, PDF pp. 22 and 42",
+      "role": "Documents disputes about fixed costs and the response of productivity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Algebra over rational amounts."
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "transferred value per hour"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "new value per hour"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "hours needed to replace the wage"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "duration"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "time removed"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "reduction in input payment"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Hourly output sells for m+v. The daily wage remains vn."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Full sales less payments for consumed means and wages give cash."
+    },
+    {
+      "role": "Premise",
+      "claim": "Pay at value for all consumed inputs. Set the sales in e hours equal to full profit."
+    },
+    {
+      "role": "Test",
+      "claim": "Cash equals v times h−n."
+    },
+    {
+      "role": "Test",
+      "claim": "With n positive as well, cash gain is equivalent to excess hours and incompatible with paying out all new value under the stated exchanges."
+    },
+    {
+      "role": "Test",
+      "claim": "If so, earlier sales cover the full outlay. Cash for the shorter day equals me under proportional use."
+    },
+    {
+      "role": "Test",
+      "claim": "A positive cut matching the surplus still leaves more than the necessary hours if m is positive."
+    },
+    {
+      "role": "Test",
+      "claim": "Six breaks even. Twelve earns three. Removing 6/5 hours leaves 12/5 shillings."
+    },
+    {
+      "role": "Test",
+      "claim": "With no transferred value it can. With the spinner, 6/5 hours add only 3/5 shilling."
+    }
+  ]
+}

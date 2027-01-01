@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfcc-7404-aad6-2f6523493417",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0c3dfec9c1",
+      "locator": "XIV, sections on agreements through fear and on renouncing self-defence",
+      "role": "Tests return performance after ransom against the limit on giving up resistance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Separate the danger of performing first from a debt arising after accepted performance."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The right implicated in the promised return is always transferable."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Distinguish exposure to default, receipt of the promised benefit and the right to transfer the particular thing promised."
+    },
+    {
+      "role": "Effect",
+      "claim": "Release supports a debt for an affordable ransom. The same performance cannot secure a waiver of lethal self-defense."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The test considers one promised disposition at a time. It supplies no rule of compensation or severability for defective bargains."
+    }
+  ]
+}

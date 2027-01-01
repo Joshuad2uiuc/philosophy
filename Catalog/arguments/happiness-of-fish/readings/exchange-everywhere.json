@@ -1,0 +1,99 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00f-73f2-9b2d-531971750a2b",
+  "title": "Everywhere · Which matched differences entail K h (¬K z p) at w?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a55752208a",
+      "locator": "§2.2 and concluding discussion of roaming",
+      "role": "Compares the companions’ activity with the fishes’ and questions the parallel judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Factive knowledge over equivalence classes of scenes with equal signals"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene in a nonempty type W"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "W → H, Huizi’s signal"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "W → Z, Zhuangzi’s signal"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "W → Prop, joy"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "K a q w iff q holds everywhere agreeing with w on a"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "W → F, state of the fish"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "W → Z → F, one matching for each scene"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A mirror at w bijects the z values left open by h with the f values left open by z, sending z(w) to f(w)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The value of f determines the truth of p."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An exception arises when a different z value still possible for Huizi maps to the state of a fish without joy."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Actual failure and knowledge of failure have different scopes. The latter requires failure throughout Huizi’s range."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every scene Huizi admits has a mirror there."
+    },
+    {
+      "role": "Test",
+      "claim": "This suffices too. A joyless scene itself witnesses failure."
+    },
+    {
+      "role": "Test",
+      "claim": "The display in his current must track pleasure and the fish must be pleased."
+    },
+    {
+      "role": "Test",
+      "claim": "Hold the actual observations and truth fixed. Huizi knows that Zhuangzi knows when the cue always indicates pleasure. Huizi knows he fails to know when it always indicates hunger."
+    },
+    {
+      "role": "Test",
+      "claim": "For an affirmative display Huizi knows the failure exactly when no current makes pleasure the indicated property. A negative display already suffices for knowledge of that failure."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With a constant Huizi signal and a hunger cue for Zhuangzi, Huizi knows failure. Too many possible views map into two live fish states for a bijection."
+    }
+  ]
+}

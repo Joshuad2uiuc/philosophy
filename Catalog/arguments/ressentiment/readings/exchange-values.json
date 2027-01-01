@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e017-776f-8024-9f2792d1b862",
+  "title": "Values · Does curbing outward danger improve the whole situation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Comparison by preservation of every achieved aim and gain of some aim."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · assents",
+      "claim": "acceptance of a general ban when taught"
+    },
+    {
+      "role": "Vocabulary · need",
+      "claim": "persons for whom force is required"
+    },
+    {
+      "role": "Vocabulary · aim",
+      "claim": "correct use of force, direction, relief or absence of added burden"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Inward blame may bring a purpose, ease or a new burden. None occurs through that route under silence."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test these effects independently. Supply no relative weights."
+    },
+    {
+      "role": "Test",
+      "claim": "The strict improvement survives exactly if no newly inward seeker incurs the burden."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With all three inward effects neither treatment nor silence dominates. Removing the new burden restores improvement."
+    }
+  ]
+}

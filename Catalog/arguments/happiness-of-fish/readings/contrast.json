@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00c-7781-959a-07b893a3d367",
+  "title": "Returning to a shared sight",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can Huizi know that Zhuangzi lacks knowledge of the fish’s joy while conceding that he does not know Zhuangzi?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Changing calm water to swift water can leave Huizi’s view unchanged while altering Zhuangzi’s. In any scene, turning enjoyment off leaves Zhuangzi’s view unchanged. Calm water and easy swimming suffice for the outward sign."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "In the calm scene with easy swimming and actual enjoyment, Huizi cannot settle every question about Zhuangzi’s knowledge. He does know that Zhuangzi lacks knowledge of actual enjoyment. The fish enjoy themselves and Zhuangzi knows the outward sign is present."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df95-7194-8f12-cf491716e6ae",
+  "title": "A property identified through inquiry",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2441a6677afe",
+      "locator": "§4.1, pp. 324–326",
+      "role": "Divergent conceptions can share a referent without an analytic definition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If it still makes sense to ask whether something we desire to desire is good, what does that tell us about goodness?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "At depths zero and two both world tests follow the switch. Elsewhere both are false. A supposition can affirm the desire to desire the original object while denying that the object is good."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Across every represented world and depth the two tests agree, and goodness takes both truth values. Yet the desire test fails to express the original object’s goodness across all suppositions."
+    }
+  ]
+}

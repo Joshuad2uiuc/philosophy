@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8e-7456-a321-407245d03cbf",
+  "title": "Revision · Rational exercise",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "VI.2, 1139a17–31, VI.7, 1141a22–b14, VI.13, 1144b1–17 and 1144b30–1145a11",
+      "role": "Tests the connection of practical wisdom to choice, virtue and animal foresight.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e23f2fa372",
+      "locator": "§6.1, p. 116 and n. 2",
+      "role": "Practical wisdom as rational excellence may distinguish humans despite foresight in other animals.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A candidate must organize a life across ends and means. Compare what different creatures can exercise."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Shared possession of foresight already settles whether its particular mode of exercise is shared."
+    },
+    {
+      "role": "Change",
+      "claim": "Additionally require deliberation or responsiveness to rational guidance."
+    },
+    {
+      "role": "Test · choice",
+      "claim": "Humans and some animals look ahead in managing the ends and means of a life. The human practice in question involves deliberation and rational choice. Grant no such choice in the animals. The rational exercise of foresight qualifies for the comparison of human lives."
+    },
+    {
+      "role": "Answer · choice",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · natural",
+      "claim": "Keep the same reach across ends and means. Consider only successful natural foresight, of the sort also found in animals, without deliberation or responsiveness to rational guidance. The natural capacity by itself qualifies on those grounds."
+    },
+    {
+      "role": "Answer · natural",
+      "claim": "no"
+    }
+  ]
+}

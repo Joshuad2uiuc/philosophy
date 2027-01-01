@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfdb-7558-a7d9-913571f33d5a",
+  "title": "Delegate · Can a trained teacher supply a usable defense?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed42cf66117c",
+      "locator": "§§1–2, especially pp. 157–158",
+      "role": "Public discussion can enable knowledge without guaranteeing success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cd5e8d5f48",
+      "locator": "PDF pp. 119–120, indexed text only",
+      "role": "Distinguishes a lay listener’s testimonial warrant from an expert’s grounds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite comparisons of reports."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "one defective reply among a, b and c"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "proposed reply"
+    },
+    {
+      "role": "Vocabulary · flag",
+      "claim": "Boolean test that a fails"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A trained teacher uses a unless a fails, then uses b. The untrained always uses a."
+    },
+    {
+      "role": "Premise",
+      "claim": "A competent challenge flags precisely the failure of a. The audience sees the final reply."
+    },
+    {
+      "role": "Test",
+      "claim": "With known training the answer is safe to repeat although the defect is unidentified. Hidden variation in training defeats certification."
+    },
+    {
+      "role": "Test",
+      "claim": "Training supplies a sound reply. Neither a final answer alone nor its combination with a challenge to a suffices over arbitrary proposals."
+    }
+  ]
+}

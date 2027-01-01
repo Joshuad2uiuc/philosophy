@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfeb-710b-be4e-10f348b7a28b",
+  "title": "Conduct · Which losses are needed for every winner to do what is due under both risk conditions and all rewards?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 331c–332b, II 359b–361d, IV 442e–444b, IX 591a–e and Shorey n. 230",
+      "role": "Tests withholding a deposit and links the value of correction to the Gorgias.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24277d092ed5",
+      "locator": "478c–479e, pp. 34–35, and 525b–c, pp. 78–79",
+      "role": "Distinguishes avoiding vice, curing it and punishment that only warns others.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4a30bf28d2",
+      "locator": "pp. 147–148 n. 143, consulted in transcription",
+      "role": "Highlights the shift from weapons to a deposit of gold.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite actions, general episode lists and the archived preference order"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "Boolean risk to the depositor."
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "Episodes after harmful return."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Episodes after delaying safe return."
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "Episodes after theft."
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "Natural rewards for return, custody and theft."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Rank by remaining reserve and then reward. Use the keeper with R = 5."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The conduct test requires safe return or protective custody in danger. It excludes appropriation."
+    },
+    {
+      "role": "Premise",
+      "claim": "An appropriate act has no load. Theft has the same list g in both cases."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test a gain of eight for theft with no loss of control, then a positive load on each breach."
+    },
+    {
+      "role": "Test",
+      "claim": "Exactly positive loads for harmful return, unjustified delay and theft guarantee that every winner complies under both conditions."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With theft costless, danger and equal reserve leave theft best. Assigning the raid to all three breaches restores compliance."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00c-7781-959a-07b3975141ff",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 12, sixpence example through the shoemaker",
+      "role": "Distinguishes a cheaper subsistence basket from a wage cut below its value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Distinguish a commercial gain from time worked beyond the cost of normal reproduction."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The wage always equals the value of labour-power."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Distinguish the hours above the wage from hours beyond reproducing the normal basket. Identify them only under an appropriate wage premise."
+    },
+    {
+      "role": "Effect",
+      "claim": "Both books yield three hours above pay. A cheaper basket leaves three hours beyond reproduction. A wage cut alone leaves two."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The arithmetic assumes constant value added per hour, inputs consumed at cost and a sale at value. The reproduction standard requires independent evidence."
+    }
+  ]
+}

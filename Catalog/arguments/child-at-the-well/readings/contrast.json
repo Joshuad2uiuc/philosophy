@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfba-70eb-975b-54b8092befcb",
+  "title": "Alarm directed at the child",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ca873289bf",
+      "locator": "pp. 43–45, especially n. 23, and pp. 101–102",
+      "role": "Distinguishes a reflexive startle from apprehending danger to the child and wanting to help.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When a passerby sees a child about to fall into a well, does observing alarm alone establish compassion?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Each explanation supplies a motive the scene can trigger. The model distinguishes startle from compassion, and the record contains no further observation to distinguish the two explanations."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A person moved only by compassion and one moved only by startle both fit the record. Only the first has a motive of care."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e007-7313-9191-84d06cfc85f1",
+  "title": "End · When does removing the last hour eliminate profit?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2 and ch. 9 §§2–3, especially final reply to Senior and n. 10",
+      "role": "Allocation by value differs from shortening the day. The online English text gives ten hours beside inconsistent figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d626c1928ca",
+      "locator": "ch. 7 §3, p. 241",
+      "role": "The German reading of ten and a half hours fits the figures. The discrepancy’s origin is unresolved.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ba74c8a0db",
+      "locator": "Preface and pp. 12–13",
+      "role": "Connects annual sales and costs with profit attributed to the last hour.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f783850e8c44",
+      "locator": "23 May 1837, pp. 31–32",
+      "role": "Questions estimates of profits, contingencies and interest.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2460a9609060",
+      "locator": "Accepted manuscript, PDF pp. 22 and 42",
+      "role": "Documents disputes about fixed costs and the response of productivity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Algebra over rational amounts."
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "transferred value per hour"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "new value per hour"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "hours needed to replace the wage"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "duration"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "time removed"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "reduction in input payment"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Hourly output sells for m+v. The daily wage remains vn."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Take the whole previous cost less s as the outlay after the cut."
+    },
+    {
+      "role": "Premise",
+      "claim": "One unit equals £10,000. Revenue per daily hour and full profit are each one unit."
+    },
+    {
+      "role": "Test",
+      "claim": "The change in cash is s less the receipts lost."
+    },
+    {
+      "role": "Test",
+      "claim": "If the removed output sells for precisely the old gain, net cash vanishes exactly at zero savings."
+    },
+    {
+      "role": "Test",
+      "claim": "At ten hours adding back the half-unit depreciation allowance gives s. Net profit is positive exactly above half a unit of savings."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A one-hour cut gives zero, 1/23 or 19/23 according to the savings. A half-unit saving at ten hours gives zero net."
+    }
+  ]
+}

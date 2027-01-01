@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7c-73ac-8522-6bda197ff7a5",
+  "title": "Wider · Can a firm rejection of unicorns secure synonymy outside the two-way comparison?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§§I–III, pp. 23–31, especially p. 26 and (4)–(5)",
+      "role": "Accidental agreement survives extensional substitution while necessity risks presupposing analyticity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245938d990cf",
+      "locator": "§2, pp. 67–69, P1, P2 and definition 6",
+      "role": "Stipulated exclusions in a constructed language test how much follows about synonymy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245a00983983",
+      "locator": "pp. 35, 38–40",
+      "role": "Tests speakers’ classifications of possible cases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edd32c5922a",
+      "locator": "pp. 15–17",
+      "role": "Empirical discrimination can leave the objection of circular explanation intact.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Modal tests with an enlarged class of glosses."
+    },
+    {
+      "role": "Vocabulary · other",
+      "claim": "a third possible kind"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "original surviving readings plus new rival readings"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A rival accepts horses and the third kind but excludes unicorns."
+    },
+    {
+      "role": "Premise",
+      "claim": "The actual individual is a horse."
+    },
+    {
+      "role": "Premise",
+      "claim": "Karl rejects an unambiguous unicorn."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The third gloss also rejects unicorns but differs on the other kind."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc2-70d2-b5e7-caa96d49e7c7",
+  "title": "Comparison · Personal killing constraint",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5893e2cc7d",
+      "locator": "pp. 143–144",
+      "role": "Contrasts blame and right action when the victim already faces death.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b12b0511a4",
+      "locator": "pp. 13–14",
+      "role": "Tests the bearing of an existing threat and cautions against inferring a theory from a verdict.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Under known outcomes, which ways of responding to Pedro should Jim choose?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Require an act description only if every best available act has it. Withhold if an alternative remains defensible. The primary standard takes seriously the certain rescue of prisoners already condemned, as well as Jim's commitment against deliberately killing an innocent. Extending the offer to someone otherwise safe calls for another justification. Authorizing a specifically requested killing counts as participation for this commitment. All menus list all options. Other effects are equal. Count Pedro's death too."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Never shoot if one can avoid doing so. Within each category favor fewer deaths."
+    },
+    {
+      "role": "Test · offer",
+      "claim": "Pedro kills all twenty on refusal. Jim may instead shoot any one prisoner, freeing the other nineteen. Jim should shoot one of them."
+    },
+    {
+      "role": "Answer · offer",
+      "claim": "no"
+    },
+    {
+      "role": "Test · name",
+      "claim": "Same offer, with every prisoner equally eligible. Jim should shoot prisoner one in particular."
+    },
+    {
+      "role": "Answer · name",
+      "claim": "no"
+    },
+    {
+      "role": "Test · relent",
+      "claim": "Pedro will release everyone on refusal. Accepting still costs one prisoner. Jim should refuse."
+    },
+    {
+      "role": "Answer · relent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · fixed",
+      "claim": "Pedro arranges for all twenty to die regardless. If Jim accepts he shoots one and Pedro kills the remaining nineteen. On refusal Pedro kills all twenty. Jim should accept."
+    },
+    {
+      "role": "Answer · fixed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · outside",
+      "claim": "Pedro kills twenty prisoners on refusal. The only alternative is for Jim to shoot one innocent passerby who would otherwise be spared. The prisoners then live. Jim should shoot the passerby."
+    },
+    {
+      "role": "Answer · outside",
+      "claim": "no"
+    },
+    {
+      "role": "Test · authorize",
+      "claim": "As in outside, except that Jim can only give the order for another to kill the passerby, or refuse. Jim should give the order."
+    },
+    {
+      "role": "Answer · authorize",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · defend",
+      "claim": "As in the original offer, plus the certain alternative of stopping the execution by killing Pedro alone, the immediate aggressor. Jim should stop Pedro by killing Pedro."
+    },
+    {
+      "role": "Answer · defend",
+      "claim": "no"
+    },
+    {
+      "role": "Test · clean",
+      "claim": "The only choices are to kill one specified prisoner or to refuse. Pedro then kills that very prisoner alone. The rest go free either way. Jim should refuse."
+    },
+    {
+      "role": "Answer · clean",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · small",
+      "claim": "Pedro will kill two prisoners on refusal. Jim can instead shoot either one, leaving the other alive. Jim should shoot one."
+    },
+    {
+      "role": "Answer · small",
+      "claim": "no"
+    }
+  ]
+}

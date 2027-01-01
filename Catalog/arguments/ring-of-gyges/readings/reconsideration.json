@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfee-71c0-912c-e6ce7e382c4e",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 334c–335b and 339c–340e, compared with II 359c–360d",
+      "role": "Apparent advantage and errors of identification challenge inferences from endorsement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Reflective approval of a known grave breach for gain conflicts with a commitment to central limits."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The evaluator and the acting ruler automatically agree about the facts that make a transaction a breach."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use a consistent record of what the agent reflectively endorses under the relevant description. Distinguish title as understood from title as determined."
+    },
+    {
+      "role": "Effect",
+      "claim": "The knowing confiscation excludes the central commitment. A mistaken transaction leaves the answer open until one knows how the ruler responds to correction."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A stable policy is assumed. The model addresses commitment under the proposed limit, leaving actual justice and expertise open."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df88-72ad-8197-08216063d453",
+  "title": "What good fortune adds",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.8, 1099a31–1099b8, and I.10, 1100b22–1101a21",
+      "role": "External goods and reversals of fortune can affect opportunities to act.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If two people exercise reason excellently throughout life, must their lives go equally well?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The dormant and brief lives score 0 and 3. Steady and lucky excel in both periods but score 4 and 5 respectively. Fortune breaks the tie."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The ranking rewards every such gain. The steady life exercises reason excellently throughout, yet it is not among the best lives."
+    }
+  ]
+}

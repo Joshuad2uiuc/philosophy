@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e016-73ff-8b49-e5d8f5cd98e4",
+  "title": "Redirect · What does altering the target of blame do?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on recipients and motives."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "particular question about who is to blame"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Trust in the delivered accusation turns a seeker’s blame inward. Other seekers still blame outward. An able recipient strikes on either outward blame or defense."
+    },
+    {
+      "role": "Premise",
+      "claim": "The adversary and sufferer are distinct. A strong reading adds a judgment of responsibility for a specific pain to condemnation of force."
+    },
+    {
+      "role": "Test",
+      "claim": "If the enemy judgment entails culpability for a specified pain, both attributions fit exactly when the questions differ."
+    },
+    {
+      "role": "Test",
+      "claim": "The search persists. A strike disappears exactly for an able inward seeker without a defense motive."
+    },
+    {
+      "role": "Test",
+      "claim": "With two mutually exclusive targets, blaming only oneself is equivalent to the inward search."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa3-7169-85b9-da4f058ad0c9",
+  "title": "Can paired refusal margins recover a preference for real authorship when attachment to the status quo differs across scenarios?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One hypothetical chooser, identical alternatives and felt trace, common additive integer scale with nonnegative current-state bonuses."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Equal bonuses identify the intrinsic gap from two signed margins. With unequal bonuses the possible gaps form a constrained integer interval. For +3 outside and −1 inside, a positive gap is forced exactly when bonus asymmetry is bounded below two points."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Individual margins and bounds on framing are assumed. Cohort percentages cannot supply them or single out authorship among external goods."
+    }
+  ]
+}

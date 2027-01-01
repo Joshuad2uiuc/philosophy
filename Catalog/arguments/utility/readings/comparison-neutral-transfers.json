@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfae-714c-9329-56950693efff",
+  "title": "Comparison · Neutral transfers",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d432cd51c7c",
+      "locator": "II.4–8, IV.1–10 especially §3, V n. 2 on Herbert Spencer",
+      "role": "Separate desire as evidence, judgments of quality and equal value for equal amounts of happiness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cbb1574eb7",
+      "locator": "pp. 81–83, 101 and §§IX–X, pp. 104–106",
+      "role": "An equal benefit may count more at a lower absolute level of welfare.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3eea1bc061",
+      "locator": "§§1.2–1.3, pp. 166–167",
+      "role": "Disputes extrapolation from a particular preference to all quantities.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4b61d3e8e8",
+      "locator": "pp. 61–62",
+      "role": "Defends infinite superiority of higher kinds against Schmidt-Petri.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "For Mill, does the same gain have the same value with a different recipient?"
+    },
+    {
+      "role": "Standard",
+      "claim": "License means entailed for all admissible social assessments and measurements. Two recipients A and B, all other effects fixed. Scores are initially in common happiness units. Where kinds differ use only the stated evidence about their comparable value. A no withholds the inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Strict gains and adjacent neutrality with finite conversions respecting competent comparisons."
+    },
+    {
+      "role": "Test · gain",
+      "claim": "Initial (0,3). Give B one more same-kind happiness unit or give nothing. Giving it is strictly better."
+    },
+    {
+      "role": "Answer · gain",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · labels",
+      "claim": "Initial (2,2). Either receives one equal same-kind unit. The options tie."
+    },
+    {
+      "role": "Answer · labels",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · transfer",
+      "claim": "Initial (0,3). Either receives one equal same-kind happiness unit. The options tie."
+    },
+    {
+      "role": "Answer · transfer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · priority",
+      "claim": "As in transfer, A worse off in the relevant whole-life comparison. Giving to A is strictly better."
+    },
+    {
+      "role": "Answer · priority",
+      "claim": "no"
+    },
+    {
+      "role": "Test · larger",
+      "claim": "Initial (0,3). Give A one or B two same-kind comparable happiness units. Giving B two is strictly better."
+    },
+    {
+      "role": "Answer · larger",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unknown",
+      "claim": "Initial (0,0). One episode H for A versus one episode L for B. Equal reported quantity, quality and comparable benefit unsettled. The options tie."
+    },
+    {
+      "role": "Answer · unknown",
+      "claim": "no"
+    },
+    {
+      "role": "Test · judges",
+      "claim": "Initial (0,0). Competent judgment establishes H as higher quality and one H for A strictly preferable in experienced benefit to two L for B. One H is socially preferable to two L."
+    },
+    {
+      "role": "Answer · judges",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · extend",
+      "claim": "As in judges. Four L are feasible. There is no separate comparison with four. One H for A is socially preferable to four L for B."
+    },
+    {
+      "role": "Answer · extend",
+      "claim": "no"
+    }
+  ]
+}

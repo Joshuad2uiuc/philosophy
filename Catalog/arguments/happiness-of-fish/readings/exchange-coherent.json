@@ -1,0 +1,99 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e010-74e9-9a8d-094fa3f59dae",
+  "title": "Coherent · Can Huizi give a single matching across his range and consistently concede incomplete access?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a55752208a",
+      "locator": "§2.2 and concluding discussion of roaming",
+      "role": "Compares the companions’ activity with the fishes’ and questions the parallel judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Factive knowledge over equivalence classes of scenes with equal signals"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene in a nonempty type W"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "W → H, Huizi’s signal"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "W → Z, Zhuangzi’s signal"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "W → Prop, joy"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "K a q w iff q holds everywhere agreeing with w on a"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "W → F, state of the fish"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Z → F, proposed matching"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A mirror at w bijects the z values left open by h with the f values left open by z, sending z(w) to f(w)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The same function m must serve at every scene agreeing with w on h. At each it must map the current z value to the actual f value there."
+    },
+    {
+      "role": "Premise",
+      "claim": "Assume this common matching and vary whether z determines h at w."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the recovery of knowledge of joy, assume p is true and determined by f."
+    },
+    {
+      "role": "Test",
+      "claim": "Both directions of the original parallel give complete access. This invalidates the concession."
+    },
+    {
+      "role": "Test",
+      "claim": "The value of f suffices for joy and Zhuangzi already determines it."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Every display rule in the pond admits scene-dependent mirrors and forbids a uniform one."
+    },
+    {
+      "role": "Test",
+      "claim": "Let both see the first coordinate and let it also be the fish state."
+    },
+    {
+      "role": "Test",
+      "claim": "One observer sees a row and the other sees a column. Joy is true off the diagonal. Huizi knows neither answer is available to Zhuangzi."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Make the fish state the row. A common matching would send the two distinct columns to a single state."
+    }
+  ]
+}

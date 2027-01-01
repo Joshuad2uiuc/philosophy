@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8a-71d2-a51b-205112cf26d5",
+  "title": "Joint · Characterize when happy skilled lives admit Seneca’s preferences under outcome ranking.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.8, 1099a31–1099b8, and I.10, 1100b22–1101a21",
+      "role": "External goods and reversals of fortune can affect opportunities to act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2440145c9b38",
+      "locator": "§2 on 1099a31–b6 and 1153b17–19, §10, Three Lives Compared",
+      "role": "Interprets external goods as removing obstacles and ranks contemplative, mixed and political lives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee13dde912f",
+      "locator": "letter 85, §§19–22 and 30–34",
+      "role": "The preference argument and the pilot defend virtue’s sufficiency against adverse fortune.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d293dc9e14",
+      "locator": "VII.127–128",
+      "role": "Records ancient disagreement over whether virtue suffices for happiness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Arbitrary feasible lives with an outcome requirement added at each period."
+    },
+    {
+      "role": "Vocabulary · x : Life",
+      "claim": "Dormant, Brief, Steady or Lucky"
+    },
+    {
+      "role": "Vocabulary · C,K : Life → Prop",
+      "claim": "Complete achievement, complete skilled exercise"
+    },
+    {
+      "role": "Vocabulary · W : Life → Life → Prop",
+      "claim": "Strictly better whole life"
+    },
+    {
+      "role": "Vocabulary · H : Life → Prop",
+      "claim": "Life counted happy"
+    },
+    {
+      "role": "Vocabulary · met : Life → Period → Prop",
+      "claim": "Outcome achieved"
+    },
+    {
+      "role": "Meaning",
+      "claim": "C means K plus meeting all outcomes. H means feasible and K."
+    },
+    {
+      "role": "Premise",
+      "claim": "A C life is attainable. The ordering promotes achievement gains."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every feasible C life is best."
+    },
+    {
+      "role": "Test",
+      "claim": "The exchange conditions are jointly possible iff every feasible skilled life meets every outcome."
+    },
+    {
+      "role": "Test",
+      "claim": "C and K coincide away from Brief."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Every skilled pilot arrives. Lucky still beats Steady. The exchange rules fail."
+    }
+  ]
+}

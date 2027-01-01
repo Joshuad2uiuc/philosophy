@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfe8-720c-a6cc-1790ac9cd490",
+  "title": "Reducing load may fail to increase reserve if reserve remains at zero.",
+  "reading": "01a2cf62-dfe8-720c-a6cc-178eb82a5c2a",
+  "declaration": "Philosophy.Arguments.RingOfGyges.Exchange.cure"
+}

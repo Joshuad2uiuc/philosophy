@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa4-7694-b3d1-e83a5ba09cab",
+  "title": "Does matching public credit reveal a preference for writing itself?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24324a0f25b1",
+      "locator": "pp. 113–115, Boris vignette",
+      "role": "Choosing greater pleasure can conceal some concern for reality.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An additive integer ranking over one simulation and eight real-book arrangements with the same felt history. The two attribution costs are nonnegative in the identification test."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Equal bylines can favor the writer solely through the cost of undeserved credit. Even complete scores can fit positive, zero and negative weights for writing. A strict preference for commissioning over passively receiving the same book can reject experience-only ranking without invoking composition."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Publicity may carry either sign. The voluntary anonymity control assumes that withholding the byline then costs nothing. Choice alone may still reflect inertia."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfce-74ed-9773-ab7bb37c8e95",
+  "title": "Labels · Does equal weight on two labels represent equal chances for their occupants?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§16, pp. 81–85, §27, pp. 142–143 and §28, pp. 150–151",
+      "role": "Role labels, population shares and the unity of prospects complicate equiprobability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d22de93be85",
+      "locator": "Abstract only",
+      "role": "Direct challenge to the use of maximin.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison by rational thresholds on ticket averages."
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "persons"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "social roles"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "function from P to R"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "plan paying each role a natural number"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "set of finite ticket lists"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Robust preference means preserving every lower bound secured across C."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Maximin compares all lower bounds met at every position."
+    },
+    {
+      "role": "Premise",
+      "claim": "One ticket per label. The plans pay (6,6) and (1,15). Two people hold the low role and one the high."
+    },
+    {
+      "role": "Test",
+      "claim": "The two-label totals are 12 and 16. The three-person totals are 18 and 17. The minimum favors the guarantee."
+    }
+  ]
+}

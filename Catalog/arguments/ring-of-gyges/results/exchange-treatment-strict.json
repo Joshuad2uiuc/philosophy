@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfea-7228-8404-bf61301c566f",
+  "title": "A tie in either comparison should fail at equal rewards.",
+  "reading": "01a2cf62-dfea-7228-8404-bf607048b1dd",
+  "declaration": "Philosophy.Arguments.RingOfGyges.Exchange.strict"
+}

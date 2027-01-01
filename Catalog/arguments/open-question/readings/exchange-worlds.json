@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df96-7304-beb6-f04cafdfa19c",
+  "title": "Worlds · Can D track G while the question about E stays open?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §40",
+      "role": "Bad desires challenge the inference from desire to value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d44ed182812",
+      "locator": "IV.1–4",
+      "role": "Asks what evidence can support the claim that something is an end.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5ec10feafb",
+      "locator": "§2.11, The Proof of Utility",
+      "role": "Reflectively acceptable desires may offer defeasible evidence of value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean cases and finite decision trees."
+    },
+    {
+      "role": "Vocabulary · s : Case",
+      "claim": "A first-order desire D, a desire to desire E and an evaluation G, each Boolean"
+    },
+    {
+      "role": "Vocabulary · q : Test",
+      "claim": "Finite branching questionnaire over D and E"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A test expresses G on a domain iff the answers agree there. A satisfiable condition stays open when both evaluations remain possible under it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Restrict to D = G."
+    },
+    {
+      "role": "Test",
+      "claim": "D expresses G on the restriction and E stays open. The separate archived nested test still fails on suppositions."
+    },
+    {
+      "role": "Test",
+      "claim": "At e=0 and positive a, D exactly classifies both verdicts."
+    }
+  ]
+}
