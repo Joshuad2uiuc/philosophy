@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5a-75d8-9bd0-9cb4c78c6c14",
+  "title": "Limits of the three principles",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef5b0aea2a0",
+      "locator": "supplement C.1, Causal Closure of the Physical in the Argument for Monism",
+      "role": "Biological causes test whether closure ensures physical coverage of every causal pair.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a decision causes a movement under a strict law with no mental terms, what makes the decision itself a physical event?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "With both conditions in place an intention and a neural description identify the same decision. Keep the physical classification but disable the specific descriptions. Activation then covers both decisions and singles out neither."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At least one event counts as both mental and physical exactly when activation terms are physical and specific neural descriptions distinguish the decisions."
+    }
+  ]
+}

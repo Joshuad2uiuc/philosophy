@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e010-74e9-9a8d-094c391db09c",
+  "title": "Display · Does a visible display carry recognition of ease through to recognition of felt joy?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a55752208a",
+      "locator": "§2.2 and concluding discussion of roaming",
+      "role": "Compares the companions’ activity with the fishes’ and questions the parallel judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Factive knowledge over equivalence classes of scenes with equal signals"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene in a nonempty type W"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "W → H, Huizi’s signal"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "W → Z, Zhuangzi’s signal"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "W → Prop, joy"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "K a q w iff q holds everywhere agreeing with w on a"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "W → Prop, cue is positive"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "Bool → Bool, rule selecting whether pleasure or hunger determines the cue for each condition of the water"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Both observe the cue, and Zhuangzi also sees the water’s condition."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For this trial identify ease with a positive cue. A further transfer to K z p would require a rule e → K z p throughout Huizi’s range."
+    },
+    {
+      "role": "Premise",
+      "claim": "All combinations of water condition, pleasure and hunger are possible."
+    },
+    {
+      "role": "Premise",
+      "claim": "The display is positive."
+    },
+    {
+      "role": "Test",
+      "claim": "Huizi knows Zhuangzi recognizes ease. For Huizi to know Zhuangzi recognizes joy, the cue must track pleasure in both currents."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At the eddy, Huizi can establish neither that Zhuangzi knows joy nor that seeing ease suffices for that knowledge."
+    }
+  ]
+}

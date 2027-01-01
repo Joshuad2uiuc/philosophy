@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd2-76d1-ab5c-ce6f4564805f",
+  "title": "Revision · Prospects",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§32 on rules of discussion and §46, First Priority Rule",
+      "role": "Distinguishes regulating turns from restricting advocacy for material gain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Compare the prospects guaranteed to each position under a known public draw."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The distribution of material gains exhausts every difference of concern."
+    },
+    {
+      "role": "Change",
+      "claim": "Require the lowest personal mean to improve."
+    },
+    {
+      "role": "Test · turns",
+      "claim": "Both schemes assign equal turns in debate. The alternative assigns 1 and 15 by a fair draw instead of a fixed 6 each, all above a sufficient base. Prefer the alternative on the comparison of protected prospects."
+    },
+    {
+      "role": "Answer · turns",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ban",
+      "claim": "Keep the draw and baseline. The alternative also bars everyone from defending a peaceful faith solely to increase output. Prefer the alternative on the comparison of protected prospects."
+    },
+    {
+      "role": "Answer · ban",
+      "claim": "yes"
+    }
+  ]
+}

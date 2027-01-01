@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd3-7381-b411-724d10299407",
+  "title": "If a spectator keeps every quarter, can ticket payments still cost that spectator an opportunity?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A season with one additional outsider, nonnegative integer balances, one unit per paying fan and a fixed property price. Separate tests compare bids from surplus with bids from gross holdings."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Every ticket can respect a reserve and preserve the outsider’s cash. A property that only the outsider could initially afford becomes contestable once Wilt reaches its price. If rivals could already pool their funds, exclusivity was absent from the start. At a guaranteed posted price access survives."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A rival’s capacity to pay does not show that the rival actually bids. Losing exclusivity does not establish a new entitlement, injustice or an obligation to compensate."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd9-7668-a837-9a39ceff7b28",
+  "title": "Revision · Assigned settlement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 10, pp. 320–321 and 324",
+      "role": "Distinguishes voluntary internal sharing from forced transfers between communities and raises exit costs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A permitted departure at a due date defeats a guarantee that leaves all entitled dispositions intact."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every recorded receipt confers full title to retain the sum through settlement."
+    },
+    {
+      "role": "Change",
+      "claim": "Compare the authorized disposition with all feasible settlements giving equality."
+    },
+    {
+      "role": "Test · across",
+      "claim": "Two independent communities each have 3. One pays the other 1 outright. A protective agency demands equality at close. Neither community agreed to pool and no gift back is made. Equality at close requires overriding a disposition the parties were entitled to make."
+    },
+    {
+      "role": "Answer · across",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · within",
+      "claim": "Same gross transfer between two founders who joined a voluntary equal-sharing association. Its agreed settlement pools the receipt at close. The recipient wants an exemption while staying. Equality at close requires overriding a disposition the parties were entitled to make."
+    },
+    {
+      "role": "Answer · within",
+      "claim": "no"
+    }
+  ]
+}

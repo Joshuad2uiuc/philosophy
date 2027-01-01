@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df94-743d-b814-afb33c57d16d",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d575ed4c700",
+      "locator": "§§V–VI, pp. 367–372",
+      "role": "Reconsiders bystander permission and contrasts Alfred’s unavoidable choice between two killings.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Holding other objections aside, a permissible rescue must pass a test on how the threat is diverted."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "With the route fixed, a favorable verdict about the means suffices for entitlement independently of what the agent does by default."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use the route as a constraint and distinguish killing by default from the option of abstaining."
+    },
+    {
+      "role": "Effect",
+      "claim": "The two-option driver must divert. An unwilling onlooker cannot claim this permission."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The rules treat exactly two alternatives. They leave willingness without further evidence unsettled."
+    }
+  ]
+}

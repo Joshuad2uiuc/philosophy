@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc6-7062-881e-fa1c0451c8fe",
+  "title": "Cooperation at favorable odds",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ae09eaee17",
+      "locator": "§IV, pp. 307–308, table 2 and n. 23, pp. 314–316 and n. 37",
+      "role": "Favorably weighted risk, communication and detection motivate the sequential contract analogy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the person who delivers first be safe against every rational reply, or can sufficiently favorable odds justify delivery?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Delivery scores eighteen against sixteen for withholding under those weights. In the high temptation case, breaking the promise leaves the supplier with zero instead of four."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Keeping the promise is rational at the lower temptation and breaking it is rational at the higher one. Weighting those replies three to one favors delivery. Delivery still fails the test of doing at least as well as withholding against every credible rational reply."
+    }
+  ]
+}

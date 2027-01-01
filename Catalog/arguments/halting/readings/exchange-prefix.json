@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee3-76c8-9834-89ea8cf32f8d",
+  "title": "Prefix · Does reversal still refute coverage when finite producers are allowed?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§2, p. 233",
+      "role": "Defines continuing production of figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Test finite prefixes instead of infinite output."
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "type of descriptions"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "Nat → M, one selected description at each zero-based rank"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "diagonal description in M"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "W(q,i,b) says a finite derivation gives bit b at position i of description q"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Productive means that for every position some bit has a finite derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A reversal step for W(p,i,¬b) needs W(L(i),i,b) as a strictly smaller derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Sequence coverage requires each productive q to agree with some L(i) on W at all positions and both bits."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each L(i) supplies every digit from 0 to i."
+    },
+    {
+      "role": "Premise",
+      "claim": "The reversing machine exists."
+    },
+    {
+      "role": "Test",
+      "claim": "The reversing clause extracts the bit at i and refutes sequence coverage."
+    }
+  ]
+}

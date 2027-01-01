@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1b-70be-beba-b74fb51a3c7d",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "XVI §§60, 62",
+      "role": "Separates inferring an impression from reporting one directly after training.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "The report needs a reliable route understood by the subject and must answer to the right fact."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The object seen externally is always the target of an immediate report."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep the external test for what was perceived. Evaluate an affirmative impression report against its episode and the direct reporting capacity for it."
+    },
+    {
+      "role": "Effect",
+      "claim": "A trained pupil can responsibly report an impression that lacks a matching object. A correct inference from signs alone does not demonstrate direct reporting."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The class of impression episodes and the pupil’s access are stipulated. Reliability at every modeled state is an idealized control."
+    }
+  ]
+}

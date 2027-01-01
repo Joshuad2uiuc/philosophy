@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00a-748f-adb2-e96fd34a6e80",
+  "title": "Comparison · Uniform surplus rate",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b2c5ea079a",
+      "locator": "§2, manuscript pp. 7–8, on Capital I ch. 5",
+      "role": "Distinguishes creating surplus from appropriating it through prices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2, final yarn sale, and ch. 10 §1",
+      "role": "Individual limits on the day constrain interpretation of aggregate hours.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d615dabbc75",
+      "locator": "chs. 8–9, five-capital table, and ch. 12 §II, opening six paragraphs",
+      "role": "Average profit and deviations in input prices complicate tracing one seller’s gain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fee5ddf594",
+      "locator": "pp. 8–11 and 17, equations 1.9–1.10",
+      "role": "Treats total surplus as prior to distribution with monetary inputs held fixed.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which inferences from profit to local surplus labour survive equalization of the rate of profit?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Use the stated equivalence or redistribution assumptions. Hold money inputs and the half-shilling per normal hour fixed. Wages replace labour-power at value. In paired books all capital is used up, each advances 27, each receives 30, and combined profit equals total surplus. The spinner spends 24 on means and 3 on wages. Excess hours are beyond the six needed for this wage. Require the inference in every account with these data."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Take a common rate per unit of wages throughout the domestic comparison, in addition to aggregate conservation."
+    },
+    {
+      "role": "Test · yarn",
+      "claim": "Spinner alone. Means 24, wages 3, sale 30. All exchanges at value. Exactly six extra hours were worked."
+    },
+    {
+      "role": "Answer · yarn",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pooled",
+      "claim": "Two domestic sectors as specified. The second pays wages of 6. Only the two books and total conservation are reported. There must be some surplus labour in spinning."
+    },
+    {
+      "role": "Answer · pooled",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · system",
+      "claim": "Same paired books as pooled. The two sectors together generated six shillings of surplus."
+    },
+    {
+      "role": "Answer · system",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · common",
+      "claim": "As in pooled, adding equal rates of surplus value per unit of wages. Some surplus labour occurred in spinning."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · exact",
+      "claim": "Same case as common. Spinning accounted for exactly six surplus hours."
+    },
+    {
+      "role": "Answer · exact",
+      "claim": "no"
+    },
+    {
+      "role": "Test · equal",
+      "claim": "Same common rate, now with the second wage bill 3 rather than 6. Exactly six surplus hours occurred in spinning."
+    },
+    {
+      "role": "Answer · equal",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · capital",
+      "claim": "Capital III ch. 9, five equal advances of 100. Total surplus 110, first cost 70 including wage 20, all five surplus rates 100 percent. Profits proportional to advances. The first capital’s profit equals its own surplus."
+    },
+    {
+      "role": "Answer · capital",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sale",
+      "claim": "Same five-capital example. The first selling price is 92."
+    },
+    {
+      "role": "Answer · sale",
+      "claim": "yes"
+    }
+  ]
+}

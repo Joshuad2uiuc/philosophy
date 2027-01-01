@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd7-723d-bafa-9d9b0fc37c1c",
+  "title": "Does a bare room count against a claim about a cognitively richer program?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d399d71b7eb",
+      "locator": "pp. 417–421, especially systems reply p. 419 and robot reply p. 420",
+      "role": "Tests understanding after internalizing the program or adding sensory links.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3819abbc5a",
+      "locator": "pp. 453–454, responses to Pylyshyn, Fodor, Sloman and Croucher",
+      "role": "Distinguishes causal powers from execution of a formal procedure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae70fe49309",
+      "locator": "pp. 447–448, house fire and other minds",
+      "role": "Asks whether the larger system uses information to alter plans.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two running layouts, explicit eligibility and scope, fixed attribution per role."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "The same poor room defeats a guarantee for all script implementations and fails to defeat the guarantee restricted to rich implementations. The separation also depends on transferring understanding during memorization."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The richness of either implementation is stipulated."
+    }
+  ]
+}

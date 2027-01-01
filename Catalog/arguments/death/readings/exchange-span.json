@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de8a-744c-b849-efd57b836c95",
+  "title": "Span · A single settled interval can leave an attainable gain if completion needs two.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eaee9f0e0c",
+      "locator": "§§124–126, also §§129–130 on pleasure",
+      "role": "Connects value to sensation and challenges fear of being dead.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0fb260f31d",
+      "locator": "pp. 74–75 and 77–80, especially pp. 78–79",
+      "role": "Locates the subject of possible deprivation and qualifies the symmetry with earlier birth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eb4b129039",
+      "locator": "2–3 and 18–20",
+      "role": "Addresses the limits and duration of pleasure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e8534f25d9",
+      "locator": "nn. 30 and 33",
+      "role": "Compares views of the time needed for completion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of finite lists. Strict value increase tests deprivation relative to one alternative."
+    },
+    {
+      "role": "Vocabulary · l",
+      "claim": "Life, nonempty finite list of integer scores"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "List Int, appended intervals"
+    },
+    {
+      "role": "Vocabulary · Loss",
+      "claim": "Ranking → Life → Life → Prop, the alternative ranks higher"
+    },
+    {
+      "role": "Vocabulary · noGain",
+      "claim": "no finite appended list improves the ranking"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, required duration"
+    },
+    {
+      "role": "Vocabulary · finished",
+      "claim": "Life → Prop, some contiguous run of k ones has occurred"
+    },
+    {
+      "role": "Vocabulary · prize",
+      "claim": "give a completed life 1 and any other life 0"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Import the binary prize for the whole life."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare [1] with [1,1]."
+    },
+    {
+      "role": "Test",
+      "claim": "No simultaneous pain or worse shared date accompanies the later gain."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The initial [0] can be improved without a worse shared date."
+    },
+    {
+      "role": "Test",
+      "claim": "[1,0,1] and [1,1] have equal totals. Only the latter contains a run of two."
+    }
+  ]
+}

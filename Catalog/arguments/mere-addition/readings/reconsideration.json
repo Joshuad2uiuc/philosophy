@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb9-7654-8c28-d20a854c22e5",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c3db34a348",
+      "locator": "pp. 339–340 and 361",
+      "role": "Applies priority to individual prospects before uncertainty resolves.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d67e11f31e",
+      "locator": "Appendix A.2, example 7 and n. 18",
+      "role": "Contrasts ex ante choice with the foreseeable judgment after a coin toss.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Give greater marginal concern to a lower individual level. Ask for strict improvement without selecting an exact rate of trade."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The identities of the lower and higher recipients and their welfare were certain. Now the assignment can depend on a fair coin."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Preserve the fixed-number diminishing-marginal argument at certainty. When the question concerns personal prospects, compare the mean for each identified individual before applying priority."
+    },
+    {
+      "role": "Effect",
+      "claim": "The strict improvement survives a fixed assignment and disappears when the coin only exchanges positions with the same individual means. Outcomes can all recommend a policy whose prospects compare worse."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Even odds, risk-neutral personal assessments, means exactly representable in the chosen welfare units and a finite range of scores. These restrictions leave the moral choice between evaluating prospects and outcomes open."
+    }
+  ]
+}

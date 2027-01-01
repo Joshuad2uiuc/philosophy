@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1b-7683-9c91-ecf320dba044",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§4–5, pp. 442–443",
+      "role": "A growing or pruned oak tests the distinction between living organization and a mass of matter.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep one history and strict identity within the specified kind of thing."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The question is always about a ship with its matter in its particular figure."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "State what kind of thing persists and check that its criterion can separate contemporaneous rivals."
+    },
+    {
+      "role": "Effect",
+      "claim": "The growing and pruned oak persists through a change of matter. Reordering can preserve a united mass even when it destroys the original figure."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The continuing life is supplied on one path. Multiple live paths require further evidence about which is the same life."
+    }
+  ]
+}

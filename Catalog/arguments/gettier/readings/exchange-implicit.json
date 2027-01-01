@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd85-7715-8007-bbf2524e3ed7",
+  "title": "Implicit · Can the speaker know an approximate bound independently of the exact premise and rely on it for the final inference?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f00857566e1",
+      "locator": "Example 3, pp. 407–408 and replies, pp. 410–412",
+      "role": "Challenges a general ban on inferences from errors.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2310bb3517",
+      "locator": "pp. 3–5, Handout and KDF (1)–(4). Attribution from self-reference on p. 1. The repository catalog gives a different title.",
+      "role": "Tests direct reliance on an approximate count.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on possible worlds. Acceptance and warrant follow the recorded deductive route. K means justified belief plus truth at every accessible world."
+    },
+    {
+      "role": "Vocabulary · w : Nat × Nat",
+      "claim": "Count returned and actual attendance"
+    },
+    {
+      "role": "Vocabulary · x,y : Nat",
+      "claim": "Maximum omissions and extra counts among alternatives with report 53. Actuality is always included."
+    },
+    {
+      "role": "Vocabulary · c : Nat",
+      "claim": "Copies, at least 53"
+    },
+    {
+      "role": "Vocabulary · rounded",
+      "claim": "Start from attendance ≤ 54 and infer sufficiency of 100."
+    },
+    {
+      "role": "Vocabulary · viaExact",
+      "claim": "First infer the bound from exact attendance 53."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Available evidence justifies a count if exact in every normal match. Sufficiency means attendance ≤ c."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Alternatives include actuality and counts with report 53 and attendance between 53 − y and 53 + x."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A tacit premise counts as known only if it passes K in its own right."
+    },
+    {
+      "role": "Premise",
+      "claim": "The same reading 53 and actual attendance 52 in both routes."
+    },
+    {
+      "role": "Test",
+      "claim": "The routes agree on conclusion safety but disagree about the truth of all their premises."
+    },
+    {
+      "role": "Test",
+      "claim": "The bound 54 tolerates one omission. The final conclusion tolerates 47."
+    },
+    {
+      "role": "Test",
+      "claim": "At 54 copies and one error each way a certified substitute exists but no strictly stronger safe upper bound does."
+    },
+    {
+      "role": "Test",
+      "claim": "The interval from 52 through 54 works exactly when both error allowances are at most one."
+    }
+  ]
+}

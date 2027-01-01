@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe1-71eb-9325-080098182bbd",
+  "title": "Start · Does the union of required comparisons always have an undefeated choice?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed38602b6841",
+      "locator": "§§4–5, pp. 10–14 and n. 7",
+      "role": "Compares empathy, tolerance and residual unanimity, including Pattanaik’s objection as reported by List.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Strict comparisons on finite menus."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "first reader reads"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "second reader reads"
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "neither reads"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "two strict preference relations from weak orders"
+    },
+    {
+      "role": "Vocabulary · join",
+      "claim": "social relation on A, B and N"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Take the first ballot on A versus N, the second on B versus N, and strict unanimity elsewhere. A choice must be unbeaten on its menu."
+    },
+    {
+      "role": "Premise",
+      "claim": "The two orders are N>A>B and A>B>N. Also allow arbitrary ordered profiles."
+    },
+    {
+      "role": "Test",
+      "claim": "Both powers and strict unanimity hold for the proposed rule."
+    },
+    {
+      "role": "Test",
+      "claim": "The general impossibility applies. The book profile itself fails."
+    },
+    {
+      "role": "Test",
+      "claim": "For an asymmetric relation on three outcomes, absence of both triangles is equivalent to a choice on every menu."
+    },
+    {
+      "role": "Test",
+      "claim": "An ordered profile excludes mutual defeats and self-defeats."
+    }
+  ]
+}

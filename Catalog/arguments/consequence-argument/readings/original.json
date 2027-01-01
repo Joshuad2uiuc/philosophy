@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd89-7100-9341-e1ade5968e94",
+  "title": "Inescapability",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If no one can guarantee a different past or guarantee different laws, can someone still guarantee a different outcome?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The target proposition p is beyond anyone’s control."
+    }
+  ]
+}

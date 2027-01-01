@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de15-7340-8aa6-0f7055c71ce5",
+  "title": "Reliability without self-assessment",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 10 and following qualification",
+      "role": "Tests the role of available corrective processes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must someone who immediately reports green also be able to defend the reliability of that report?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The observer can cite the current lighting and an earlier white card that did not trigger a green report. The earlier reading rules out a present fault only if the channel’s fault status has stayed the same."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The actual report comes from a reliable channel in the right conditions. Assuming the channel has stayed stable, the trained observer has the required evidence and an instrument with no records lacks it. Without that assumption the observer also lacks it."
+    }
+  ]
+}

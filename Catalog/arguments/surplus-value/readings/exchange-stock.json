@@ -1,0 +1,123 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e008-76a3-86c1-7379ece2783e",
+  "title": "Stock · How does holding paid but unused inputs change the conclusion?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 7 §2 and ch. 9 §§2–3, especially final reply to Senior and n. 10",
+      "role": "Allocation by value differs from shortening the day. The online English text gives ten hours beside inconsistent figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d626c1928ca",
+      "locator": "ch. 7 §3, p. 241",
+      "role": "The German reading of ten and a half hours fits the figures. The discrepancy’s origin is unresolved.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ba74c8a0db",
+      "locator": "Preface and pp. 12–13",
+      "role": "Connects annual sales and costs with profit attributed to the last hour.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f783850e8c44",
+      "locator": "23 May 1837, pp. 31–32",
+      "role": "Questions estimates of profits, contingencies and interest.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2460a9609060",
+      "locator": "Accepted manuscript, PDF pp. 22 and 42",
+      "role": "Documents disputes about fixed costs and the response of productivity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Rational accounting and induction over days."
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "transferred value per hour"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "new value per hour"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "hours needed to replace the wage"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "duration"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "time removed"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "reduction in input payment"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "replacement price per old unit"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "retained value"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Hourly output sells for m+v. The daily wage remains vn."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Add retained inputs to the change in cash. Keep these separate from unsold yarn."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare a recurring fixed purchase with freedom to reduce the next order. The examples assume surplus supplies remain usable."
+    },
+    {
+      "role": "Test",
+      "claim": "The change in assets equals normal shorter-day cash exactly when cash saved plus retained value equals me."
+    },
+    {
+      "role": "Test",
+      "claim": "Under the balance condition the gain in assets is positive exactly beyond necessary time."
+    },
+    {
+      "role": "Test",
+      "claim": "Zero cash gain coexists with retained value 12/5 or none. In an alternative charging all inputs to the product the buyer gains 12/5."
+    },
+    {
+      "role": "Test",
+      "claim": "Cash exceeds the standard result by the replacement value of old stock. The ordinary purchase equation misses that value."
+    },
+    {
+      "role": "Test",
+      "claim": "The two-day difference from buying only what is needed equals (k−1)me."
+    },
+    {
+      "role": "Test",
+      "claim": "At half, unchanged and double input prices tomorrow’s cash is 18/5, 24/5 and 36/5 shillings respectively."
+    },
+    {
+      "role": "Test",
+      "claim": "Repeated short days accumulate supplies at the rate of normal short-day gain. Cash stays at zero."
+    },
+    {
+      "role": "Test",
+      "claim": "At that limit at most ten such spinner days fit."
+    },
+    {
+      "role": "Test",
+      "claim": "Two shillings remain in cotton. Saving 2/5 on wear recovers 12/5. A paid expiring charge leaves just two."
+    }
+  ]
+}

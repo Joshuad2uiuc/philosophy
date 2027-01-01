@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de00-74f6-9eb6-9f7b7be4daab",
+  "title": "Reference supplied by context",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6d73fbbc6d",
+      "locator": "pp. 490–493, n. 12 and §III, principles 1–2",
+      "role": "Recording and playback raise the question of which context fixes reference.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the word now in an inscription refer to a particular night even when a reader cannot tell which night it was?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Consider records consulted at the same noon. Either night gives the same answer to the night question. Asking whether the writing occurred on the earlier night distinguishes the two."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The stored reading stays fixed at the writing time. Knowing whether it was night cannot always recover that time. Knowing the answer to each exact date question can."
+    }
+  ]
+}

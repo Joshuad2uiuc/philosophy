@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def7-7229-b0ee-ed0209f8cb5b",
+  "title": "Revision · Ground by route",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed259282df4c",
+      "locator": "Manuscript pp. 5–7, Davis’s guess and phenomenal belief",
+      "role": "Asks how error tracks a belief whose content can vary.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A genuine risk of error for the relevant belief can defeat knowledge. Passing the restriction alone does not suffice for knowledge."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the presumption that the only relevant error is renewed assent to the same proposition."
+    },
+    {
+      "role": "Change",
+      "claim": "Use the inherited nearby test on the same original content."
+    },
+    {
+      "role": "Test · guess",
+      "claim": "A numerical guess affirms that 193 and 245 sum to 438. Nearby the same vehicle would instead express the guess 338. Treat the comparison as defeating knowledge on that occasion."
+    },
+    {
+      "role": "Answer · guess",
+      "claim": "no"
+    },
+    {
+      "role": "Test · feeling",
+      "claim": "Feeling cold itself supplies a true phenomenal belief of cold. At the next warm instant the same vehicle instead expresses the true belief that Davis no longer feels cold. Treat the comparison as defeating knowledge through this belief."
+    },
+    {
+      "role": "Answer · feeling",
+      "claim": "no"
+    }
+  ]
+}

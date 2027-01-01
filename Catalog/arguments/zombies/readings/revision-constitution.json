@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6c-74f1-a5a5-47dd13208c87",
+  "title": "Revision · Constitution",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6bb3f0f010",
+      "locator": "§§4.2–4.3, pp. 8–10, §5.1, pp. 15–16 and n. 4",
+      "role": "Tests the emergence of a distinct subject and discusses Mørch’s intelligible causation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the modal pattern and the broad test’s demand that an intelligible causal explanation derive its target from a nonempty transparent basis. Compare the narrower demand for constitution."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that a report that both qualities occur already settles whether a macroscopic subject has both."
+    },
+    {
+      "role": "Change",
+      "claim": "Use the earlier narrow criterion. Neither proposed explanation grants constitution."
+    },
+    {
+      "role": "Test · together",
+      "claim": "Grant causal dependence, joint fundamentality and the prior modal pattern without constitution. In each of the two alternatives that meet the basis, one small subject has red and another has warmth. A whole subject also experiences both in each. The proposed intelligible causal account passes the broader explanatory test for a whole subject experiencing both qualities."
+    },
+    {
+      "role": "Answer · together",
+      "claim": "no"
+    },
+    {
+      "role": "Test · apart",
+      "claim": "Keep those grants and the small subjects unchanged. In just the second alternative, the whole lacks the two experiences. Only the separate small subjects have them. The proposed intelligible causal account passes the broader explanatory test for a whole subject experiencing both qualities."
+    },
+    {
+      "role": "Answer · apart",
+      "claim": "no"
+    }
+  ]
+}

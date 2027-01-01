@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbd-77a6-b389-78e4c6b47f10",
+  "title": "Revision · Reflective assurance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243467201008",
+      "locator": "Reply to Gassendi on Meditation II, objection 7, AT VII 359, p. 96",
+      "role": "Raises the possibility of recognizing dreams while asleep.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1794f93506",
+      "locator": "pp. 234–235, including the account of Worsley’s report",
+      "role": "Distinguishes awareness of earlier sleep from insight during a false awakening.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A mistaken affirmation requires genuine commitment. Assess security across the relevant possible occasions."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every genuine judgment in the set of matching scenes affirms wakefulness."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep the old list without content labels."
+    },
+    {
+      "role": "Test · lucid",
+      "claim": "The actual account admits a real waking affirmation and simulated judgments asleep. A rival account adds a serious sleeping judgment with the same apparent fire scene. The sleeper recognizes earlier dreaming and affirms she is still dreaming, without endorsing wakefulness. Genuine affirmation of being awake is protected against these alternatives."
+    },
+    {
+      "role": "Answer · lucid",
+      "claim": "no"
+    },
+    {
+      "role": "Test · previous",
+      "claim": "Keep the actual account, scene and serious mode fixed. In the rival the sleeper recognizes earlier dreaming but genuinely concludes that she has now awakened. Genuine affirmation of being awake is protected against these alternatives."
+    },
+    {
+      "role": "Answer · previous",
+      "claim": "no"
+    }
+  ]
+}

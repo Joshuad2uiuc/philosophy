@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df80-7545-adc3-f80ea138fbe2",
+  "title": "Revision · Unique continuation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d841faf40f",
+      "locator": "pp. 370–375, 378–379 and 393–397",
+      "role": "Contrasts revisable physical principles with a word governed by a single criterion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A literal contrary case must preserve enough of the original use to concern the same subject."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A demonstration confined to an isolated episode within the accepted theory exhausts the tests of literal use."
+    },
+    {
+      "role": "Change",
+      "claim": "Require one uniquely identified rival to overturn exclusion"
+    },
+    {
+      "role": "Test · bachelor",
+      "claim": "A pupil learns the unmarried-man criterion with bachelor. It is the only application criterion. Asking whether a man is unwed repeats the inquiry. No isolated demonstration can secure a married bachelor. Treat the exclusion of a counterexample as a condition of word use."
+    },
+    {
+      "role": "Answer · bachelor",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · energy",
+      "claim": "A pupil learns the classical kinetic energy formula with the term. No isolated experiment will dislodge it. A successful rival theory abandons the formula while preserving a network of other roles for energy. Treat the exclusion of a counterexample as a condition of word use."
+    },
+    {
+      "role": "Answer · energy",
+      "claim": "no"
+    }
+  ]
+}

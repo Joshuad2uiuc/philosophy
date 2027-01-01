@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de92-76a9-9bfa-3950c69a9c99",
+  "title": "Revision · Identity granted",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f789de33d8b0",
+      "locator": "III.843–861 and IV around lines 900–915",
+      "role": "Compares restored atoms with waking after sleep.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f13478da313",
+      "locator": "Discussion of Lucretius, nn. 103–106",
+      "role": "Reports competing readings of personal continuity after reassembly.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cd777900b9",
+      "locator": "p. 193",
+      "role": "Ties loss of identity to interrupted memory.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f13478da313"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ef3b34692d",
+      "locator": "pp. 502–503",
+      "role": "Leaves identity open while denying concern about recurrence.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f13478da313"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Require a credible prospect of pain in the specified episode for a reason to fear that experience for oneself."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A sequence containing a later painful episode need not record the continued life of the subject now considering it."
+    },
+    {
+      "role": "Change",
+      "claim": "Let the very same person return even in the recurrence case. Use numerical identity as the personal condition."
+    },
+    {
+      "role": "Test · waking",
+      "claim": "A reliable forecast records an interval without sensation and a specific painful experience afterward. This is ordinary sleep with the original source of sensation preserved through waking. There is some reason now for personal concern about undergoing the later pain."
+    },
+    {
+      "role": "Answer · waking",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · returning",
+      "claim": "Same reliable report of later pain after an interval. The subject dissolves completely. Only then do the identical atoms reassemble in the same pattern. There is no continuing bearer of the prior experience across the break. There is some reason now for personal concern about undergoing the later pain."
+    },
+    {
+      "role": "Answer · returning",
+      "claim": "yes"
+    }
+  ]
+}

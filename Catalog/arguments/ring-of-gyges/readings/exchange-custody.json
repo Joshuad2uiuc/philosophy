@@ -1,0 +1,65 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfea-7228-8404-bf639698e950",
+  "title": "Custody · Can risk, immediate delivery and immediate safety jointly identify what is due?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 331c–332b, II 359b–361d, IV 442e–444b, IX 591a–e and Shorey n. 230",
+      "role": "Tests withholding a deposit and links the value of correction to the Gorgias.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24277d092ed5",
+      "locator": "478c–479e, pp. 34–35, and 525b–c, pp. 78–79",
+      "role": "Distinguishes avoiding vice, curing it and punishment that only warns others.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4a30bf28d2",
+      "locator": "pp. 147–148 n. 143, consulted in transcription",
+      "role": "Highlights the shift from weapons to a deposit of gold.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean case analysis with an arbitrary classification rule"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "Boolean indicating whether return would harm the friend."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Return now, hold in custody, or appropriate the gold."
+    },
+    {
+      "role": "Vocabulary · label",
+      "claim": "Any predicate on three Booleans."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Delivery is true for return alone. Safety excludes dangerous delivery."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The reconstructed duty requires delivery exactly when there is no danger and always forbids appropriation."
+    },
+    {
+      "role": "Premise",
+      "claim": "Immediate safety concerns only the threatened harm from delivery. The owner has a valid claim once safe."
+    },
+    {
+      "role": "Test",
+      "claim": "No rule using only risk, delivery and immediate safety identifies what is due. Only custody satisfies the proposed rule under danger."
+    }
+  ]
+}

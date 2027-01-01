@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-debb-7070-8ea5-7dcf7110f9dd",
+  "title": "An unrecognizable transition",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1aa9e85b5b",
+      "locator": "§2, pp. 219–221",
+      "role": "Tests whether dismantling a heap reveals the boundary.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When no one can say which grain makes a heap, is the boundary unsettled or simply unknown?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Use thresholds of 999 and 1,001 grains with endpoint 1,002. Choose the second reading as actual. It crosses from 1,000 to 1,001 while the first already counts 1,000 as a heap."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The actual reading has exactly one crossing among all counts. It starts below the specified endpoint, and at least one reading lacks a crossing there."
+    }
+  ]
+}

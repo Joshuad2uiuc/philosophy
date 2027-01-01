@@ -1,0 +1,38 @@
+{
+  "id": "01a2cf57-5703-77e8-825f-62d6b6e0bdc0",
+  "kind": "reading",
+  "title": "Assuming recurrence of Godlike exemplification",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a shorter route through recurrence provide independent support for T3?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Require that wherever someone is Godlike, there is a Godlike bearer at each successor."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use a fixed population and symmetry. Obtain possibility everywhere with A1a, A2 and A3 on a range admitting G and its complement. The equivalence also retains NE and A5."
+    },
+    {
+      "role": "Limit",
+      "claim": "The equivalence shows the cost of the added step on this background. It leaves the justification for recurrence open."
+    }
+  ]
+}

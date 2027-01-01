@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df82-761a-a9ba-d7ce594820d6",
+  "title": "Can Perry’s decision change while every possible world and every possible identity stays open?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed706d4fb11f",
+      "locator": "§XI, p. 533 and transition to §XII, p. 535",
+      "role": "Centered alternatives distinguish changing beliefs about identity from changing probabilities of worlds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Worst-case costs with following priced between a successful and failed inspection. Possibility sets are compared, without assigning probabilities. The initial state must include a possible failure."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, when each world and each identity occurs in some pairing where inspection works. Separate evidence about the world and the identity cannot produce this change. A comparison with a mirror image can do it if every mistaken match is ruled out."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Retaining both lists of possibilities is stronger than Perry’s requirement. When the culprit is already known by name, recognizing oneself removes the other candidates for who one is."
+    }
+  ]
+}

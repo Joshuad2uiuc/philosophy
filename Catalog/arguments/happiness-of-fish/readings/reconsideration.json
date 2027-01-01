@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e014-73f7-a8f9-5ebc1718b00e",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9abf3f6ec8",
+      "locator": "ch. 18 至樂 §5 and parallel in 莊子翼, indexed excerpts",
+      "role": "Contrasting responses to music challenge human projection across species.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9bd6c98a4c",
+      "locator": "Book XVIII §5, closing sentences",
+      "role": "Differences of taste and habitat bear on what signs of ease warrant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d16e25cd4f5",
+      "locator": "§5.4.3.2, Knowing by Analogy",
+      "role": "Develops a defeasible inference to enjoyment from structural parallels.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Credit a public judgment of ease in an appropriate context. Keep felt joy and the general rule distinct."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that an easy-looking motion always displays free activity by these fish."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use a sign of ease only where the available checks exclude withdrawal in the relevant alternatives."
+    },
+    {
+      "role": "Effect",
+      "claim": "Even a reliable law about ease cannot identify an ambiguous dive. A discriminating check restores the bridge inference."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The response model is stipulative. Other motives can invalidate the check."
+    }
+  ]
+}

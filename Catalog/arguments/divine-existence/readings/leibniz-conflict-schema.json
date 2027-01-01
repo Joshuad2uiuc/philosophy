@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-1400-727d-9dc5-47bf93dd1a48",
+  "title": "From excluding conflict to actuality",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "Monadica text 2183, §§13–17, extending the comparison to any number of perfections and including existence",
+      "role": "Extension and conclusion",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "Same draft, §§22–25, definition of perfection and analysis of a possible conflict between A and B",
+      "role": "Formulation of the compatibility argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Whole claims are Lean propositions. This schematic comparison makes the relevant conditional premises explicit.",
+      "role": "Method"
+    },
+    {
+      "claim": "Immediate and demonstrable conflicts are excluded. Two additional implications pass from lack of conflict to possibility and from possibility to actuality.",
+      "role": "Premises"
+    }
+  ]
+}

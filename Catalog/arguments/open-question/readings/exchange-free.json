@@ -1,0 +1,65 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df95-7194-8f12-cf5d049a7866",
+  "title": "Free · Does any finite test express G?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §40",
+      "role": "Bad desires challenge the inference from desire to value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d44ed182812",
+      "locator": "IV.1–4",
+      "role": "Asks what evidence can support the claim that something is an end.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5ec10feafb",
+      "locator": "§2.11, The Proof of Utility",
+      "role": "Reflectively acceptable desires may offer defeasible evidence of value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean cases and finite decision trees."
+    },
+    {
+      "role": "Vocabulary · s : Case",
+      "claim": "A first-order desire D, a desire to desire E and an evaluation G, each Boolean"
+    },
+    {
+      "role": "Vocabulary · q : Test",
+      "claim": "Finite branching questionnaire over D and E"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A test expresses G on a domain iff the answers agree there. A satisfiable condition stays open when both evaluations remain possible under it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Admit every triple."
+    },
+    {
+      "role": "Test",
+      "claim": "The actual test reads D. The proposed desire analysis reads E."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All satisfiable conditions admit opposite verdicts. Neither positive report ensures G."
+    },
+    {
+      "role": "Test",
+      "claim": "Every satisfiable condition remains open. No finite test expresses G."
+    }
+  ]
+}

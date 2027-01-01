@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df72-73cf-a7d7-63ba93c0b234",
+  "title": "Revision · Tour opportunities only",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5c084d4ab6",
+      "locator": "pp. 2–3 and Back to Two Readings and Indeterminacy, formulas 45–46",
+      "role": "The injured pianist and concert tour distinguish present from counterfactual ability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Intelligent use need not await another intelligent performance. Distinguish grasp of a technique from executing it now."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Any suitable occasion for exercising a grasped method belongs to the practical circumstances currently under assessment."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply situated to tour ability for every attribution."
+    },
+    {
+      "role": "Test · adapted",
+      "claim": "For the tour the pianist has mastered the selected preludes using a method suited to his present physical constraints. He has yet to start the tour. The practical attribution entails ability on some suitable occasion under these constraints."
+    },
+    {
+      "role": "Answer · adapted",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · retained",
+      "claim": "The pianist retains practical knowledge of his former fingering of the concerto. His injury precludes that fingering on tour. He knows another technique exists but has never learned it. The retained knowledge entails ability to play the concerto on some suitable occasion under the present constraints."
+    },
+    {
+      "role": "Answer · retained",
+      "claim": "invalid"
+    }
+  ]
+}

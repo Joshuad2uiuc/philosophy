@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6a-75af-8bd5-51c5307ba6e0",
+  "title": "The regress of choosing a rule",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a known rule guides an intelligent action, must the agent first think intelligently about that rule?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "It is false that every intelligent act has an intelligent guide."
+    }
+  ]
+}

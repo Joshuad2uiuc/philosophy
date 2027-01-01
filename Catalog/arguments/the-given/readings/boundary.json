@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de15-7340-8aa6-0f78b26b23f3",
+  "title": "When does a calibrated lamp reading apply to this observation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 10 and following qualification",
+      "role": "Tests the role of available corrective processes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Any index type of perfectly calibrated monitors. The routing alternatives concern one current lamp."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A fresh white trial plus perfect meters warrants the report exactly when every meter that might monitor this lamp shows standard light. Both meters can agree without the observer knowing the wiring. A mixed display needs further evidence."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An empty route set makes the universal test vacuous. The examples retain the actual route. Knowing how to defend a report is represented by excluding relevant errors."
+    }
+  ]
+}

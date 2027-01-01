@@ -1,0 +1,74 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea2-7101-896b-6618b9f17d32",
+  "title": "Separate · Can two objects agree in unary descriptions yet be distinguished by the relation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a01583355f",
+      "locator": "pp. 156–159",
+      "role": "Challenges the use of names or observers to distinguish symmetric spheres.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee778418af3",
+      "locator": "Manuscript pp. 22–23, Black’s spheres",
+      "role": "Defines weak discernibility by a relation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a68b5c25f1",
+      "locator": "§§4–6",
+      "role": "Connects indiscernibility with identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244c917f6140",
+      "locator": "pp. 15–16",
+      "role": "Considers a traveller returning to the original sphere.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e05647fb73",
+      "locator": "p. 251",
+      "role": "Motivates the alternative geometry in Adams’s account.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-244c917f6140"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f3f143d0b5",
+      "locator": "Discussion (E)",
+      "role": "Distinguishes path length from metric separation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order qualitative tests without names or identity. Repeating a variable checks a diagonal."
+    },
+    {
+      "role": "Vocabulary · iron : X → Prop",
+      "claim": "An iron sphere is encountered."
+    },
+    {
+      "role": "Vocabulary · R : X → X → Prop",
+      "claim": "Specified two-mile relation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Unary agreement evaluates every free position at one object."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Weak distinction requires a symmetric primitive relation excluding every self-pair and holding of the pair."
+    },
+    {
+      "role": "Premise",
+      "claim": "Exactly two iron spheres. R holds across the pair and never on the diagonal."
+    },
+    {
+      "role": "Test",
+      "claim": "The two-sphere structure retains unary agreement and weak distinction. The loop admits its own self-edge despite identical reports."
+    }
+  ]
+}

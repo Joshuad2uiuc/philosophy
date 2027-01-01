@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e015-7457-906f-69f1fe8bbe1e",
+  "title": "The enemy as the starting point",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "First Essay, end of §10 and opening of §11",
+      "role": "The enemy image must account for noble restraint among equals.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does an origin in ressentiment establish about the worth of teaching restraint today?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Condemning force produces praise of restraint, while attributing restraint to the enemy also condemns it. An exact reversal would condemn only force."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The lamb both praises and condemns restraint. Its evaluations fail to reverse the earlier ranking exactly."
+    }
+  ]
+}

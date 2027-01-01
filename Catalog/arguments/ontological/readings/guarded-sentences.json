@@ -1,0 +1,50 @@
+{
+  "id": "01a2cf57-5706-740f-a0e8-55019443feba",
+  "kind": "reading",
+  "title": "Conjoining a sentence with a condition on its bearer",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, especially IN1–IN3",
+      "role": "Precedent for restricting properties, closing under negation and intersection, and questioning individual identity predicates",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§3–5, especially notes 21, 22 and 34",
+      "role": "Role of property formation and alternatives to unrestricted comprehension",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55ea986b607a",
+      "locator": "§3, PDF p. 6, discussion of earlier Th. 3",
+      "role": "Earlier cases of treating existence and necessary existence of God as positive properties",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does requiring a property to depend on an individual prevent it from forcing a sentence to be necessary?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Test conjunctions of a sentence with selected predicates, called guards. Compare one guard, a complementary pair, and collections covering the chosen bearers."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Keep the guarded predicates distinct from the original guards. Test all extensions of the initial predicates, allowing the representative and even the occupied region to vary in the directed case."
+    },
+    {
+      "role": "Limit",
+      "claim": "Compatibility of a family of supplied predicates does not guarantee availability of every new conjunction. Earlier divine examples give no general abstraction rule."
+    }
+  ]
+}

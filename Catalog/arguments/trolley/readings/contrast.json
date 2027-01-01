@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8e-7456-a321-4079c7577f9e",
+  "title": "Competing duties to avoid injury",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241f3b11eb67",
+      "locator": "PDF pp. 1–3 and 5–6, cave, steering driver and judge",
+      "role": "Tests which injuries are means and whether a conflict over inflicting injury is unavoidable.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "May a bystander turn a trolley toward one person to save five if the rescue depends on that person stopping it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Turning kills one. Continuing means five killings for the driver and none for the bystander. The switch diverts the trolley without moving a person, so it passes the separate rights test."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The priority rule favors turning onto the siding for the driver. For the bystander it favors neither that switch nor pushing someone from a bridge. The rights test permits the siding switch even without consent."
+    }
+  ]
+}

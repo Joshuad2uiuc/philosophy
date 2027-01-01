@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-80ff-71fe-b469-cf905a8a6c49",
+  "kind": "reading",
+  "title": "Inference from a universal rule",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.7–11, especially articles 9 and 10",
+      "role": "Sensation counts as thought and the thinker already understands the connection with existence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf823c9c29b8",
+      "locator": "Reply 3, AT VII 140–141, argument about the major premise",
+      "role": "Distinguishes particular recognition from syllogistic deduction and explains learning the general rule",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the inference from thinking to existing require an additional domain condition?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Read thinking as an attributed conception, conscious avowal or sensation. The universal rule covers all candidates for being a subject."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Keep the attribution relation independent of existence. A grounded scene requires that each actual thinker exists at that world and time."
+    },
+    {
+      "role": "Limit",
+      "claim": "Logical validity leaves open whether a meditator must first state the universal. Restricting the rule to subjects already known to exist gives no route to a new existence claim."
+    }
+  ]
+}

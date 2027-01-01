@@ -1,0 +1,40 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda0-7077-8254-b3f7afea1534",
+  "title": "Whose ignorance can be known, and does learning a fact alone reveal that it was previously unknown?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a898cfca1cd",
+      "locator": "Author manuscript §3.1 and §5, p. 26, proposition 9 and nn. 10–12",
+      "role": "Distinguishes learning an earlier report from knowing its updated counterpart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "p. 139, theorem 5, quoted in §3.1",
+      "role": "Sets the temporal scope of ignorance.",
+      "access": "indirect",
+      "via": "01a2cf62-dd63-7228-9841-3a898cfca1cd"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ce9c9a58cd",
+      "locator": "§4.6, excerpt from Church’s 1945 referee report",
+      "role": "Reports the restriction to the same person and time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two classical tests with all predicates. The first fixes the group and observer indices, with an exact criterion for a fixed model and a uniform test on two histories. The second keeps the original knowledge relation inside the dated report and cuts links by agreement on the observed fact."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A knower included in the denial cannot know the report. Exclusion allows a two-history example, but equally informed outsiders can still be blocked. Observing a fact reveals prior ignorance under equivalence. With only reflexive, transitive access it can leave open an alternative where the fact was already known."
+    },
+    {
+      "role": "Limitation",
+      "claim": "These criteria leave the intended range of agents, dates, expressible claims and allowable observations open. Neither test replaces intuitionistic negation with failure to know."
+    }
+  ]
+}

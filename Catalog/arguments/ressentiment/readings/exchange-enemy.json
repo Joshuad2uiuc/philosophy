@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e016-73ff-8b49-e5d60a76e532",
+  "title": "Enemy · Does the reactive origin supply an example of voluntary restraint?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicates on historical episodes and traits."
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "history of injury, inability, continued grievance and an image of force"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "force or restraint"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Condemn a trait found in an enemy image tied to an unanswered grievance. Praise the contrary trait."
+    },
+    {
+      "role": "Premise",
+      "claim": "The enemy has only the admired trait of force. An exemplar must have been able to strike."
+    },
+    {
+      "role": "Test",
+      "claim": "The enemy image produces a reversal in this example and supplies no case of able voluntary restraint."
+    }
+  ]
+}

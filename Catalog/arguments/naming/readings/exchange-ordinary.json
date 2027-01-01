@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3b-70c2-8f60-d679ceb69748",
+  "title": "Ordinary · Does a description based on a specified rule track Aristotle?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3f4afdf1ba",
+      "locator": "pp. 170–172",
+      "role": "A disjunction of descriptive conditions offers a rival to single-role identification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical modal language with identity."
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "bearer"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "clues per world and person"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "test on sets of clues"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The description denotes the sole x passing Q in each world. Tracking preserves every sentence test at the root."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every individual is present."
+    },
+    {
+      "role": "Test",
+      "claim": "Unique qualification throughout also suffices."
+    }
+  ]
+}

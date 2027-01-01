@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df31-702d-a682-441b3d5946fa",
+  "title": "Does holding Billy’s miss fixed identify Suzy as a cause of the break?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b63ca79082",
+      "locator": "pp. 82, 86–87, 89–92, and §2.2, pp. 93–99",
+      "role": "Varies the timing of rival throws and defends causal ancestry in countermove cases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "example 3.2, manuscript p. 5",
+      "role": "Holding Billy’s miss fixed distinguishes two throws at an intact bottle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4f3a419cb6",
+      "locator": "§5, examples 5.1 and 5.4",
+      "role": "Questions which interventions the causal model should admit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two throws, two intermediate events, one binary outcome. Each throw can be removed while either or both intermediate variables are held at their actual values. The actual case has both throws and no obstacle."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "It does when the intermediate event is hitting an intact bottle. Using arrival instead preserves the outcome for every ordinary pair of throws but loses this contrast. A stricter check on whether the entire recorded outcome could occur without intervention needs a separate way for Billy to miss."
+    },
+    {
+      "role": "Limitation",
+      "claim": "These interventions test one dependence condition. They do not implement the whole Halpern–Pearl account. The blocker is unrecorded and allowed only in the separate feasibility comparison."
+    }
+  ]
+}

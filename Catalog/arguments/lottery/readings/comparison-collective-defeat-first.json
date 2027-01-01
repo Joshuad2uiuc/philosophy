@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df13-744b-9e4c-e79429c82f8c",
+  "title": "Comparison · Collective defeat first",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d304910a592",
+      "locator": "pp. 249–250 n. 7 and 256–258, figures 1–3 and principle UD",
+      "role": "Contrasts collective defeat with evidence that undermines a rival source.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2f1632221f",
+      "locator": "pp. 383–384, 388–391, figure 8, and §6, pp. 399–400 n. 20",
+      "role": "Compares dependence among forecasts and asks whether they defeat their own newspaper source.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4d41d47da7",
+      "locator": "pp. 205–207",
+      "role": "Distinguishes individual warrants from the rationality of the whole position.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Is the indicated claim warranted after considering conflicting reasons?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Treat the available support for individual conclusions as equally strong. Accept the specified background independently. Follow Pollock by withholding the members of minimal conflicts after excluding a method undermined by a rival explanation. A surviving set can be joined in the simplified examples. The tests grant any stated undermining connection."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Remove the members of minimal conflicts before using explanations resting on disputed claims."
+    },
+    {
+      "role": "Test · ticket",
+      "claim": "Equal initial reasons for every ticket’s loss. Exactly one must win. Accept that ticket 7 loses."
+    },
+    {
+      "role": "Answer · ticket",
+      "claim": "no"
+    },
+    {
+      "role": "Test · group",
+      "claim": "Same evidence and guaranteed draw. Accept the conjunction of every forecast."
+    },
+    {
+      "role": "Answer · group",
+      "claim": "no"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Alongside the same lottery forecasts, an independent report is supported and compatible with every possible winner. Accept the independent report."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · window",
+      "claim": "An apparent green through the window conflicts with white on TV. Equally credible initial methods. The white report explains why the window is unreliable. Accept that the light is green."
+    },
+    {
+      "role": "Answer · window",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tv",
+      "claim": "Same evidence as window. Accept that the light is white."
+    },
+    {
+      "role": "Answer · tv",
+      "claim": "no"
+    },
+    {
+      "role": "Test · symmetric",
+      "claim": "Two equal color reports conflict with no information undermining either method. Accept white."
+    },
+    {
+      "role": "Answer · symmetric",
+      "claim": "no"
+    },
+    {
+      "role": "Test · book",
+      "claim": "The author has separate reasons for each claim. A statistical argument points to some error. Grant Pollock’s further evidence undermining that statistical argument upon acceptance of the claims. Accept all the claims jointly."
+    },
+    {
+      "role": "Answer · book",
+      "claim": "no"
+    },
+    {
+      "role": "Test · erratum",
+      "claim": "An authoritative independent erratum guarantees that at least one of the otherwise equally supported page claims is false. No page is singled out. Every proper subset is still possible. Accept that the first page claim is true."
+    },
+    {
+      "role": "Answer · erratum",
+      "claim": "no"
+    }
+  ]
+}

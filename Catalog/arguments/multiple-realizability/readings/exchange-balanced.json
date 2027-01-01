@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df55-74d1-a652-4406fae1f7ad",
+  "title": "Balanced · Can an exceptional human favor humanity over the genus while the robot favors robots over humanity?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bc53d80a25",
+      "locator": "pp. 219–221",
+      "role": "Tests how a population supplies the relevant role for exceptional individuals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240c4baca9dd",
+      "locator": "pp. 73–75",
+      "role": "The robot comparison tests overlapping criteria for population membership.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6305590d65",
+      "locator": "ch. 8, pp. 146–148",
+      "role": "Questions how to choose among candidate groups containing the same subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Inequalities over natural numbers"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Nat, favor our population"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Nat, favor membership"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Nat, favor typicality"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Nat, favor a natural kind"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assign each population the sum of the weights of its applicable criteria. Ask for strict preference."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For an exceptional human compare a+b+d with genus b+c+d and a special group b+c. For a robot compare b+c with a+d. For a mad Martian compare b+d against a+d and b+c. For an ordinary Martian compare b+c+d with a+d."
+    },
+    {
+      "role": "Premise",
+      "claim": "Membership weighs at most as much as natural kind."
+    },
+    {
+      "role": "Test",
+      "claim": "The incompatible requirements follow under b ≤ d."
+    }
+  ]
+}

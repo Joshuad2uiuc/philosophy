@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deff-74c5-bade-a68fd9094dca",
+  "title": "Revision · Relative conviction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2, 72a25–72b4",
+      "role": "Asks how the credibility of premises compares with that of their contraries.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f06d4ef13a9",
+      "locator": "Book I, lecture 6, final paragraph on 72a38",
+      "role": "Tests whether equal credibility of opposed claims suffices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Allow an available finite defense ending at a primary truth. Ask whether its standing supports this learner's conviction in the face of an opposed starting point."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that independently warranted endpoints settle the comparison for every learner."
+    },
+    {
+      "role": "Change",
+      "claim": "Require a stronger premise than the conclusion with no stronger opposed starting point."
+    },
+    {
+      "role": "Test · secure",
+      "claim": "A single available defense leads to an independently granted basic truth. The learner's conviction in it is 4 against 2 in the conclusion and 1 in the opposing starting point. Only order matters. Count the defense as meeting this comparative demand."
+    },
+    {
+      "role": "Answer · secure",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rival",
+      "claim": "Same granted premise, conclusion, route and first two rankings. The learner now has conviction 5 in an erroneous opposing starting point. Count the defense as meeting this comparative demand."
+    },
+    {
+      "role": "Answer · rival",
+      "claim": "no"
+    }
+  ]
+}

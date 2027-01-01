@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df08-73ff-bcd5-c0b68282a966",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4d26a6c32a",
+      "locator": "pp. 618–619, (A)–(D) and (A′)–(C′)",
+      "role": "Compares appearances of a hand with readings of a fuel gauge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4c1af93ed8",
+      "locator": "pp. 518–519, Gas Gauge Case (1)–(6)",
+      "role": "Contrasts repeated reliance on one gauge with an independent dipstick check.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "For first independent backing, the proof must have a route that does not assume the target claim."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The standing background and any independent backing pertain to just one method of forming the premise."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Track which methods actually support the comparison. A target can supply an indication without underwriting its interpretation."
+    },
+    {
+      "role": "Effect",
+      "claim": "An independently backed dipstick can give the first basis. Repeating the gauge’s own judgments cannot."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The adequacy of agreement and permission to rely on a newly checked source in another check are assumptions."
+    }
+  ]
+}

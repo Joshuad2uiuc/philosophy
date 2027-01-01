@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e018-725e-bdaf-656727423a4f",
+  "title": "Assessment · What if the sufferer has another reason to go on?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison across four separate aims."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · assents",
+      "claim": "acceptance of a general ban when taught"
+    },
+    {
+      "role": "Vocabulary · need",
+      "claim": "persons for whom force is required"
+    },
+    {
+      "role": "Vocabulary · other",
+      "claim": "independent source of meaning"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Preserve each achieved aim and add at least one for a strict gain. A prior source suffices for the purpose aim."
+    },
+    {
+      "role": "Premise",
+      "claim": "Vary the independent source without changing the guard’s protective motive or the burden of the new explanation."
+    },
+    {
+      "role": "Test",
+      "claim": "Purpose is newly achieved precisely with inward attribution, a meaningful answer and no independent source."
+    },
+    {
+      "role": "Test",
+      "claim": "Silence now dominates the burdensome interpretation that only adds purpose. Where the interpretation also gives a distinct benefit of relief, silence need not dominate."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A false exclusive attribution is consistent with gaining meaning in this construction. Factual responsibility is independently assigned."
+    }
+  ]
+}

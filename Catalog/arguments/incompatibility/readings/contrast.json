@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de21-771e-ac4e-c2aa69b2ba20",
+  "title": "Pairs that include conjunctions",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "ch. 5, p. 128 and Appendix 1, pp. 141–142, n. 12 and §1.2",
+      "role": "Introduces conjunction and tests consequence against auxiliary sets.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a list of incompatible pairs preserve every inference when three claims clash only together?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Take sentences to be lists of claims and combine them by concatenating their lists. Both rules mark a set incoherent just when its lists together contain blackberry, red and ripe. The list combining blackberry and red clashes with ripe. Blackberry alone paired with ripe still passes."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The two rules agree on every set of sentences, including infinite sets."
+    }
+  ]
+}

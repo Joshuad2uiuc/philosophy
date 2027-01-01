@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf3-775d-8521-2c40ec105c03",
+  "title": "Could a person be there before walking without already being a mover?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.18–23 and VIII.12",
+      "role": "Tests whether mover and motion can occur apart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "II.22–23, p. 88",
+      "role": "Questions a mover already constituted before the act.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two situations for one person, plus a separate check of participants at a fixed locus."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One person remains through rest and motion. A previous walk still warrants a historical description but cannot supply a second going now. The role and the present act can be distinguished without ever occurring apart."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The dependence of the role on current motion is an interpretation. Co-occurrence supplies no metaphysical account of dependence."
+    }
+  ]
+}

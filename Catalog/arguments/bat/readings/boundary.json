@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4c-76a0-9608-7470611f6f0c",
+  "title": "Can comparisons identify felt positions without a known example?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f10804bb6cb",
+      "locator": "pp. 438–439, 441–442 n. 8, 446 and 449",
+      "role": "Understanding a qualitative ascription may require access to a shareable type of standpoint.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c137ceadfc",
+      "locator": "ch. 5, pp. 78, 98–102 and manuscript pp. 17–18",
+      "role": "Tests the roles of recognition, memory, imagination and traces of experience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b48c4f338c",
+      "locator": "§§4–5.2",
+      "role": "Relations among qualities must convey something about how experiences feel.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c8852e5aa0",
+      "locator": "supplement on the Aufbau, discussion of §§14 and 34",
+      "role": "Their reading of Carnap’s railway example motivates testing structural identification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Exact comparisons on discrete scales with reports for all positions and a separate test of concept possession."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A directed comparison fixes both positions in a two-echo scale. On a scale with a bottom and no top, requiring the chart to cover every position rules out shifts. An unbounded line still admits shifts. Structural identification can coexist with the standpoint barrier."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The felt comparisons are assumed given. Nothing shows an observer can extract them from physical delays alone."
+    }
+  ]
+}

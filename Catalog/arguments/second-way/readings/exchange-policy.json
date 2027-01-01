@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb3-7087-8042-63dc0bb058e6",
+  "title": "Policy · One director over productive agents.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 11 a. 3, third argument, q. 103 aa. 3 and 6, q. 105 aa. 5–6",
+      "role": "Distinguishes a governor’s direction from the contribution of secondary causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a90a97f118b",
+      "locator": "§4.1",
+      "role": "Considers several cooperating designers under a single leader.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of feasible functions."
+    },
+    {
+      "role": "Vocabulary · u : N → N",
+      "claim": "Assignment of a director to each agent."
+    },
+    {
+      "role": "Vocabulary · better : (N → N) → (N → N) → Prop",
+      "claim": "Strict preference between assignments."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Best means feasible with no superior feasible alternative."
+    },
+    {
+      "role": "Meaning",
+      "claim": "One director means constant on agents having outputs."
+    },
+    {
+      "role": "Premise",
+      "claim": "A best assignment is chosen."
+    },
+    {
+      "role": "Premise",
+      "claim": "A single director is feasible and every such feasible assignment beats every divided feasible assignment."
+    },
+    {
+      "role": "Test",
+      "claim": "One director suffices for every input pair."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The identity assignment then qualifies. Even one best director can leave two firsts."
+    }
+  ]
+}

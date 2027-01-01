@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df21-70f0-a20c-61109e47b617",
+  "title": "Testing a whole optical system",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2420487e9c48",
+      "locator": "II.vi §§II–III, pp. 306–311, and §X",
+      "role": "Foucault’s comparison tests an optical system and leaves room for alternative repairs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When does a failed prediction rule out a theory if its supporting assumptions can change?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No single allowed choice of auxiliary assumptions lets the theory match all the recorded outcomes if and only if every allowed choice yields a wrong prediction on at least one of the tests. The test that exposes the mismatch may vary with the choice."
+    }
+  ]
+}

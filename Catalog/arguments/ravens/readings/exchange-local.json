@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1c-7719-9aaa-498877ec2129",
+  "title": "Local · Which of the four complete descriptions count as confirming instances?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicate logic with a test of each individual under equivalent presentations."
+    },
+    {
+      "role": "Vocabulary · C : Test Item",
+      "claim": "An individual verdict given antecedent and consequent."
+    },
+    {
+      "role": "Vocabulary · bird, black : Item → Prop",
+      "claim": "Ravenhood and blackness on the four descriptions."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Treat hypotheses as equivalent for the local test when their conditionals agree at every individual."
+    },
+    {
+      "role": "Premise",
+      "claim": "Accept positive instances, transfer the verdict across equivalent formulations and reject violations."
+    },
+    {
+      "role": "Test",
+      "claim": "Both nonravens and the black raven pass. The pale raven fails."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd8d-7286-ac0b-6d269689bc32",
+  "title": "Comparison · Challenge to weak fixity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d20ebcdbc03",
+      "locator": "Accepted manuscript pp. 4–10, especially p. 7 and nn. 12–20",
+      "role": "Combines weak and strong fixity in one transfer argument.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d23d61dc7f",
+      "locator": "Manuscript pp. 9–13 and 25–27",
+      "role": "Uses Fred’s breakfast to test fixity of Humean laws.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Contingency does not by itself put it within someone’s power to act so that the actual laws would be false."
+    },
+    {
+      "role": "Standard",
+      "claim": "An action can render the actual law statement false if the agent has at least one presently available way of acting all of whose results falsify that statement. Assume the remote past fixed and the actual laws and past jointly sufficient for all actual truths. No means that the inference need not hold."
+    },
+    {
+      "role": "Assumption",
+      "claim": "One presently available act guarantees falsity in every outcome."
+    },
+    {
+      "role": "Test · locked",
+      "claim": "Only one act is available and all its results preserve the actual laws. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · locked",
+      "claim": "no"
+    },
+    {
+      "role": "Test · contingent",
+      "claim": "The sole act is eating toast. It allows both the actual history and a history with different laws. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · contingent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · skip",
+      "claim": "Fred has an available action guaranteeing a different breakfast from his actual toast. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · skip",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · chance",
+      "claim": "Either of two actions can result in toast under the actual laws or in skipping under different laws. Each leaves both results open. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · chance",
+      "claim": "no"
+    },
+    {
+      "role": "Test · meal",
+      "claim": "A guaranteed difference in laws is available. Every available action still guarantees toast. A different breakfast can be secured."
+    },
+    {
+      "role": "Answer · meal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · need",
+      "claim": "Skipping requires a favorable condition which did not obtain. Toast is the only remaining act and preserves the actual laws. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · need",
+      "claim": "no"
+    },
+    {
+      "role": "Test · given",
+      "claim": "The required condition did obtain and enables a way to guarantee skipping. An act could render the actual statement of laws false."
+    },
+    {
+      "role": "Answer · given",
+      "claim": "yes"
+    }
+  ]
+}

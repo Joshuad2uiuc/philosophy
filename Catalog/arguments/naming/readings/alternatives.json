@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3b-70c2-8f60-d66cf7c4a018",
+  "title": "Does distinguishing each person locally let modal tests detect a change of teacher?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A two-person, three-world model with universal access, constant existence and no direct identity test in the restricted language."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Even a locally separating predicate can miss the change if it switches bearers across interchangeable worlds. A stable identifying property detects it."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The stable predicate acts like a name. The model supplies no independent reason for an ordinary vocabulary to contain it."
+    }
+  ]
+}

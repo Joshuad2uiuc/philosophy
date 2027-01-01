@@ -1,0 +1,93 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7d-779d-aaf0-a083d20792d1",
+  "title": "Restricted · Every permitted shift from the premises ends in O.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.1.1.26–27 (SBN 468–470), 3.1.2.3–4, 3.2.5.10–13, 3.3.1.15–21",
+      "role": "Demands an account of normative transitions and considers sentiment and promising.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b5616fa018",
+      "locator": "§4, theorem 2, p. 614 and §5.5, p. 627. Manuscript §1.1, DM2 and DM7",
+      "role": "Tests variation across moral standards and exceptions involving inability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d372d2efa8e",
+      "locator": "pp. 44–48, (1)–(5), pp. 50–52, 56",
+      "role": "Moves from promising within an institution to an obligation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f01b2b8fc45",
+      "locator": "pp. 124–125, (1a″)–(5″)",
+      "role": "Questions whether descriptions of usage warrant more than reported obligation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Compare cases with the same episode and R at both ends."
+    },
+    {
+      "role": "Vocabulary · s : Episode",
+      "claim": "Public act, convention, public seriousness, private plan, release and urgent rescue"
+    },
+    {
+      "role": "Vocabulary · F, E : Episode → Prop",
+      "claim": "Formation and absence of both defeaters"
+    },
+    {
+      "role": "Vocabulary · I : Episode → Prop",
+      "claim": "Due by this practice"
+    },
+    {
+      "role": "Vocabulary · S : Choice → Prop",
+      "claim": "Nonempty ideal options among cash, transfer, hold"
+    },
+    {
+      "role": "Vocabulary · O : Prop",
+      "claim": "Every ideal option pays"
+    },
+    {
+      "role": "Vocabulary · v : Choice → Nat",
+      "claim": "Score by a standard"
+    },
+    {
+      "role": "Vocabulary · R : Prop",
+      "claim": "If I, some payment scores above hold"
+    },
+    {
+      "role": "Meaning",
+      "claim": "F iff words, convention and public seriousness obtain. E iff neither release nor urgent rescue occurs."
+    },
+    {
+      "role": "Meaning",
+      "claim": "In the concrete practice I iff F and E."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every ideal option maximizes v. The converse is open."
+    },
+    {
+      "role": "Meaning",
+      "claim": "R iff I → ∃ payment a with v(hold) < v(a)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Admissible shifts require R at both ends."
+    },
+    {
+      "role": "Premise",
+      "claim": "F and E at the source."
+    },
+    {
+      "role": "Test",
+      "claim": "At fixed history a free shift can lose R. Restricted changes secure payment from F and E but allow variation after release. Cash need not be required."
+    }
+  ]
+}

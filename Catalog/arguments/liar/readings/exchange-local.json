@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de29-76b3-b5e9-6380a32e0fab",
+  "title": "Local · Every derived claim is supported in each model where the premises are supported.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§5.5 Fact 3, §§7.3–7.4 and 8.3, pp. 80, 97–98, 112–113",
+      "role": "Tests material detachment and rational rejectability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bf268ccd3a",
+      "locator": "pp. 4–5",
+      "role": "Challenges moving from denial to assertion of a negation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "LP models give each named sentence one or both signs and respect its defining formula. Proofs use the archived calculus without detachment, closure under its derived inferences, conditional introduction and permission to drop a disjunct."
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "list of assumptions"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "formula with named truth atoms"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "target formula"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "relation between assumption lists and disjuncts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "m(A,B) is ¬A ∨ B"
+    },
+    {
+      "role": "Vocabulary · yes",
+      "claim": "positive LP support, compatible with negative support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Given G ⊢ X ∨ B and R(G,X), infer G ⊢ B."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Negation exchanges signs. Disjunction has positive support if either disjunct does."
+    },
+    {
+      "role": "Premise",
+      "claim": "R(G,X) requires X to lack support whenever G is supported in the models under consideration."
+    },
+    {
+      "role": "Test",
+      "claim": "A permission for ¬A and m(A,B) suffice."
+    },
+    {
+      "role": "Test",
+      "claim": "Conditional introduction uses completeness of signs. Dropping a disjunct uses its exclusion under the active premises."
+    },
+    {
+      "role": "Test",
+      "claim": "The glut survives. Rejection of the Liar’s negation cannot be certified globally."
+    },
+    {
+      "role": "Test",
+      "claim": "Safe permission bars the false theorem while the unguarded calculus proves every target."
+    },
+    {
+      "role": "Test",
+      "claim": "The clue rules out the glut case. Using A alone instead leaves the inference underivable."
+    },
+    {
+      "role": "Test",
+      "claim": "The premises are jointly supported. The base derivation invariant bars the target before permission is added."
+    }
+  ]
+}

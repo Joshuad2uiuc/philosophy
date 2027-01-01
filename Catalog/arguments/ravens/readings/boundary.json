@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1c-7719-9aaa-497fc7655cc2",
+  "title": "Can seeing only blackness support the claim that everything is black while undermining the claim that every raven is black?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Reports range over four combinations of ravenhood and color. In each comparison a world and then one position are sampled uniformly. Universal claims are evaluated on every position."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. In three equally likely worlds the first probability rises from 1/3 to 1/2 and the second falls from 2/3 to 3/5. Blackness still guarantees that the observed object conforms. The failure concerns passing support to a logical consequence."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The constructed backgrounds test unrestricted probabilistic transfer. They leave open Hempel’s proposal to set collateral information aside."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9a-70b2-ac2d-3e3bad34986a",
+  "title": "Does an unsurpassable candidate have to be the only one?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "II, the painter and reductio",
+      "role": "Distinguishes understanding the description from conceiving its object as actual.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44acd7a8a5b0",
+      "locator": "Gaunilo §§2–6 and Reply III, V, VIII–IX",
+      "role": "Presses the lost island comparison and distinguishes actual rivals from conceivable ones.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Comparison of eligible candidates under a transitive weak ranking, with strict greatness given by its asymmetric part."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two distinct actual candidates can both be unsurpassable. Even a common weak upper bound for every pair can leave them tied for first."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Antisymmetry yields identity of equally ranked bearers, but the argument has yet to justify that assumption."
+    }
+  ]
+}

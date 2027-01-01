@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb0-73db-a7fa-d803b1fdd748",
+  "title": "Preserve · Does one perspective admit a recognized whole count and exclude another complete perspective?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational consequence over possible acts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Subject → Act → UnitPosition → Prop, availability in a possible combination"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "Same type as m, acknowledgment of the indicated addition"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "UnitPosition → Bool, indicates which additions belonged to the count"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Joint means one possible act covers all positions. Exclusive means no position has two subjects."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Fusion combines two acts for the same subject while retaining the union of what they cover."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Count only positions with m and v in the same act as certified."
+    },
+    {
+      "role": "Premise",
+      "claim": "There are finitely many positions. Each is available. Shared acts connect the positions, and ownership is exclusive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every position can be certified. Fusion preserves certified positions."
+    },
+    {
+      "role": "Test",
+      "claim": "Finite coverage yields a recognized act. Exclusive ownership fixes the perspective."
+    },
+    {
+      "role": "Test",
+      "claim": "Certifying every unit in each act works. Losing one distinct unit per act still permits each separate certificate."
+    }
+  ]
+}

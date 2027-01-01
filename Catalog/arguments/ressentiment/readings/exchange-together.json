@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e016-73ff-8b49-e5dc5d466b52",
+  "title": "Together · When can the package have opposite effects on protection?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on recipients and motives."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · assents",
+      "claim": "acceptance of a general ban when taught"
+    },
+    {
+      "role": "Vocabulary · need",
+      "claim": "persons for whom force is required"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Treat susceptibility to the priest without a defensive motive as effective acceptance in the old strike rule. Improvement requires a gain in correct conduct with no losses."
+    },
+    {
+      "role": "Premise",
+      "claim": "Deliver the priest’s interpretation with the praise of restraint. Allow different assignments of the need for protection."
+    },
+    {
+      "role": "Test",
+      "claim": "The rules predict the same strikes when trust without defense fills the acceptance role."
+    },
+    {
+      "role": "Test",
+      "claim": "The translation preserves both strict comparisons with silence."
+    },
+    {
+      "role": "Test",
+      "claim": "Both verdicts are possible exactly when an able recipient changes target without a defense motive."
+    }
+  ]
+}

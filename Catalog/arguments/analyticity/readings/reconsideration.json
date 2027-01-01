@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df81-71a4-b4f4-70638fbfeb75",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d841faf40f",
+      "locator": "pp. 370–375, 378–379 and 393–397",
+      "role": "Contrasts revisable physical principles with a word governed by a single criterion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A literal contrary case must preserve enough of the original use to concern the same subject."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A demonstration confined to an isolated episode within the accepted theory exhausts the tests of literal use."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Assess whether the other independently retained roles support a contrary continuation under a successful theory."
+    },
+    {
+      "role": "Effect",
+      "claim": "Immunity to an isolated demonstration can persist even when a change of theory overturns the old equation."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The retained roles and success of the rival are supplied. Disagreement among continuations can leave the verdict open."
+    }
+  ]
+}

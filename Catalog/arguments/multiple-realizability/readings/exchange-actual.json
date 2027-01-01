@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df53-7307-88c5-c9f2358db380",
+  "title": "Actual · Is the role occupant the alarm in the current organization, and does one physical atom cover both ordinary cases?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bc53d80a25",
+      "locator": "pp. 219–221",
+      "role": "Tests how a population supplies the relevant role for exceptional individuals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240c4baca9dd",
+      "locator": "pp. 73–75",
+      "role": "The robot comparison tests overlapping criteria for population membership.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6305590d65",
+      "locator": "ch. 8, pp. 146–148",
+      "role": "Questions how to choose among candidate groups containing the same subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite case analysis of transitions and extensional predicates"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Member, lineage plus current Physical state"
+    },
+    {
+      "role": "Vocabulary · fixed",
+      "claim": "Member → Bool, wire setting"
+    },
+    {
+      "role": "Vocabulary · current",
+      "claim": "Member → Design, current organization"
+    },
+    {
+      "role": "Vocabulary · body",
+      "claim": "Member → Design, lineage design"
+    },
+    {
+      "role": "Vocabulary · occupies",
+      "claim": "Design → Bool → Prop, setting matches damage and prompts unopposed withdrawal"
+    },
+    {
+      "role": "Vocabulary · byGroup",
+      "claim": "(Member → Design) → Member → Prop, the observed wire occupies the role for the designated type"
+    },
+    {
+      "role": "Vocabulary · kind",
+      "claim": "Assignment and member → Design × Bool, designated type and current wire"
+    },
+    {
+      "role": "Meaning",
+      "claim": "On cues without urgency or warning, the candidate setting occurs after update exactly for damage and suffices for withdrawal at rest with either memory value."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A local correlate classifies by a wire value within each assigned design. One global atom would need a single design and wire for every positive case and no negative cases."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two ordinary members have opposite settings and matching roles. A third member has mammal lineage but the opposite organization with wire on."
+    },
+    {
+      "role": "Test",
+      "claim": "True fits the mammal and false the mollusc."
+    },
+    {
+      "role": "Test",
+      "claim": "The equivalence holds for every member."
+    },
+    {
+      "role": "Test",
+      "claim": "The test works for any assignment preserving their respective designs."
+    }
+  ]
+}

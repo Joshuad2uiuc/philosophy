@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de94-7686-a675-a005838de9e1",
+  "title": "If every original part goes to just one successor, does that identify one continuing chariot?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.1, successive watches of the lamp",
+      "role": "Tests continuity through change.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.6, field and village fires",
+      "role": "Traces responsibility through causal succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d497546b27c",
+      "locator": "§2, pp. 94–95",
+      "role": "Uses fire and fuel to explain dependence without eliminating the person.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two complete chariots with eight roles each. A stipulated handoff assigns each original part to one side and supplies a fresh counterpart on the other."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Both successors can receive actual parts without sharing a token and both can support true journey reports. Giving priority to the axle selects one successor, and giving priority to the pole selects the other. A selector treating the paired roles interchangeably while respecting the names of the two sides cannot choose uniquely."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The split is an invented comparison. Actual testimony does not license exchanging the functions of an axle and a pole. The formal identities are additional assignments, with no claim that personal identity works this way."
+    }
+  ]
+}

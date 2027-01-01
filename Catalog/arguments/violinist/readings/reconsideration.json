@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de65-76b0-9bcc-f12c2ef9d867",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§2, Smith’s coat",
+      "role": "Tests duties of a third party charged with securing rights.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Needs and feasible ways to help matter. A duty to secure an outcome and a claim on a particular person's service are separate questions."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The person who controls aid need not own the resource or be the sole potential helper. No helper created the danger or personally promised aid."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "An agent charged with securing this right must ensure recovery. The job can be discharged through an effective transfer."
+    },
+    {
+      "role": "Effect",
+      "claim": "An available but inactive second person leaves the officer’s task outstanding. The bystander does not inherit it from the owner’s title."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The old support plans represent effort to recover one resource. The comparison does not decide actual legal questions or the ethics of using particular means."
+    }
+  ]
+}

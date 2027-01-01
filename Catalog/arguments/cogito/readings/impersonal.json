@@ -1,0 +1,50 @@
+{
+  "id": "01a2cf5c-8104-731a-91d2-73b0d9b6dcdf",
+  "kind": "reading",
+  "title": "Someone thinks and I think",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8b0fd45183",
+      "locator": "Abstract and opening discussion, p. 336",
+      "role": "Interpretive caution concerning Lichtenberg’s impersonal reformulation and criticism of the substantial self",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8ca06ba7cb",
+      "locator": "pp. 520–521, two gods example",
+      "role": "Analogy for the gap between identifying a world and locating oneself in it",
+      "access": "indirect",
+      "via": "01a2cf5c-80ff-71fe-b469-cf8d720a97f6"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8d720a97f6",
+      "locator": "Lecture 6, item (8), PDF p. 4",
+      "role": "Quotation and analysis of Lewis’s example",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the bare occurrence of thought establish the existence of this subject?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Vary the candidate denoted by the first person while retaining the same world and episode. Ask separately whether the episode has an agent and whether the center is that agent."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "For the positive existential conclusion require an attribution and the general thinker rule. A present conception serves as the model of doubt."
+    },
+    {
+      "role": "Limit",
+      "claim": "Varying the center is a test of the weakened evidence. Whether genuine doubt could leave the doubter’s identity open is disputed."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbd-77a6-b389-78e2cd3bbaff",
+  "title": "Comparison · Rational acts",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation I, AT VII 18–20, pp. 1–2 and Meditation VI, AT VII 89–90",
+      "role": "Opposes fireside certainty to dreaming and tests coherence with waking life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f00192d406",
+      "locator": "Oxford outline §§9–13, p. 2",
+      "role": "Tests the status of a genuine affirmation of waking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79f2f68b4c3",
+      "locator": "§1, discussion of prior knowledge and Williams",
+      "role": "Challenges reliance on a theory of dreaming without reflective assurance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "An unanswerable challenge from a dream undermines the reflective assurance sought in Meditation I."
+    },
+    {
+      "role": "Standard",
+      "claim": "A claim is settled for the inquirer only when it holds throughout the possibilities the available evidence leaves open, including admissible accounts of what occurs in dreams. In a test of genuine affirmation restrict to possibilities with actual affirmation. No indicates that the inference may fail."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Limit the reflective test to deliberate judgments even when confused beliefs are possible."
+    },
+    {
+      "role": "Test · record",
+      "claim": "A genuine waking judgment by the fire. A matching fireless dream contains equally convincing appearances of the checks, including an apparent judgment of the fire. The apparent checks alone settle that the inquirer is by the fire."
+    },
+    {
+      "role": "Answer · record",
+      "claim": "no"
+    },
+    {
+      "role": "Test · seem",
+      "claim": "Apparent checks match while the inquirer dreams only of judging. There is a genuine false affirmation of wakefulness."
+    },
+    {
+      "role": "Answer · seem",
+      "claim": "no"
+    },
+    {
+      "role": "Test · strong",
+      "claim": "Genuine attempts to judge occur asleep, including one falsely affirming wakefulness under the very same apparent checks. A matching dream defeats security against falsely affirming that one is awake."
+    },
+    {
+      "role": "Answer · strong",
+      "claim": "no"
+    },
+    {
+      "role": "Test · known",
+      "claim": "The inquirer can exclude genuine affirmations in every dreaming case. Genuinely affirming wakefulness cannot be mistaken on that ground."
+    },
+    {
+      "role": "Answer · known",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · hidden",
+      "claim": "Dream judgments in fact are merely imagined. Reflection leaves open the rival account in strong. The inquirer has the required assurance that a genuine affirmation of wakefulness is immune to error."
+    },
+    {
+      "role": "Answer · hidden",
+      "claim": "no"
+    },
+    {
+      "role": "Test · alone",
+      "claim": "The inquirer can exclude genuine dream affirmations. A waking illusion without fire matches an actual affirmation of the fire. Genuinely affirming the fire is equally secure."
+    },
+    {
+      "role": "Answer · alone",
+      "claim": "no"
+    },
+    {
+      "role": "Test · near",
+      "claim": "A sleeper is at a real fire. In every matching case a fire is present. The truth of the fireside judgment survives this dream test."
+    },
+    {
+      "role": "Answer · near",
+      "claim": "yes"
+    }
+  ]
+}

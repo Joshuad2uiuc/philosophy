@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd90-73bb-b89f-e23add522828",
+  "title": "Choosing by lot",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does an infinite reward give me a reason to commit outright instead of letting a coin decide?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Take a prior of one quarter and a fair coin to decide whether to wager. The chance of infinite gain is one eighth. The independent draw makes the strategy as good as outright commitment."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The strategy with chance q ties outright commitment and maximizes expected utility. Maximization does not require commitment with probability one."
+    }
+  ]
+}

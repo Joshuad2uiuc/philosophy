@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df46-74cf-9c42-9b60406e6c86",
+  "title": "If every judge scores equally in the two imitation games, could a judge still tell which game is being played?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef7e36f6ef8",
+      "locator": "§1, pp. 542–545",
+      "role": "Distinguishes direct identification from comparing a machine with a human imitator.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite binary trials and adaptive judges. For equal batch sizes ordinary parity fixes the difference between role frequencies on each transcript. The first comparison allows different response rules. With a shared response rule, ties under both scores recover those frequencies separately."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Swapping two players’ wires gives games with identical role scores for every judge. One question identifies the role in five of eight trials in each game. Two questions identify the game in twelve of sixteen trials. Doubling credit for one role exposes the hidden difference."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The two scores use the same answers and judges. Neither the second scoring rule nor agreement across every strategy is a requirement Turing stated."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbe-762b-9b8c-973e7376e7b8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243467201008",
+      "locator": "Reply to Gassendi on Meditation II, objection 7, AT VII 359, p. 96",
+      "role": "Raises the possibility of recognizing dreams while asleep.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1794f93506",
+      "locator": "pp. 234–235, including the account of Worsley’s report",
+      "role": "Distinguishes awareness of earlier sleep from insight during a false awakening.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A mistaken affirmation requires genuine commitment. Assess security across the relevant possible occasions."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every genuine judgment in the set of matching scenes affirms wakefulness."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Restrict the reflective comparison to affirmations of the proposition at issue."
+    },
+    {
+      "role": "Effect",
+      "claim": "Recognizing the current dream differs from recognizing a previous dream while falsely judging oneself awake."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The safety of an affirmation does not entail its occurrence. The content labels require independent grounds."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfef-7055-ac63-f4fd69ba451b",
+  "title": "Wealth · Can equal amounts be distinguished by a question about their owner?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628, especially A599/B627",
+      "role": "The hundred thalers distinguish conceptual content from possession in a particular fortune.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural-number addition and comparison separate the amount from affordability."
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "initial holdings"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "amount specified, 100 for either status"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "index marking possession or its absence"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "purchase price"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Holdings equal b+100 with possession and b otherwise. A purchase is affordable iff c does not exceed holdings."
+    },
+    {
+      "role": "Premise",
+      "claim": "Start both cases from b."
+    },
+    {
+      "role": "Premise",
+      "claim": "Count only the additional 100."
+    },
+    {
+      "role": "Test",
+      "claim": "For each initial fortune at least one cost distinguishes. Affordability cannot be computed from the isolated amount and price alone."
+    },
+    {
+      "role": "Test",
+      "claim": "The precise separating range is b < c ≤ b+100."
+    },
+    {
+      "role": "Test",
+      "claim": "A purchase costing 100 is affordable both with 200 and 300."
+    }
+  ]
+}

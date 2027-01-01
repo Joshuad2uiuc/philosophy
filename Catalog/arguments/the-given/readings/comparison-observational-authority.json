@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de17-7697-b2ce-35323e6dd653",
+  "title": "Comparison · Observational authority",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "III §§14–17, especially §16",
+      "role": "Distinguishes experiential content from its endorsement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d35b47620fc",
+      "locator": "pp. 225–227, 229",
+      "role": "Questions whether reliable classification alone accounts for perceptual knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244a96f74c82",
+      "locator": "Manuscript pp. 13–16",
+      "role": "The trained classifier motivates knowledge without matching experiential content.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Can one now ascribe perceptual knowledge of the feature in that episode?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Treat the target as seeing or otherwise perceiving that the feature was present. Require general recognition of the method’s authority, a correct immediate presentation of this content that figures in its warrant, and an adequate basis now for endorsing it. A yes can be retrospective. It does not imply an assertion at the original time."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Warranted endorsement now of the correct direct response of a reliable, informed subject."
+    },
+    {
+      "role": "Test · green",
+      "claim": "The observer understands the reliable connection. A green object looks green in verified daylight. The visual presentation warrants the immediate, endorsed report. Ascribe perceptual knowledge of green."
+    },
+    {
+      "role": "Answer · green",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · meter",
+      "claim": "The same appearance elicits a correct assertion, but the speaker has no understanding of when the response is reliable. Ascribe perceptual knowledge of green."
+    },
+    {
+      "role": "Answer · meter",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tie",
+      "claim": "The blue tie looks green. John remembers what he was told and concludes it is blue solely on that basis. Ascribe perceptual knowledge of blue on this occasion."
+    },
+    {
+      "role": "Answer · tie",
+      "claim": "no"
+    },
+    {
+      "role": "Test · wait",
+      "claim": "A green tie in fact looks green in good light. The observer knows the general connection but has unresolved grounds to doubt the light, and withholds assent. Endorse a claim that he saw the tie was green on this evidence."
+    },
+    {
+      "role": "Answer · wait",
+      "claim": "no"
+    },
+    {
+      "role": "Test · later",
+      "claim": "The doubts about the same experience are cleared by checking the earlier lighting. The claim presented then can now be endorsed on that basis. Ascribe seeing green retrospectively."
+    },
+    {
+      "role": "Answer · later",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · chick",
+      "claim": "A trained classifier knows his reliability and reports the sex directly and correctly. No experience presents the chick as male. Ascribe perceptual knowledge that it is male."
+    },
+    {
+      "role": "Answer · chick",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · paired",
+      "claim": "The classifier has a coincident matching visual presentation. His accepted response depends solely on an independent blind skill with known reliability. Ascribe perceptual knowledge of sex through this response."
+    },
+    {
+      "role": "Answer · paired",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · grounded",
+      "claim": "The classifier instead responds on the strength of an accurate matching presentation and recognizes reliability in these conditions. Ascribe perceptual knowledge through this response."
+    },
+    {
+      "role": "Answer · grounded",
+      "claim": "yes"
+    }
+  ]
+}

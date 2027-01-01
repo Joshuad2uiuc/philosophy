@@ -1,0 +1,57 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de55-77b7-be77-a321a8b4ee9f",
+  "title": "Revision · Best effort",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cefad2f105",
+      "locator": "pp. 11–13, Biff and Joe",
+      "role": "Reports Widerker and McKenna on derivative and mixed responsibility and asks whether later blame has independent grounds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c8f5da3b57",
+      "locator": "p. 173 as quoted by Pereboom p. 12",
+      "role": "Attributes culpability to a prior omission.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93cefad2f105"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ac72481fbb",
+      "locator": "Mixed case discussed by Pereboom p. 13",
+      "role": "Allows a prior source of blame alongside a direct one.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93cefad2f105"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "For a counterexample about direct blame for a decision retain an actual basis of blame and the lack of a morally qualifying route at that decision."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the local assumption that every attribution of blame supplied to the model is already direct."
+    },
+    {
+      "role": "Change",
+      "claim": "Pass the same broad attribution to the old attempt rule."
+    },
+    {
+      "role": "Test · retained",
+      "claim": "A culpable earlier choice had an understood innocent alternative and foreseeably contributed to the later wrong. Deliberative competence remains intact. Grant the usual grounds for blaming the later deliberate exercise of it. The controller stays silent. Only an involuntary blush could trigger takeover. The later decision supplies a counterexample to requiring an alternative for direct blame at that time."
+    },
+    {
+      "role": "Answer · retained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · disabled",
+      "claim": "Same earlier fault, foresight, actual later wrongful intention, idle controller and blush. This agent knowingly disabled a necessary deliberative capacity before forming that intention. Grant blame traceable to the earlier choice. The later decision supplies a counterexample to requiring an alternative for direct blame at that time."
+    },
+    {
+      "role": "Answer · disabled",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde4-75c9-a5f9-105afba25645",
+  "title": "Revision · Judgments",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79a5598e627",
+      "locator": "pp. 238–240, thesis (20) and the case of Peter",
+      "role": "Asks whether a phenomenal truth can also be known physiologically.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the full inventory and a gain in judgment about another subject. Test whether an earlier entry presents the same fact."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the assumption that the truth set of an entry settles what property it attributes."
+    },
+    {
+      "role": "Change",
+      "claim": "Require the new judgment itself in the course."
+    },
+    {
+      "role": "Test · concomitant",
+      "claim": "The mastered course lists only the occurrence in Peter of a physiological process distinct from his color impression. On the admitted possibilities the process occurs exactly when he has this impression. Marianna newly learns the phenomenal judgment. Conclude that the listed facts omit a fact if facts retain their bearer and property."
+    },
+    {
+      "role": "Answer · concomitant",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · type",
+      "claim": "Hold the possible profiles and the gain of judgment fixed. Grant the identity theorist that the physiological type recorded for Peter is the very type of impression appearing in the new judgment. Conclude that the listed facts omit a fact on the same account."
+    },
+    {
+      "role": "Answer · type",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa6-7176-93dd-d9e903209611",
+  "title": "Choice · Does a preference for personal action identify personal benefit?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 3, pp. 42–45, especially pp. 43–44",
+      "role": "Actual authorship, character and contact with reality motivate refusal despite simulated success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f6850539d4",
+      "locator": "pp. 48–51, fig. 2 and §3, p. 56 n. 5",
+      "role": "Attachment to a familiar life complicates comparisons across differently framed choices.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d035be2ac4",
+      "locator": "§IV, pp. 835–837 and n. 3",
+      "role": "Black’s unused intervention tests whether agency needs an available alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite cases. Compare integer scores with a reflexive, transitive ordering."
+    },
+    {
+      "role": "Vocabulary · s : Setting",
+      "claim": "Free action, standby intervention, delegation or fixed publication"
+    },
+    {
+      "role": "Vocabulary · b,w : Bool",
+      "claim": "Prediction of approval and actual will"
+    },
+    {
+      "role": "Vocabulary · O,V : Prop",
+      "claim": "Own willing performance in the actual case, possible refusal with no publication"
+    },
+    {
+      "role": "Vocabulary · d,c,j : Int",
+      "claim": "Value of direct execution, value of veto, interaction"
+    },
+    {
+      "role": "Meaning",
+      "claim": "At b=w=true everyone publishes. Free action follows will. Standby forces publication on a negative signal and otherwise leaves the act alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Delegation follows the will through a machine. Fixed publication always intervenes."
+    },
+    {
+      "role": "Meaning",
+      "claim": "O requires approval without takeover. V requires an admitted negative will that stops publication."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Refusal model adds a nonnegative default bonus. Promise model adds a point for fulfillment to zero welfare."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the accurate settings. The promise concerns either the result or personal action."
+    },
+    {
+      "role": "Test",
+      "claim": "A sufficiently large bonus accommodates both refusals. Leaving fixed for standby despite its bonus implies positive direct weight."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All personal welfare scores tie. Requiring personal performance reproduces the direct score. A result promise preserves the ties."
+    }
+  ]
+}

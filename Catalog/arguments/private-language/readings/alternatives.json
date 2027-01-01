@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd2-75ec-a816-10221b24616c",
+  "title": "Can successful pressure reports rule out systematic misidentification?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef617ac7a89",
+      "locator": "§§3.3–3.4, The Second Answer and The Closing Stages",
+      "role": "Questions whether the initial naming has fixed any rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two episode kinds, any decidable date set, and a one-way link from recurrence to rise."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Every later positive identification can be wrong even when the diary perfectly tracks pressure. An omitted rise can fail a complete pressure report while the private comparison remains correct."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The link is stipulated and the test grants a determinate private classification."
+    }
+  ]
+}

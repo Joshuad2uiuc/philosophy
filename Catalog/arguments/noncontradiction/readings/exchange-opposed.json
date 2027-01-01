@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7d-7500-aa90-6c876b568f44",
+  "title": "Opposed · Exclusion at every individual entails quantified opposition.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.3–4, 1005b19–22 and 1006a28–1006b34",
+      "role": "Fixes the respect of predication and argues from the definition of human to exclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c5332db7c7",
+      "locator": "Chs. 6–7, 17a25–37 and 17b16–37, including Socrates",
+      "role": "Distinguishes singular and quantified oppositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0347b78688",
+      "locator": "§2",
+      "role": "Questions identifying denial of a universal with a particular negative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning about independent support bits. The object language can have conflicts and gaps."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "cases"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "accessibility relation on cases"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "definition with independent affirmative and negative support bits"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "predicate matching d"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "family of admissible sets of cases"
+    },
+    {
+      "role": "Vocabulary · S",
+      "claim": "a member of F"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A and E respectively require every member of S to have affirmative and negative support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "I and O respectively require some affirmative and some negative witness in S."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Opposition forbids A with O, and E with I, for every admissible S."
+    },
+    {
+      "role": "Premise",
+      "claim": "No one case supports both signs."
+    },
+    {
+      "role": "Test",
+      "claim": "Any simultaneous universal and opposite instance supplies an individual with both signs."
+    },
+    {
+      "role": "Test",
+      "claim": "Neither existential test is triggered. The result concerns the two pairs only."
+    },
+    {
+      "role": "Test",
+      "claim": "A consistent strict classifier passes for every family."
+    }
+  ]
+}

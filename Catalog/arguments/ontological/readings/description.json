@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-5703-77e8-825f-62d0d05db4dd",
+  "kind": "reading",
+  "title": "Replacing the essence proof with a complete description",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, especially IN1–IN3",
+      "role": "Precedent for restricting properties, closing under negation and intersection, and questioning individual identity predicates",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§3–5, especially notes 21, 22 and 34",
+      "role": "Role of property formation and alternatives to unrestricted comprehension",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can T3 survive removing A1b and A4 from the restricted argument?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Form a description by conjoining every admitted property of a particular Godlike witness at a world. An instance of this description must also be Godlike."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Retain symmetry, fixed domains, membership of G, its complement and NE, and clauses A1a, A2, A3 and A5. Add availability of each required description."
+    },
+    {
+      "role": "Limit",
+      "claim": "This substitutes a property formation rule for two axioms. Having each separate property available does not license the whole description."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb1-75a7-90b1-b888a077d75f",
+  "title": "Revision · Assistance with a divine task",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2423a3c2f720",
+      "locator": "29d–30b",
+      "role": "Tests compatibility of divine service and civic benefit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Each god loves the act it judges just. Evidence of unanimous approval must support each god individually."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Classifying an act under the revised proposal at 9e still settles classification under the provisional division of justice at 12e."
+    },
+    {
+      "role": "Change",
+      "claim": "Require evidence of both justice and actual help in some work established as a divine task."
+    },
+    {
+      "role": "Test · commission",
+      "claim": "A fair settlement is actually just. Every god judges it just. The clerk carries it out under an explicit divine commission to assist the gods with the appointed work. No improvement of the gods results. Count this act as pious on the proposed service account."
+    },
+    {
+      "role": "Answer · commission",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · clerk",
+      "claim": "The very same just settlement is judged just by all the gods. The clerk acts solely for the contracting citizens in their ordinary affairs. No task, commission or service for the gods is established. Count this act as pious on the proposed service account."
+    },
+    {
+      "role": "Answer · clerk",
+      "claim": "no"
+    }
+  ]
+}

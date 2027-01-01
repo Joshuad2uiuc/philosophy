@@ -1,0 +1,98 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-defb-7187-a39d-54c7545aeec2",
+  "title": "Causal · Can the same observed regularities support learning the fact yet fail the explanatory requirement?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.13, 78a22–b",
+      "role": "Reverses the order of observation and causal explanation for planets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eed3c30ebfa",
+      "locator": "pp. 42–44",
+      "role": "Describes the later Paduan account of causal priority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d0b96c53c5",
+      "locator": "§II, pp. 149–150",
+      "role": "Connects the modes with suspension of judgment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee3de6c0d78",
+      "locator": "I.164–169, as rendered by Machuca",
+      "role": "Presents the five modes as routes to suspension.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93d0b96c53c5"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Binary models with actual states and stipulated results under imposed nearness. Grounding represents access to separate conclusions."
+    },
+    {
+      "role": "Vocabulary · N x y : Prop",
+      "claim": "The defense of x requires y."
+    },
+    {
+      "role": "Vocabulary · b x : Prop",
+      "claim": "A leaf x has independent warrant."
+    },
+    {
+      "role": "Vocabulary · grounded N b x : Prop",
+      "claim": "x is supported by a construction from warranted leaves, discharging all required premises."
+    },
+    {
+      "role": "Vocabulary · result, sign, fact : Question",
+      "claim": "Observed steadiness, the inference from steadiness to nearness and the planets' nearness."
+    },
+    {
+      "role": "Vocabulary · cause, why : Question",
+      "claim": "The causal rule and the explanation of the observed steadiness."
+    },
+    {
+      "role": "Vocabulary · m : Model",
+      "claim": "Two states with actual nearness, steadiness and steadiness under imposed near or far."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Credit result for observed steadiness in the selected state, sign for steady implying near throughout, and cause for exact tracking of imposed nearness with consistency on the actual input."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The fact needs result and sign. The explanation needs fact and cause."
+    },
+    {
+      "role": "Premise",
+      "claim": "No borrowing on the initial test."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both models support the fact. Only the model tracking imposed nearness supports the explanation."
+    },
+    {
+      "role": "Test",
+      "claim": "The successful case gives actual nearness, steady light and the general sufficiency of nearness."
+    },
+    {
+      "role": "Test",
+      "claim": "A true local conjunction does not license the general diagnostic rule. Even the tracking example fails with any loan."
+    }
+  ]
+}

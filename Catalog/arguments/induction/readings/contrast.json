@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd72-7507-8238-9156e2667c0d",
+  "title": "Local warrants",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d279e41ead4",
+      "locator": "§§2.1–2.3, pp. 649–651",
+      "role": "Contrasts factual warrants for projecting bismuth and wax properties.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does predicting that the next loaf will nourish me require settling whether every later loaf will?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Suppose four loaves have been observed. The first five nourish and every later loaf fails to nourish. The forecast succeeds on the fifth, while the sixth defeats uniformity. This separates the claims without giving a reason to expect success."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "There is a history in which all the observed loaves nourish, the next loaf also nourishes and uniformity fails."
+    }
+  ]
+}

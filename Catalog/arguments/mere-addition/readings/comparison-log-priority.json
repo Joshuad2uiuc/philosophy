@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb5-726c-8ed8-d4cbf26a6da1",
+  "title": "Comparison · Log priority",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§131, 142–145, pp. 388, 420 and 425–426",
+      "role": "Strict improvement through Divided B supports a local reductio using transitivity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cbb1574eb7",
+      "locator": "pp. 87, 99–100, 104–105 and 116",
+      "role": "Tests the case for equality when the groups have no contact.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419d2497aa58",
+      "locator": "§II, p. 934",
+      "role": "Specifies separable priority under certainty with diminishing marginal value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When are we entitled to the strict improvement of Divided B over A+ that the last inference requires?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Compare the same people in groups of equal size under certainty. Each move compares a listed welfare distribution to a second one. Judge overall strict improvement on grounds of beneficence with strictly greater marginal concern at lower absolute levels and no trade rate fixed in advance. Reasons may survive separation or reunion. Withhold if that case needs a further judgment of degree. Assume welfare is measured on a common scale and neutral welfare is zero."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Rank by the product of welfare levels shifted up by one, equivalent to adding logarithms."
+    },
+    {
+      "role": "Test · original",
+      "claim": "Isolated groups at 1 and 4 become two groups at 3. The change is strictly better."
+    },
+    {
+      "role": "Answer · original",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · same",
+      "claim": "Isolated groups at 2 and 4 become two groups at 3. The change is strictly better."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reverse",
+      "claim": "Two groups at 3 become groups at 2 and 4. The change is strictly better."
+    },
+    {
+      "role": "Answer · reverse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reunion",
+      "claim": "Two isolated groups at 3 become one community with both groups still at 3. The change is strictly better."
+    },
+    {
+      "role": "Answer · reunion",
+      "claim": "no"
+    },
+    {
+      "role": "Test · floor",
+      "claim": "Isolated groups at 100 and 200 both end up at 100. The change is strictly better."
+    },
+    {
+      "role": "Answer · floor",
+      "claim": "no"
+    },
+    {
+      "role": "Test · divided",
+      "claim": "Isolated groups at 100 and 200 become equal at 145. The change is strictly better."
+    },
+    {
+      "role": "Answer · divided",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · outside",
+      "claim": "The move from 100 and 200 to 145 and 145 with a third group fixed at 1. The change is strictly better."
+    },
+    {
+      "role": "Answer · outside",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · higher",
+      "claim": "Groups at 300 and 400 become equal at 345. The change is strictly better."
+    },
+    {
+      "role": "Answer · higher",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bystander",
+      "claim": "The move from 2 and 4 to 3 and 3 with a third group fixed at 1. The change is strictly better."
+    },
+    {
+      "role": "Answer · bystander",
+      "claim": "yes"
+    }
+  ]
+}

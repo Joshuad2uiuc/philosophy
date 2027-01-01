@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-debf-77d0-b82b-ee0be57314a2",
+  "title": "Comparison · Accepted classification",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed465a1ffe39",
+      "locator": "II.92–94",
+      "role": "Reports Chrysippus’s early silence and Carneades’ renewed question.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c98883ab5e",
+      "locator": "Manuscript pp. 16–18",
+      "role": "Distinguishes attended similarity from an earlier classification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44f3f5df0e3d",
+      "locator": "Manuscript pp. 4–5 and 8–10, (10)–(12) and (17)",
+      "role": "Challenges indexical shifts within a single argument.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A single adjacent comparison can warrant a further denial without licensing the whole sequence."
+    },
+    {
+      "role": "Standard",
+      "claim": "Ask what must hold in every compatible use respecting the clear endpoints. Focused comparison of extremely similar counts can temporarily keep them together. A denial at a new time needs renewed warrant unless there is explicit agreement to preserve it. No indicates a failure of inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Carry an accepted denial to its similar neighbor even without attending to the resemblance."
+    },
+    {
+      "role": "Test · both",
+      "claim": "Two adjacent counts are saliently similar. It is accepted that the smaller makes no heap. The larger makes no heap on this occasion."
+    },
+    {
+      "role": "Answer · both",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · private",
+      "claim": "Two adjacent counts are saliently similar now. The smaller happens to make no heap. Nobody has agreed upon a verdict. The larger makes no heap now."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "no"
+    },
+    {
+      "role": "Test · public",
+      "claim": "It is accepted that a certain count makes no heap. The similarity to the next count goes unnoticed. The next count also makes no heap."
+    },
+    {
+      "role": "Answer · public",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · neither",
+      "claim": "The smaller count makes no heap. There is no acceptance of this verdict or attention to the similarity. The larger also makes no heap."
+    },
+    {
+      "role": "Answer · neither",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reuse",
+      "claim": "An intermediate count was correctly denied yesterday. The same speaker compares it with its successor today with no commitment to the old verdict. The old denial is still true of that count."
+    },
+    {
+      "role": "Answer · reuse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · carry",
+      "claim": "Two occasions agree about the count they share. On each, the respective adjacent pair is judged alike. The initial count makes no heap. The third count makes no heap on the second occasion."
+    },
+    {
+      "role": "Answer · carry",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · once",
+      "claim": "One fixed time and criterion, a definite nonheap below a definite heap. At least one successive conditional fails."
+    },
+    {
+      "role": "Answer · once",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · many",
+      "claim": "In a chain with two or more steps, each pair is separately judged alike on its own occasion. The endpoints remain clear. The expressed property stays the same through ellipsis. All the denials can be chained to the endpoint."
+    },
+    {
+      "role": "Answer · many",
+      "claim": "no"
+    }
+  ]
+}

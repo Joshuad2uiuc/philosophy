@@ -1,0 +1,122 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb2-737d-beda-30a63cf3ddfb",
+  "title": "Comparison · All rational occurrences",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A117 note",
+      "role": "Raises the scope of possible empirical consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79e57184187",
+      "locator": "§2.1, pp. 32–35",
+      "role": "Formulates broad and qualified readings of the representations at issue.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d1d958fec7",
+      "locator": "Chapter 9 manuscript, pp. 18–21 and 42–44",
+      "role": "Emphasizes rational dependence among grounds of cognition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e522d46e6a",
+      "locator": "AA 11, pp. 51–52, as quoted by Kitcher, pp. 43–44",
+      "role": "Clarifies the restriction to the subject as knower.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7d1d958fec7"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8ccb8890d2",
+      "locator": "§§35–36",
+      "role": "Questions whether reliable color reports suffice for knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which representations must a subject be capable of bringing together in first-person thought?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires that the cited items must be jointly available in at least one possible first-person synthesis. Test one given episode of a discursive thinker unless specified. A judgment counted as knowledge and its constitutive rational grounds qualify, including those reached through intermediate grounds. Mere causes and animal sensitivities need not. Treat the specified contributions as exhaustive. No withholds the requirement."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Understanding and occurrence together require uptake. Finite fusion is available."
+    },
+    {
+      "role": "Test · judgment",
+      "claim": "A judgment J counts as knowledge, with no other items in question. J can be accompanied by the I think."
+    },
+    {
+      "role": "Answer · judgment",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · basis",
+      "claim": "X supplies a ground for knowledge judgment J. The subject can take up X and J together."
+    },
+    {
+      "role": "Answer · basis",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · chain",
+      "claim": "X grounds Y, which grounds J, the knowledge judgment. All parts contribute to the one justification. X, Y and J are jointly available."
+    },
+    {
+      "role": "Answer · chain",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · bias",
+      "claim": "X merely biases acceptance of J. Independent Y grounds J, a piece of knowledge. X and J must be jointly available."
+    },
+    {
+      "role": "Answer · bias",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unused",
+      "claim": "A rational creature has a peripheral representation X with no possible cognitive use. X permits first-person uptake."
+    },
+    {
+      "role": "Answer · unused",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · animal",
+      "claim": "A creature without understanding responds to a signal X, with no epistemic use. X permits first-person uptake."
+    },
+    {
+      "role": "Answer · animal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · trained",
+      "claim": "An ordinary speaker is trained to say green reliably. The stimulus representation X is only a trigger. No use as a reason is granted. X must permit first-person uptake."
+    },
+    {
+      "role": "Answer · trained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · recognized",
+      "claim": "A color report J is knowledge. Taking the conditions as standard, X, and accepting one's reliability under those conditions, Y, are contributing grounds. X, Y and J are jointly available."
+    },
+    {
+      "role": "Answer · recognized",
+      "claim": "yes"
+    }
+  ]
+}

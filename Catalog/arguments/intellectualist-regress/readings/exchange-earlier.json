@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6b-76c7-8300-c62eee9c701f",
+  "title": "Earlier · An intelligent act with a well-founded earlier history rules out a universal demand for prior intelligent guidance.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b374655ad6",
+      "locator": "pp. 2–3, arguments 1–2, and pp. 6–7",
+      "role": "Subdividing an intermediary differs from a pupil’s failure to draw a conclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c3628b9b0b",
+      "locator": "§1.2, pp. 17–18",
+      "role": "Examines the causal role of thought in action.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bbe2304aeb",
+      "locator": "§3 and pp. 16–18",
+      "role": "Distinguishes regresses and contests Schroeder’s reading of understanding a rule.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Accessibility induction with the original guidance relation"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Practice on acts A and propositions P"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "A → A → Prop, permitted relation of guide to performance"
+    },
+    {
+      "role": "Vocabulary · Via",
+      "claim": "D r a plus intelligence of r and consideration by r of an appropriate known proposition used by a, with r steering a"
+    },
+    {
+      "role": "Vocabulary · Require",
+      "claim": "For each intelligent act a some r guides a in this specified sense"
+    },
+    {
+      "role": "Vocabulary · Acc",
+      "claim": "Accessibility, any chain followed back by the specified relation terminates"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The same proposed guide must satisfy the relation, intelligence, consideration and steering conditions."
+    },
+    {
+      "role": "Premise",
+      "claim": "D is strict temporal priority. An intelligent act a exists and Acc D a holds."
+    },
+    {
+      "role": "Test",
+      "claim": "Rearranging the clauses recovers Legend."
+    },
+    {
+      "role": "Test",
+      "claim": "The frozen regress applies when D is substituted for temporal priority."
+    },
+    {
+      "role": "Test",
+      "claim": "The plan at zero guides each positive stroke, yet there is no guide before zero."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The first plan remains outside the restricted demand."
+    }
+  ]
+}

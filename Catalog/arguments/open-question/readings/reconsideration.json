@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9d-7486-83e4-df8bb3852e23",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §42, pp. 68–70",
+      "role": "The port wine example distinguishes cause and object of desire, a contrast Moore credits to Bradley.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A live considered disagreement can support provisional rejection of a proposed meaning. Correcting its sole evidential basis removes that ground."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that a correction's reach follows an individual review number. Different entries can rely on one ambiguous way of identifying a desire."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A reviewed objection can supply provisional evidence while it has a surviving basis. Clarifying a mistake can reach across reports."
+    },
+    {
+      "role": "Effect",
+      "claim": "One source error can remove several grounds without defeating an independent argument that happens to use another part of the same manual."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Source dependence is given. Any previous report corrected at its own entry still needs a fresh favorable review before a new basis can revive it."
+    }
+  ]
+}

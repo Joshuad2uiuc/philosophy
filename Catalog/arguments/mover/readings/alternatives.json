@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf3-775d-8521-2c3b059ee738",
+  "title": "Do distinct goings require distinct people when a person can exercise several powers?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.5–7, 9–11, 22–23",
+      "role": "Moves from two goings to two goers and questions the basis of the mover’s designation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "II.6, p. 80",
+      "role": "Devadatta can exercise several powers as one bearer.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Each episode has one assigned power with one bearer. Routes compare episodes sharing a specified activity and occasion."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Counting powers can give two where counting people gives one. Counting people works across like episodes precisely if each person acts at most once within the chosen setting."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The exclusion of simultaneous like acts by one person remains a substantive assumption."
+    }
+  ]
+}

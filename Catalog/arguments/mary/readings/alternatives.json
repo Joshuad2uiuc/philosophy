@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddde-76cf-9b7f-9fd2a08c9a21",
+  "title": "Can Mary have the experience first and only later identify what others experienced?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A two-color interpretation added to the earlier room. Physical completeness concerns the original brain coordinate."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With shared decoding, neither sensation nor the designation alone settles the judgment. After sensation a report succeeds exactly when it separates the two possible designations. Without decoding even exact disclosure fails."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The decoding convention is assumed. The same learning episode allows opposite verdicts about physical duplicates under different possibility assignments."
+    }
+  ]
+}

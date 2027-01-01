@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df32-7620-aa08-81db618407a2",
+  "title": "Retain · Does retaining both initiating events ensure the chain?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b7bcf6d3f9",
+      "locator": "pp. 472–473",
+      "role": "Priorities for comparing alternatives permit limited violations of law.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae8c2ae0460",
+      "locator": "§§5–7",
+      "role": "Challenges the assumption that restoring later agreement requires a large miracle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "The same finite comparison allows a stronger reading without changing the events."
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Nat, removal offset"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "Nat, offset for interruption with blocking"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "Nat, offset for successful reserve despite retained lead"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use the same five rows and dependence relation. Every nearest no-d row must preserve both starts for retention."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require retention but leave the ordering of interruption and rescue open."
+    },
+    {
+      "role": "Test",
+      "claim": "Lead reaches d, has no direct link to the effect, and reserve starts no path."
+    },
+    {
+      "role": "Test",
+      "claim": "Retention requires i<a or r<a."
+    },
+    {
+      "role": "Test",
+      "claim": "Dependence on d needs both i<a and i<r."
+    },
+    {
+      "role": "Test",
+      "claim": "Here every successful path requires exactly those two comparisons."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Offsets (3,1,1) fail, (3,1,2) succeed."
+    },
+    {
+      "role": "Test",
+      "claim": "For positive p the early verdict agrees at a=p. Actual reserve occurrence differs and the old late chain fails."
+    }
+  ]
+}

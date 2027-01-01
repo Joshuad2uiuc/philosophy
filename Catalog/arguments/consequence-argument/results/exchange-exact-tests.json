@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dd8c-728a-87f2-5f94d5101aa3",
+  "title": "A coin example should expose the cost of strengthening a premise.",
+  "reading": "01a2cf62-dd8b-7349-aae0-086fdaa95c55",
+  "declaration": "Philosophy.Arguments.ConsequenceArgument.Exchange.tests"
+}

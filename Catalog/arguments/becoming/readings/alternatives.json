@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfee-71c0-912c-e6d566f9c66c",
+  "title": "Can the direction of becoming be recovered without changing the descriptions of the endpoints?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two roles with equal endpoint profiles. The decoder reads the tag of a single pair. The sequence test compares finite conceptual alternations."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Bare alternation hides the initial role. One bit marking the immediate role distinguishes two known passages while preserving substitution on bare descriptions. Distinguishing rest as well requires a third label."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The role marker supplies the distinction in advance. It gives no reason for movement and no proof of strict identity."
+    }
+  ]
+}

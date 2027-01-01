@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6d-7387-8e1a-6b4572e7926c",
+  "title": "Import · ¬∃y, By ∧ Fy.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d24e5fa7b0f",
+      "locator": "pp. 223–225, 229, 234",
+      "role": "Tests causal credit in the presence of a backup.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7aa0fcb96aa",
+      "locator": "pp. 90–91, (4)–(9)",
+      "role": "Attempts to restrict Walton’s argument to finite power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ab59adb51f",
+      "locator": "pp. 133–135, (9a), (1′)–(7′)",
+      "role": "Revises the connection between finite prevention and occurrence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order logic over a nonempty domain."
+    },
+    {
+      "role": "Vocabulary · B,F : D → Prop",
+      "claim": "Actual badness and preventability by finite means."
+    },
+    {
+      "role": "Vocabulary · P,C : D × D → Prop",
+      "claim": "Prevention and ability to prevent."
+    },
+    {
+      "role": "Vocabulary · G,M : D → Prop",
+      "claim": "Goodness and superior finite power in the former omnipotence slot."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Bridge(T) says (∃x ∀y, Ty → Pxy) → ¬∃y, Ty."
+    },
+    {
+      "role": "Premise",
+      "claim": "∀x y, Gx ∧ By ∧ Cxy → Pxy. ∀x y, Mx ∧ Fy → Cxy. ∃x, Gx ∧ Mx."
+    },
+    {
+      "role": "Premise",
+      "claim": "Bridge(B)."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One of two actual evils lies within power and receives credit despite occurring. The other blocks the full antecedent."
+    }
+  ]
+}

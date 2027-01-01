@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedc-76e9-a40b-1c51517b2e38",
+  "title": "Strict · Are distinctness and separation compatible with the soul moving the body?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e6cf029a42",
+      "locator": "16 and 21 May, 20 and 28 June and 1 July, also English adaptation for May and June",
+      "role": "Questions how an unextended mind determines motion and introduces primitive union.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f788f638ce4b",
+      "locator": "§4.2",
+      "role": "Examines the question of efficient causation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicates over possible created populations. Subjects persist by identity across alternatives."
+    },
+    {
+      "role": "Vocabulary · existsAt : W → O → Prop",
+      "claim": "Presence in a creation."
+    },
+    {
+      "role": "Vocabulary · has : W → O → Attribute → Prop",
+      "claim": "Thought or extension."
+    },
+    {
+      "role": "Vocabulary · drive : W → O → Prop",
+      "claim": "Determines motion of the target body."
+    },
+    {
+      "role": "Vocabulary · touch, shaped : W → O → Prop",
+      "claim": "Proposed mechanical ways of acting."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A clear idea has some realization satisfying its affirmations and denials."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A created substance requires no other created subject. Retention permits restriction to any population closed under requirements."
+    },
+    {
+      "role": "Premise",
+      "claim": "The soul always lacks extension where present."
+    },
+    {
+      "role": "Premise",
+      "claim": "All actual exercises of the power to move require extension."
+    },
+    {
+      "role": "Test",
+      "claim": "No present unextended soul can exercise this power under the universal rule."
+    }
+  ]
+}

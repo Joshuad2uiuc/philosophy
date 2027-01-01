@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe1-71eb-9325-07f0bdb6e54e",
+  "title": "Can both readers hold their individual powers yet reach an outcome both rank below another available one?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24100f6f409c",
+      "locator": "§§4–5, especially pp. 6–7",
+      "role": "Distinguishes securing a result by strategy from settling a social comparison.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Sen’s three outcomes and reader preferences, with a separate test of an optional binding agreement in the earlier four-outcome game."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. With priority for the second reader, either can secure the preferred side of their own pair whenever the other side could occur. The unique pure equilibrium gives the book to the second reader, although both prefer the first to read it. Making those powers decisive in a social ranking restores Sen’s cycle."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The request and priority rules are constructions. Equilibrium need not implement a unanimous ranking or respect Sen’s stronger social powers."
+    }
+  ]
+}

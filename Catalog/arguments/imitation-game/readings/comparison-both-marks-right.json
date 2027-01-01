@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df48-72a5-a296-a2183c7931c7",
+  "title": "Comparison · Both marks right",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6fb727831e",
+      "locator": "The Right Identification and Silence Is Golden",
+      "role": "Counts uncertainty about the machine in its favor.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6e7c31397c",
+      "locator": "score sheets before Taking the Test",
+      "role": "Supplies a precedent for separate judgments about each participant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edcb2b65a3b",
+      "locator": "pp. 563 and 567",
+      "role": "Disputes the direct identification reading and questions its baseline.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does a record of judgments establish a correct identification rate at most 70% under the direct two-player test?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Trials at five minutes are equally weighted. M means marked machine, H means marked human and U means unsure. In each pair the actual machine's mark comes first. A complete verdict assigns exactly one of each role. Keep every definite judgment. Say yes if a nonempty record admits completions and every completion gives accuracy at most 70%. This tests the recorded panel alone. A negative judgment withholds the inference, including when the threshold could still be met."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Credit only an explicit MH."
+    },
+    {
+      "role": "Test · edge",
+      "claim": "7 MH, 3 HM. The numerical criterion is met."
+    },
+    {
+      "role": "Answer · edge",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · above",
+      "claim": "8 MH, 2 HM. The numerical criterion is met."
+    },
+    {
+      "role": "Answer · above",
+      "claim": "no"
+    },
+    {
+      "role": "Test · unsure",
+      "claim": "6 MH, 2 HM, 2 UU. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · unsure",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · covered",
+      "claim": "5 MH, 3 HM, 2 UU. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · covered",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · human",
+      "claim": "7 MH, 3 UH. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · human",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · indirect",
+      "claim": "7 MH, 3 UM. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · indirect",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · silent",
+      "claim": "7 MH, 3 UU after three silent-machine trials. These results establish the criterion for the machine."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · clear",
+      "claim": "7 MH, 3 HU. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · clear",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "7 MH, 3 MU. The numerical criterion is established."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "yes"
+    }
+  ]
+}

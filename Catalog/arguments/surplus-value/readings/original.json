@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e004-7285-aaf6-f4c9d549c036",
+  "title": "Exchanging at value",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "chs. 5–9 and 19, especially ch. 5 on wine and corn and ch. 7 §2 on twenty pounds of yarn",
+      "role": "Exchange at value links the spinner’s gain to the twelve-hour day. Unequal exchange can shift gains.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a profitable sale of yarn show that the spinner worked longer than the time needed to reproduce the value of a day’s labour-power?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Net cash is positive if and only if hours worked exceed necessary hours. If net cash is positive, the accounts cannot simultaneously show inputs bought at value, wages equal to all value added, and receipts equal to the value of the portion sold."
+    }
+  ]
+}

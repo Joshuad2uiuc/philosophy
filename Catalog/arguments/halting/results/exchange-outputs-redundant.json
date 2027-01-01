@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dee3-76c8-9834-89e61c2ab512",
+  "title": "A distinct source may compute the same stream without deadlock.",
+  "reading": "01a2cf62-dee3-76c8-9834-89e5c4fdf6c8",
+  "declaration": "Philosophy.Arguments.Halting.Exchange.redundant"
+}

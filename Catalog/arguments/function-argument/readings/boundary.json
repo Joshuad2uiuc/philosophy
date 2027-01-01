@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df88-72ad-8197-0828489ab7d9",
+  "title": "Can contemplation take priority without undermining the complete-life requirement?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "X.7–8, 1177a12–1178b35",
+      "role": "Divine contemplation tests human distinctiveness and the role of civic virtue.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "VI.2, 1139a17–31, VI.7, 1141a22–b14, VI.13, 1144b1–17 and 1144b30–1145a11",
+      "role": "Tests the connection of practical wisdom to choice, virtue and animal foresight.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2440145c9b38",
+      "locator": "§2 on 1099a31–b6 and 1153b17–19, §10, Three Lives Compared",
+      "role": "Interprets external goods as removing obstacles and ranks contemplative, mixed and political lives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed27c64c738a",
+      "locator": "abstract only, final three sentences",
+      "role": "Allows independent value to social life under the primacy of contemplation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two phases and separate ordinal comparisons, with a general theorem about menus admitting a complete life."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Unrestricted priority can favor a brief career over a complete civic life. Ranking complete lives above incomplete ones suffices for the original necessity claim on attainable menus. Among qualified lives, independent value for ethical action still allows disagreement over a mixed career."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The justice constraint and rankings are proposed readings. A phase of excellent activity can coexist with misconduct in the coarse test."
+    }
+  ]
+}

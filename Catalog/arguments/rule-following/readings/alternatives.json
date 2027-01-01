@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df08-73ff-bcd5-c0bd3caebc56",
+  "title": "How much of ordinary counting forces 68 plus 57 to equal 125?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Frozen arithmetic laws with ordinary natural labels and a specified subset of counting judgments."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Among standard initial successor segments, 125 steps are necessary and sufficient to force this answer. Later sums can still differ. Fixing the counting positions of 5, 57 and 68 already rules out the answer 5."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The threshold concerns initial segments only. It supplies no justification for attributing the laws to a speaker."
+    }
+  ]
+}

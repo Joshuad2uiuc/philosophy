@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de41-7583-ab43-c773b51b6613",
+  "title": "Stock · Do local majorities restore the externalist inference?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 234–235, Indexicality and Rigidity, reprint p. 19",
+      "role": "Considers a common meaning with extension supplied by context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9ec5260130",
+      "locator": "pp. 249–250",
+      "role": "Questions which shared properties matter for sameness of kind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Two centers with a single test world and one internal state."
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "classifier on samples"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "home center"
+    },
+    {
+      "role": "Vocabulary · wide",
+      "claim": "set of present specimens matching the home label"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The fine classification distinguishes pure kinds and mixture. The coarse classification merges pure kinds and excludes mixture from their class."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The shared matrix takes a home as another argument."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two pure samples from the local kind and a mixture constitute each local stock."
+    },
+    {
+      "role": "Premise",
+      "claim": "All specimens are present."
+    },
+    {
+      "role": "Test",
+      "claim": "A balanced stock instead defeats the fine test."
+    },
+    {
+      "role": "Test",
+      "claim": "A shared matrix survives the split."
+    }
+  ]
+}

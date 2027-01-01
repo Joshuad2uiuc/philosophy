@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddda-7370-b133-0e96de113aac",
+  "title": "Messenger · Does a reliable report suffice for recovery independent of the assertion?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d399d71b7eb",
+      "locator": "pp. 417–421, especially systems reply p. 419 and robot reply p. 420",
+      "role": "Tests understanding after internalizing the program or adding sensory links.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3819abbc5a",
+      "locator": "pp. 453–454, responses to Pylyshyn, Fodor, Sloman and Croucher",
+      "role": "Distinguishes causal powers from execution of a formal procedure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d18a1507408",
+      "locator": "p. 431, items 1–3 and 6–7",
+      "role": "Challenges the inference about mediated causal connections.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef237020b08",
+      "locator": "p. 335, abstract",
+      "role": "Motivates a stronger test of sensory recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite functional comparison with interventions"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Bool, event"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Bool, assertion"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "Bool → Bool → Bool, transmitted signal"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Bool → Bool, decoder"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The eye sends x, the messenger sends a. Inverting a wire complements its signal."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An overwrite substitutes a fixed bit at the decoder input."
+    },
+    {
+      "role": "Premise",
+      "claim": "Ordinarily x = a. Intervention trials vary them independently."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A fixed assertion masks opposite events on the report route."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both inverted routes lose the signal in the same way."
+    }
+  ]
+}

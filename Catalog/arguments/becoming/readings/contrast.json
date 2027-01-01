@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfee-71c0-912c-e6d38d9fb5ae",
+  "title": "Which moment is immediate",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If pure being and pure nothing share every listed determination, can those descriptions distinguish coming to be from ceasing to be?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The two ordered pairs of roles differ, even though the descriptions at their ends agree. Substituting nothing for being would have to preserve endorsement, which this judgment refuses."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Both roles lack every determination. Passage occurs, never returns directly to its starting role in one step and survives exchanging the roles. Reading the roles in order distinguishes the two directions. Endorsing only being violates respect for descriptions."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6c-7105-8986-44ad82f0825e",
+  "title": "Interception · Credited catches exclude actual damage even when a backup would also suffice.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d24e5fa7b0f",
+      "locator": "pp. 223–225, 229, 234",
+      "role": "Tests causal credit in the presence of a backup.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7aa0fcb96aa",
+      "locator": "pp. 90–91, (4)–(9)",
+      "role": "Attempts to restrict Walton’s argument to finite power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ab59adb51f",
+      "locator": "pp. 133–135, (9a), (1′)–(7′)",
+      "role": "Revises the connection between finite prevention and occurrence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Propositional description of a two-stage causal mechanism with explicitly varied interventions."
+    },
+    {
+      "role": "Vocabulary · A,T,S,R : Prop",
+      "claim": "A ball approaches, the principal tries, the execution succeeds, a backup is available."
+    },
+    {
+      "role": "Vocabulary · C,H : Prop",
+      "claim": "First catch and damage."
+    },
+    {
+      "role": "Vocabulary · L : Prop",
+      "claim": "Omission of the reserve is an admissible contingency."
+    },
+    {
+      "role": "Meaning",
+      "claim": "C ↔ A ∧ T ∧ S. H ↔ A ∧ ¬C ∧ ¬R."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Credit requires C and damage under removal of C, retaining R unless omission is permitted."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare an ordinary catch, no threat, a failed attempt, a backup rescue and a catch before a reserve. L varies independently."
+    },
+    {
+      "role": "Test",
+      "claim": "Credit is a catch plus either absence of a reserve or permission to omit it."
+    },
+    {
+      "role": "Test",
+      "claim": "Forbidding and freely permitting removal recover simple dependence and actual interception respectively."
+    },
+    {
+      "role": "Test",
+      "claim": "Only removing both barriers allows damage. The lone catch passes and idle and failed attempts fail."
+    }
+  ]
+}

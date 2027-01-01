@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd83-7403-ab00-48fe00081a51",
+  "title": "Copies · When is the sufficiency conclusion safe despite the false count?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f00857566e1",
+      "locator": "Example 3, pp. 407–408 and replies, pp. 410–412",
+      "role": "Challenges a general ban on inferences from errors.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2310bb3517",
+      "locator": "pp. 3–5, Handout and KDF (1)–(4). Attribution from self-reference on p. 1. The repository catalog gives a different title.",
+      "role": "Tests direct reliance on an approximate count.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on possible worlds. Acceptance and warrant follow the recorded deductive route. K means justified belief plus truth at every accessible world."
+    },
+    {
+      "role": "Vocabulary · w : Nat × Nat",
+      "claim": "Count returned and actual attendance"
+    },
+    {
+      "role": "Vocabulary · x,y : Nat",
+      "claim": "Maximum omissions and extra counts among alternatives with report 53. Actuality is always included."
+    },
+    {
+      "role": "Vocabulary · c : Nat",
+      "claim": "Copies, at least 53"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Available evidence justifies a count if exact in every normal match. Sufficiency means attendance ≤ c."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Alternatives include actuality and counts with report 53 and attendance between 53 − y and 53 + x."
+    },
+    {
+      "role": "Premise",
+      "claim": "Actual count returns 53 for 52 attendees. The speaker infers sufficiency directly from the exact claim."
+    },
+    {
+      "role": "Test",
+      "claim": "With unbounded omissions one can always exceed the stock."
+    },
+    {
+      "role": "Test",
+      "claim": "Knowledge by this test is equivalent to 53 + x ≤ c."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With one possible omission 100 copies pass and 53 fail. With no omissions even 53 pass."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "When 53 attend and 53 copies exist the error range still allows 54 attendees."
+    }
+  ]
+}

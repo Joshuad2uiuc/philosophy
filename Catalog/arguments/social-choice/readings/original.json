@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd97-765b-8d6c-01d4bccb1cd2",
+  "title": "The full comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1e960af66f",
+      "locator": "Author manuscript §§4–6, especially §§4.1–4.2, pp. 3–4",
+      "role": "Tests the displayed independence assumption on one directed comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When a decisive voter is indifferent between two alternatives, may a second voter break the tie?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "There is a voter whose strict preferences society always follows, for every pair of alternatives and every voting profile."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def0-719a-9888-1c628d526de5",
+  "title": "A margin for knowledge",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can you know you feel cold in the last cold moment if your confidence barely changes when the feeling ends?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The condition holds at some stage before n and fails at the very next stage. At the earlier of those two stages the subject neither knows that the condition holds nor is in a position to know it."
+    }
+  ]
+}

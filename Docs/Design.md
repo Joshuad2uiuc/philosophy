@@ -10,11 +10,13 @@ A context in this module uses sets. A contributor studying order, multiplicity o
 
 ## Finding and checking results
 
-Lean imports organize code. Catalog records link public theorems to readings and sources. Later indexes can provide several routes through the same material, including by philosopher, field, work and argument family. The [PhilPapers categorization project](https://philpapers.org/help/categorization.html) and [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) are useful precedents.
+Lean imports organize code. Catalog records link public theorems to readings and sources. The [argument register](Arguments.md) groups hypotheses and results by question. The [comparison guide](Connections.md) traces reuse between papers and formal settings. The [PhilPapers categorization project](https://philpapers.org/help/categorization.html) and [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) are useful precedents.
 
 The generated `.lake/inventory.json` records exported declarations, project references in types and bodies, and global axiom dependencies. The standard allowlist is `propext`, `Classical.choice` and `Quot.sound`. Hypotheses must still be read in the statement. A mention in a proof does not establish necessity. Removing a premise and finding a countermodel answers a stronger question.
 
-The check script replays exported public theorem terms through the Lean kernel and Lean4Lean. It checks that all expected names reached the export. The tests use the ordinary Lean build and the same axiom audit. They stay outside the catalog and the second replay. See the [review](Review.md) for tested boundaries. The local scripts assume a trusted checkout. For stronger assurance on a compatible Linux system with bubblewrap, run `lake check --paranoid` as a separate sandboxed check.
+The [proof trace](../Tools/proof_trace.py) follows body references. The inventory looks through internal and private helper bodies such as simplification proofs to the next public declarations. This prevents an elaboration detail from making a dependency disappear. A path reports that a proof uses a result, even if a different proof could dispense with it.
+
+The check script partitions the public roots by the encoded length of the declaration names to respect command-line limits. It checks the presence of every requested root in its batch and replays exported public theorem terms through the Lean kernel and Lean4Lean. The tests use the ordinary Lean build and the same axiom audit. They stay outside the catalog and the second replay. See the [review](Review.md) for tested boundaries. The local scripts assume a trusted checkout. For stronger assurance on a compatible Linux system with bubblewrap, run `lake check --paranoid` as a separate sandboxed check.
 
 ## Intellectual and technical precedents
 

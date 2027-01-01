@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deae-744e-bf76-b9f6577971bf",
+  "title": "Contents available to several perspectives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If each pair of representations can be thought together, must one subject be able to combine them all?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "For any pair, choose a perspective whose omitted item lies outside the pair. Its single act already covers both. Each perspective still lacks its own omitted item."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every pair of representations, including a repeated item, is available together in some act. Any two acts of one perspective can be combined there. Representations can be shared across perspectives, yet no single perspective has access to all three."
+    }
+  ]
+}

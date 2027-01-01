@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd73-74ab-9e32-d6233a0ec519",
+  "title": "Diverse · Does the failure of the shared uniformity requirement suffice for finite grounding of the forecast?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed676badf69d",
+      "locator": "IV.14–21, especially 16 and 18–19 (SBN 32–38), V.3–6, VI.4, X.4",
+      "role": "Questions projection from past bread and examines custom and mixed evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d279e41ead4",
+      "locator": "§§2.1–2.3, pp. 649–651",
+      "role": "Contrasts factual warrants for projecting bismuth and wax properties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2618f162b9",
+      "locator": "§§11.2–11.3, pp. 686–687",
+      "role": "Allows mutual empirical support across scientific claims.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d28e6e93b0b",
+      "locator": "ch. 4, p. 119 and ch. 6, pp. 209–211",
+      "role": "Examines rival networks of self-supporting inferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Higher-order predicates in Lean. Semantic entailment over all worlds supplies every deductive step."
+    },
+    {
+      "role": "Vocabulary · w : Nat → Bool",
+      "claim": "Successive nourishment outcomes"
+    },
+    {
+      "role": "Vocabulary · E n, Forecast n, UP : World → Prop",
+      "claim": "The first n + 2 succeed, the next succeeds, every sufficient successful prefix continues"
+    },
+    {
+      "role": "Vocabulary · Ground",
+      "claim": "An argument from the evidence with a finite certificate for every rule license"
+    },
+    {
+      "role": "Vocabulary · Lab O",
+      "claim": "A history, observations in O and two independent Boolean coordinates for process and calibration"
+    },
+    {
+      "role": "Vocabulary · a, b, d : O → Prop",
+      "claim": "Observation requirements for process and calibration, and the current observed information"
+    },
+    {
+      "role": "Vocabulary · s : Bool",
+      "claim": "Side of the forecast and of each material proposition"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A projection can extend what its inputs entail. Ground requires independent certifications recursively for all projections."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The forecast rule takes the successful prefix and requires process = s."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The process rule uses a and requires calibration = s. The calibration rule uses b and requires process = s."
+    },
+    {
+      "role": "Premise",
+      "claim": "E n and an attainable observation condition d. No semantic constraint connects observations to either Boolean fact."
+    },
+    {
+      "role": "Test",
+      "claim": "A steady sequence or a change at the next loaf realizes each possibility."
+    },
+    {
+      "role": "Test",
+      "claim": "The process fact can hold while UP fails. Neither starting license follows from observations alone."
+    }
+  ]
+}

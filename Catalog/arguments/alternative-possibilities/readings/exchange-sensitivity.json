@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4e-77df-b9ec-1c0c964a437c",
+  "title": "Sensitivity · Identify who reacts with and without Black.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cf5b3b1d5f",
+      "locator": "§IV, pp. 835–837 and nn. 2–3",
+      "role": "Black can guarantee Jones’s choice without intervening.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d348b07b9e3",
+      "locator": "pp. 69–70, 74–75",
+      "role": "Holds the kind of mechanism fixed when assessing responsiveness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ad0ecefd24",
+      "locator": "pp. 171–172",
+      "role": "Jones might cease acting from revenge even if Black ensures the shooting.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite histories pair a binary move with a circumstance. A possible response can therefore fall short of a guaranteed alternative."
+    },
+    {
+      "role": "Vocabulary · k : Kind",
+      "claim": "Deliberation, panic or rigidity."
+    },
+    {
+      "role": "Vocabulary · h : Bool × Reason",
+      "claim": "Move and ordinary, child or mother circumstance."
+    },
+    {
+      "role": "Vocabulary · p : H → Bool",
+      "claim": "Black's intervention policy on histories."
+    },
+    {
+      "role": "Vocabulary · d : Stage",
+      "claim": "Override before or after intention formation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A response needs a recognized reason and the same kind of mechanism, with a refusal replacing action at the same move."
+    },
+    {
+      "role": "Premise",
+      "claim": "The true move recognizes the child and mother cases. Only the child can change the inclination. Rigidity never changes it. Panic changes mechanism there."
+    },
+    {
+      "role": "Premise",
+      "claim": "Actual move true, ordinary circumstances. Alarm fires exactly on contrary inclination."
+    },
+    {
+      "role": "Test",
+      "claim": "With Black disabled only the deliberator qualifies. Under the alarm no deed changes."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All observed traces agree under any common policy. The stipulated mechanism change alone excludes panic."
+    }
+  ]
+}

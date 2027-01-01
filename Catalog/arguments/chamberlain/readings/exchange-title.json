@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd5-77f7-acea-6d76e6fb5c60",
+  "title": "Title · Does the same balance sheet authorize the same payout to the team?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "pp. 153–154, definition 3 and conditions P, L and L*",
+      "role": "Tests social priority for individual choices on restricted menus.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean consent tests and finite transfers."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "quarters collected"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "positive portion proposed for the team"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "minimum amount retained for Wilt to play"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "record of signature, subsequent assent, vote and amount"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Count a prior signature or later gift as authority. Compare a rule also accepting a vote. A feasible retained amount lies between s and n inclusive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Hold attendance and gross receipts fixed across contracts. Assume k ≤ n."
+    },
+    {
+      "role": "Test",
+      "claim": "Some lower retained amount works precisely when s < n."
+    },
+    {
+      "role": "Test",
+      "claim": "Keeping one quarter of the two satisfies a minimum of one and fails at two. Keeping both leaves the burden unchanged."
+    },
+    {
+      "role": "Test",
+      "claim": "Both consent routes authorize the same positive payment. Only the more permissive rule counts the vote alone."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both routes reach identical receipts, which cannot encode the signature."
+    },
+    {
+      "role": "Test",
+      "claim": "Each successive payment up to the amount collected is a transfer."
+    },
+    {
+      "role": "Test",
+      "claim": "Collection followed by settlement is reachable."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Any such judgment accepting the start must accept both collection and payout, even for the unauthorized vote."
+    }
+  ]
+}

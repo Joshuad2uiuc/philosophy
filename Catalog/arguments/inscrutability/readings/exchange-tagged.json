@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1d-715e-baa0-ee564a9b169b",
+  "title": "Tagged · Can one manual count a single rabbit, recognize a white ear but no white rabbit, and distinguish joint from separate witnesses?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2d0f7b82bc",
+      "locator": "ch. 2, pp. 31–35, especially pp. 32–33",
+      "role": "Sameness judgments constrain the translation manual as a whole.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d186f9ebc8",
+      "locator": "pp. 214–217, especially pp. 214–215, (9) and interpretations (a)–(d)",
+      "role": "The nearby rabbit exposes mismatches between the noun and identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2450cc6588d8",
+      "locator": "pp. 3–4, 18–19",
+      "role": "Reports Evans on color and Fodor on overlapping parts, then tests a response using contextual relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ab7e7f2a8b",
+      "locator": "Example as reported in Williams, pp. 3–4",
+      "role": "The white foot challenges the analysis of a white rabbit.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-2450cc6588d8"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1a0ad41fb5",
+      "locator": "Example as reported in Williams, pp. 3–4",
+      "role": "An ear part also counts as a rabbit part.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-2450cc6588d8"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical semantics with equality interpreted by a grouping, quantification and counting."
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "ear and tail as rabbit representatives plus a separate ear representative"
+    },
+    {
+      "role": "Vocabulary · tag",
+      "claim": "E → {rabbit,ear}"
+    },
+    {
+      "role": "Vocabulary · same",
+      "claim": "equality of tags"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each predicate and relation follows the tag. A single witness keeps its tag."
+    },
+    {
+      "role": "Premise",
+      "claim": "An ear piece is white and the tail is dark."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every object has a representative."
+    },
+    {
+      "role": "Test",
+      "claim": "Rabbit, ear and whiteness use the grouping attached to the witness."
+    },
+    {
+      "role": "Test",
+      "claim": "The tag map covers both objects and carries every predicate."
+    },
+    {
+      "role": "Test",
+      "claim": "The two rabbit indications count once. An ear exists, though no one witness meets both nouns."
+    }
+  ]
+}

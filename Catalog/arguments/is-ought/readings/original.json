@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7a-73c1-9ea8-04d094102a7d",
+  "title": "A limited barrier",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.1.1.26–27 (SBN 468–470), 3.1.2.3–4, 3.2.5.10–13, 3.3.1.15–21",
+      "role": "Demands an account of normative transitions and considers sentiment and promising.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b5616fa018",
+      "locator": "§4, theorem 2, p. 614 and §5.5, p. 627. Manuscript §1.1, DM2 and DM7",
+      "role": "Tests variation across moral standards and exceptions involving inability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the fact that an agent cannot perform an action settle whether the agent has a duty to perform it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "G does not entail C. Some model satisfies the given premises while the proposed conclusion is false."
+    }
+  ]
+}

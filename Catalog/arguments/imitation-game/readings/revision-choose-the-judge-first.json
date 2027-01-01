@@ -1,0 +1,56 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4a-71d3-8b3c-3a8c85c80cd3",
+  "title": "Revision · Choose the judge first",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cead65a7d3",
+      "locator": "pp. 524–525",
+      "role": "Reproduces and interprets the shift to sequential jury judgments.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4198ca0c20cc",
+      "locator": "jury passage reproduced on p. 525",
+      "role": "Repeated judgments motivate distinguishing jurors from encounters.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5b-702b-aef4-41cead65a7d3"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2b042953ba",
+      "locator": "p. 15, experimental procedure and repeat exposures",
+      "role": "Paired questioning allows repeated encounters with a persona.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the five-minute paired assignment and honor definite marks. Require a nonempty feasible record. A threshold is established only if all admissible completions meet it."
+    },
+    {
+      "role": "Retraction",
+      "claim": "One trial per person makes a uniform draw of rows equivalent to drawing a judge first. Remove that equality."
+    },
+    {
+      "role": "Change",
+      "claim": "Draw a judge uniformly before drawing a row within that judge’s sheet. Test all feasible completions."
+    },
+    {
+      "role": "Test · shortLoses",
+      "claim": "One interrogator has 7 MH, 2 HM, 1 UU. A second has 2 HM. Bound accuracy by 70% when sampling a judge uniformly then one of that person's rows uniformly."
+    },
+    {
+      "role": "Answer · shortLoses",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · shortWins",
+      "claim": "One interrogator has 5 MH, 4 HM, 1 UU. A second has 2 MH. Bound accuracy by 70% under the same sampling rule."
+    },
+    {
+      "role": "Answer · shortWins",
+      "claim": "no"
+    }
+  ]
+}

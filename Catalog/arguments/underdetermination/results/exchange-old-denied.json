@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-df23-72cb-8081-ed94d25f4338",
+  "title": "The package should fail as long as the old rule stays fixed.",
+  "reading": "01a2cf62-df23-72cb-8081-ed92496c2f15",
+  "declaration": "Philosophy.Arguments.Underdetermination.Exchange.denied"
+}

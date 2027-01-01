@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda7-73fb-aba9-a2160730fabf",
+  "title": "Does a speed limit force Achilles to meet and pass the tortoise?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d57ca188ad",
+      "locator": "pp. 776–777, the shrinking genie",
+      "role": "Questions what fixes the final state after successive changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Rational trajectories with scheduled catch-ups and unit speed cap."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An earlier speed limit still allows a final jump. Extending it through the finish forces a meeting. Two equally bounded continuations then give a pass or a permanent tie."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A speed limit need not guarantee a continuing speed advantage."
+    }
+  ]
+}

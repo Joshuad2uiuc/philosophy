@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dddf-776b-9407-ff36d82d8530",
+  "title": "Narrow · Must the contrary duplicate also lack X?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c0daaf7285",
+      "locator": "The Ability Hypothesis, manuscript pp. 17–18. Reprint pp. 88–90 and 99–100",
+      "role": "Separates acquired abilities, identifying a sample and excluding mixed alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence restricted to nonalien worlds"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "World, physical dossier, Mary’s sample, earlier quality in others and alien flag X"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "World → Prop, question about the world"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "World → Prop, genuinely possible worlds"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "World → Prop, prior alternatives for Mary"
+    },
+    {
+      "role": "Vocabulary · Y",
+      "claim": "World → Prop, others experienced the actual quality"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Learning q means q holds throughout the options matching the actual sample but fails in some prior option."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A contrary duplicate agrees with actual physics and falsifies q. A restricted duplicate must also lack X."
+    },
+    {
+      "role": "Premise",
+      "claim": "All prior options match actual physics. A genuine counterpart preserving physics and q exists for each such option."
+    },
+    {
+      "role": "Premise",
+      "claim": "Mary learns Y. No closure principle is assumed."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The sole contrary option has X. Y is physically fixed among the remaining worlds."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The added world changes both Y and the physical profile."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The initial nonalien replacement restores Y."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5d-76db-9a6d-f75a4690065c",
+  "title": "Life takes priority at any cost",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "Opening, pp. 48–49",
+      "role": "The hospital director demands continued support for life.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the violinist’s right to life entitle him to continued use of a stranger’s kidneys after a forced connection?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Set the need to nine hours. Providing all nine hours is feasible. The policy requires rescue, and without a backup this requires all nine hours."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The violinist can claim the entire duration of support, and immediate disconnection is forbidden."
+    }
+  ]
+}

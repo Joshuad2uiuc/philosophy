@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe6-7026-83bb-c904e1d5e2e2",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24100f6f409c",
+      "locator": "§§4 and 6, p. 9, Angelina, Edwin and the judge",
+      "role": "The proposed marriages test a power that requires both parties’ agreement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Respect unanimous comparisons and exclude an outcome when the authorized party strictly prefers its protected alternative on the menu."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "One individual controls each protected comparison in both directions."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Assign rights direction by direction. Either participant may veto the match against no match."
+    },
+    {
+      "role": "Effect",
+      "claim": "Changing Angelina’s veto can remove a cycle despite the same unanimous comparison and the same two men’s orders."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The veto compares options available together. It is inadequate as an absolute ban on a match when no refusal option exists."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddeb-75b4-9daf-01bed99e57cb",
+  "title": "Absolute infinity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "I definitions 3–6 with explanation of 6, axiom 6, propositions 5, 7, 8 scholium 2, 10 scholium, 11 and 14 proof",
+      "role": "Tests coverage by divine attributes and the exclusion of a conceived rival.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does the proof of a single substance need from divine infinity beyond an infinite number of attributes?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The target is that g is the sole substance in the actual scenario and every conceived candidate equals g. The selected commitments guarantee this for every model and choice of actual scenario if and only if all five are selected."
+    }
+  ]
+}

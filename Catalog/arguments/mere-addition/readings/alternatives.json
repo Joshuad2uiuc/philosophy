@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb1-7530-8cd7-8807cef62b96",
+  "title": "Can a single scale with tolerance explain the two-step reversal?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§145–146, pp. 425–426 and 430–432",
+      "role": "Tests a common tolerance against strict and rough comparisons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Natural endpoints with strict worsening defined by interval separation. The result concerns the two archived population doublings."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One tolerance can reproduce the literary example. Even variable ordered intervals on a common scale cannot reproduce the population reversal while retaining the local assumptions. Each rung strictly increases the lower endpoint."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Context-dependent comparisons and other accounts of rough equality fall outside this scale."
+    }
+  ]
+}

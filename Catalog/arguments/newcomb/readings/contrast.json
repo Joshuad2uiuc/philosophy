@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df37-7200-b3a3-dcfab76f4b0b",
+  "title": "What the choice predicts",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a predictor’s success tell me what I would gain by changing my choice of boxes?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Each sample has 198 correct predictions out of 200. In the first, the predictor gets 99 of 100 right for each choice. In the second, the predictor always expects one box. Everyone gets the million and the two people who take both boxes also get the bonus."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Two samples have equal size and equal numbers of correct predictions. Taking just the opaque box earns more on average in the first sample, and taking both earns more in the second."
+    }
+  ]
+}

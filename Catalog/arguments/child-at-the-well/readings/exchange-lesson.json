@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbb-722d-b5d6-9566bd557775",
+  "title": "Lesson · Does the home response require a native source?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, 1A7, King Xuan’s ox and sheep, and 6A8, Niu Mountain",
+      "role": "Tests extension of concern and suppression of native tendencies.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a950fbcb733",
+      "locator": "ch. 23, first reply to Mengzi",
+      "role": "The distinction between nature and effort motivates a learned-response alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ed9e0592a3",
+      "locator": "draft pp. 8–10 and discussion of 2A6 and 6A10",
+      "role": "Interprets the development of an initial desire to save.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantification over source sets and binary histories. Concern for the child is granted."
+    },
+    {
+      "role": "Vocabulary · s : History",
+      "claim": "Access to danger, instruction, imitation and suppression"
+    },
+    {
+      "role": "Vocabulary · h : Source → Prop",
+      "claim": "Present sources, native or acquired"
+    },
+    {
+      "role": "Vocabulary · I,T : History → Prop",
+      "claim": "Intact encounter and relevant training"
+    },
+    {
+      "role": "Meaning",
+      "claim": "I requires access without suppression. Concern occurs if some present source reacts."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The native source responds when I holds. Acquisition requires I and T."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A fit yields concern on positive histories and none on silent ones."
+    },
+    {
+      "role": "Meaning",
+      "claim": "T requires explicit instruction."
+    },
+    {
+      "role": "Premise",
+      "claim": "The home case has imitation and no lesson, with intact access. Record a response there and silence where I fails."
+    },
+    {
+      "role": "Test",
+      "claim": "A native fit exists. It is necessary exactly when training is absent."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Adding imitation reverses the inference. Both sources fall silent with damage."
+    }
+  ]
+}

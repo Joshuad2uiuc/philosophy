@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3e-779b-a293-77eb5f4a63f8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "p. 143 n. 1",
+      "role": "The predictor may forecast deliberate randomization without forecasting its result.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Compare the deposit under changes the examination can detect. Hold it fixed under a free later change of act."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The predictor always classifies the eventual act into exactly two categories."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Identify the procedure that the examination can recognize before assigning a payoff to random conduct."
+    },
+    {
+      "role": "Effect",
+      "claim": "The externally assigned rule averages $500,500. The recognized plan to toss averages at most $10,500 under the stipulated recognition rate. The pure two-box rule averages $11,000."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Accuracy and type assignment are assumptions. An external assignment becomes a different case if the examination treats it as deliberate randomization."
+    }
+  ]
+}

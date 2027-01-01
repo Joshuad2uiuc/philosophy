@@ -1,0 +1,107 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfff-730a-a3b0-92fa80042f4a",
+  "title": "Freshness · Can the last rise be mistaken while the opening, final pitch and whole unordered past agree? What check would exclude that?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed510169e407",
+      "locator": "Discussion of the C–D–E sequence and episodic memory",
+      "role": "Distinguishes ongoing retention from a new act of recollection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed41b050b466",
+      "locator": "Husserl chapter, agreement between retained and reproduced contents",
+      "role": "Living retention can independently corroborate reproduction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite exchange of interior positions and comparison of ordered pairs"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Nat → Pitch, represented phases in chronological order"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, final sample of the act of recalling"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "Nat, final represented phase"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "Nat → Nat, represented age for each age of the present act"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Channel of retained ages with marks"
+    },
+    {
+      "role": "Vocabulary · Same",
+      "claim": "Two reports admit a bijection preserving pitch and mark, including multiplicities"
+    },
+    {
+      "role": "Vocabulary · hit",
+      "claim": "An observed age j in the current act has q(j) equal to a designated represented age"
+    },
+    {
+      "role": "Vocabulary · Rise",
+      "claim": "Report equality entails agreement on whether the last represented pitch exceeds its predecessor"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "A second valid map, possibly differing from q"
+    },
+    {
+      "role": "Vocabulary · Covers",
+      "claim": "Every represented age i occurs at some sample j no greater than k"
+    },
+    {
+      "role": "Vocabulary · Direct",
+      "claim": "The observed pitch matches at every j up to k, under the two respective maps"
+    },
+    {
+      "role": "Vocabulary · original",
+      "claim": "Nat → Nat, earlier experienced succession, distinguished from its reproduction"
+    },
+    {
+      "role": "Vocabulary · fresh",
+      "claim": "Same (horizon 2) at t, ordered agreement on the latest two phases"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A past-present report marks only present versus past and counts repeated pitches. A fresh report distinguishes the last two ages."
+    },
+    {
+      "role": "Premise",
+      "claim": "In the negative test allow either an accurate representation or one swapping two interior positions with the same complete report of the current act."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the corroborating test require fresh agreement and at least two phases."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same represented 3,0,2,1 could be accurate or transpose the middle phases of 3,2,0,1. The unordered past matches, while a recent ordered pair distinguishes them."
+    },
+    {
+      "role": "Test",
+      "claim": "Ordered agreement on the latest pair suffices."
+    },
+    {
+      "role": "Test",
+      "claim": "Among four-phase examples, the latest pair determines the final rise while admitting distinct openings."
+    }
+  ]
+}

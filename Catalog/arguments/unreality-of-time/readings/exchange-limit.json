@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfa-7231-8c2a-c63b411a868b",
+  "title": "Limit · The endpoint is present there in either direction. Which tense witness is absent depends on d.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 462–464, especially 463 n. 1",
+      "role": "Contrasts an ordered series with directed succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79de081baca",
+      "locator": "§2.1, p. 3 n. 2",
+      "role": "Motivates betweenness and questions whether reversal changes reality.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical order reasoning. Strict comparison distinguishes genuine change and excludes ties."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Bool, positive or reversed direction"
+    },
+    {
+      "role": "Vocabulary · rank",
+      "claim": "Bool → Int → Int, position or its negative"
+    },
+    {
+      "role": "Vocabulary · asOf",
+      "claim": "Bool → Int → Int → Tense, compare event and assessment ranks"
+    },
+    {
+      "role": "Vocabulary · Tense",
+      "claim": "past, present or future"
+    },
+    {
+      "role": "Vocabulary · edge",
+      "claim": "same rule on natural positions"
+    },
+    {
+      "role": "Vocabulary · earlier",
+      "claim": "strict rank inequality"
+    },
+    {
+      "role": "Vocabulary · onceAhead",
+      "claim": "some earlier assessment assigns future"
+    },
+    {
+      "role": "Vocabulary · laterPast",
+      "claim": "some later assessment assigns past"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Restrict ranks to the natural positions."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use event zero as the candidate endpoint."
+    },
+    {
+      "role": "Test",
+      "claim": "Betweenness, endpoint and present are unchanged."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Zero lacks an earlier assessment when d is true and a later one otherwise. Interior events retain both."
+    }
+  ]
+}

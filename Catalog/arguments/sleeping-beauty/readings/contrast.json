@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3e-779b-a293-77ef78b4e703",
+  "title": "What the bets pay for",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can betting settle whether Sleeping Beauty should give Heads one half or one third on waking?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Settle once if the ticket wins and twice if it loses. At price 1 and payout 2, a stake of 3 loses 1 either way. Raising the payout to 3 makes the comparison an equality and rules out any such stake."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some stake guarantees a strict loss in either outcome exactly when the number of winning settlements times the unit payout is less than the sum of the two settlement counts times the unit price."
+    }
+  ]
+}

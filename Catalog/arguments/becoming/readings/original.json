@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfee-71c0-912c-e6d17fd20b03",
+  "title": "Substitution in a truth claim",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If pure being and pure nothing share every listed determination, can those descriptions distinguish coming to be from ceasing to be?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No relation on contents alone reproduces exactly the transitions between roles if and only if every test that respects content and accepts either role accepts both."
+    }
+  ]
+}

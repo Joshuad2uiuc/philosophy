@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4d-7600-a2ab-faea05cc3299",
+  "title": "Is a guaranteed escape from blame also a recognizable one?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cf5b3b1d5f",
+      "locator": "§IV, pp. 835–837 and nn. 2–3",
+      "role": "Black can guarantee Jones’s choice without intervening.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cefad2f105",
+      "locator": "pp. 4–5 and 10–12, Robustness and Tax Evasion",
+      "role": "Tests whether an effective alternative must be recognizable as a way out of blame.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A second cup, a fixed actual circumstance and an externally supplied judgment of likely relief."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "The hidden dose guarantees relief yet fails the epistemic test. A known option with an expected benefit can pass the test despite failing under another circumstance."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model leaves justification for the expectation and the source of blame unspecified."
+    }
+  ]
+}

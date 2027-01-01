@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de09-7041-b325-13451aea8424",
+  "title": "Lasting · Can reliable work supply fresh pleasures without a lasting source of satisfaction?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§4.2, especially pp. 14–15",
+      "role": "Distinguishes command of a worker from enjoyment of goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ad848de78f",
+      "locator": "ch. 1, p. 24",
+      "role": "Reports Pippin’s alternative interpretation of freedom through social conditions for exchanging reasons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural-number days and classical quantification with fixed terms."
+    },
+    {
+      "role": "Vocabulary · day",
+      "claim": "natural number"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "power itself affords enduring delight"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "a dated cup, the office of command or friendship"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Renewed means every day has some object. Lasting requires one object enjoyed every day."
+    },
+    {
+      "role": "Premise",
+      "claim": "A cup is enjoyed only on its day with service. Effective command persists as enjoyment if p. Friendship persists with unforced reciprocal acknowledgment. These exhaust the modeled objects."
+    },
+    {
+      "role": "Test",
+      "claim": "The dissenter gives service. Counting domination itself as satisfying reverses the verdict about lasting enjoyment."
+    },
+    {
+      "role": "Test",
+      "claim": "Lasting enjoyment requires either effective command with p or independent confirmation."
+    },
+    {
+      "role": "Test",
+      "claim": "Renewal is equivalent to command success under fixed terms."
+    }
+  ]
+}

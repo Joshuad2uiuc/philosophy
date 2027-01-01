@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de67-71e7-ab6a-495376f8466c",
+  "title": "Does a pictured zombie with different fillers settle the Russellian alternative?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2238bd7340",
+      "locator": "pp. 5–7, especially the first reply on pp. 5–6 and n. 15",
+      "role": "Challenges whether a dispositional duplicate counts as a full duplicate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three minimal worlds, fixed location and shape, two fillers, and an arbitrary proposition about the remaining full duplicate."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A full zombie can share the displayed zombie’s entire profile when each is treated as actual. Even with every world centered, one representative per profile can hide the full duplicate."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A representative preserving actual filler agreement and secondary experience is an extra assumption. Finite size alone cannot decide an arbitrary proposition."
+    }
+  ]
+}

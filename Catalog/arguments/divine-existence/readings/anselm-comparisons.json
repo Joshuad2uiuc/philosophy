@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-6473f83246da",
+  "title": "Anselm’s two comparisons over intentional contents",
+  "sources": [
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapter II, the painter and the argument from existence in the understanding",
+      "role": "Formulation of the reality comparison",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapter III, the comparison using inconceivability of absence",
+      "role": "Formulation of the second ranking",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapter IV, the two ways of conceiving",
+      "role": "Distinction between words and understanding",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §6 and Anselm’s reply, chapter III",
+      "role": "Objection about understanding a description and the limits of the analogy",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "A maximal content is conceivable and no conceivable content is greater. Actual instances and scenario depictions are distinct relations.",
+      "role": "Meaning"
+    },
+    {
+      "claim": "Understanding yields a maximal content. An unrealized conceivable content has a picturable counterpart, and any such conceivable counterpart ranks above it.",
+      "role": "Disputed premises for chapter II"
+    },
+    {
+      "claim": "A conceivable picturable candidate resists all imagined absences. Such a candidate ranks above a conceivable content whose absence can be imagined.",
+      "role": "Disputed premises for chapter III"
+    },
+    {
+      "claim": "No constraint turns the entertained scenarios into a space of metaphysical possibilities. The two comparisons apply to one content.",
+      "role": "Limit"
+    }
+  ]
+}

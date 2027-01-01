@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de56-70fe-bc2b-9eb77391f71e",
+  "title": "Can a comparative score replace arbitrary priority after fission?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24433660d76e",
+      "locator": "pp. 126–127, reply to Hasker on Alexandra and Tubby",
+      "role": "Separates identity from what one values and contests dependence on a competitor.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§I, pp. 4–7 and §IV, pp. 21–23",
+      "role": "Compares division, reunion and varying psychological connections.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cd4c0c6a1b",
+      "locator": "p. 486",
+      "role": "Presents Nozick’s closest continuer alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two already qualified branches with arbitrary natural scores and one predecessor."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With two successful recipients, strict selection preserves an identity reading but has a beneficiary only at unequal scores. At equality the inclusive rule chooses both. Either rule can displace a weaker branch."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model tests compatibility with identity and says nothing about measuring psychological strength."
+    }
+  ]
+}

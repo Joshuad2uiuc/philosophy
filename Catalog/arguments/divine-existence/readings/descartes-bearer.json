@@ -1,0 +1,31 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-64749beef02a",
+  "title": "A single bearer of the nature in the Fifth Meditation",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Meditation V, AT VII 65–68, Bennett PDF pp. 25–26, divine nature, perfection and the objections concerning inseparability",
+      "role": "Formulation and internal objections",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Individuals range over a fixed domain with existence relative to a world. The feature called necessary existence amounts to existing at every world.",
+      "role": "Meaning"
+    },
+    {
+      "claim": "The idea includes every perfection and necessary existence counts as a perfection. Its content is clear.",
+      "role": "Local premises"
+    },
+    {
+      "claim": "Clarity provides a possible joint instance. Its bearer continues to exemplify the nature wherever that individual exists.",
+      "role": "Interpretive additions"
+    },
+    {
+      "claim": "Each perfection could have an instance without any individual exemplifying them together.",
+      "role": "Rival"
+    }
+  ]
+}

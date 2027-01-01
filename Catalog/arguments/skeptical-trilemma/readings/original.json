@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def8-7629-8c19-a0c37e5932e4",
+  "title": "The challenge to a starting point",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a demand for reasons end with an independently warranted premise, or is any such stop open to a fresh challenge?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A claim lacks grounding if and only if at least one of three things can happen when we trace its required reasons. We can reach an unwarranted stopping point, enter a cycle, or continue forever without repeating a claim. An unwarranted stopping point is a claim, possibly the starting claim, with no required reasons and no independent warrant."
+    }
+  ]
+}

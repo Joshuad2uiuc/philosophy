@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df18-7543-9673-d1886cbbb010",
+  "title": "Align · Joint assignments respecting the city rule, separation and restoration exist iff a transition of authority can break.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0ad56390ce",
+      "locator": "II.xi.7, pp. 136–138",
+      "role": "Reassembly in the original order challenges strict identity through repair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242d4ef31fb9",
+      "locator": "23.1",
+      "role": "Records the dispute about gradual replacement before the second ship enters.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0d63cc200e",
+      "locator": "XVI, inanimate things personated, and XXIX, final victory",
+      "role": "Tests maintenance authority and interruption of civic authority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a973af71a06",
+      "locator": "pp. 71–73",
+      "role": "Tracks which question fixes the criterion of identity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical equality on finite histories. A chain of required equalities forces agreement at its endpoints."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "Nat, number of transitions"
+    },
+    {
+      "role": "Vocabulary · Stage",
+      "claim": "operating stages 0 through n, with an additional reassembled stage"
+    },
+    {
+      "role": "Vocabulary · sponsor",
+      "claim": "Stage → A → Prop, sources of authorization"
+    },
+    {
+      "role": "Vocabulary · joint",
+      "claim": "a source belongs to both stages"
+    },
+    {
+      "role": "Vocabulary · funded",
+      "claim": "joint holds at each transition"
+    },
+    {
+      "role": "Vocabulary · bySource",
+      "claim": "joint stages have equal labels under the proposed criterion"
+    },
+    {
+      "role": "Vocabulary · idOf",
+      "claim": "Stage → U, individual hull label"
+    },
+    {
+      "role": "Vocabulary · city",
+      "claim": "Fin (n+1) → Bool, institutional label"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Equal institutional labels imply equal operating ship labels."
+    },
+    {
+      "role": "Premise",
+      "claim": "Operating transitions with a live mandate preserve the city label."
+    },
+    {
+      "role": "Test",
+      "claim": "The reverse construction chooses both city and vessel assignments. A fixed city need not cooperate."
+    }
+  ]
+}

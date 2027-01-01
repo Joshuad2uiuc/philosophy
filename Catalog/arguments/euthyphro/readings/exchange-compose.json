@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddae-72c0-971c-cb29298ba0bd",
+  "title": "Compose · Recover the original explanation and P ≠ B.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24269ae96034",
+      "locator": "15a–c",
+      "role": "Checks the distinction between gratitude and preciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d91f9e38b0",
+      "locator": "§§3 and 13",
+      "role": "Questions whether the later response repeats the rejected definition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order, factive asymmetric explanation for each act."
+    },
+    {
+      "role": "Vocabulary · P,L,B : Aspect",
+      "claim": "Piety, divine loving and beloved status."
+    },
+    {
+      "role": "Vocabulary · E : Act × Aspect × Aspect → Prop",
+      "claim": "Actual explanatory links."
+    },
+    {
+      "role": "Vocabulary · M : Aspect",
+      "claim": "Proposed mediation through honor."
+    },
+    {
+      "role": "Meaning",
+      "claim": "L applies iff every god loves the act. B applies iff L. Where L holds require L → B as an explanatory link."
+    },
+    {
+      "role": "Premise",
+      "claim": "One pious act exists. P and B apply to the same acts."
+    },
+    {
+      "role": "Premise",
+      "claim": "P → M → L. Compose those two links into P → L only."
+    },
+    {
+      "role": "Test",
+      "claim": "The original motive follows without composing into status."
+    },
+    {
+      "role": "Test",
+      "claim": "The separate example still omits P → B. No joined model with this mediator qualifies."
+    }
+  ]
+}

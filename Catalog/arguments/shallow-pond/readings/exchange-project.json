@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9e-7087-a522-c1af248899e9",
+  "title": "Project · When does the indivisible benefit require six?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231–234, especially pp. 233–234",
+      "role": "Idle spectators, anticipated gifts and the unmet need after partial cooperation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5966178c4d",
+      "locator": "§6.1, collective rescue and Doctors Without Borders",
+      "role": "Distinguish joining a collective effort from saving someone alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5ad00fccf7",
+      "locator": "ch. 4, meter and Drops of Water",
+      "role": "An extra contribution might help without being decisive.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer comparisons of affordable gifts. Opportunity quantifies over all larger gifts."
+    },
+    {
+      "role": "Vocabulary · N,p,n : Nat",
+      "claim": "Target, timely outside receipts, my gift"
+    },
+    {
+      "role": "Vocabulary · R(t) : Prop",
+      "claim": "Every nonempty policy respecting opportunities permits only gifts of at least t"
+    },
+    {
+      "role": "Vocabulary · m : Nat",
+      "claim": "Matching funds triggered at six"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every permitted gift must be affordable. Exclude it if an affordable larger gift reduces harm at light cost."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Project harm is one below target and zero otherwise. Every feasible increase is light."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Receipts include m iff n ≥ 6."
+    },
+    {
+      "role": "Premise",
+      "claim": "Capacity six, except in the bundle test."
+    },
+    {
+      "role": "Test",
+      "claim": "R(6) iff p+5<N≤p+6+m."
+    },
+    {
+      "role": "Test",
+      "claim": "With eight already paid and capacity seven, five and six tie but seven is required."
+    }
+  ]
+}

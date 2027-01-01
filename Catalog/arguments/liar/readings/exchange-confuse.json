@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de28-7358-92f9-2400a5854d31",
+  "title": "Confuse · Can the chosen conclusion B be proved without assumptions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§5.5 Fact 3, §§7.3–7.4 and 8.3, pp. 80, 97–98, 112–113",
+      "role": "Tests material detachment and rational rejectability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bf268ccd3a",
+      "locator": "pp. 4–5",
+      "role": "Challenges moving from denial to assertion of a negation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "LP models give each named sentence one or both signs and respect its defining formula. Proofs use the archived calculus without detachment, closure under its derived inferences, conditional introduction and permission to drop a disjunct."
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "list of assumptions"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "formula with named truth atoms"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "target formula"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "relation between assumption lists and disjuncts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "m(A,B) is ¬A ∨ B"
+    },
+    {
+      "role": "Vocabulary · yes",
+      "claim": "positive LP support, compatible with negative support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Given G ⊢ X ∨ B and R(G,X), infer G ⊢ B."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Negation exchanges signs. Disjunction has positive support if either disjunct does."
+    },
+    {
+      "role": "Premise",
+      "claim": "A named C says m(C,B)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Whenever G proves C, permit dropping ¬C under G."
+    },
+    {
+      "role": "Test",
+      "claim": "A temporary C yields B. Conditional introduction and repacking then give C without assumptions, enabling the same move again."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe3-713d-9074-8c83c72c93e2",
+  "title": "Limited · Do both powers survive, and which unanimous comparison must go?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aa441a1eef",
+      "locator": "§4, p. 161 and n. 4, pp. 164–166",
+      "role": "Reports the contract defense and reply. Distinguishes considered choice, revision and restriction of preferences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed38602b6841",
+      "locator": "§§4–5, pp. 10–14 and n. 7",
+      "role": "Compares empathy, tolerance and residual unanimity, including Pattanaik’s objection as reported by List.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Strict comparisons over finite menus."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "first reader reads"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "second reader reads"
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "neither reads"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "two strict preference relations from weak orders"
+    },
+    {
+      "role": "Vocabulary · join",
+      "claim": "social relation on A, B and N"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Accept direct rights and the strict comparisons they imply. Use unanimity on the remaining pairs."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test the original rankings, then two identical ballots A>B>N."
+    },
+    {
+      "role": "Test",
+      "claim": "Both directions are protected on all admissible profiles."
+    },
+    {
+      "role": "Test",
+      "claim": "The revised rule ranks B over A in direct opposition to both readers."
+    },
+    {
+      "role": "Test",
+      "claim": "Both readers rank A>B>N. No personal implication orders A and B. The added comparison ranks A over B."
+    },
+    {
+      "role": "Test",
+      "claim": "For every ordered book profile a numerical ranking preserves every required comparison."
+    },
+    {
+      "role": "Test",
+      "claim": "Switching from disagreement to unanimous A>B adds the comparison without changing implications of the personal decisions."
+    },
+    {
+      "role": "Test",
+      "claim": "For unchanged ballots all rules retaining both powers and menu choice must forgo strict A>B. Other reasons are invisible."
+    }
+  ]
+}

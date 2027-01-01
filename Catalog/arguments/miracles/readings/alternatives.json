@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea7-7742-9f8e-3ac83e1dfa9b",
+  "title": "Do five positive reports count the same when some are copies?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.16–19 and 10.30–31",
+      "role": "Describes wonder, rumour and the influence of a receptive audience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Prior odds 1 to 9999, positive rates 9/10 and 1/10, exact copies and a separate conditional likelihood for the observed pattern."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With independent sources under both hypotheses, five originals clear the threshold and two originals with three echoes fail. With five originals and three additional copies, a copying pattern nine times as likely under falsehood reverses the positive verdict."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Independence and the likelihoods of copying are modeled assumptions."
+    }
+  ]
+}

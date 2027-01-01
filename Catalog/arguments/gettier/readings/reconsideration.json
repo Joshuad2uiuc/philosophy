@@ -1,0 +1,54 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd89-7100-9341-e1aa250278be",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d677694acd8",
+      "locator": "§II, pp. 466–468, condition (iv)",
+      "role": "Compares defeaters and independently surviving justifications.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a5e1b59af4",
+      "locator": "n. 8",
+      "role": "Challenges justification based solely on the lawyer’s cards.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d663ffa4028",
+      "locator": "§1, discussion of the lawyer",
+      "role": "Reports the distinction between recognizing and using a reason.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6831582b59",
+      "locator": "pp. 124–125",
+      "role": "Supplies the lawyer with competing grounds for belief.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d663ffa4028"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A complete ground can survive a threat that it does not depend on excluding."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "An independently available complete justification is automatically a basis of this belief."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Count an independent surviving proof when it sustains belief without the report and figures in maintaining belief now."
+    },
+    {
+      "role": "Effect",
+      "claim": "A proof held in reserve no longer rescues the defeated report."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Present uptake is separately specified. No general causal analysis follows."
+    }
+  ]
+}

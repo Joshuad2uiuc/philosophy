@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deba-7267-8f3d-bce97a1008d7",
+  "title": "Revision · Matching structure",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "pp. 61–62, classical hydrogen",
+      "role": "Requires preservation of relations among parts for duplication.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f05e025811a",
+      "locator": "Ch. 4, p. 66, DP1 and following paragraph",
+      "role": "Makes correspondence across relations and respect for parthood explicit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Treat variation in a candidate intrinsic feature across internally matching wholes as adverse evidence."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that comparable occurrences must share a material portion. Allow distinct particles in separate systems."
+    },
+    {
+      "role": "Change",
+      "claim": "Allow distinct portions when a single correspondence preserves the basic inventory."
+    },
+    {
+      "role": "Test · near",
+      "claim": "A two-particle whole and another elsewhere have corresponding electron and proton with equal separation. Otherwise all internal structure agrees. Only the second whole has an outside neighbor. Count this pair as a violation of the proposed intrinsicness of being unaccompanied."
+    },
+    {
+      "role": "Answer · near",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · far",
+      "claim": "Each component still has its duplicate and only the second whole has an outside neighbor, but the separation within the second pair has changed. Count this pair as a violation of the proposed intrinsicness of being unaccompanied."
+    },
+    {
+      "role": "Answer · far",
+      "claim": "no"
+    }
+  ]
+}

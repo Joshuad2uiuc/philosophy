@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def8-7629-8c19-a0c1a411c571",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed259282df4c",
+      "locator": "Manuscript pp. 5–7, Davis’s guess and phenomenal belief",
+      "role": "Asks how error tracks a belief whose content can vary.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A genuine risk of error for the relevant belief can defeat knowledge. Passing the restriction alone does not suffice for knowledge."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the presumption that the only relevant error is renewed assent to the same proposition."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "For a designated belief compare the truth of the contents it would carry across nearby cases."
+    },
+    {
+      "role": "Effect",
+      "claim": "A different guess can be wrong. An accurate change of phenomenal belief leaves the margin unforced."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Matching a vehicle across changes of content is a substantive assumption."
+    }
+  ]
+}

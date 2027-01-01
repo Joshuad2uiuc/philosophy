@@ -1,0 +1,101 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfca-749e-96e6-21b4099740dc",
+  "title": "Comparison · Initial trust",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0c3dfec9c1",
+      "locator": "XIII–XVII, especially XIV.18–20, XV.3–5 and XVII on sufficient numbers, also XXVII.8, 16",
+      "role": "Fresh fear, effective power and the Foole’s prospects after breach distinguish first performance from reply.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f094b61adf5",
+      "locator": "II.11",
+      "role": "The first performer weighs the likelihood of the return.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef9905b64db",
+      "locator": "ch. 1, pp. 40–43, apple and corn exchange",
+      "role": "Reasonable expectations may be needed for an initial bond.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b0d1de1e5a",
+      "locator": "PDF pp. 82–83",
+      "role": "Authorization by agreement leaves sufficient obedience in question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When do the stated grounds defeat or preserve a demand to keep this exchange?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Assess whether this exchange binds, limiting excuses to the stipulated problem of trust. An unperformed mutual promise starts binding only with reasonable expectations. Actual performance changes who still owes a return. Assess a later sign against effective protection. A claim of later invalidation requires a prior bond. All other conditions are satisfied."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Formation requires security and the demand depends on survival of that original bond."
+    },
+    {
+      "role": "Test · old",
+      "claim": "Both promised future deliveries despite mutually known sufficient grounds for expecting default. Nothing changed. No protection. The first party is bound to deliver."
+    },
+    {
+      "role": "Answer · old",
+      "claim": "no"
+    },
+    {
+      "role": "Test · again",
+      "claim": "As in old. The original warning is merely read again. Rereading has invalidated what was previously binding."
+    },
+    {
+      "role": "Answer · again",
+      "claim": "no"
+    },
+    {
+      "role": "Test · loss",
+      "claim": "At agreement an effective authority protected both. Before performance its power collapses. A newly credible threat of breach now justifies fear. The later grounds invalidate the agreement."
+    },
+    {
+      "role": "Answer · loss",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · words",
+      "claim": "As in loss, but the authority retains the force and right to secure performance despite a new threat to default. The threat voids the agreement."
+    },
+    {
+      "role": "Answer · words",
+      "claim": "no"
+    },
+    {
+      "role": "Test · delivery",
+      "claim": "As in old, except the first party has now delivered and the second still owes the promised return in exchange if bound. The second party must now perform."
+    },
+    {
+      "role": "Answer · delivery",
+      "claim": "no"
+    },
+    {
+      "role": "Test · paper",
+      "claim": "As in loss. A successor has been authorized by signed agreements, but lacks enough obedience to compel performance. Default is still reasonably feared. The new authorization protects this exchange from invalidation."
+    },
+    {
+      "role": "Answer · paper",
+      "claim": "no"
+    },
+    {
+      "role": "Test · power",
+      "claim": "As in paper, but at the first sign of possible default the successor already has sufficient effective support to compel performance. There was no interval of justified fear. The first party remains bound."
+    },
+    {
+      "role": "Answer · power",
+      "claim": "yes"
+    }
+  ]
+}

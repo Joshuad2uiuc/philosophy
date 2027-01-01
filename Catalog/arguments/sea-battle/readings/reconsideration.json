@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de88-77cb-a1e9-8e2a6c2dedc6",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d338e7a3c88",
+      "locator": "§VI, pp. 334–335",
+      "role": "Tests when Jake can defend a prediction against a challenge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the same claim through assessment, judging necessity by the histories then live. Test what absence of a positive truth verdict licenses in a challenge."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the inference from a missing positive truth verdict directly to an obligation to withdraw a challenged prediction."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Drop the direct inference from lack of a positive truth verdict to a demand for withdrawal."
+    },
+    {
+      "role": "Effect",
+      "claim": "The same log can answer a lesser challenge while leaving a demonstrated possibility of peace unanswered."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The support rule covers this exchange and assumes acceptance of the sailing log for the lesser worry."
+    }
+  ]
+}

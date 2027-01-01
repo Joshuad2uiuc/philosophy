@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc5-7319-9978-a2e89a729908",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24083721611b",
+      "locator": "§§3.1–3.3, especially the servant and loan cases",
+      "role": "Requires the proposed use to depend on relevant consent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Success must respect the means and the end specified in the borrower’s plan."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The lender can always prevent a transfer by withholding consent."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Retain the old feasibility tests for universalization. For the humanity question, assess the agent’s ground for proceeding separately."
+    },
+    {
+      "role": "Effect",
+      "claim": "Identical draws can conceal different reasons for respecting a refusal. The humanity question can remain live even where the universalized means survive."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model supplies the agent’s principle separately from prudence. It evaluates actual draws and leaves the judgment of attempts open."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df62-7787-b362-b5c07d1985a8",
+  "title": "Does updating more successfully than an internal memory suffice for the Twin Otto argument?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244bb5044c9c",
+      "locator": "§V, manuscript pp. 30–35 and 38",
+      "role": "Paired associates reveal interference and learning differences despite similar retrieval.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2efab1891ee1",
+      "locator": "end of §2 and opening of §3",
+      "role": "Unusual internal memory challenges interference as a necessary criterion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two messages and a repeated test. The initial address may be wrong. Both internal anchors and agents with external records are represented."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With verified changes, the one-way rule compels each positive address belief but allows both twins to believe every address. Exclusivity restores the missing negative verdict. A false second update can remove even the positive guarantee. Expanding the population to hesitant notebook users yields a separate argument against internal determination."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The benchmark delay, the one-way rule and the availability of additional hesitant external users are interpretive assumptions."
+    }
+  ]
+}

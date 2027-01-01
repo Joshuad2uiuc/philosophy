@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7a-744c-95f8-c76f4ea13e10",
+  "title": "Meaning by stipulation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245938d990cf",
+      "locator": "§2, pp. 67–69, P1, P2 and definition 6",
+      "role": "Stipulated exclusions in a constructed language test how much follows about synonymy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can substitution tell us which words are synonymous, or must the designer of a language first specify which meanings go together?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "In the designated interpretation both people are men, one married and the other a bachelor. Remove everyone from the bachelor category. Both requirements still hold, and the unmarried man is no longer a bachelor."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The designated interpretation satisfies both requirements and has no married bachelors. Every permitted interpretation excludes married bachelors, yet “bachelor” and “unmarried man” are not analytically equivalent."
+    }
+  ]
+}

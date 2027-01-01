@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def8-7629-8c19-a0c50b53c2f9",
+  "title": "Knowledge of first premises",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a demand for reasons end with an independently warranted premise, or is any such stop open to a fresh challenge?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Warranting emanations alone grounds pores. Warranting pores alone leaves the required observation unsupported, so grounding fails."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The claim about pores is grounded if and only if the claim about emanations has independent warrant."
+    }
+  ]
+}

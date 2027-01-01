@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de40-705d-82d8-1e163fe7caa3",
+  "title": "Can ordinary Twin Earth observations tell local sampling from social deference?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 226–228, reprint pp. 12–15",
+      "role": "Divides linguistic labor while withholding water experts from the 1750 case.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f25a8f76f45",
+      "locator": "§IIa, pp. 77–79",
+      "role": "Tests the contribution of community usage to content.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two stocks, two communities and a shared test world containing both liquids."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Both rules fit both home cases. They disagree when sample site and expert community diverge. Either still permits a shared rule with distinct extensions."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A community fixes one stock by stipulation. Nothing establishes the authority of experts for a traveller."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df62-7787-b362-b5b9e50b7604",
+  "title": "How earlier learning interferes",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244bb5044c9c",
+      "locator": "§V, manuscript pp. 30–35 and 38",
+      "role": "Paired associates reveal interference and learning differences despite similar retrieval.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does Otto already believe the museum is on 53rd Street if his notebook guides him like Inga’s memory but responds differently to correction?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "For 53rd Street, one rule checks only the answer guiding action. The other requires the entire profile to match Inga’s. After a correction to 54th Street, Otto gives 54 and Inga still gives 53. Only the first rule credits Otto with the original belief."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For any recorded street number, two such rules disagree about whether Otto believes that number is the address."
+    }
+  ]
+}

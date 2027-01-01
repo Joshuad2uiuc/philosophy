@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df97-7593-b636-cd5be5b02e6c",
+  "title": "Strata · Does pooled confirmation persist with E fixed?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §40",
+      "role": "Bad desires challenge the inference from desire to value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d44ed182812",
+      "locator": "IV.1–4",
+      "role": "Asks what evidence can support the claim that something is an end.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5ec10feafb",
+      "locator": "§2.11, The Proof of Utility",
+      "role": "Reflectively acceptable desires may offer defeasible evidence of value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Compare pooled and conditional counts."
+    },
+    {
+      "role": "Vocabulary · s : Case",
+      "claim": "A first-order desire D, a desire to desire E and an evaluation G, each Boolean"
+    },
+    {
+      "role": "Vocabulary · q : Test",
+      "claim": "Finite branching questionnaire over D and E"
+    },
+    {
+      "role": "Vocabulary · w : Case → Nat",
+      "claim": "Weight in a constructed sample"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Cases are live iff given positive weight. Support means the proportion with G among positive answers exceeds the proportion among negative answers. Both groups must exist."
+    },
+    {
+      "role": "Premise",
+      "claim": "For E true the counts of good and bad are 80 and 20 with D, 9 and 1 without D. For E false these pairs are 1 and 9, 20 and 80."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both reports support G in the pooled sample. Within each E group absence of D supports G."
+    }
+  ]
+}

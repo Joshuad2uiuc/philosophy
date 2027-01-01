@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec1-7252-9b8b-a30dbc289074",
+  "title": "Revision · Accepted classification",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c98883ab5e",
+      "locator": "Manuscript pp. 25–28, the coffee scoop",
+      "role": "Relates practical similarity to the costs and benefits of discrimination.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "When two adjacent options are the same for present purposes a denial for the lesser carries to the greater."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Attention to the resemblance on its own makes the quantities alike for present purposes."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep shared acceptance as the condition."
+    },
+    {
+      "role": "Test · scoop",
+      "claim": "Two live amounts one grain apart receive equal attention. The lesser is insufficient. No shared commitment. Discriminating by hand costs three units for one of benefit. The greater amount is insufficient."
+    },
+    {
+      "role": "Answer · scoop",
+      "claim": "no"
+    },
+    {
+      "role": "Test · meter",
+      "claim": "Again both amounts are live and their resemblance is considered privately. The lesser is insufficient. An automatic dispenser makes discrimination cost one unit for three of benefit. The greater amount must also be insufficient."
+    },
+    {
+      "role": "Answer · meter",
+      "claim": "no"
+    }
+  ]
+}

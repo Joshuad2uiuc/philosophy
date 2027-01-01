@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df8e-7456-a321-407738a2d2d4",
+  "title": "How the threat is redirected",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5625ae6246",
+      "locator": "pp. 1397–1398, 1402–1403, 1408–1412, especially §VIII and n. 14, and p. 1414",
+      "role": "The loop, nail file and mayor’s guarantee test a provisional distinction between redirecting threats and infringing rights.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "May a bystander turn a trolley toward one person to save five if the rescue depends on that person stopping it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No rule using only the group size and the full outcome table can reproduce the rights test without consent for every plan."
+    }
+  ]
+}

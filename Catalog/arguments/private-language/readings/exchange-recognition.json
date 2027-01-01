@@ -1,0 +1,78 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd3-73b3-af67-f9a3a765af83",
+  "title": "Recognition · Characterize when unequal labels rule out same-kind episodes.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§270–271, manometer and adjustment knob",
+      "role": "Tests what a successful practical use of the sign establishes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ca8901b558",
+      "locator": "p. 50 n. 16",
+      "role": "Reproduces Ayer’s timetable objection and distinguishes isolation from privacy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae61be97767",
+      "locator": "Pitcher reprint p. 256 ff., excerpt in McDougall n. 16",
+      "role": "Questions a regress of independent checks on recognition.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93ca8901b558"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over two dates. Every pair of episodes is realizable."
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "episode type"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "equivalence relation on E"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "anchor episode"
+    },
+    {
+      "role": "Vocabulary · y",
+      "claim": "later episode"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "E → labels on first reading"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "E → labels on second reading"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Report = (a(x), b(y)). Safety means r(x,y) implies equal labels."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each input may occur on either date."
+    },
+    {
+      "role": "Test",
+      "claim": "These conditions are also sufficient for safe disagreement."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A shared swap works. An isolated swap gives an unsafe test."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df73-76e1-9cd7-3d7f5500a04e",
+  "title": "Can question-based relevance alone distinguish the two symmetric competitors?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5903ac9254",
+      "locator": "§1, pp. 1–3 n. 4, §3, pp. 10–11, (34)–(37), §§5.1–5.2, (50)–(56) and n. 28",
+      "role": "Symmetry and structural substitution test whether relevance can select stronger alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two reports, cell-constant claims, all available and the partial competitor optional."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "When some and all are relevant, their difference is relevant too. A speaker settling completion can report some exactly in partial worlds with the partial competitor structurally absent."
+    },
+    {
+      "role": "Limitation",
+      "claim": "This leaves the grammatical eligibility of a complex competitor unresolved. Removing competence restores compatibility with completion."
+    }
+  ]
+}

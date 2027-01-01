@@ -1,0 +1,114 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4f-736f-8748-eebeecaa83e7",
+  "title": "Comparison · Three skills",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f10804bb6cb",
+      "locator": "pp. 438–439, 441–442 n. 8, 446 and 449",
+      "role": "Understanding a qualitative ascription may require access to a shareable type of standpoint.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c137ceadfc",
+      "locator": "ch. 5, pp. 78, 98–102 and manuscript pp. 17–18",
+      "role": "Tests the roles of recognition, memory, imagination and traces of experience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7990f8f3127",
+      "locator": "§§4.4–4.5",
+      "role": "Reports Conee’s and Alter’s challenges to the ability account and discusses acquaintance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ddb6cd3ac4",
+      "locator": "p. 144",
+      "role": "Acquaintance offers an alternative to a test of capacities.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7990f8f3127"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d8fa2c9220",
+      "locator": "nn. 14 and 17",
+      "role": "First experience challenges the necessity of already acquired abilities.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fbe130dcc1",
+      "locator": "pp. 292–294, premise (2)′",
+      "role": "Tests whether personal experience supports attribution to others.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the stated resources suffice for first-person grasp of this quality, and where another subject is named, for attributing it to that person?"
+    },
+    {
+      "role": "Standard",
+      "claim": "An attentive present experience or an accessible retained presentation of this exact quality supplies first-person grasp. A named attribution also needs a warranted link to the subject’s experience. Treat unlisted resources as absent. The nature of any gain remains open."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Recall, imagery and recognition must all be available for this quality."
+    },
+    {
+      "role": "Test · record",
+      "claim": "The scientist distinguishes every pulse and gives correct technical labels without first-person contact. She grasps what it feels like."
+    },
+    {
+      "role": "Answer · record",
+      "claim": "no"
+    },
+    {
+      "role": "Test · now",
+      "claim": "She is attentively having the quality for the first time, without voluntary imagery or recall. She grasps it now."
+    },
+    {
+      "role": "Answer · now",
+      "claim": "no"
+    },
+    {
+      "role": "Test · ready",
+      "claim": "She can generate the missing shade but has never done so or encountered it. She now grasps this exact shade."
+    },
+    {
+      "role": "Answer · ready",
+      "claim": "no"
+    },
+    {
+      "role": "Test · retained",
+      "claim": "She retains a vivid first-person memory and can recall, imagine and recognize the quality after the encounter. She still grasps it."
+    },
+    {
+      "role": "Answer · retained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Mary attentively sees red for the first time with no imagery or recall. A warranted link establishes that the target observer’s earlier quality matches hers. Mary can now make the attribution with first-person understanding."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    },
+    {
+      "role": "Test · unknown",
+      "claim": "Mary retains her presentation and all three abilities. Which of two qualities others experienced is unresolved. Mary can make the attribution with first-person understanding."
+    },
+    {
+      "role": "Answer · unknown",
+      "claim": "no"
+    },
+    {
+      "role": "Test · match",
+      "claim": "Mary retains her presentation and all three abilities. A warranted link establishes that the target observer’s earlier quality matches hers. Mary can make the attribution with first-person understanding."
+    },
+    {
+      "role": "Answer · match",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb0-76d5-9d00-f9fe597b2d07",
+  "title": "Rough comparisons over two steps",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§146, pp. 431–432",
+      "role": "The poets and novelist illustrate why rough comparisons may fail to chain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If each population change avoids making things worse, can two changes together leave a worse population?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Start with two people at level five. The three pairs of assessments are (5, 9), (8, 4) and (3, 7). Both numbers fall from the first pair to the last."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Neither doubling by itself makes the outcome worse, yet the final outcome is worse than the initial one."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df44-70a7-8c1f-eb8a63c024ed",
+  "title": "Revision · Sunday alternatives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d4e36db0c9",
+      "locator": "§8, pp. 12–14, SRL and Sunday calculation",
+      "role": "Includes the silent Tuesday in a modified calculation of Reflection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Check the weighted contribution of prospective assessments against the probability at the standpoint being forecast."
+    },
+    {
+      "role": "Retraction",
+      "claim": "All relevant alternatives are occasions on which Beauty actually gives a report."
+    },
+    {
+      "role": "Change",
+      "claim": "Include specified silent possibilities and compare with the independently fixed target."
+    },
+    {
+      "role": "Test · slot",
+      "claim": "Sunday's chance is one half. Weight the two days equally and the two outcomes equally on each day. Every actual waking answer is one third. Include the potential conditional probability of Heads on the silent Heads Tuesday, namely one. The weighted assessments recover Sunday's unconditioned chance."
+    },
+    {
+      "role": "Answer · slot",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · omit",
+      "claim": "Same schedule and three actual answers. Discard the silent alternative and renormalize equally over the three waking occasions. The weighted assessments recover Sunday's unconditioned chance."
+    },
+    {
+      "role": "Answer · omit",
+      "claim": "no"
+    }
+  ]
+}

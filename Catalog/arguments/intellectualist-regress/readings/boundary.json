@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6a-75af-8bd5-51ceebf25ad7",
+  "title": "Does Ryle’s regress return if planning is required only when rules compete?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c2e21eeafe",
+      "locator": "§§9.3–9.5, especially p. 284",
+      "role": "Explains the shift between selection and application attributed to Fridland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d306b4633e",
+      "locator": "pp. 121–123, nn. 8 and 10",
+      "role": "Possessing knowledge leaves the mechanism of its exercise open.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Well-founded predecessors for one act, a two-stage rescue and separate two-condition probes of selection and execution."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An intelligent choice can guide a rescue without needing its own earlier guide. The regress returns when each intelligent selector inherits the planning requirement. A fixed instruction can shift sensitivity to the occasion from selecting a message to applying it."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Classifying an operation as intelligent and subject to the planning demand requires independent grounds. Behavioral success cannot establish that classification."
+    }
+  ]
+}

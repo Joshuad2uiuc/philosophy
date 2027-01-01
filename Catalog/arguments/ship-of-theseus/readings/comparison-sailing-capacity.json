@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df18-7543-9673-d18a9c7b7a03",
+  "title": "Comparison · Sailing capacity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0ad56390ce",
+      "locator": "II.xi.7, pp. 136–138",
+      "role": "Reassembly in the original order challenges strict identity through repair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242d4ef31fb9",
+      "locator": "23.1",
+      "role": "Records the dispute about gradual replacement before the second ship enters.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c6675aafa7",
+      "locator": "§§5–6, especially §§5.1–5.2",
+      "role": "Disputes continuity of form as sufficient and assesses rival readings of the sailing example.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0bfaefbdfe",
+      "locator": "pp. 190–191",
+      "role": "Translated passages compare uninterrupted sailing capacity with restoration from the same materials.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5e-773c-a451-44c6675aafa7"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee9e8980f24",
+      "locator": "p. 118",
+      "role": "Adriaenssen and Alma dispute this reading of identity under different descriptions.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5e-773c-a451-44c6675aafa7"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which claim to strict ship identity survives when a repair may interrupt the capacity to sail?"
+    },
+    {
+      "role": "Standard",
+      "claim": "For the later Hobbes count an endpoint as the original ship only with the original matter in ship figure. Grant exact arrangement in every restoration. Partial sameness does not license strict identity. A yes warrants identity with the original at the named endpoint, subject to separation of coexisting ships. All stipulated endpoints are seaworthy."
+    },
+    {
+      "role": "Assumption",
+      "claim": "One line with no capacity gap."
+    },
+    {
+      "role": "Test · idle",
+      "claim": "The original remains moored in working condition with no changes. The moored ship is the original."
+    },
+    {
+      "role": "Answer · idle",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "One nonessential plank is replaced. The ship could sail throughout. The result is the original."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rudder",
+      "claim": "An essential rudder is removed all at once. Before fitting a new rudder the vessel cannot sail. The result is the original."
+    },
+    {
+      "role": "Answer · rudder",
+      "claim": "no"
+    },
+    {
+      "role": "Test · staged",
+      "claim": "The same replacement occurs in stages with continuous capacity to sail. The result is the original."
+    },
+    {
+      "role": "Answer · staged",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · return",
+      "claim": "The essential rudder is removed, preventing sailing, then that very rudder is restored exactly. The result is the original."
+    },
+    {
+      "role": "Answer · return",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pieces",
+      "claim": "The ship is dismantled entirely. The very same planks and nails return in order. The reassembled vessel is the original."
+    },
+    {
+      "role": "Answer · pieces",
+      "claim": "no"
+    },
+    {
+      "role": "Test · continuous",
+      "claim": "Every part is replaced with uninterrupted capacity to sail. All originals are then reassembled into a distinct vessel alongside. The maintained ship is the original."
+    },
+    {
+      "role": "Answer · continuous",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rebuilt",
+      "claim": "Same two vessels as in continuous. The ship made of the original materials is the original."
+    },
+    {
+      "role": "Answer · rebuilt",
+      "claim": "no"
+    }
+  ]
+}

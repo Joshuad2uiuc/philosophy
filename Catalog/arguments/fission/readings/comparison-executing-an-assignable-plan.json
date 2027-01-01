@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5b-7063-9b3f-c8652a379066",
+  "title": "Comparison · Executing an assignable plan",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "pp. 5, 17 n. 28, 20–21",
+      "role": "Direct psychological connections include intentions for particular successor actions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dfc73b5168",
+      "locator": "ch. 6, discussion around nn. 24–26",
+      "role": "Distinguishes arranging an action from intending to perform it oneself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the later actions retain a direct connection to the predecessor's intention of the kind claimed to branch?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes when the specified actions carry out the particular plan directly through its inheritance. For divergent personal assignments a distinction must be available to the planner beforehand. Count the execution of a plan without requiring identity. Treat distinct new recipients as different people from the planner."
+    },
+    {
+      "role": "Assumption",
+      "claim": "One plan using the available distinctions must specify the actions each actually performs through inheritance."
+    },
+    {
+      "role": "Test · holiday",
+      "claim": "One continuing agent plans a Scottish holiday in advance and carries out that very plan at departure. The holiday action qualifies."
+    },
+    {
+      "role": "Answer · holiday",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · booking",
+      "claim": "The same agent books the holiday but abandons the plan before departure and stays home. The specified holiday action qualifies."
+    },
+    {
+      "role": "Answer · booking",
+      "claim": "no"
+    },
+    {
+      "role": "Test · same",
+      "claim": "Two distinct new recipients inherit one instruction to continue the old career and both directly carry it out. Both actions qualify."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · diverge",
+      "claim": "Two distinct new recipients are identified in advance by handedness. One continues, one changes careers, each directly implementing the corresponding inherited instruction. Both actions qualify."
+    },
+    {
+      "role": "Answer · diverge",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · indiscernible",
+      "claim": "The predecessor means to designate one particular recipient to continue and the other to change but has no prior way to distinguish them. Later their actions happen to match that distribution. Both actions qualify as the execution of those assignments."
+    },
+    {
+      "role": "Answer · indiscernible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reconsider",
+      "claim": "As in diverge, except that the one assigned a new career reconsiders and keeps the old career. Both actions qualify."
+    },
+    {
+      "role": "Answer · reconsider",
+      "claim": "no"
+    },
+    {
+      "role": "Test · induce",
+      "claim": "Separate agents make the intended choices because of incentives arranged for them. Neither inherits the plan. Both actions qualify."
+    },
+    {
+      "role": "Answer · induce",
+      "claim": "no"
+    },
+    {
+      "role": "Test · one",
+      "claim": "One continuing agent directly carries out the inherited plan to continue work after the other half of the brain is destroyed. The action qualifies."
+    },
+    {
+      "role": "Answer · one",
+      "claim": "yes"
+    }
+  ]
+}

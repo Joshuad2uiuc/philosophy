@@ -1,0 +1,37 @@
+{
+  "id": "01a2cf5c-8105-7719-a65a-983b17109efb",
+  "kind": "reading",
+  "title": "Inferring ownership from observable cues",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Sixth Replies, first answer",
+      "role": "Immediate awareness as a challenge to a mediated reconstruction",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Could a collection of observations certify that the particular act is mine?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Keep one token fixed and allow all other events to vary. A cue certifies ownership only if matching observations could never arise without the required attribution."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Assume idle episodes carry no existential commitment. Compare calibrated labels with a sequence in which each rival can differ from the base at its own index."
+    },
+    {
+      "role": "Limit",
+      "claim": "The unbounded sequence is a constructed limit case. It establishes no general need for infinitely many cues and supplies no Cartesian theory of observation."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd7-723d-bafa-9d97ba0574e5",
+  "title": "Bring the room inside",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d399d71b7eb",
+      "locator": "pp. 417–421, especially systems reply p. 419 and robot reply p. 420",
+      "role": "Tests understanding after internalizing the program or adding sensory links.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3819abbc5a",
+      "locator": "pp. 453–454, responses to Pylyshyn, Fodor, Sloman and Croucher",
+      "role": "Distinguishes causal powers from execution of a formal procedure.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the person who memorizes the entire procedure understands no Chinese, whose understanding does that rule out?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No attribution of understanding can respect all arrows, exclude the speaker and include at least one eligible role for each running implementation. This holds if and only if some running implementation has a directed path from each of its eligible roles to the speaker."
+    }
+  ]
+}

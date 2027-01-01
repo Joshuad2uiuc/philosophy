@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dee4-71fc-a092-58113862f50b",
+  "title": "The finite prefix should still be enough for reversal.",
+  "reading": "01a2cf62-dee3-76c8-9834-89ea8cf32f8d",
+  "declaration": "Philosophy.Arguments.Halting.Exchange.finite_print"
+}

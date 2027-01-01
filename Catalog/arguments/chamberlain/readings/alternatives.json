@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd3-7381-b411-72471636b6dd",
+  "title": "Can a recipient ceiling preserve a nonconstant distributional rule?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10 and 16, discussion of gifts and limits on departures",
+      "role": "Tests limits on payments and on already wealthy recipients.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two accounts, unit moves, common floor and ceiling, fixed total."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With two consenting accounts, a ceiling can block payments but every safe allocation at the same total receives the same verdict under a preserved rule. Unilateral refusal allows a one-sided balance rule to survive."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Consent is direction-specific and fixed. No historical entitlement criterion is encoded."
+    }
+  ]
+}

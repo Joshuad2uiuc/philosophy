@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def9-7419-a67c-bda8c8da3c48",
+  "title": "Does the presence of a circular defense defeat a claim with another independent route?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Inductively built defenses with a choice among bundles, all premises required within a bundle and separate basic warrants. The example excludes empty bundles."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A soundly founded alternative can survive a cycle. The example succeeds exactly with support for both observation and link. Failure means that every route into some unsupported group needs a member of that group."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The scheme assumes which routes are legitimate and which premises are independently warranted. It gives no account of how a disputed starting point earns that status."
+    }
+  ]
+}

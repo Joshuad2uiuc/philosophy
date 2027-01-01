@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de33-748e-8006-4ad43fe15029",
+  "title": "Does agreement among all successful contextual restrictions settle a definite description?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "§III, pp. 330–331",
+      "role": "A missing king can prompt rejection of the presupposition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "pp. 332–333, table example",
+      "role": "Context can restrict which object is meant.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Restrictions of a fixed candidate predicate under the edition’s partial semantics."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two covered tables support agreement in every singleton context while leaving the unrestricted attribution undefined. Counting all live contexts requires separate checks of uniqueness in each and agreement on the visible candidates."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model supplies neither the live contexts nor a pragmatic criterion for choosing them."
+    }
+  ]
+}

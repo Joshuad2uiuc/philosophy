@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de32-71d1-9812-1a80c85a4140",
+  "title": "Revision · Indexed report",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b91fcf3302",
+      "locator": "pp. 297–298, Lauben and Lingens",
+      "role": "The hearer can understand the name without identifying an earlier speaker.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef8ff7330da",
+      "locator": "Discussion of Text 5(ii)–(iii)",
+      "role": "Relates the communicative use of the first person to Lauben’s earlier utterance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Withholding licenses an object-wide negative only when all eligible routes to assent are excluded."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every hearer inherits the reporter’s identification of two uses."
+    },
+    {
+      "role": "Change",
+      "claim": "Use only the named response."
+    },
+    {
+      "role": "Test · listener",
+      "claim": "Peter identifies Lauben as the earlier speaker. Lingens shares Peter’s understanding of the name and himself coordinates his responses to the named doctor and that speaker. He withholds assent to the named report. These two presentations exhaust his representatives. Conclude Lingens lacks a belief of the man that he is wounded."
+    },
+    {
+      "role": "Answer · listener",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reporter",
+      "claim": "Peter still identifies the earlier speaker and Lingens understands the name as Peter does. Lingens still withholds assent to the named report. He fails to recognize that the speaker was the named man. Both presentations remain adequate and exhaustive. Conclude Lingens lacks that belief of the man."
+    },
+    {
+      "role": "Answer · reporter",
+      "claim": "yes"
+    }
+  ]
+}

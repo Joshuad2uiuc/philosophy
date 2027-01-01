@@ -1,0 +1,130 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deac-7060-bb29-1944f608eae5",
+  "title": "Comparison · Posterior comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§§4–5, pp. 96–100, especially (GS), (P), (P′), lottery and urn",
+      "role": "Reports proposals by Gillies, Sobel and Price and compares ways of measuring error.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24148ce3aefc",
+      "locator": "§§3–4, manuscript pp. 11–13",
+      "role": "Distinguishes an independent error rate from a posterior probability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4eacf01f34",
+      "locator": "pp. 255–256, as discussed at Earman §4, (GS)",
+      "role": "Compares the event’s prior with the joint probability of a false report.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e7c3601e4f",
+      "locator": "pp. 229–237, as discussed at Earman §4, (GS)",
+      "role": "Shares the joint probability formulation attributed by Earman.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2442639fa853",
+      "locator": "Earman §4, alternative reconstructions (P) and (P′)",
+      "role": "Motivates the rival reading in terms of conditional error.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the observed affirmative testimony warrant assent to the reported event?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Use integer conditional frequencies per stated denominator. Prior weights are for the event and its negation. A yes licenses assent, here requiring posterior probability strictly above one half. Negative means withhold that assent, including ties. Treat multiple reports as one joint body of evidence for each comparison."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Compare event and nonevent among positive reports."
+    },
+    {
+      "role": "Test · balanced",
+      "claim": "Prior 1 to 9. Hit 9 and alarm 1 out of 10. Assent after one positive."
+    },
+    {
+      "role": "Answer · balanced",
+      "claim": "no"
+    },
+    {
+      "role": "Test · certainHit",
+      "claim": "Prior 1 to 9. Hit 10 and alarm 1 out of 10. Assent after one positive."
+    },
+    {
+      "role": "Answer · certainHit",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · scarce",
+      "claim": "Prior 1 to 99. Hit 10 and alarm 9 out of 1000. Assent after one positive."
+    },
+    {
+      "role": "Answer · scarce",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sensitive",
+      "claim": "Prior 1 to 99. Hit 990 and alarm 9 out of 1000. Assent after one positive."
+    },
+    {
+      "role": "Answer · sensitive",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rumor",
+      "claim": "Prior 1 to 99. Hit 990 and alarm 15 out of 1000. Assent after one positive."
+    },
+    {
+      "role": "Answer · rumor",
+      "claim": "no"
+    },
+    {
+      "role": "Test · two",
+      "claim": "Prior 1 to 95. Hit 9 and alarm 1 out of 10. Two conditionally independent positives. Assent on those two reports together."
+    },
+    {
+      "role": "Answer · two",
+      "claim": "no"
+    },
+    {
+      "role": "Test · three",
+      "claim": "Prior 1 to 95. Same 9 and 1 out of 10. Three conditionally independent positives. Assent on the three reports together."
+    },
+    {
+      "role": "Answer · three",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · copy",
+      "claim": "Prior 1 to 95. Same 9 and 1 out of 10. The three positives are exact copies of one report. Assent on the three reports together."
+    },
+    {
+      "role": "Answer · copy",
+      "claim": "no"
+    }
+  ]
+}

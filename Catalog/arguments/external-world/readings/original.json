@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df00-70de-8a42-de1ee6ae03d1",
+  "title": "Knowing where the hands are",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can pointing out two hands give someone a first reason to accept an external world?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The display of a human hand on each side is known and entails the presence of at least two distinct human hands and of at least two distinct independent objects. Each of those two conclusions can hold without the display. It is also known that at least two distinct independent objects are present."
+    }
+  ]
+}

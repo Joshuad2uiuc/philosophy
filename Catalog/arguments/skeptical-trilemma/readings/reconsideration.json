@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df00-70de-8a42-de1bf83e1237",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2, 72a25–72b4",
+      "role": "Asks how the credibility of premises compares with that of their contraries.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f06d4ef13a9",
+      "locator": "Book I, lecture 6, final paragraph on 72a38",
+      "role": "Tests whether equal credibility of opposed claims suffices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Allow an available finite defense ending at a primary truth. Ask whether its standing supports this learner's conviction in the face of an opposed starting point."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that independently warranted endpoints settle the comparison for every learner."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "For the comparative demand on a demonstration assess the learner’s conviction in the premise relative to the conclusion and its rival."
+    },
+    {
+      "role": "Effect",
+      "claim": "A more convincing error can defeat this demand while the same route remains available."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The ranking does not establish freedom from doubt. A tie distinguishes two readings."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddac-71d0-a0bd-cb8d8bf98f3d",
+  "title": "Can a god’s motive depend on other approvals without making unanimous love explain itself?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two gods and two acts. Motives fit both actual panels. Withdrawal and iteration concern the unanimously approved act."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Removing one vote misses reciprocal deference. Removing both rejects even a follower with an independently moved leader. Rebuilding approvals from none admits the follower and excludes the cycle."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Finite generation extends the self-citation objection. It leaves open whether deference is a legitimate motive."
+    }
+  ]
+}

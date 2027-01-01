@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5a-75d8-9bd0-9cb68924fcf3",
+  "title": "Does one physical cause per physical effect suffice to physically describe every interacting mental token?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef5b0aea2a0",
+      "locator": "supplement C.1, Causal Closure of the Physical in the Argument for Monism",
+      "role": "Biological causes test whether closure ensures physical coverage of every causal pair.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three events, singleton descriptions and stipulated candidate laws. Weak closure covers caused physical effects only."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A physical co-cause can coexist with a mental cause lacking a physical description. Uniqueness repairs the forward inference, but a physical cause of a mental effect still escapes this argument."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The closure test concerns causes and leaves explanatory sufficiency and independent lawhood open."
+    }
+  ]
+}

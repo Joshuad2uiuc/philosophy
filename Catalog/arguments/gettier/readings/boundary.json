@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd83-7403-ab00-48f12c31f192",
+  "title": "Can Smith’s false Boston disjunction count against his true Barcelona disjunction even if Barcelona stays true nearby?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dc29dd7371",
+      "locator": "§I, p. 170 and pp. 177–178, n. 15",
+      "role": "Asks which similarly formed beliefs count against safety.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed24790fb59d",
+      "locator": "Manuscript pp. 4–5, Broken Calculator",
+      "role": "Tests which answers belong to the same inquiry.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Gettier II with the original three choices and one constructed borrowed car alternative. A separate comparison changes Smith’s conduct to selecting Barcelona alone."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, if safety covers the disjunctions Smith draws together. With two different cities, their joint safety requires safety of the ownership belief. A borrowed Ford in Barcelona defeats this test even if the actual rental is excluded. Testing Barcelona alone misses that error."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The source leaves open which answers belong together and whether the same cities would be selected again."
+    }
+  ]
+}

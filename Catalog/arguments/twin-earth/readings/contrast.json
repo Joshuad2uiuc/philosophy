@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de40-705d-82d8-1e1472e4d807",
+  "title": "One meaning completed by context",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 234–235, Indexicality and Rigidity, reprint p. 19",
+      "role": "Considers a common meaning with extension supplied by context.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If two internally identical speakers use the word water for different liquids, can they still share its meaning?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The speakers on Earth and Twin Earth share one rule. Applied at home, the rule selects water for one and XYZ for the other. In a world containing both, only the Earth speaker’s extension includes water."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Speakers with the same internal state share the whole rule over environments and test worlds. Applying it to each speaker’s own environment gives that speaker’s extension across worlds by definition."
+    }
+  ]
+}

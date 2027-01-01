@@ -1,0 +1,101 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddcf-74f0-85c5-ea28ed4dae1c",
+  "title": "Comparison · Single sentence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77dc6defdc2",
+      "locator": "Satz VI, pp. 187–190 and Satz XI, pp. 196–197, n. 63, (23)–(24)",
+      "role": "Requires the implication from consistency to the diagonal sentence inside the theory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2efd2261859b",
+      "locator": "Definitions 2.1, 2.3 and 2.5, fact 2.4, theorem 2.8(1) and corollary 2.9(1)",
+      "role": "Separates derivability conditions needed for competing consistency principles.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee2e0887a28",
+      "locator": "pp. 2, 5, §3 pp. 9–11 and §4",
+      "role": "Distinguishes verified selection of individual proofs from a universal theorem.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e5ae2edbb4",
+      "locator": "Slides on Selector Proofs and Selector-Provable Formulas",
+      "role": "Distinguishes verified selection from separate provability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which purported proofs of consistency supply the achievement that Gödel's final inference rules out?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes counts the supplied evidence as establishing consistency in the theory in the sense needed in step 5, namely deriving the single internal universal statement that every code passes its check. Check n says that n is no derivation of falsity. Compare hypothetical certificates before imposing external consistency. A no leaves a gap. Only then return to the exclusion for a consistent theory satisfying the fixed-point and derivability assumptions."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require the unboxed universal."
+    },
+    {
+      "role": "Test · single",
+      "claim": "The theory derives the universal closure of its check. Consistency has been proved."
+    },
+    {
+      "role": "Answer · single",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · bounded",
+      "claim": "For a given numeral bound every smaller check has a proof. No exhaustiveness is granted. Consistency has been proved."
+    },
+    {
+      "role": "Answer · bounded",
+      "claim": "no"
+    },
+    {
+      "role": "Test · instances",
+      "claim": "Every ordinary numeral check has a separate proof. No verification of a selector is supplied. Consistency has been proved."
+    },
+    {
+      "role": "Answer · instances",
+      "claim": "no"
+    },
+    {
+      "role": "Test · selector",
+      "claim": "One effective selector with a verification in the theory that it supplies a proof of each check. Consistency has been proved."
+    },
+    {
+      "role": "Answer · selector",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sound",
+      "claim": "As in selector, with the further internal universal implication from those proof certificates to the corresponding checks. Consistency has been proved."
+    },
+    {
+      "role": "Answer · sound",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rule",
+      "claim": "As in selector. Only external passage from each individual proof certificate to an instance is granted. Consistency has been proved."
+    },
+    {
+      "role": "Answer · rule",
+      "claim": "no"
+    },
+    {
+      "role": "Test · split",
+      "claim": "For an explicit numeral cutoff the theory proves the checks below it and proves universally that all codes at or above it pass. Consistency has been proved."
+    },
+    {
+      "role": "Answer · split",
+      "claim": "yes"
+    }
+  ]
+}

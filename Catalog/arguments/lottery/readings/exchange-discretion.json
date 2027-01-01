@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df11-71e2-8937-26cab50c342c",
+  "title": "Discretion · Can voluntary restraint, changed vocabulary or a new distribution explain apparent recovery?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b51a28992e",
+      "locator": "§3.4, definition 3.17(i) and discussion",
+      "role": "Tests selection of the smallest nonempty stable set.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic over a finite weighted list. Events are predicates, so expressibility is an explicit condition."
+    },
+    {
+      "role": "Vocabulary · xs : List T",
+      "claim": "Tickets that can win."
+    },
+    {
+      "role": "Vocabulary · w : T → Nat",
+      "claim": "Weights, held fixed across changes in question."
+    },
+    {
+      "role": "Vocabulary · q,f : T → Nat",
+      "claim": "Which cell contains each ticket."
+    },
+    {
+      "role": "Vocabulary · Visible q p : Prop",
+      "claim": "p has the same truth value throughout each cell."
+    },
+    {
+      "role": "Vocabulary · Admits w xs q H : Prop",
+      "claim": "H is visible, meets the list, and has greater weight inside than outside on every visible event meeting H on the list."
+    },
+    {
+      "role": "Vocabulary · Allowed w xs q p : Prop",
+      "claim": "p is visible and true on some admissible support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Contrast the smallest support with any chosen admissible support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Separate weights from the partition. A report must be visible before acceptance."
+    },
+    {
+      "role": "Premise",
+      "claim": "Ticket zero is singled out on all four questions. The other six start together, then form cells of sizes two and four, then three pairs, then six singletons."
+    },
+    {
+      "role": "Test",
+      "claim": "Ticket zero's loss is already expressible on the coarsest question."
+    },
+    {
+      "role": "Test",
+      "claim": "The intermediate question admits both the whole draw and the six-ticket support. Full separation later excludes the loss outright."
+    },
+    {
+      "role": "Test",
+      "claim": "With ticket six weighted seven, it alone supports both zero's and five's losses together."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At changed weights the coarse image of six also includes five. Five losing splits that cell. The final split permits that loss."
+    }
+  ]
+}

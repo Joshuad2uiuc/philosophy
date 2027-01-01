@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deba-7267-8f3d-bceb12a63ee0",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "pp. 61–62, classical hydrogen",
+      "role": "Requires preservation of relations among parts for duplication.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f05e025811a",
+      "locator": "Ch. 4, p. 66, DP1 and following paragraph",
+      "role": "Makes correspondence across relations and respect for parthood explicit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Treat variation in a candidate intrinsic feature across internally matching wholes as adverse evidence."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that comparable occurrences must share a material portion. Allow distinct particles in separate systems."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use preservation of the complete specified internal structure as the comparison for duplicates."
+    },
+    {
+      "role": "Effect",
+      "claim": "Changing a neighbor exposes variation between duplicates only when their internal distances match here."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Other basic relations may defeat the proposed matching. The inventory is stipulated."
+    }
+  ]
+}

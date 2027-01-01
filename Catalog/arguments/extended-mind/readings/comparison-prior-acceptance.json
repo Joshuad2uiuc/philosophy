@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df67-7503-868b-a0002a94289d",
+  "title": "Comparison · Prior acceptance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1b22d7f5df",
+      "locator": "§3, pp. 8–12, Olivia and criterion 5, and §4.1, p. 13, Otto*",
+      "role": "Distinguishes preserving an endorsed entry from acquiring a belief through a directory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b626693122",
+      "locator": "closing discussion of Rupert’s electronic phone book",
+      "role": "Transparent access offers a rival ground for attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c3385ba65b",
+      "locator": "manuscript pp. 20–21, Telo*",
+      "role": "Compares carried and personally assembled records, reporting Carter and Kallestrup’s preservation proposal.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the notebook comparison warrant attributing a specific belief before retrieval, including when its user delegated updates?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means the attribution follows on every assignment satisfying the proposed parity rule and Inga anchors. No withholds it. Unless specified each record is outside, habitually used, readily accessible and automatically accepted when consulted. Transparent means access feels direct. Assume no competing entry. A standing instruction can commit the agent to treating an update on an identified question as settled before checking it. Choosing to look up an answer when needed is weaker."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require entry caused by prior acceptance."
+    },
+    {
+      "role": "Test · otto",
+      "claim": "Otto recorded 53 because he accepted it. Use is transparent. He already believes 53."
+    },
+    {
+      "role": "Answer · otto",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · twin",
+      "claim": "Same inside as Otto. The mistaken endorsed record is 51 and access is transparent. He already believes 51."
+    },
+    {
+      "role": "Answer · twin",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · noticed",
+      "claim": "Otto entered 53 because he believed it. He notices reading the page despite routine ease. He already believes 53."
+    },
+    {
+      "role": "Answer · noticed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · delegated",
+      "claim": "A standing instruction makes the assistant's latest update on this museum binding on entry. The assistant supplies 53, never considered individually. Use is transparent. Otto already believes 53."
+    },
+    {
+      "role": "Answer · delegated",
+      "claim": "no"
+    },
+    {
+      "role": "Test · visible",
+      "claim": "Same authorized update, but using the notebook feels like consulting a separate source. Otto already believes 53."
+    },
+    {
+      "role": "Answer · visible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · outside",
+      "claim": "Updates were authorized only for restaurant locations. The assistant also enters the unconsidered museum address 53. Use is transparent. Otto already believes 53."
+    },
+    {
+      "role": "Answer · outside",
+      "claim": "no"
+    },
+    {
+      "role": "Test · olivia",
+      "claim": "An unconsidered, unassigned entry 53 in Olivia's efficient directory. Use is transparent but she decided only to consult it when needed. She already believes 53, supplying a prior belief for a preservation account."
+    },
+    {
+      "role": "Answer · olivia",
+      "claim": "no"
+    },
+    {
+      "role": "Test · lost",
+      "claim": "As in delegated but the only copy is permanently unavailable. Otto already believes 53 by this comparison."
+    },
+    {
+      "role": "Answer · lost",
+      "claim": "no"
+    }
+  ]
+}

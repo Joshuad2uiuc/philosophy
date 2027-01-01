@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de41-7583-ab43-c76f620e7dbc",
+  "title": "Reuse · Does interchangeability suffice for classification?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 234–235, Indexicality and Rigidity, reprint p. 19",
+      "role": "Considers a common meaning with extension supplied by context.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9ec5260130",
+      "locator": "pp. 249–250",
+      "role": "Questions which shared properties matter for sameness of kind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal quantification over permitted replacements."
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "acceptance relation"
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "eligible standards"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Whenever x accepts y and both are eligible, their full acceptance sets agree."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each eligible standard accepts itself."
+    },
+    {
+      "role": "Test",
+      "claim": "Classification and stable replacement coincide."
+    },
+    {
+      "role": "Test",
+      "claim": "Any two majorities of three intersect."
+    },
+    {
+      "role": "Test",
+      "claim": "Two pure samples of the same kind agree."
+    }
+  ]
+}

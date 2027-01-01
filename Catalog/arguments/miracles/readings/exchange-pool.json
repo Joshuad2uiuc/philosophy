@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaa-7628-8f0c-9899a2ec872c",
+  "title": "Pool · Relate the weights after repeated testimony to the archived series of independent reports.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.24, SBN 121–122",
+      "role": "Compares rival religions with conflicting alibis.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2c05c8f7c9",
+      "locator": "§23, pp. 68–70",
+      "role": "Examines when support for a rival counts against a report.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Integer inequalities on nonnegative weights. Cross multiplication compares odds without rounding."
+    },
+    {
+      "role": "Vocabulary · u : Table",
+      "claim": "Weights a for the first event alone, b for the second alone, both for their conjunction and neither for joint absence."
+    },
+    {
+      "role": "Vocabulary · t : Nat",
+      "claim": "The true-to-false report likelihood ratio is 1+t."
+    },
+    {
+      "role": "Vocabulary · first u : Mass",
+      "claim": "Weights for the first event and its complement."
+    },
+    {
+      "role": "Vocabulary · afterA u n : Table",
+      "claim": "Multiply the cells containing the first event by nine to the power n."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each positive report multiplies the odds of the first event by nine, retaining the relative weights within its truth and falsity cases."
+    },
+    {
+      "role": "Premise",
+      "claim": "The reporting convention is constant across reports, conditionally independent given the events."
+    },
+    {
+      "role": "Test",
+      "claim": "Projecting on the first event gives Reconstruction.series with the witness channel."
+    },
+    {
+      "role": "Test",
+      "claim": "The archived series applies to weights after the rival report."
+    }
+  ]
+}

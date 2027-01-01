@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc9-77c6-97ee-34886ba1f7f1",
+  "title": "Public · What happens if the supplier and ally both know the recipient's type?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0c3dfec9c1",
+      "locator": "XIII–XVII, especially XIV.18–20, XV.3–5 and XVII on sufficient numbers, also XXVII.8, 16",
+      "role": "Fresh fear, effective power and the Foole’s prospects after breach distinguish first performance from reply.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ae09eaee17",
+      "locator": "§IV, pp. 307–308, table 2 and n. 23, pp. 314–316 and n. 37",
+      "role": "Favorably weighted risk, communication and detection motivate the sequential contract analogy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a925b6ec60",
+      "locator": "§§VI–VII, pp. 40–41",
+      "role": "An act alone can convey unreliability to future allies.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2419c1e6303a",
+      "locator": "§§3–5",
+      "role": "Even shared information can sustain multiple patterns of response.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical best replies with natural weights. Ties admit either decision."
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "weight on past performers"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "weight on past breakers"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "ally’s two yes or no renewal decisions"
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "gain from breach"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "fine"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "value of support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Renewal evaluates only the known class."
+    },
+    {
+      "role": "Premise",
+      "claim": "All observed partners are safe. For the recipient g=3, f=0 and v=8."
+    },
+    {
+      "role": "Test",
+      "claim": "If all are safe performers, even warnings invite renewal, so the posited honor fails."
+    }
+  ]
+}

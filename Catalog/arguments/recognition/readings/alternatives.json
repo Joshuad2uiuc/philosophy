@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de06-7289-b670-f5535634078c",
+  "title": "Does obedience under every withdrawal reveal how the worker would respond without force?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The release removes compulsion while fixing lives and acknowledgments. The confirmation test counts only judges recognized by the claimant."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Opposing attitudes produce identical responses under pressure. Releasing force distinguishes the workers, but continued obedience alone does not establish mutual recognition."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Neither stability of attitudes upon release nor the lord’s own criterion follows from the model."
+    }
+  ]
+}

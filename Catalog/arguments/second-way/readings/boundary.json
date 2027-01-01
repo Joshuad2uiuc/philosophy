@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb2-74f4-bd3f-bfd39d01f0d1",
+  "title": "Can a beginningless succession still contain a first cause of the present effect?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f11cf76463b",
+      "locator": "Discussion of Kerr around nn. 27–30, manuscript pp. 8–9 and of Cohoe on p. 10",
+      "role": "Challenges a regress inference in the First Way. Its use for efficient causes is an analogy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 46 a. 2 reply 7, q. 104 a. 1 objection 2 and body, a. 2 body and reply 1",
+      "role": "Distinguishes succession, production and continued existence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A single succession with at most one present input per position. One further test adds a necessary bearer outside that record."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, if earlier generations need no longer be active. Treat every predecessor instead as a necessary present input and the source disappears even though every cut disables the effect. Any finite stretch of links and cuts can give the same readings in both kinds of order."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The checks do not tell us which dependencies supply power now. A source in the recorded order may itself depend on an omitted cause."
+    }
+  ]
+}

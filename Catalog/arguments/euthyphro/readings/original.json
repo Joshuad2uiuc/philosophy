@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddac-71d0-a0bd-cb89aa1208ea",
+  "title": "The direction of explanation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2424b1a51914",
+      "locator": "6d–e, 9e–11b, especially 10d–11a, 11e–13e and 14b–15c",
+      "role": "Tests the direction of explanation, service to the gods and piety as part of justice.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the gods’ reason for loving an act and the grounds for calling it beloved belong to one kind of explanation?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A unified explanation must explain love by piety whenever piety holds and approval by love whenever love holds. Such a relation exists if and only if piety, love and approval are pairwise distinct aspects."
+    }
+  ]
+}

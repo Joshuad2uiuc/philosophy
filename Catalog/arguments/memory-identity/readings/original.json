@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee8-7687-a9c3-95b0839fc4e5",
+  "title": "The reach of consciousness",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§9–10",
+      "role": "Relates personal identity to the reach and interruption of consciousness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the general remember his childhood punishment to be the same person as the boy who suffered it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "An exact account exists if and only if recall is transitive and both of the following tests hold. If two distinct stages recall the same stage, one must recall the other. If a single stage recalls two distinct stages, one of those two must recall the other."
+    }
+  ]
+}

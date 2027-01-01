@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9d-7486-83e4-df8e86891a4d",
+  "title": "What another pound prevents",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231–234, especially pp. 233–234",
+      "role": "Idle spectators, anticipated gifts and the unmet need after partial cooperation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If £5 from everyone would suffice, must I give a sixth pound when others fall short?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every such rule requires a contribution of at least t units if and only if t is at most the smallest of the donor’s capacity, the cutoff and the need left after prior payments (zero if fully funded)."
+    }
+  ]
+}

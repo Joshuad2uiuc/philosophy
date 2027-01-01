@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e017-776f-8024-9f191a9d4c13",
+  "title": "Separate · Does the same behavior identify which judgment the agent has accepted?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "I §§10–11, 13–14, II §§12, 16 and III §§15–16, 20–21, 28",
+      "role": "Redirected blame, inward aggression and the provision of purpose can have different effects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d9930ea3c4",
+      "locator": "Book abstract and ch. 3, Good and Evil, abstract only",
+      "role": "Imaginary revenge may change the character of revenge itself.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicates on recipients and motives."
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "recipient"
+    },
+    {
+      "role": "Vocabulary · seeks",
+      "claim": "desire to blame someone for suffering"
+    },
+    {
+      "role": "Vocabulary · trusts",
+      "claim": "acceptance of priestly attribution if sent"
+    },
+    {
+      "role": "Vocabulary · defense",
+      "claim": "independent motive to protect"
+    },
+    {
+      "role": "Vocabulary · able",
+      "claim": "capacity to strike"
+    },
+    {
+      "role": "Vocabulary · assents",
+      "claim": "acceptance of a general ban when taught"
+    },
+    {
+      "role": "Vocabulary · need",
+      "claim": "persons for whom force is required"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A general prohibition suppresses every strike by an adherent. A trusted accusation changes the target of blame while preserving the defensive motive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep the same capabilities and desires across deliveries. Test a person with both motives as well as two without a defense motive."
+    },
+    {
+      "role": "Test",
+      "claim": "The original action rule applies with ordinary assent."
+    },
+    {
+      "role": "Test",
+      "claim": "Either adherence by a responsive recipient or effective redirection can suppress the strike."
+    },
+    {
+      "role": "Test",
+      "claim": "One suppression test identifies assent, the other trust. Combined delivery tests only their disjunction."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All joint deliveries produce the same action even though only the penitent turns blame inward."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The trusted accusation redirects blame and leaves the strike in place. The accepted general prohibition stops it."
+    },
+    {
+      "role": "Test",
+      "claim": "The general lesson makes conduct worse while redirection alone leaves the protective comparison unchanged."
+    },
+    {
+      "role": "Test",
+      "claim": "Only simultaneous removal releases this seeker to act."
+    }
+  ]
+}

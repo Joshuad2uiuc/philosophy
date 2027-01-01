@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7d-75d3-8291-fad4c02cb930",
+  "title": "Comparison · Present use",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§§I–III, pp. 23–31, especially p. 26 and (4)–(5)",
+      "role": "Accidental agreement survives extensional substitution while necessity risks presupposing analyticity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245938d990cf",
+      "locator": "§2, pp. 67–69, P1, P2 and definition 6",
+      "role": "Stipulated exclusions in a constructed language test how much follows about synonymy.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c4481e17cb",
+      "locator": "pp. 149–151",
+      "role": "An extraordinary three-year-old illustrates how contrasting examples teach a distinction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2b22885d56",
+      "locator": "pp. 270–271",
+      "role": "Learning histories suggest a speaker-relative account of verbal disagreement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When can a pupil treat a denial as turning on the use of words, and how far does that lesson reach?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A positive diagnosis for a speaker needs a contrast under fixed usage. Hold ordinary evidential standards constant. Could even an ideal demonstration confirm the positive report literally, or would every apparent confirmation require changing how the words are used? Mere actual disbelief and silence about other possibilities cannot justify a verbal diagnosis. Explicit system rules settle use within the stipulated system."
+    },
+    {
+      "role": "Assumption",
+      "claim": "A literal demonstration under unchanged standards would have to fail."
+    },
+    {
+      "role": "Test · performance",
+      "claim": "A native speaker rejects as implausible a report of a three-year-old understanding the theory of types. A demonstration could convince her without changing the words. No rule against it was taught. The denial is a matter of word use for her."
+    },
+    {
+      "role": "Answer · performance",
+      "claim": "no"
+    },
+    {
+      "role": "Test · adult",
+      "claim": "The same speaker rejects the literal adulthood report. She learned that exclusion with the words. Every purported confirmation would require a change of use. The denial is a matter of word use for her."
+    },
+    {
+      "role": "Answer · adult",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · figures",
+      "claim": "A new description makes sense of the child as adult only by using adult for unusual maturity. The new description confirms the original literal report under unchanged usage."
+    },
+    {
+      "role": "Answer · figures",
+      "claim": "no"
+    },
+    {
+      "role": "Test · silence",
+      "claim": "Two reports have always elicited the same disbelief. Nothing is known of possible demonstrations, word learning or rules of use. The agreement establishes that both denials turn on word use."
+    },
+    {
+      "role": "Answer · silence",
+      "claim": "no"
+    },
+    {
+      "role": "Test · late",
+      "claim": "A speaker acquired the words independently of the denial. A subsequent convention now excludes adulthood at three under every literal reading she accepts. She learned no other rule implying that denial with the words. The denial now turns on word use for her."
+    },
+    {
+      "role": "Answer · late",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · relaxed",
+      "claim": "A native speaker learned a denial with the words. Under her present literal usage an appropriate demonstration could confirm the report without a new change. Her denial counts as a matter of word use."
+    },
+    {
+      "role": "Answer · relaxed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · raven",
+      "claim": "A system designer expressly requires every raven to be black. Consider only interpretations that respect the stipulation. The denial of a nonblack raven follows from the chosen rule of use."
+    },
+    {
+      "role": "Answer · raven",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · lesson",
+      "claim": "A pupil learns to distinguish a report refutable by literal demonstration from one rescued only by changing the words. The two cases are settled on both tests. These examples can teach a local distinction despite the absence of a general criterion."
+    },
+    {
+      "role": "Answer · lesson",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · general",
+      "claim": "The two examples agree on both tests. A further predicate has matching actual instances under two surviving readings, only one of which makes their coincidence mandatory. No acquisition evidence settles it. The successful lesson supplies a determinate classification for the whole language."
+    },
+    {
+      "role": "Answer · general",
+      "claim": "no"
+    }
+  ]
+}

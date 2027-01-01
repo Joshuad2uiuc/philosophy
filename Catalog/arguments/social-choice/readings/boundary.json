@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd98-71a9-a13f-6d8a34a94edb",
+  "title": "If society ever chooses strictly while the primary voter is indifferent to everything, must a second voter have lasting power over ties?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Unrestricted complete transitive rankings allowing ties, at least three alternatives, a finite electorate and a primary voter whose strict preferences always prevail. The test of a single victory also works for any designated voter without assuming primary power."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, given pair independence, positive association and a flat result on all-flat ballots. One such victory is equivalent to a second voter settling every primary tie on which that second voter has a strict preference. Otherwise society copies the primary voter exactly. Raising the winner to the top on every ballot only protects the initial unanimity argument. The same move with the primary voter kept indifferent supplies the missing step for the second voter."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Flatness is an extra premise. Full positive association suffices and can be weakened. The second voter’s strict power leaves the result open on their own ties. Historical adequacy beyond these comparisons remains open."
+    }
+  ]
+}

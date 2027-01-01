@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de06-7289-b670-f54fc6153cfb",
+  "title": "Recognition from an independent judge",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the lord need approval from someone he accepts as an independent judge, or can obedience serve his purpose?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some admissible verdict accepts the actual answers but rejects the answers left after the group withdraws assent if and only if the group contains an unforced person with mutual standing. This means the person and claimant are distinct, alive and acknowledge each other’s standing, and the person is free to withhold compliance with the claimant."
+    }
+  ]
+}

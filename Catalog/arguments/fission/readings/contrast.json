@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de56-70fe-bc2b-9eb5a78e6fcf",
+  "title": "Identity remains a further question",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24433660d76e",
+      "locator": "pp. 126–127, reply to Hasker on Alexandra and Tubby",
+      "role": "Separates identity from what one values and contests dependence on a competitor.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If either half of a divided brain would preserve what matters in survival, does transplanting both preserve it for both recipients?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Start with the second recipient as the only success. Adding the first transfers priority to that recipient. At most one person ever counts in a given case, so the two later recipients can have distinct identities."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Adding successes preserves the existence of a beneficiary but can displace a particular one. In each case the links are compatible with personal identity. When both succeed, only the first recipient counts."
+    }
+  ]
+}

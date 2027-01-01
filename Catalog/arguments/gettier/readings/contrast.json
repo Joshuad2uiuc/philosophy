@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd82-71ee-a715-84eaef96ae85",
+  "title": "Actuality plus favored cases",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f188e92c49b",
+      "locator": "Penultimate draft §1, p. 3 and §2, pp. 9–10, (ia) and (ib)",
+      "role": "Compares actuality with a broader set of epistemic alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which possibilities must Smith rule out before a justified true conclusion counts as knowledge?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The job and coins case realizes the full bundle. The comparison needs only justified true belief and failure in some matching situation. Those conditions already occur when the route directly adopts the same conclusion without a false intermediate step."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The route counts as knowledge when the test includes just actuality and the normal situations with this signal. It fails when the test includes all situations with this signal."
+    }
+  ]
+}

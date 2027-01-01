@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-dfaf-77a2-89be-27d7f1081ce5",
+  "title": "No bivalent value equals its own negation",
+  "reading": "01a2cf54-4567-7312-b5df-d99c54f6be1e",
+  "declaration": "Philosophy.Logic.Bilateral.no_bivalent_liar"
+}

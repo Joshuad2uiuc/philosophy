@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df15-768b-b5c1-6f0ece2b6e20",
+  "title": "Restoring the original",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0ad56390ce",
+      "locator": "II.xi.7, pp. 136–138",
+      "role": "Reassembly in the original order challenges strict identity through repair.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the ship rebuilt from the old planks is the original, how many repairs can the working ship survive?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At least one plank replacement changes the identity assigned to the ship afloat."
+    }
+  ]
+}

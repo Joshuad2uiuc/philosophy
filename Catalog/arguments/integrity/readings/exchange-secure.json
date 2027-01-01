@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc0-72aa-a2a9-928b181804b9",
+  "title": "Secure · Compare uniform guarantees of at most one death and of no deaths.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantify each strategy before the other player’s move."
+    },
+    {
+      "role": "Vocabulary · a : Move",
+      "claim": "Decline or select one of twenty captives"
+    },
+    {
+      "role": "Vocabulary · p : Policy",
+      "claim": "Pedro’s response to refusal and release decision per victim"
+    },
+    {
+      "role": "Vocabulary · L(p,a) : Nat",
+      "claim": "Deaths"
+    },
+    {
+      "role": "Vocabulary · C : Policy → Prop",
+      "claim": "Admissible responses"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Refusal costs twenty if Pedro proceeds and zero if he relents. Acceptance costs one if release is honored and twenty otherwise."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Jim can guarantee bound k iff ∃a ∀p in C, L(p,a) ≤ k. Pedro can guarantee it iff ∃p in C ∀a, L(p,a) ≤ k."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every policy honors the release term. Both plans for refusal are admitted."
+    },
+    {
+      "role": "Test",
+      "claim": "With the original threat admitted, Jim needs a commonly honored victim. Pedro needs the full clemency policy."
+    },
+    {
+      "role": "Test",
+      "claim": "Refusal and clemency jointly realize zero."
+    }
+  ]
+}

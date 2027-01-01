@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de81-70a6-9eae-6870b657c50a",
+  "title": "A prediction whose truth is fixed",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If yesterday’s prediction is true, was the outcome already inevitable yesterday?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The event occurs in all the alternatives or in none of them if and only if some accurate rule endorses an outcome in the chosen history and retains that endorsement in every alternative."
+    }
+  ]
+}

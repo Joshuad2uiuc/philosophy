@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5d-76db-9a6d-f755be8f0a19",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "p. 21 n. 29 and pp. 22–23, second diagram",
+      "role": "Tests continuity across recurrent division and fusion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A direct intentional link can be exhibited by executing an assignable plan through inheritance."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The earlier and later endpoints of interest are adjacent participants in one transfer of a plan."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use direct execution for one link and a forward chain of individual executions for the continuity at issue. Keep one assignable policy for the relevant siblings."
+    },
+    {
+      "role": "Effect",
+      "claim": "One intermediary can connect the endpoints by carrying out one plan and setting a new one. Two predecessors can each have such a connection to the same successor without having it to each other."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The histories stipulate direct inheritance. A single chain of executed plans may be too little to count as the full psychological continuity that matters in survival."
+    }
+  ]
+}

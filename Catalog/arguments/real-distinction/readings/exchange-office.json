@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedd-76e8-b3bc-e31dd45c8b7e",
+  "title": "Office · Can an essential capacity require extension wherever possessed?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e6cf029a42",
+      "locator": "16 and 21 May, 20 and 28 June and 1 July, also English adaptation for May and June",
+      "role": "Questions how an unextended mind determines motion and introduces primitive union.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f788f638ce4b",
+      "locator": "§4.2",
+      "role": "Examines the question of efficient causation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicates over possible created populations. Subjects persist by identity across alternatives."
+    },
+    {
+      "role": "Vocabulary · existsAt : W → O → Prop",
+      "claim": "Presence in a creation."
+    },
+    {
+      "role": "Vocabulary · has : W → O → Attribute → Prop",
+      "claim": "Thought or extension."
+    },
+    {
+      "role": "Vocabulary · drive : W → O → Prop",
+      "claim": "Determines motion of the target body."
+    },
+    {
+      "role": "Vocabulary · touch, shaped : W → O → Prop",
+      "claim": "Proposed mechanical ways of acting."
+    },
+    {
+      "role": "Vocabulary · faculty : W → O → Prop",
+      "claim": "Capacity or essential function."
+    },
+    {
+      "role": "Meaning",
+      "claim": "In the example capacity means presence and possible exercise somewhere by that subject."
+    },
+    {
+      "role": "Premise",
+      "claim": "The subject has the faculty wherever present."
+    },
+    {
+      "role": "Premise",
+      "claim": "A clear and producible idea denies extension to this subject."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The separated soul retains possible exercise while lacking both present exercise and extension."
+    },
+    {
+      "role": "Test",
+      "claim": "Its possession cannot imply extension everywhere if the idea denying it is realizable."
+    }
+  ]
+}

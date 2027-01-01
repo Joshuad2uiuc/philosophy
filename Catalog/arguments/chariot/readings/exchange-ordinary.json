@@ -1,0 +1,101 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de96-7094-b33f-8fd5a7505f5e",
+  "title": "Ordinary · The ordinary aggregate scene and untyped effects alone identify the consequential successor.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.1, successive watches of the lamp",
+      "role": "Tests continuity through change.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.6, field and village fires",
+      "role": "Traces responsibility through causal succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d497546b27c",
+      "locator": "§2, pp. 94–95",
+      "role": "Uses fire and fuel to explain dependence without eliminating the person.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ddd7db5e29",
+      "locator": "Discussion at nn. 80–81",
+      "role": "Explores causal links within one series.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed45089a5541",
+      "locator": "p. 157",
+      "role": "Distinguishes consequences from punishment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational reasoning with induction on finite nonempty paths."
+    },
+    {
+      "role": "Vocabulary · via",
+      "claim": "D → X → X → Prop, succession indexed by a deed"
+    },
+    {
+      "role": "Vocabulary · stream",
+      "claim": "X → X → Prop, some deed supplies a link"
+    },
+    {
+      "role": "Vocabulary · burden",
+      "claim": "D → X → Prop, a deed remains consequential here"
+    },
+    {
+      "role": "Vocabulary · retains",
+      "claim": "a burden passes along each corresponding link"
+    },
+    {
+      "role": "Vocabulary · Chain",
+      "claim": "nonempty transitive closure"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "Bool, selected route ending"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Bool, queried final stage"
+    },
+    {
+      "role": "Vocabulary · hit",
+      "claim": "two copies per fire stage with links ignoring the copy index"
+    },
+    {
+      "role": "Vocabulary · robes",
+      "claim": "complete aggregate scene with reported occurrence"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A determination needs one rule across the two assignments of i."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both scenes are complete, the event occurred and the initial actor is traceable."
+    },
+    {
+      "role": "Test",
+      "claim": "The same fire case supports both possible routes."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same observable reports occur under both ontologies. Neither the common scene nor the untyped chain identifies the recipient."
+    }
+  ]
+}

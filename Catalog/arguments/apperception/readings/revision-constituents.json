@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb4-74d7-be1c-e3176ccef82d",
+  "title": "Revision · Constituents",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e133239339",
+      "locator": "§5, AA VII 135, lines 3–25",
+      "role": "Illustrates indirect awareness of parts in seeing a distant person.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d281ba0d30",
+      "locator": "p. 13",
+      "role": "Examines the difficulty of interpreting awareness of indistinct parts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A rational subject must be able to combine what is required for the given cognition. Allow indirect uptake of components."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every contribution to this synthesis must be a justificatory reason or a judgment."
+    },
+    {
+      "role": "Change",
+      "claim": "Admit necessary parts of a grounding whole along paths internal to this episode."
+    },
+    {
+      "role": "Test · meadow",
+      "claim": "A perceptual whole grounds knowledge that a man is present. An obscure representation of his nose is a necessary constituent of that whole. No judgment cites the nose as a reason. The subject must be able to take up the whole and judgment in one perspective that includes that detail indirectly."
+    },
+    {
+      "role": "Answer · meadow",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · report",
+      "claim": "A reliable report instead grounds the same judgment. An obscure representation of a nose occurs only in an unrelated image and supplies no ground. This judgment requires the subject to take up the detail in the same synthesis."
+    },
+    {
+      "role": "Answer · report",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "01a2cf5c-8111-777c-86c2-e3d45e1733c9",
+  "kind": "reading",
+  "title": "How far the operative rule extends",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.7–11, especially articles 9 and 10",
+      "role": "Sensation counts as thought and the thinker already understands the connection with existence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation III, AT VII 48–50, discussion of preservation",
+      "role": "The problem of dependence and present power to sustain oneself",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Fifth Replies on Meditation II, reply 1, PDF p. 89",
+      "role": "Gassendi’s walking example and the distinction between bodily movement and the experience",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a rule that works for explicit thought also carry the preservation argument through a later feeling?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Vary the class of acts that require existence. Compare reflective acts alone with reflective acts plus sensations. Count a conscious avowal as reflective."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Fit the initial conception and the prior containing the general thinker law. Then at the later date use only the proposed grounding rule, the separate mind condition and the preservation assumptions."
+    },
+    {
+      "role": "Limit",
+      "claim": "The initial fit already excludes idle episodes and echoes. The preservation scenario is a constructed test. A present thought alone supplies no later feeling."
+    }
+  ]
+}

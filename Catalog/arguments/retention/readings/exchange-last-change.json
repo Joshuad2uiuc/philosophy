@@ -1,0 +1,99 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfff-730a-a3b0-92f877987d16",
+  "title": "Last change · Does each possible last distinct pitch agree even with adjacent repetitions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed510169e407",
+      "locator": "Discussion of the C–D–E sequence and episodic memory",
+      "role": "Distinguishes ongoing retention from a new act of recollection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed41b050b466",
+      "locator": "Husserl chapter, agreement between retained and reproduced contents",
+      "role": "Living retention can independently corroborate reproduction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Transfer of the first differing pitch encountered backward through a pair of surjective nondecreasing maps"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "Nat → Pitch, represented phases in chronological order"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, final sample of the act of recalling"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "Nat, final represented phase"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "Nat → Nat, represented age for each age of the present act"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Channel of retained ages with marks"
+    },
+    {
+      "role": "Vocabulary · Same",
+      "claim": "Two reports admit a bijection preserving pitch and mark, including multiplicities"
+    },
+    {
+      "role": "Vocabulary · hit",
+      "claim": "An observed age j in the current act has q(j) equal to a designated represented age"
+    },
+    {
+      "role": "Vocabulary · Rise",
+      "claim": "Report equality entails agreement on whether the last represented pitch exceeds its predecessor"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "A second valid map, possibly differing from q"
+    },
+    {
+      "role": "Vocabulary · Covers",
+      "claim": "Every represented age i occurs at some sample j no greater than k"
+    },
+    {
+      "role": "Vocabulary · Direct",
+      "claim": "The observed pitch matches at every j up to k, under the two respective maps"
+    },
+    {
+      "role": "Vocabulary · LastChange",
+      "claim": "Terminal index, history and pitch → Prop, this pitch differs from the terminal pitch and precedes its final uninterrupted run"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Sample j phases back in the act of recalling presents pitch s(t−q(j)). The map starts at age zero, is nondecreasing and stays within represented bounds."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A clear report gives each surviving age a distinct mark. A horizon h keeps precisely ages below h with their own labels."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both maps cover all represented positions. Every sample in the present process is individually resolved."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both comparisons use the same terminal indices k and t and have equal reports."
+    },
+    {
+      "role": "Test",
+      "claim": "The same pitch precedes the final run regardless of local stretching. A constant history has no such pitch."
+    }
+  ]
+}

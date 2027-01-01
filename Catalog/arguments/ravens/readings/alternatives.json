@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1b-7683-9c91-ecfa46d9777e",
+  "title": "Can one fixed population make a green nonraven confirm H jointly but disconfirm H when its color alone is learned?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A weighted table of world and observation pairs with three observed categories, and a separate local confirmation test."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. A common posterior of 2/3 exceeds the original 1/2 and falls below 6/7 after nonravenhood is learned. The local test accepts the leaf either way."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The table supplies whether all ravens are black. It does not infer that label from observed frequencies."
+    }
+  ]
+}

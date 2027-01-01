@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb2-74f4-bd3f-bfce50cd7319",
+  "title": "Can a series without a source pass every single-cause removal test?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 2 a. 3, Second Way",
+      "role": "Derives a first efficient cause from the dependence of intermediate causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f11cf76463b",
+      "locator": "Discussion of Kerr around nn. 27–30, manuscript pp. 8–9 and of Cohoe on p. 10",
+      "role": "Challenges a regress inference in the First Way. Its use for efficient causes is an analogy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Natural numbers with every higher index required by every lower one. Equations are suspended only at the removed member."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. With unaffected upstream activity held fixed, removing any member of the descending order uniquely disables that member and its downstream effects. The local equations alone also admit total shutdown."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An intervention on one member need not settle whether all derivative efficacy requires a source."
+    }
+  ]
+}

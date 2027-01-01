@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf54-4546-75a3-b4d0-132609c5a6fd",
+  "title": "Classical validity and the effect of adding premises",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "§V, pp. 227–228, validity and the counterexample to material detachment",
+      "role": "Contrast between the validity of a formula and the validity of a rule.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f88-74be-86a2-b6bd384c12c5",
+      "locator": "§1, pp. 153–155",
+      "role": "Common propositional connectives and comparison with entailment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf58-44a0-770c-b985-4beb0cb48c95",
+      "locator": "§4.4, preprint pp. 35–36",
+      "role": "Equivalence of logical truths in LP and classical logic, with differing consequences from premises.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Keep the syntax, operations and designation test fixed. Require each atomic value to have exactly one component in the classical case and at least one in LP.",
+      "role": "comparison"
+    },
+    {
+      "claim": "Send a Boolean b to the pair (b, ¬b). Compare consequence under these assignments with an independent Boolean evaluation.",
+      "role": "translation"
+    },
+    {
+      "claim": "Compare preservation from the empty set with preservation from p and ¬p. Check satisfiability separately to identify vacuous entailments.",
+      "role": "test case"
+    },
+    {
+      "claim": "Only the propositional fragment is compared. No truth predicate or quantifier occurs.",
+      "role": "scope"
+    }
+  ]
+}

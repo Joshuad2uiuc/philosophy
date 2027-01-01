@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de37-7744-aaff-336ec6c49bd3",
+  "title": "Comparison · Verification obtained",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "§III, pp. 330–331",
+      "role": "A missing king can prompt rejection of the presupposition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5df37e9f80",
+      "locator": "§§5.5, 5.8–5.9, (35), (50)–(52), especially pp. 29–30",
+      "role": "An independent check can support rejection despite presupposition failure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b9e9e9f9a8",
+      "locator": "pp. 2–3, 24–25, (18)",
+      "role": "Tests the conditions under which hearers give negative judgments.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a descriptive failure support a negative verdict about what is said?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes licenses the particular denial specified. For an ordinary rejection, require evidence against the predication surviving a coherent repair of uniqueness. Permit a negative belief supported initially only by nonexistence to survive when independently checkable in von Fintel’s sense. A no withholds the denial and need not imply assent. Keep the intended description fixed."
+    },
+    {
+      "role": "Assumption",
+      "claim": "On a failed presupposition require an independent check already supporting the negative belief."
+    },
+    {
+      "role": "Test · unique",
+      "claim": "One king, known to lack the property. Reject the ordinary affirmative attribution."
+    },
+    {
+      "role": "Answer · unique",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · positive",
+      "claim": "One king, known to have the property. Reject the ordinary affirmative attribution."
+    },
+    {
+      "role": "Answer · positive",
+      "claim": "no"
+    },
+    {
+      "role": "Test · empty",
+      "claim": "No king. Nothing independently settles wisdom. Both wise and unwise are possible with uniqueness restored. Reject the serious wisdom attribution as false."
+    },
+    {
+      "role": "Answer · empty",
+      "claim": "no"
+    },
+    {
+      "role": "Test · external",
+      "claim": "Same absence and lack of evidence. Explicitly deny the full proposition that exactly one king exists and is wise."
+    },
+    {
+      "role": "Answer · external",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · predicate",
+      "claim": "Same absence and lack of evidence. Affirm that exactly one king exists and is unwise."
+    },
+    {
+      "role": "Answer · predicate",
+      "claim": "no"
+    },
+    {
+      "role": "Test · multiple",
+      "claim": "Two kings, only one wise. No contextual selection. Explicitly deny the full proposition that exactly one king exists and is wise."
+    },
+    {
+      "role": "Answer · multiple",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · closed",
+      "claim": "No king. The exhibition was closed to all visitors. Independent attendance records already establish this. The exhibition is the topic. Reject the claim that the exhibition received a visit by the king."
+    },
+    {
+      "role": "Answer · closed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · possible",
+      "claim": "No king. The participants believe no French monarch visits Australia this week solely because France has no king. A salient independent Australian register could establish their no-visit belief without settling whether France has a king. It has not been consulted. Reject the positive state-visit claim."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · copy",
+      "claim": "The same no-visit belief rests on nonexistence. The only salient record merely repeats the fact that the throne is vacant. Granting uniqueness leaves both visit outcomes live. Reject the positive state-visit claim."
+    },
+    {
+      "role": "Answer · copy",
+      "claim": "no"
+    }
+  ]
+}

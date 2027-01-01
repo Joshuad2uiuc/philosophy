@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb1-74a7-bcb6-fbd7c1430a8e",
+  "title": "Succession · Does consciousness transmitted with the same deeds determine persistence?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite comparison of histories"
+    },
+    {
+      "role": "Vocabulary · deeds",
+      "claim": "Position → Bool, a genuine addition was made"
+    },
+    {
+      "role": "Vocabulary · memory",
+      "claim": "Position → Bool, a remembered addition"
+    },
+    {
+      "role": "Vocabulary · bearer",
+      "claim": "Position → Bool, underlying subject at each stage"
+    },
+    {
+      "role": "Vocabulary · personal",
+      "claim": "Position → Bool, addition made by the last bearer"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A record supports recognition if it excludes a lapse in every compatible history."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A mark is reliable for a selected history if each remembered addition holds in that history. Persistence means every bearer is the last bearer."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two sequences have all three additions, complete records and the same last bearer. One changes bearer at the last step."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The last bearer and the displayed deed and memory histories match. Persistence differs."
+    }
+  ]
+}

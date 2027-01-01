@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df60-7134-8824-2ac0bfc65b12",
+  "title": "Revision · Combined",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2aeb16ff34",
+      "locator": "pp. 166–167, Sebastian and the ball",
+      "role": "Questions causal individuation and tests coincident rotation and heating.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d857b2a300",
+      "locator": "reprint pp. 309–311",
+      "role": "Withdraws the causal criterion and distinguishes the persisting cloud from its changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Physical-law coverage supplies a physical predicate. Identification of the token requires an individuating description."
+    },
+    {
+      "role": "Retraction",
+      "claim": "An identifying physical description is supplied by the law itself."
+    },
+    {
+      "role": "Change",
+      "claim": "Enter only the coarse law warrant into the prior token test."
+    },
+    {
+      "role": "Test · rotation",
+      "claim": "A strict law gives the target rotation a coarse physical predicate. A physical name singles out the heating event occupying exactly the same region. Coincident events are identical. Infer that an identifying physical name applies to the target."
+    },
+    {
+      "role": "Answer · rotation",
+      "claim": "no"
+    },
+    {
+      "role": "Test · cloud",
+      "claim": "A strict law gives the target condensation event a coarse physical predicate. The independent physical name belongs to the cloud object occupying the same region. Coincident events are identical. No other naming resources are guaranteed. Infer that an identifying physical name applies to the target."
+    },
+    {
+      "role": "Answer · cloud",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de33-748e-8006-4ad0deaac2db",
+  "title": "Two scopes for denial",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When France has no king, what does denying that its king is bald commit a speaker to?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "“It is false that the F is G” and “The F lacks G” have the same truth value if and only if exactly one object is F."
+    }
+  ]
+}

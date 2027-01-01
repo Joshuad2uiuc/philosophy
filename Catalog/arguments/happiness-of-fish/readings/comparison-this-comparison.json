@@ -1,0 +1,124 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e013-775e-8cda-7d02bad2eabc",
+  "title": "Comparison · This comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77f7929056d",
+      "locator": "Author PDF pp. 7–8 and 10–11, nn. 19, 27, 29 and 31",
+      "role": "The Song variant and uncertainty about the final referent complicate claims beyond human recognition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243e63c7738f",
+      "locator": "Discussion and translations around nn. 6–10",
+      "role": "Presents Guo Xiang’s argument for a shared capacity across habitats.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c1513d751b",
+      "locator": "ch. 17, Hao bridge exchange, vol. III, pp. 606–608 as presented by Lynn",
+      "role": "Uses terrestrial ease at home to interpret aquatic ease.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-243e63c7738f"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9cce9eedd0",
+      "locator": "外篇秋水第十七, closing paragraph",
+      "role": "Variant particle placement checks the ambiguity without settling textual priority.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "What can the observer know of these fish given accessible evidence of ease in their environment?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires truth throughout the relevant alternatives. Use a shared human standard for calling the leisurely activity of these fish happy. Distinguish a claim about an actual feeling and a general principle across habitats. A no withholds the inference, including when its conclusion happens to be true."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Recognize a reliable link to joy for these fish given the observer’s own secure and joyful terrestrial activity."
+    },
+    {
+      "role": "Test · instance",
+      "claim": "The two people know the fish are swimming leisurely. Their human standard counts this as happy activity. Zhuangzi knows that the scene qualifies under this standard."
+    },
+    {
+      "role": "Answer · instance",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mere",
+      "claim": "They are on the bridge but the surface hides whether the fish are swimming leisurely. Their standard here tests just such activity. Location alone establishes that the scene qualifies."
+    },
+    {
+      "role": "Answer · mere",
+      "claim": "no"
+    },
+    {
+      "role": "Test · species",
+      "claim": "Huizi knows Zhuangzi is no fish, and is himself distinct from Zhuangzi. Reject the rule that no one can know any fact about a distinct being."
+    },
+    {
+      "role": "Answer · species",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · private",
+      "claim": "Huizi’s knowledge of species difference alone is given. No information on the activity of these fish is supplied. Zhuangzi thereby knows that these fish feel joy."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "no"
+    },
+    {
+      "role": "Test · human",
+      "claim": "The observers know the fish swim at ease and play. Whether the setting is secure for these fish is left unspecified. They know the fish feel joy."
+    },
+    {
+      "role": "Answer · human",
+      "claim": "no"
+    },
+    {
+      "role": "Test · home",
+      "claim": "They know these fish are at ease in a secure native setting and recognize joy in their own secure rambling on land. Zhuangzi knows these fish really feel joy."
+    },
+    {
+      "role": "Answer · home",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rule",
+      "claim": "Same evidence as home. Zhuangzi knows that every fish observed at ease in a secure native setting enjoys it."
+    },
+    {
+      "role": "Answer · rule",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bridge",
+      "claim": "As in home, but explicitly grant the known general connection of such secure activity to enjoyment in fish. Zhuangzi knows these fish feel joy."
+    },
+    {
+      "role": "Answer · bridge",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · joint",
+      "claim": "As in home, both know it is shared evidence and that both can apply the human standard. Huizi knows that Zhuangzi can correctly identify these fish as happy by that human standard."
+    },
+    {
+      "role": "Answer · joint",
+      "claim": "yes"
+    }
+  ]
+}

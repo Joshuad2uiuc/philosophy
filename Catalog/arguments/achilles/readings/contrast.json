@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda7-73fb-aba9-a214c6837bf9",
+  "title": "The endpoint needs a rule",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d57ca188ad",
+      "locator": "pp. 776–777, the shrinking genie",
+      "role": "Questions what fixes the final state after successive changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If Achilles reaches the tortoise’s previous position at each checkpoint, must the runners meet at the limit of those checkpoints?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "With d = 9/10 and q = 1/10, the first two advances end at times 0.9 and 0.99. At time 1 the usual path gives position 1 and the jumping path gives position 2."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The checkpoints approach the finish. Every scheduled catch-up occurs and the tortoise follows the usual slower path at every earlier time. It stays ahead at every time, and its position at the finish differs from its limit from the left."
+    }
+  ]
+}

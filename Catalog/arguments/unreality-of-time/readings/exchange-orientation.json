@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddfa-7231-8c2a-c635692f99d1",
+  "title": "Orientation · Betweenness allows either direction and a single ordered pair determines which.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 462–464, especially 463 n. 1",
+      "role": "Contrasts an ordered series with directed succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79de081baca",
+      "locator": "§2.1, p. 3 n. 2",
+      "role": "Motivates betweenness and questions whether reversal changes reality.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical order reasoning. Strict comparison distinguishes genuine change and excludes ties."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Bool, positive or reversed direction"
+    },
+    {
+      "role": "Vocabulary · rank",
+      "claim": "Bool → Int → Int, position or its negative"
+    },
+    {
+      "role": "Vocabulary · asOf",
+      "claim": "Bool → Int → Int → Tense, compare event and assessment ranks"
+    },
+    {
+      "role": "Vocabulary · Tense",
+      "claim": "past, present or future"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "Int → Int, rank assignment"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Inside permits either order of the outside points."
+    },
+    {
+      "role": "Premise",
+      "claim": "For x < y < z, f y is inside f x and f z."
+    },
+    {
+      "role": "Test",
+      "claim": "A rank map is strictly increasing or strictly decreasing."
+    },
+    {
+      "role": "Test",
+      "claim": "The sign for positions 0 and 1 suffices."
+    },
+    {
+      "role": "Test",
+      "claim": "Event 1 at 0 switches tense despite identical presents and variation."
+    }
+  ]
+}

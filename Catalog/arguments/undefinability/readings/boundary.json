@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded3-76df-98cd-aa17e9461594",
+  "title": "Can a lower truth predicate change its answers outside its language without disturbing a higher truth predicate?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a06a6c42f7",
+      "locator": "§3, Convention T, pp. 187–188",
+      "role": "Restricts truth to sentences of the language by a separate condition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d25545cb044",
+      "locator": "§§6–7, pp. 27–28",
+      "role": "Questions whether restricting the extension secures the required derivations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Standard arithmetic with numbered formulas, total predicates and a fixed original hierarchy. Two distinct higher diagonals receive opposite answers in one extension."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "All lower truth equivalences survive a change on foreign codes. The original higher test stays accurate exactly when the modified predicate accepts only lower sentence codes. Intersecting with those codes or rebuilding the higher test gives two different repairs."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The semantic construction does not establish derivability of Tarski’s amended definition in a particular metalanguage."
+    }
+  ]
+}

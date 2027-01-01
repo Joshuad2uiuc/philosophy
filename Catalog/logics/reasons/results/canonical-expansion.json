@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf54-b49e-73a8-8af4-55b9d6bf9af5",
+  "kind": "result",
+  "title": "A sequent is derivable exactly when every candidate in its canonical expansion belongs to the base",
+  "reading": "01a2cf53-4b71-72ca-bed0-a25b56d3831a",
+  "declaration": "Philosophy.Logic.Reasons.derives_iff"
+}

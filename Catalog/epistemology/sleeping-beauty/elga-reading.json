@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf51-e0d6-7465-85ba-12adae13f3f9",
+  "title": "Elga reasons back from a future fair toss",
+  "sources": [
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§2, author’s PDF pp. 2–4, especially the two possible timings of the toss",
+      "role": "Original argument and justification for restricted indifference",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§1–3, pp. 171–174, (1)–(4) and E1–E5",
+      "role": "Explicit Monday announcement and reconstruction of Elga’s inference",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Representation",
+      "claim": "A table of nonnegative integer weights gives rational credences up to scale."
+    },
+    {
+      "role": "Protocol",
+      "claim": "At waking both days have positive weight. Heads on Tuesday has zero weight."
+    },
+    {
+      "role": "Restricted indifference",
+      "claim": "If told Tails, Beauty would give equal credence to the two days. Equating these beliefs with her conditionals given Tails yields equal weights for the two Tails awakenings."
+    },
+    {
+      "role": "Update assumption",
+      "claim": "Her later credence in Heads on learning the day equals her waking credence in Heads conditional on Monday."
+    },
+    {
+      "role": "Local premise",
+      "claim": "In the version with the toss still to come, Beauty gives Heads one half after learning it is Monday. Applying this answer to the other timing would require another argument."
+    }
+  ]
+}

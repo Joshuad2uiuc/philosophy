@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dece-7063-bc16-d6acff5c3647",
+  "title": "Actual · Must every present situation have an observer?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§22–24, especially §23",
+      "role": "Tests whether omitting observers in a picture suffices to conceive unperceived objects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 6 and 48",
+      "role": "Raises the alternatives of renewed sensation and perception by another spirit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d40c964bcd6",
+      "locator": "Ch. XI, electronic pp. 194–195",
+      "role": "Considers guaranteed sensations upon return.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f787983c5dee",
+      "locator": "§3.2.4",
+      "role": "Compares intermittent existence and divine perception.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Relational semantics for returns and predicates of scenes. Reports can quantify over all returns at arbitrary finite depth."
+    },
+    {
+      "role": "Vocabulary · r : W → W → Prop",
+      "claim": "Admitted return."
+    },
+    {
+      "role": "Vocabulary · attends : W → M → Prop",
+      "claim": "Perception of the target by a specified mind."
+    },
+    {
+      "role": "Vocabulary · f : W → F → Prop",
+      "claim": "Sensory features."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Alone means present with no attention. A description forces absence if all present scenes satisfying it are alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A guarantee requires a nonempty set of returns and perception of the present object by the visitor on every return."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An act can depict different situations from the occasion of thought."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every present scene has the guarantee."
+    },
+    {
+      "role": "Premise",
+      "claim": "Features agree in both directions across return edges."
+    },
+    {
+      "role": "Premise",
+      "claim": "Lit room with and without the visitor at the same time."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The out-of-room state is unattended at every time. An explicit absence predicate distinguishes it."
+    },
+    {
+      "role": "Test",
+      "claim": "The attended act at time t targets just the unattended situation at t. No allowed report realizes this act."
+    }
+  ]
+}

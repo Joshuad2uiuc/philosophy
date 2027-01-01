@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de75-71c2-a538-b95d51a80727",
+  "title": "Can resemblance restart the Third Man regress when a Form has largeness only by nature?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132a1–b2",
+      "role": "The enlarged survey includes Largeness with the large particulars.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f7adb50d23",
+      "locator": "§§1–2 and 4, manuscript pp. 3–8, 12–13",
+      "role": "Distinguishes possessing a nature from exemplifying a property.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132d–133a",
+      "role": "Tests whether resemblance renews the regress.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The compared rules track one original participant through pairs. The agreement on largeness concerns the ordinary predicate."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Symmetric likeness alone allows the original Form. Making every copy and paradigm share a Form rules out that solution under ordinary participation. Participation by nature can retain it. A cumulative ascent follows under a further rule passing participation along a chain of Forms."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A form participating in another need not itself exemplify ordinary largeness under this reconstruction. The text may require a different connection."
+    }
+  ]
+}

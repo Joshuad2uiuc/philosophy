@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4b-7681-8cd3-3856ccb39ac8",
+  "title": "A shareable standpoint",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f10804bb6cb",
+      "locator": "pp. 438–439, 441–442 n. 8, 446 and 449",
+      "role": "Understanding a qualitative ascription may require access to a shareable type of standpoint.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a reader who knows the physics of echolocation still lack a concept of the experience or a set of abilities?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For any way of describing episodes, no rule can pair each description that occurs with a concept the reader possesses that denotes the correct felt quality for every episode so described."
+    }
+  ]
+}

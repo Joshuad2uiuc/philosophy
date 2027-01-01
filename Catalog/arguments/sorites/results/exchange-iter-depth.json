@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-debd-7385-8de6-41154ccb0be4",
+  "title": "Every additional test should remove an eligible denial until the lowest threshold is reached.",
+  "reading": "01a2cf62-debd-7385-8de6-41149bd07629",
+  "declaration": "Philosophy.Arguments.Sorites.Exchange.depth"
+}

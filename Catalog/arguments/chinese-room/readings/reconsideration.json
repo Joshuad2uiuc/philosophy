@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddde-76cf-9b7f-9fcb38b76bac",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6009090065",
+      "locator": "§2 and p. 345, The Chinese Room",
+      "role": "Assigns causal organization to the system facilitated by the operator.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed61c9cb36aa",
+      "locator": "§§3–4, pp. 395–397",
+      "role": "Requires reliable transitions across permissible mappings.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Preserving the relevant causal organization of a competent original can license transfer to the system under the functionalist proposal. Require the same correspondence at every use of a state."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the requirement that a replacement use the original internal state labels. Add a second consumer of the internal signal."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Preserve every transition up to a single invertible internal coding with external interfaces fixed."
+    },
+    {
+      "role": "Effect",
+      "claim": "A coordinated inversion can transfer understanding under the functional proposal. A partial inversion leaves it open."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model grants the functional transfer premise for known originals. It tests one binary internal signal."
+    }
+  ]
+}

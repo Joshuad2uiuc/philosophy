@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df79-7742-a8b4-17171d127d0b",
+  "title": "Revision · Helpful clue",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "p. 51, group A (1) and group B (3)",
+      "role": "A nearby garage may merit investigation even when fuel availability is uncertain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep the purpose public, the speaker helpful and the literal information warranted. Test each conclusion against every evidential state compatible with the reply."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the requirement that help settle a final answer. An intermediate lead can matter while success remains uncertain."
+    },
+    {
+      "role": "Change",
+      "claim": "No further address detail or separate query is pending once the location is given."
+    },
+    {
+      "role": "Test · possible",
+      "claim": "The traveler needs petrol now. The speaker points out a known nearby garage as the sole lead. The only relevant use is getting petrol from it now. No further knowledge of its hours or stock is granted. The speaker allows a single possibility in which the garage is both open and stocked."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · certain",
+      "claim": "The same purpose and answer. Allow uncertainty about whether fuel remains even if the garage is open. The speaker has evidence that guarantees the garage is open and stocked."
+    },
+    {
+      "role": "Answer · certain",
+      "claim": "no"
+    }
+  ]
+}

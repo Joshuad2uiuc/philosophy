@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de66-7785-9f72-4410cfe0ce72",
+  "title": "The qualified zombie argument",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Would a world without experience that matches all the roles described by physics also match the properties that fill those roles?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "From the actual centre, either some full duplicate makes Q false and full duplicates do not all agree with actuality about Q, or every full duplicate agrees with actuality about Q but some structural duplicate with different role fillers makes Q false."
+    }
+  ]
+}

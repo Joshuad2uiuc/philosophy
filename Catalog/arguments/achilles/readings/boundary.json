@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda7-73fb-aba9-a21bed0a5456",
+  "title": "Does covering more distance over every equal interval force a finite catch-up?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d57ca188ad",
+      "locator": "pp. 776–777, the shrinking genie",
+      "role": "Questions what fixes the final state after successive changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Nonnegative rational times. Achilles moves at unit speed."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A moving rival can lose ground throughout and stay ahead forever. Each checkpoint is reached, yet their times exceed every bound. A uniform positive lower bound on average gain since the start guarantees a pass. The affine race also guarantees equality."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The counterexample allows the relative advantage to shrink. The separate pass without equality uses a backward jump."
+    }
+  ]
+}

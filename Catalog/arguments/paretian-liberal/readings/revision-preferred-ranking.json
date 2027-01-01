@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe5-7134-be22-a5041da3d1b9",
+  "title": "Revision · Preferred ranking",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24100f6f409c",
+      "locator": "§§4 and 6, p. 9, Angelina, Edwin and the judge",
+      "role": "The proposed marriages test a power that requires both parties’ agreement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Respect unanimous comparisons and exclude an outcome when the authorized party strictly prefers its protected alternative on the menu."
+    },
+    {
+      "role": "Retraction",
+      "claim": "One individual controls each protected comparison in both directions."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep single control with both men's ideal orders and include Angelina in unanimity"
+    },
+    {
+      "role": "Test · mutual",
+      "claim": "Edwin ranks ZXY and the judge XYZ from best to worst. Angelina ranks XYZ. All judgments stand. Either spouse can veto that match and a willing couple can favor it over Z. The required comparisons leave no unbeaten choice on the full menu."
+    },
+    {
+      "role": "Answer · mutual",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · decline",
+      "claim": "Keep both men’s unchanged orders. Angelina ranks XZY throughout. The same one-sided rights apply. All still prefer X to Y. The required comparisons leave no unbeaten choice on the full menu."
+    },
+    {
+      "role": "Answer · decline",
+      "claim": "yes"
+    }
+  ]
+}

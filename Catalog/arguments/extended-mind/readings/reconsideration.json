@@ -1,0 +1,42 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df69-7079-9bdc-c3144cc85ca2",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b8caf58c97",
+      "locator": "manuscript pp. 4–7",
+      "role": "Quote Weiskopf’s demolition objection and distinguish registering information from integrating it when needed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5660b0cf6d",
+      "locator": "museum demolition passage quoted on manuscript pp. 4–7",
+      "role": "A second entry can conflict with the stored address.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7b8caf58c97"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Use parity with ordinary memory for a settled standing guide to action."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The stored answer is the only candidate record on the topic."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A unique answer must be credited on each route that can govern a visit. At least one route must be present."
+    },
+    {
+      "role": "Effect",
+      "claim": "A rule giving the correction priority suffices even with the obsolete page intact. Either page controlling the visit can defeat a forced answer."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Possible controllers are inputs. Coordination may settle a practical answer without settling every attribution of belief."
+    }
+  ]
+}

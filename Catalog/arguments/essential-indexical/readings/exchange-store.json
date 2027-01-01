@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df83-71ad-8a8e-aad37884831d",
+  "title": "Store · Which access conditions recover the original change?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d57e44e581",
+      "locator": "opening and Action Inventory Model, Stobs example p. 4",
+      "role": "An intention may match an available action without explicit self-location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b21894886d",
+      "locator": "manuscript pp. 16–18",
+      "role": "Ahab’s navigation tests how an agent selects a usable movement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Two people, two wiring configurations and worst-case preference."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "culprit and wiring bit"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "possible shopper"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "button"
+    },
+    {
+      "role": "Vocabulary · lamp",
+      "claim": "button addressing John"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The button matching the wiring bit reaches the shopper’s own cart. The other reaches the other cart."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The lamp displays the bit for John, its opposite for the other shopper."
+    },
+    {
+      "role": "Premise",
+      "claim": "John spills in every live world. Both identities are initially open."
+    },
+    {
+      "role": "Premise",
+      "claim": "Inspection is better on success and worse on failure."
+    },
+    {
+      "role": "Test",
+      "claim": "The wiring bit then selects the right button while no constant button works."
+    },
+    {
+      "role": "Test",
+      "claim": "The lamp alone retains all worlds and both identities separately, leaving the own-cart option risky."
+    }
+  ]
+}

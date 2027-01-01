@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb0-73db-a7fa-d8064c7eac32",
+  "title": "Count · What must the subject be able to identify to exclude all improper counts?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A102–104, counting",
+      "role": "Explores recognition of successively added units.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f161955eed0",
+      "locator": "§2.1",
+      "role": "Connects the two treatments of recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over all histories"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Subject → Act → UnitPosition → Prop, availability in a possible combination"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "Same type as m, acknowledgment of the indicated addition"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "UnitPosition → Bool, indicates which additions belonged to the count"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Proper h means every h(x) is true."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A compatible history makes h(x) true wherever m and v hold in the chosen act."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every assignment of Boolean entries consistent with those demands is available."
+    },
+    {
+      "role": "Test",
+      "claim": "Recognition is equivalent to certification at every position under unrestricted histories."
+    },
+    {
+      "role": "Test",
+      "claim": "When each genuine later addition implies the previous ones, the last position suffices. The middle one still fails."
+    }
+  ]
+}

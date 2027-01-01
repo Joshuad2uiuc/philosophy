@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec3-71a0-a494-a648bec6783f",
+  "title": "Can a manual preserve an explanatory connection even if no modern substance fits every experiment?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§3–4, pp. 674–679",
+      "role": "Presents Kitcher’s local identifications and asks how a manual could preserve one explanatory principle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1",
+      "locator": "§3.1, pp. 9–12",
+      "role": "Distinguishes local assignments of reference from recovering a historical grouping.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One transfer from a donor to air in Kuhn’s constructed manual, with the donor’s suitability varied. The first schematic chain remains as a control."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Two manuals can agree on all three reported uses while only one carries the transfer from combustion through to acid residue in a suitable donor. Impaired air alone leaves residue open. A shared theoretical role secures both predictions, though a narrower link between losses can also suffice."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The transfer is a local assumption. The predictions do not establish reference to any modern substance or full preservation of the old theory."
+    }
+  ]
+}

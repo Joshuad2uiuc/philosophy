@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea7-7742-9f8e-3ac17eae0c45",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9fdd02bb9b",
+      "locator": "Draft pp. 4–6, Theorems 1–4, especially (7)–(9), and published proof of Theorem 4",
+      "role": "Supplies the finite results and the contested example with shared chain starts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Use a finite formula with one object position. The witnesses are actual objects. Equality and names are absent."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The domain is finite, so distinguishing a witness from each opponent separately always permits one description ruling them all out."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep the finite formula requirement and restrict the equivalence with uniform witnesses to its proved scope."
+    },
+    {
+      "role": "Effect",
+      "claim": "A single description works in the published sight pattern. Separate finite approximations recover the intended failure even with equality."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The alternative examples use countably many unary tests. The result about the source is conditional on the specified directions and completeness of its sight edges."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec5-764b-95c3-33fbdde53c7e",
+  "title": "Glossed · When can the reader replace every application report and effect report using the supplied gloss?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§3–4, pp. 674–679",
+      "role": "Presents Kitcher’s local identifications and asks how a manual could preserve one explanatory principle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bb67d79abe",
+      "locator": "pp. 429–433 and 438–439",
+      "role": "Supplies uniform substitution and unique realization.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean substitution on points with a fixed record, candidate and test. A shared replacement must work across points."
+    },
+    {
+      "role": "Vocabulary · x : Point D",
+      "claim": "An allowed record with a selected fitting candidate and one intervention t."
+    },
+    {
+      "role": "Vocabulary · theory : Lexicon Bool",
+      "claim": "Records the candidate's application and the local effect."
+    },
+    {
+      "role": "Vocabulary · gloss : Lexicon Bool",
+      "claim": "Records whether any fitting candidate applies, and the local effect."
+    },
+    {
+      "role": "Vocabulary · effectsOnly : Lexicon (Option Test)",
+      "claim": "Records which test and whether its effect occurs."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require one phrase per atom, preserving every Boolean report at every admitted point."
+    },
+    {
+      "role": "Premise",
+      "claim": "D selects the admissible records. Compare all records, stable ones and uniquely realized ones."
+    },
+    {
+      "role": "Test",
+      "claim": "One shared manual exists exactly when every allowed record is stable, by the archived translation test and compositionality."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Two unique records agree on test and outcome but differ on application in the ore case. Giving the richer gloss suffices on stable records."
+    }
+  ]
+}

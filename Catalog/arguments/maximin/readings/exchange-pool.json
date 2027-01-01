@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfcf-7139-9671-6c8a00aad049",
+  "title": "Pool · Does comparison using role means preserve the individual minimum?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§16, pp. 81–85, §27, pp. 142–143 and §28, pp. 150–151",
+      "role": "Role labels, population shares and the unity of prospects complicate equiprobability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d22de93be85",
+      "locator": "Abstract only",
+      "role": "Direct challenge to the use of maximin.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison by rational thresholds on ticket averages."
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "persons"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "social roles"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "function from P to R"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "plan paying each role a natural number"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "set of finite ticket lists"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Robust preference means preserving every lower bound secured across C."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Maximin compares all lower bounds met at every position."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Replace each low ticket by Ann and Bea, each high ticket by Cy twice. Score each pair by twice its mean."
+    },
+    {
+      "role": "Premise",
+      "claim": "The conditional draw within a role is fixed. Individual values may vary."
+    },
+    {
+      "role": "Test",
+      "claim": "For this fixed within-role draw the robust comparison is exactly the comparison of the two sums."
+    },
+    {
+      "role": "Test",
+      "claim": "The grouped draws implement maximin on the two occupational means."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Ann and Bea receive 1 and 11 or both receive 6. Cy always receives 6. Equal-person averaging and grouped robust comparison tie, but the minimum falls to 1."
+    },
+    {
+      "role": "Test",
+      "claim": "The projected roles pass concentration, the citizens fail."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "For Ann and Bea at 1 and 11 with Cy fixed at 6, preserving the mean forces the representative value 6 and loses the guarantee."
+    },
+    {
+      "role": "Test",
+      "claim": "For this assignment, taking the lower of Ann and Bea and retaining Cy preserves all personal floor comparisons."
+    }
+  ]
+}

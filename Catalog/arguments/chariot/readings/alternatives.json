@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de94-7686-a675-9ffff79f9d73",
+  "title": "Can local retention of parts survive complete turnover?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.1, successive watches of the lamp",
+      "role": "Tests continuity through change.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d497546b27c",
+      "locator": "§2, pp. 94–95",
+      "role": "Uses fire and fuel to explain dependence without eliminating the person.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Every role is filled in every scene. Tokens consist of a role and a Boolean version. Intermediate assignments are free."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Complete replacement through one intermediate scene, retaining some token on each step, is possible exactly when there are at least two distinct roles. With that many roles any endpoints can be linked."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A possible interpolation gives no evidence of causal succession or personal identity."
+    }
+  ]
+}

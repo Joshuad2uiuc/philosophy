@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda6-72e3-a498-3f740631992f",
+  "title": "Revision · Public restriction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cb5d748ba0",
+      "locator": "pp. 4–5, fig. 1, §§3–4, pp. 7–8 and theorem 1, pp. 16–17",
+      "role": "Compares Church and Fitch and tests ignorance after public announcement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep factivity and extraction at the assessed state. Excluding knowledge of a report leaves knowledge of its negation a separate question."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the assumption that ignorance keeps its original evaluation through an information change. For the dynamic application use one observer's current ignorance."
+    },
+    {
+      "role": "Change",
+      "claim": "Evaluate all contents by truth at every retained alternative. Recompute the report there."
+    },
+    {
+      "role": "Test · whether",
+      "claim": "Lit and dark are both live. The lamp is lit. Publicly announce that it is lit and the observer is ignorant of this. Restrict to states satisfying the report beforehand. Evaluate the report afresh. The observer now knows whether that current report is true."
+    },
+    {
+      "role": "Answer · whether",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · that",
+      "claim": "Same initial alternatives, truthful announcement and restriction. Reassess the present-tense report at the new state. The observer now knows that the report is true."
+    },
+    {
+      "role": "Answer · that",
+      "claim": "no"
+    }
+  ]
+}

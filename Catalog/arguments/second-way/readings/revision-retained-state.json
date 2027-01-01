@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb7-7256-a917-4828be01bad2",
+  "title": "Revision · Retained state",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f07a27f8fdc",
+      "locator": "I q. 46 a. 2 reply 7, q. 104 a. 1 objection 2 and body, a. 2 body and reply 1",
+      "role": "Distinguishes succession, production and continued existence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Each admissible way to sustain the specified effect must fail before removal establishes its loss."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every contributor required to produce the effect is still a necessary current contributor after its production."
+    },
+    {
+      "role": "Change",
+      "claim": "Allow a state previously produced in a receiving medium to persist according to that medium’s capacity."
+    },
+    {
+      "role": "Test · light",
+      "claim": "Air is illuminated by the sun. On Aquinas’s account the air cannot retain this light of itself. The sun’s action ceases. No other source acts. Infer that the illuminated state immediately ceases."
+    },
+    {
+      "role": "Answer · light",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · heat",
+      "claim": "Water heated by fire has received a form of heat which on Aquinas’s account it can retain for a time. The heating action stops. No other source acts. Infer that the heated state immediately ceases."
+    },
+    {
+      "role": "Answer · heat",
+      "claim": "no"
+    }
+  ]
+}

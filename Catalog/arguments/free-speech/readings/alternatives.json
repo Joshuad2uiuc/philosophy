@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfda-714c-98d6-ed0ec44b519c",
+  "title": "Can a listener always reach a correct answer after finitely many adaptive questions if all reports together determine it?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5dd825e3dc",
+      "locator": "§§3.3, 3.5–3.6",
+      "role": "Presses the limits of accuracy alone and distinguishes harm from offense.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Deterministic policies with arbitrary internal state, one report per question, no common time bound, and a threshold detection model."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. Every stopping run on an all-negative record can be replayed on sufficiently difficult positive cases. Each positive case has a finite witness, and a known difficulty bound restores a one-query solution."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Answerability and the modeled ability to handle objections differ. Neither establishes when speech may be restricted."
+    }
+  ]
+}

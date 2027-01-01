@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de31-75bc-8e98-68f1b5e62b01",
+  "title": "Comparison · Representative export",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2fd8587d0e",
+      "locator": "pp. 179–182, (14)–(15), (20)–(22)",
+      "role": "Ralph’s contrasting judgments raise the scope of exportation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6ea294aaf4",
+      "locator": "(38)–(41), (44), (46)–(48), especially pp. 206–207",
+      "role": "Restricts representative names by connection and vividness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the evidence entail that the observer lacks any belief of this object that it has the indicated property?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes excludes an affirmative belief under every adequate representative in every completion consistent with the information given. Adopt Kaplan’s conditions for representation. Distinguish this negative verdict from affirmative belief of the contrary. A subject with no adequate representative cannot have the specified belief on this interpretation."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require a description of the person with the right connection and enough vividness."
+    },
+    {
+      "role": "Test · venus",
+      "claim": "The observer accepts illumination under morning and withholds it under evening. Both names adequately represent Venus. The observer has no belief of Venus that it is illuminated."
+    },
+    {
+      "role": "Answer · venus",
+      "claim": "no"
+    },
+    {
+      "role": "Test · silent",
+      "claim": "The only adequate presentations are morning and evening. The observer suspends about both. The observer has no belief of Venus that it is illuminated."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · record",
+      "claim": "Both names are adequate. We know only that the observer withholds under evening. The observer has no belief of Venus that it is illuminated."
+    },
+    {
+      "role": "Answer · record",
+      "claim": "no"
+    },
+    {
+      "role": "Test · aligned",
+      "claim": "Both names are adequate and exhaust the possibilities. We know the observer withholds under evening and uses the names interchangeably for this question. The observer has no belief of Venus that it is illuminated."
+    },
+    {
+      "role": "Answer · aligned",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · beach",
+      "claim": "The hat and beach descriptions both represent Ortcutt. Ralph takes the first man for a spy, the second for an innocent. Ralph has no belief of Ortcutt that he is a spy."
+    },
+    {
+      "role": "Answer · beach",
+      "claim": "no"
+    },
+    {
+      "role": "Test · spy",
+      "claim": "The unique shortest spy is picked out only by that description in Ralph’s thinking. Ralph accepts that the shortest spy is a spy, with no identifying connection to the individual. Ralph has no belief of that man that he is a spy."
+    },
+    {
+      "role": "Answer · spy",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · threshold",
+      "claim": "Ralph correctly identifies an individual through a description resulting from a genuine but thin first glimpse. That is his sole description, and he takes the man to be a spy. The description falls below the hypothesized vividness threshold. Ralph has no belief of this man that he is a spy."
+    },
+    {
+      "role": "Answer · threshold",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · informed",
+      "claim": "The same source now supplies enough detail for a vivid description that identifies that man. He is still judged to be a spy. Ralph has no belief of this man that he is a spy."
+    },
+    {
+      "role": "Answer · informed",
+      "claim": "no"
+    }
+  ]
+}

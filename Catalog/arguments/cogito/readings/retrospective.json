@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-810c-7654-89dd-f3be028bc661",
+  "kind": "reading",
+  "title": "A past act and its present recollection",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8ae394f77c",
+      "locator": "Publisher excerpt, PDF p. 7, discussion of the past tense",
+      "role": "Objection to confining the argument to a present performance",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 29 July 1648, §§1–4, pp. 208–209",
+      "role": "Direct thought, reflection and conditions for remembering a thought",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a past performance would establish existence then, what does a present memory of it establish?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Distinguish the actual earlier act from a present conception representing it. Ground reflective acts whenever they occur."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Allow histories to agree on current mode, attribution and perspective while differing about whether any earlier act occurred. Represented content is assigned in the example."
+    },
+    {
+      "role": "Limit",
+      "claim": "The example permits mistaken recollection. An independently guaranteed memory would add information."
+    }
+  ]
+}

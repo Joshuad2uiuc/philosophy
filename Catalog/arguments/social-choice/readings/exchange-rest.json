@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd9b-7121-b960-3e467e8f18dc",
+  "title": "Rest · Can two conditional guarantees coexist with unanimity of the two remaining voters?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41acba7f9a8d",
+      "locator": "pp. 153–154, definition 3, U, P, L*, theorem II and n. 3",
+      "role": "Tests limited individual rights against Pareto choice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed37fd6da8c9",
+      "locator": "§3.3.2",
+      "role": "Motivates testing transitivity of strict preference alone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning over unrestricted weak orders for three voters."
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "three-voter social ranking function"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "distinguished third voter"
+    },
+    {
+      "role": "Vocabulary · H(P)",
+      "claim": "G on two ballots P and D completely indifferent"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A conditional guarantee is an implication when D ties its endpoints."
+    },
+    {
+      "role": "Premise",
+      "claim": "G satisfies pair independence."
+    },
+    {
+      "role": "Premise",
+      "claim": "Conditional guarantees favor a over b for voter 1 and a over c for voter 2."
+    },
+    {
+      "role": "Test",
+      "claim": "The ranking abc on primary ties satisfies both implications and ignores both voters. Reduced Pareto fails."
+    },
+    {
+      "role": "Test",
+      "claim": "Pair independence descends to the reduced rule. With unanimity both voters would have to be dictators."
+    },
+    {
+      "role": "Test",
+      "claim": "Reversing both voters together changes nothing under abc. Lexical choice moves with the second voter on a primary tie."
+    },
+    {
+      "role": "Test",
+      "claim": "D has no strict comparisons."
+    }
+  ]
+}

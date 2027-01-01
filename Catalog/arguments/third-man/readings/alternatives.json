@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de75-71c2-a538-b959a39020ba",
+  "title": "Can transmission among Forms alone preserve both original examples throughout the regress?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132a1–b2",
+      "role": "The enlarged survey includes Largeness with the large particulars.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f7adb50d23",
+      "locator": "§§1–2 and 4, manuscript pp. 3–8, 12–13",
+      "role": "Distinguishes possessing a nature from exemplifying a property.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Pair surveys with self-predication, nonidentity and transmission among Forms."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Pairs can sustain an infinite hierarchy while both originals share only one Form. A local rule carrying the second original through a shared Form restores the joint regress."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The new inheritance rule is sufficient. The text does not independently establish this reduction to pairs."
+    }
+  ]
+}

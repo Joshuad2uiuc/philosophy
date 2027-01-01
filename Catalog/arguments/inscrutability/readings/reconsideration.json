@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de21-771e-ac4e-c2a5123a4f6e",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8733c366ec",
+      "locator": "ch. II §9, pp. 37–38, compare §10",
+      "role": "Contrasts a recent private sighting with shared knowledge of the rabbit-fly.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Retain a coordinated manual when it fits the specified common response test and survives the given ranking."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every elicited individual assent is part of a stable community response."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Require exact fit after omitting marked private trials only when another informant or session supplies an unmarked response to the same stimulation."
+    },
+    {
+      "role": "Effect",
+      "claim": "A recent glimpse may be controlled. A shared response to the rabbit-fly survives any marking scheme of this kind."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The marker and equivalence of stimuli must be independently warranted. No estimate of the community disposition from a sample follows."
+    }
+  ]
+}

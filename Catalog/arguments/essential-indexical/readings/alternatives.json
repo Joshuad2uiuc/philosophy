@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df82-761a-a9ba-d7c9734e1587",
+  "title": "Can a cue change the preferred action without changing any probability over worlds?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 3–5, 12 and 17–19",
+      "role": "The torn sack, a name and a double reflection test what explains inspecting one’s own cart.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed706d4fb11f",
+      "locator": "§XI, p. 533 and transition to §XII, p. 535",
+      "role": "Centered alternatives distinguish changing beliefs about identity from changing probabilities of worlds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two equally weighted worlds with three centered alternatives each and fixed inspection and following costs."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Removing the same failure weight in both worlds raises inspection success from one half to three quarters. Expected cost now favors inspection. A remaining possible failure still favors following under worst-case cost."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison stipulates which mistakes the cue eliminates and how the agent evaluates risk."
+    }
+  ]
+}

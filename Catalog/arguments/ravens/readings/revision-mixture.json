@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df21-70f0-a20c-610bad8837e0",
+  "title": "Revision · Mixture",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d33f4b0e72",
+      "locator": "section on Nicod’s condition, opening paragraphs",
+      "role": "Even a black raven can refute the law when only ravenless populations satisfy it.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Confront equivalent hypotheses with the very same background and observation."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Each hypothesis can be represented by selecting one of its possible populations."
+    },
+    {
+      "role": "Change",
+      "claim": "Average the observation likelihood over all designated populations on each side."
+    },
+    {
+      "role": "Test · common",
+      "claim": "The law has prior probability one half. If true, T with two black ravens and V with no ravens have odds 3 to 1. If false, F has one black and one pale raven. Draw uniformly from all six objects. Finding a black raven strictly raises the probability of the law."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · scarce",
+      "claim": "Reverse the odds of T and V to 1 to 3. Keep the same prior for the law and the same F, sample design and report. Finding a black raven strictly raises the probability of the law."
+    },
+    {
+      "role": "Answer · scarce",
+      "claim": "no"
+    }
+  ]
+}

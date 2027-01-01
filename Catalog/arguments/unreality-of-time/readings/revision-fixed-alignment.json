@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddff-7678-8274-61b7ab2ff537",
+  "title": "Revision · Fixed alignment",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "p. 466, second objection",
+      "role": "Considers independent time series.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Within one temporal series, changing remoteness can witness a change even when the tense label stays fixed."
+    },
+    {
+      "role": "Retraction",
+      "claim": "All events in the archive belong to the temporal series of the assessed interval."
+    },
+    {
+      "role": "Change",
+      "claim": "For foreign events require a unique admissible translation."
+    },
+    {
+      "role": "Test · native",
+      "claim": "No ordinary properties change. The investigator assesses dates 0 and 1 at home. The sole recorded event occurred at date −1 on this same line. The record supplies a witness to change over the home interval."
+    },
+    {
+      "role": "Answer · native",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · foreign",
+      "claim": "Keep the home dates and constant ordinary features. The only recorded event is dated −1 in an independent series. Neither simultaneous nor earlier or later relations connect the two series. The record supplies a witness to change over the home interval."
+    },
+    {
+      "role": "Answer · foreign",
+      "claim": "no"
+    }
+  ]
+}

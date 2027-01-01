@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de16-7378-a34f-22e4a6695942",
+  "title": "Chain · Can A hold at any date?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ee436b3045",
+      "locator": "Manuscript pp. 23–24 and n. 11",
+      "role": "Questions what earlier experiences must supply for later recollection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction on natural dates."
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "natural time → authority of a token"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "natural time → ability to defend the general reliability claim"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A predecessor must have a smaller date."
+    },
+    {
+      "role": "Premise",
+      "claim": "A(n) → R(n)"
+    },
+    {
+      "role": "Premise",
+      "claim": "R(n) → ∃m < n, A(m)"
+    },
+    {
+      "role": "Test",
+      "claim": "Natural dates forbid the proposed descending chain."
+    }
+  ]
+}

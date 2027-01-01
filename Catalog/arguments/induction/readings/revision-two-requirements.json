@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd79-77e2-ae05-f9f01f279b44",
+  "title": "Revision · Two requirements",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed676badf69d",
+      "locator": "IV.14–21, especially 16 and 18–19 (SBN 32–38), V.3–6, VI.4, X.4",
+      "role": "Questions projection from past bread and examines custom and mixed evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "1.3.9.19, 1.3.12.2–3, 9–17 and 1.3.13.1–2 (SBN 143–144 for recency)",
+      "role": "Distinguishes experience and frequency from recency effects on confidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Separate the long-run performance of a method from a guarantee of its next forecast. In the new context ask only for comparative support for acting on its tip now."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that every earlier loaf nourished. Treat the same observations as equally relevant regardless of their order."
+    },
+    {
+      "role": "Change",
+      "claim": "Demand meets and a strict majority for the recommendation."
+    },
+    {
+      "role": "Test · recent",
+      "claim": "The first two loaves nourish and the third does not. Use the procedure reversing the third observation at that date alone. Favor the procedure’s present tip of nourishment on this record."
+    },
+    {
+      "role": "Answer · recent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · older",
+      "claim": "Only the first loaf fails to nourish. Use the same procedure when the third observation has just been made. Favor the procedure’s present tip of non-nourishment on this record."
+    },
+    {
+      "role": "Answer · older",
+      "claim": "no"
+    }
+  ]
+}

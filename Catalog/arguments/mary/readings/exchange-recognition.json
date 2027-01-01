@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde0-7329-ad7b-ab7e711ccff0",
+  "title": "Recognition · Does matching a familiar sample settle what others experienced?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c0daaf7285",
+      "locator": "The Ability Hypothesis, manuscript pp. 17–18. Reprint pp. 88–90 and 99–100",
+      "role": "Separates acquired abilities, identifying a sample and excluding mixed alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison of finite response functions"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "World, physical dossier, Mary’s sample, earlier quality in others and alien flag X"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "World → Prop, question about the world"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "World → Prop, genuinely possible worlds"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "World → Prop, prior alternatives for Mary"
+    },
+    {
+      "role": "Vocabulary · Y",
+      "claim": "World → Prop, others experienced the actual quality"
+    },
+    {
+      "role": "Vocabulary · recognize",
+      "claim": "World → Bool → Bool, comparison with the current sample"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Recognize b exactly when b matches Mary’s sample. Identifying it with the dossier label compares the sample to the physical bit."
+    },
+    {
+      "role": "Premise",
+      "claim": "The actual case, mixed inversion and an others-only inversion are initially open."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "In the broader prior Mary learns the sample matches the label but the contrary case about others survives."
+    },
+    {
+      "role": "Test",
+      "claim": "The set of alternatives is already stable under the sample update."
+    }
+  ]
+}

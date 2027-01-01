@@ -1,0 +1,47 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df33-7799-bf29-d0fc7f6c9adf",
+  "title": "Direction · Can the chain return even with cheap later convergence?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b7bcf6d3f9",
+      "locator": "pp. 472–473",
+      "role": "Priorities for comparing alternatives permit limited violations of law.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae8c2ae0460",
+      "locator": "§§5–7",
+      "role": "Challenges the assumption that restoring later agreement requires a large miracle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite ranks with a directional refinement isolate what is gained by giving prior agreement priority."
+    },
+    {
+      "role": "Vocabulary · pastFirst",
+      "claim": "Mark → Nat, penalty for a major change plus ordered prior, later, small digits"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Rank no-d rows by 1000·major + 100·prior + 10·later + small. Keep all truth profiles."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use back (0,2,2,1), cut (0,0,3,1) and rescue (0,1,0,2)."
+    },
+    {
+      "role": "Test",
+      "claim": "The same minor rescue now loses, while direct dependence still fails."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5c-75b3-87a8-882e55fdaedf",
+  "title": "Revision · Chain of particular executions",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "p. 21 n. 29 and pp. 22–23, second diagram",
+      "role": "Tests continuity across recurrent division and fusion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A direct intentional link can be exhibited by executing an assignable plan through inheritance."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The earlier and later endpoints of interest are adjacent participants in one transfer of a plan."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep a coherent assignment across siblings but test execution in the recipient of this specific link."
+    },
+    {
+      "role": "Test · relay",
+      "claim": "A passes a plan to a fused successor B who carries it out and makes a fresh plan inherited and carried out by C after division. C does not directly execute A’s plan. These are the only specified links. The described intentional links exhibit a chain from A to C."
+    },
+    {
+      "role": "Answer · relay",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · convergence",
+      "claim": "A and a later independent C each pass compatible plans to one still later fused individual B, who acts on each. The only specified links run from A and C respectively into B. The described intentional links exhibit a chain from A to C."
+    },
+    {
+      "role": "Answer · convergence",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4d-7600-a2ab-faee4f7d8cb2",
+  "title": "If removing the threat leaves Jones’s choice unchanged, was his own decision effective?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cf5b3b1d5f",
+      "locator": "pp. 832–833, 839",
+      "role": "Jones 2 and Jones 3 distinguish an effective motive from an unchanged choice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cefad2f105",
+      "locator": "pp. 4–5 and 10–12, Robustness and Tax Evasion",
+      "role": "Tests whether an effective alternative must be recognizable as a way out of blame.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41aee9cdb6a5",
+      "locator": "pp. 9–10",
+      "role": "Distinguishes facing a penalty from being prevented from refusing.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four rules of choice in the pinned setting plus a separate numerical test of joint motivation."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Giving fear priority or giving the prior decision priority yields the same choices for every combination of the two motives. They disagree on which motive operated. Weakening the prior reason can expose a contribution that removing it altogether misses."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Priority and motivational weights are conjectures. The assessment treats acting from one’s own decision as sufficient here. Mixed motives receive no automatic verdict."
+    }
+  ]
+}

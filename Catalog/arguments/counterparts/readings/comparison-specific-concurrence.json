@@ -1,0 +1,105 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb9-7327-b128-60e2e3915d33",
+  "title": "Comparison · Specific concurrence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "§4.2, pp. 199–201",
+      "role": "Uses a hand’s internal arrangement to challenge overlap between worlds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef1efa2d74d",
+      "locator": "§§XI–XIX and Appendix, pp. 493 and 496–497, especially (2′) and (3′)",
+      "role": "Distinguishes generic and specific intrinsicness amid a disputed reversal of labels.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does this variation supply a counterexample to treating the indicated feature as intrinsic?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means a violation displayed by the data if the indicated comparison is legitimate. It diagnoses a conflict in the supposition where intrinsicness is granted. No means the evidence shows no violation. Use Yablo §XIX generic agreement on the tested feature at the same material portion, including coincidents. Posited changes of a categorical feature are challenges to this test, not assertions of physically coherent cases."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Preserve each sign among occupants in both directions."
+    },
+    {
+      "role": "Test · hand",
+      "claim": "The same whole hand with unchanged material arrangement in a world and an enlargement. Assign five fingers in one and six in the other. Diagnose a conflict with an intrinsic count."
+    },
+    {
+      "role": "Answer · hand",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · taller",
+      "claim": "A single bearer remains alone at its portion. Adding a taller neighbor changes whether he is tallest. Find a violation for being tallest."
+    },
+    {
+      "role": "Answer · taller",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · report",
+      "claim": "Two reports name different counts for the same solitary hand at its portion. The actual count stays five. Find a violation for actual count."
+    },
+    {
+      "role": "Answer · report",
+      "claim": "no"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Two distinct hands have different counts. They share no portion. They are modal counterparts only. Find a violation for count."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    },
+    {
+      "role": "Test · floppy",
+      "claim": "Extension by an evolutionary past displaces Floppy. Every old occupant at her portion was at the end of no evolutionary line. Every new one has an evolutionary predecessor. Find a violation for non-evolved origin."
+    },
+    {
+      "role": "Answer · floppy",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · shape",
+      "claim": "One portion constitutes a statue and its wax. Both are so shaped at both assessments. Find a violation for the given shape."
+    },
+    {
+      "role": "Answer · shape",
+      "claim": "no"
+    },
+    {
+      "role": "Test · essential",
+      "claim": "The statue is essentially so shaped and the wax only accidentally. Both statuses persist at the one portion. Find a violation for being essentially so shaped."
+    },
+    {
+      "role": "Answer · essential",
+      "claim": "no"
+    },
+    {
+      "role": "Test · loss",
+      "claim": "Both statuses are present at the first portion. In an enlargement, all occupants there are essentially so shaped. Find a violation for being essentially so shaped."
+    },
+    {
+      "role": "Answer · loss",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · swap",
+      "claim": "Occupants carrying each status are replaced by new ones. Both statuses remain represented at the same portion. Find a violation for being essentially so shaped."
+    },
+    {
+      "role": "Answer · swap",
+      "claim": "no"
+    }
+  ]
+}

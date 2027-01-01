@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de84-71a2-9b81-44e8ab2e4b69",
+  "title": "Joint · Characterize when every compliant p has a specified value b throughout L.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a91534cc9d5",
+      "locator": "Q. I, objection 8 and reply, p. 44, assumptions 3 and 5–6, pp. 46–48 and n. 45",
+      "role": "Separates certain knowledge and conditional revelation from necessity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed699179384a",
+      "locator": "Discussion of Adams and Fischer on Ockhamism",
+      "role": "Questions whether a past record fixes its future implications.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over all Boolean event assignments tests consequence of fixed messages alone."
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "type of complete histories"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "subset of H sharing the record through date t with selected h"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "H → Bool giving whether the battle occurs"
+    },
+    {
+      "role": "Vocabulary · I",
+      "claim": "index type for messages"
+    },
+    {
+      "role": "Vocabulary · g",
+      "claim": "I → H → Prop specifying when each message applies"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "I → Bool for announced answers"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "specified Boolean result"
+    },
+    {
+      "role": "Meaning",
+      "claim": "p complies when every active message i at every k in L satisfies p(k) = d(i)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A family is compatible if no two messages active together on L disagree."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the forcing test require compatibility."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep g, d and L fixed as p varies."
+    },
+    {
+      "role": "Test",
+      "claim": "Without conflict assign true exactly where some active message demands it."
+    },
+    {
+      "role": "Test",
+      "claim": "With compatibility this is necessary and sufficient. Change p at one uncovered history to obtain a violation."
+    },
+    {
+      "role": "Test",
+      "claim": "An affirmative message for each order forces a positive answer for every compliant event despite an open order."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Opposite always-active messages rule out any common solution."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-defe-7209-8b43-ff49df419fe6",
+  "title": "Comparison · Replies in place",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2411510811dc",
+      "locator": "pp. 299–301 and 314–315",
+      "role": "Challenges the rejection of endless chains of reasons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242e17e4bff1",
+      "locator": "§2.1, manuscript pp. 10–12",
+      "role": "Questions the defender’s access to the required chain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does this defender have a route that answers the charge of perpetually borrowing support?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Count one available defense at a time. An edge is an objectively adequate reason for its predecessor and the defender must be able to give it at that point. Accept a route ending in independent warrant or a single nonrepeating continuation available at every challenge. These are alternatives in our reconstruction. The verdict concerns structural adequacy of a defense only. It does not certify personal knowledge."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require the defender to be able to supply the appropriate reason at each challenge on the chosen route."
+    },
+    {
+      "role": "Test · given",
+      "claim": "A disputed premise is offered without a reason or any independent standing. This supplies an adequate route."
+    },
+    {
+      "role": "Answer · given",
+      "claim": "no"
+    },
+    {
+      "role": "Test · first",
+      "claim": "A disputed claim is supported by one reason the defender can supply. That reason is independently warranted and needs no demonstration. This supplies an adequate route."
+    },
+    {
+      "role": "Answer · first",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pores",
+      "claim": "The only reason offered for pores is emanation. Its only support is pores. Neither has independent warrant. The pair supplies an adequate route."
+    },
+    {
+      "role": "Answer · pores",
+      "claim": "no"
+    },
+    {
+      "role": "Test · line",
+      "claim": "Each numbered reason has the next as its ground. The defender can supply every successor when challenged. No reason repeats or has independent warrant. This supplies an adequate route."
+    },
+    {
+      "role": "Answer · line",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · stock",
+      "claim": "The objective chain is the same. The defender can recite every sentence separately but offers the wrong reason at the first challenge and cannot correct the order. The individually accessible reasons supply an adequate route."
+    },
+    {
+      "role": "Answer · stock",
+      "claim": "no"
+    },
+    {
+      "role": "Test · fork",
+      "claim": "For any chosen finite length the defender can supply a chain of that length. The first reply fixes the length. Each branch then dies at an unsupported claim. No other route is available. This supplies an adequate route."
+    },
+    {
+      "role": "Answer · fork",
+      "claim": "no"
+    },
+    {
+      "role": "Test · option",
+      "claim": "A choice of first reply leads either to an unsupported stop or to the line case. The defender can take either. They are alternative grounds. The claim has an adequate route."
+    },
+    {
+      "role": "Answer · option",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mixed",
+      "claim": "The pores argument is circular. Independently, another available demonstration of pores rests on an immediate warranted observation. The claim about pores has an adequate route."
+    },
+    {
+      "role": "Answer · mixed",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cf54-4567-7312-b5df-d99c54f6be1e",
+  "title": "A semantic constraint extracted from the liar",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "pp. 223–224, discussion of the liar and truth attribution",
+      "role": "Reasoning from the identification of the truth values of a sentence and its truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-902d-77e7-b093-afa8b41b8f9e",
+      "locator": "§1, pp. 1224–1226, Definition 1 and Observation 3",
+      "role": "Same negation clause on a larger domain allowing gaps as well as gluts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Assume that a sentence has the same semantic value as its negation. Treat this as equality of both components.",
+      "role": "local premise"
+    },
+    {
+      "claim": "Solve this equation first over all four values, then under the LP and bivalent restrictions.",
+      "role": "comparison"
+    },
+    {
+      "claim": "Two designated material conditionals in opposite directions might appear to warrant identifying the values of two sentences. Test that general principle on unequal atomic values.",
+      "role": "objection"
+    },
+    {
+      "claim": "The equation is supplied externally. This language has no names for sentences, truth predicate or mechanism of self-reference.",
+      "role": "scope"
+    }
+  ]
+}

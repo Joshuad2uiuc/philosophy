@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb5-77a4-b860-119bfc752b21",
+  "title": "Can a fixed modal vocabulary detect a second twin as a counterpart?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "§4.2, pp. 199–201",
+      "role": "Uses a hand’s internal arrangement to challenge overlap between worlds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b8254acfc2",
+      "locator": "§I, pp. 114–118 and §IV, p. 124",
+      "role": "Tests tied twins, shared representatives and failures of transitivity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240a3bf1bf88",
+      "locator": "§5.1, discussion of Chandler",
+      "role": "Relays the bicycle comparison about successive changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One individual tracked through tests, negation, conjunction and finite nesting of possibility."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A second twin with matching continuations can be invisible to every claim. Give that twin alone a route to a distinctive bearer and a nested possibility separates the models even when every single-trait possibility agrees."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model specifies the links without deriving resemblance judgments."
+    }
+  ]
+}

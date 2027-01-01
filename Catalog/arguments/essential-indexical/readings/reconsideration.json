@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df87-731d-bea3-3be1565c280d",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d368a8a1733",
+      "locator": "pp. 4–5 and 18, the professor",
+      "role": "Knowing a meeting starts at noon leaves open whether to depart now.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Require that the deliberator take the relevant move to be their own. Distinguish motivation from execution."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the assumption that the appropriate instant for the agent's move is fixed across the represented centers."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "For an immediate motive under a strict appointment, require both personal and temporal alignment."
+    },
+    {
+      "role": "Effect",
+      "claim": "The professor can identify himself and the appointment before locating his present move in it."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The example leaves out uncertainty in the choice of means, travel time and execution."
+    }
+  ]
+}

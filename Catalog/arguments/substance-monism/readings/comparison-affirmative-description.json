@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf0-764a-b859-50c30341c4ec",
+  "title": "Comparison · Affirmative description",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d5cbaf34ba",
+      "locator": "I definitions 3–5 and propositions 1, 4–5, 10 with scholium and 14",
+      "role": "Tests whether sharing a single attribute precludes distinct substances.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a7eebdbd25",
+      "locator": "Remarks on I.2, I.5 and I.14",
+      "role": "Contrasts distinct lists of attributes with a shared member.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a697bb69e0",
+      "locator": "pp. 24–25",
+      "role": "Tests whether an attribute must identify its bearer independently.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f28e1fb89bd",
+      "locator": "pp. 68–71",
+      "role": "Contrasts an appeal to individual essences with an epistemological response.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When can one exclude two distinct substances on the basis of the attributes through which they are conceived?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Test the argument for I.5 and its application in a single setting. Say yes if two distinct substances answering to the descriptions are ruled out. A case proposing two distinct bearers is a challenge to be tested. Equal attribute profiles cannot be distinguished by modes alone. Conceiving an attribute through itself leaves open whether it singles out its bearer. Add that last premise explicitly where stated. All listed profiles are complete unless marked partial. Consider only the stated moves. Reading I.2 itself as forbidding overlap across different profiles would strengthen these premises."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Each bearer has some identifying positive description, potentially involving several attributes. Honor all explicit identifying grants."
+    },
+    {
+      "role": "Test · same",
+      "claim": "Both profiles contain exactly c and d. Distinct substances are excluded."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mode",
+      "claim": "Both profiles contain c alone. Alleged differences concern their modes. A difference solely of modes cannot ground two substances."
+    },
+    {
+      "role": "Answer · mode",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · separate",
+      "claim": "One has c alone. The other has d alone. The argument already rules this pair out."
+    },
+    {
+      "role": "Answer · separate",
+      "claim": "no"
+    },
+    {
+      "role": "Test · leibniz",
+      "claim": "One has c and d. The other has d and e. Each attribute can be grasped independently of the others. Their distinction is excluded."
+    },
+    {
+      "role": "Answer · leibniz",
+      "claim": "no"
+    },
+    {
+      "role": "Test · particular",
+      "claim": "Leibniz's c,d and d,e profiles. Grasping d alone must suffice to identify each particular bearer of d. Distinct substances are excluded."
+    },
+    {
+      "role": "Answer · particular",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · subset",
+      "claim": "One substance has every attribute, modeled by c,d,e. Another proposal has c alone. Grant only prior individuation by full profiles. The rival is excluded."
+    },
+    {
+      "role": "Answer · subset",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · monism",
+      "claim": "As in subset but now grant I.5 in its stated strong use, excluding any shared attribute across distinct substances. The rival is excluded."
+    },
+    {
+      "role": "Answer · monism",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "Both are described as having c. Either might also have d. The descriptions leave that open. The two descriptions already exclude distinct substances."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · different",
+      "claim": "Only c is mentioned for the first, and only d for the second. Other attributes are left open, with each attribute sufficient to identify its own bearer. Different attributes under consideration suffice to exclude distinct substances."
+    },
+    {
+      "role": "Answer · different",
+      "claim": "no"
+    }
+  ]
+}

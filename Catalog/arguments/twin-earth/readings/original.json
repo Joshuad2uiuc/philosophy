@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de40-705d-82d8-1e1256371872",
+  "title": "Different kinds, different meanings",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d9c9bd49a3",
+      "locator": "Original pp. 223–225, reprint pp. 9–11",
+      "role": "The two Oscars and local samples test the significance of environmental differences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If two internally identical speakers use the word water for different liquids, can they still share its meaning?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The two speakers have the same primary intension, yet their wide extensions differ in some world. For neither speaker does internal state alone settle which kind is meant. Any assignment of meanings fixed by internal state fails to determine wide extensions across worlds."
+    }
+  ]
+}

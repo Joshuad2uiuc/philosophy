@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6b-74d1-92db-79f7d94c69c9",
+  "title": "Does avoiding each harm have to introduce an equally severe harm when goods stay fixed?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8fc4a808d0",
+      "locator": "pp. 335–337, premise (2), clauses (i)–(iii), nn. 1–2",
+      "role": "Qualifies prevention by comparable harms and lost greater goods.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A necessary test on fully known feasible plans. A separate test lets the alternative forfeit one stipulated greater benefit."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A plan that leaves severity 5 when a switch would leave only 3 passes the original inclusion test and fails the revised test. Replacing 5 with 5 meets the revised threshold. With 5 versus two harms of 3, the individual and total comparisons give opposite answers in both directions."
+    },
+    {
+      "role": "Limitation",
+      "claim": "No independent reason yet settles how to group harms or how much a lost good matters. Passing the test does not justify allowing suffering."
+    }
+  ]
+}

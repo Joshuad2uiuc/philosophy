@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df51-75c6-9057-2750d7669e91",
+  "title": "Revision · Three skills",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fa20157747",
+      "locator": "§I, pp. 128–130, and §III, p. 132",
+      "role": "Fred’s colors and Jackson’s reply to Nagel test transfer of first-person grasp.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Acquaintance with the same quality and a secure match allow attribution of the quality to another."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Identification of a quality settles every relevant first-person claim about the episode."
+    },
+    {
+      "role": "Change",
+      "claim": "Treat both requests as quality attributions using the three capacities."
+    },
+    {
+      "role": "Test · quality",
+      "claim": "Following physiological modification a researcher sees Fred’s extra color and has all three skills. She reliably knows which quality he now sees. Both subjects recognize their own current seeing. Allow a knowledgeable attribution to Fred of that quality."
+    },
+    {
+      "role": "Answer · quality",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · inside",
+      "claim": "The same researcher and Fred see the same color and know exactly who sees it. Now ask her to preserve both the referent Fred and his first-person way of referring to himself. Allow her to know, as herself, that she is the very subject Fred who is seeing it."
+    },
+    {
+      "role": "Answer · inside",
+      "claim": "yes"
+    }
+  ]
+}

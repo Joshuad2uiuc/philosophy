@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded1-7709-a5bc-cedea96e4a99",
+  "title": "Revision · Recognizing a cue",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44afbfc678c6",
+      "locator": "First Dialogue, pp. 23–24",
+      "role": "Contrasts two viewers of Caesar’s portrait and compares hearing a coach.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§43–44",
+      "role": "Explains how one sensation suggests another object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Assess attention to a particular in the correct situation. Thought of that very object is one way of attending to it."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The list of immediate sensory experiences already specifies all objects thought of on that occasion."
+    },
+    {
+      "role": "Change",
+      "claim": "Allow use of a learned association linking this visible pattern to this particular tree."
+    },
+    {
+      "role": "Test · recognition",
+      "claim": "The real oak is hidden outside the lodge. The visitor sees a painted arrangement of shapes and colors. She recalls, and now uses, the learned link between this pattern and that oak. She sees no real oak directly. The visitor is attending to that particular oak in the lodge episode."
+    },
+    {
+      "role": "Answer · recognition",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · stranger",
+      "claim": "The oak remains hidden. A stranger sees precisely the same arrangement. He knows trees as a kind. Nothing identifies this oak for him or links his memory with the painting. The visitor is attending to that particular oak in the lodge episode."
+    },
+    {
+      "role": "Answer · stranger",
+      "claim": "no"
+    }
+  ]
+}

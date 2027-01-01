@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de88-77cb-a1e9-8e2ea4e5df16",
+  "title": "Loss of a possible future",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0fb260f31d",
+      "locator": "pp. 74–75 and 77–80, especially pp. 78–79",
+      "role": "Locates the subject of possible deprivation and qualifies the symmetry with earlier birth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can dying earlier make a person worse off if there is no time when that person feels worse?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Start with scores 2 and 1. Adding −2 and 3 makes a net gain of 1 despite the first new period being bad."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every policy requiring a lived manifestation at or after an event excludes being dead from what matters to the person. The shorter life still has the lower total, although at no date does it have a lower score than the longer life."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de4d-7600-a2ab-fae8782624f5",
+  "title": "The warning may be inconclusive",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cefad2f105",
+      "locator": "§3, p. 6",
+      "role": "Reports Widerker’s dilemma about a potentially inconclusive warning.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c77e12b476",
+      "locator": "pp. 247–261 as discussed in Pereboom §3, p. 6",
+      "role": "Questions whether the warning can settle the outcome without determinism.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93cefad2f105"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can Black guarantee what Jones will do while leaving Jones’s actual grounds for responsibility untouched?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Take a policy that intervenes only on the other signal, before the intention forms. The actual signal never triggers intervention, so the opposed move avoids the deed."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Jones can secure the contrary outcome by choosing a move. The deed is therefore not guaranteed across all histories."
+    }
+  ]
+}

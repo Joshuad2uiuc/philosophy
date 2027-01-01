@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df6a-75af-8bd5-51c9528c6706",
+  "title": "Can two agents who respond correctly to both signs still differ in use of an instruction?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d11d1561844",
+      "locator": "pp. 15–16 and 25–26",
+      "role": "Uses Ginet’s door to distinguish activating a representation from another intelligent performance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two signs, two movements, all four instruction tables. Tracking is required for use in the revised ordinary door practice."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A rigid copy fails when instructions reverse. A second shortcut passes the reversal too. If responses also depend only on the prescription at the current sign, these tests guarantee transfer to every instruction."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Instruction sensitivity is a proposed behavioral test. It leaves propositional representation and the nature of practical skill unresolved."
+    }
+  ]
+}

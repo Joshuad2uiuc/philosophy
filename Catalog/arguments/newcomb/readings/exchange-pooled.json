@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df38-76cc-927d-5baa6d68fedd",
+  "title": "Pooled · Can a pooled advantage for one box coexist with a statewise bonus, and can an apparent analogy fail when the stakes change?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite expected dollars use the choice groups as evidence."
+    },
+    {
+      "role": "Vocabulary · table",
+      "claim": "Four natural weights a,b,c,d ordered as one full, one empty, both full, both empty"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "Nat prize in a full box"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat extra payment for both"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare m·a/(a+b) with m·c/(c+d)+k on positive rows. Statewise control compares the same deposit twice."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use the career pattern as a controlled comparison at monetary stakes. It is a constructed frequency example."
+    },
+    {
+      "role": "Test",
+      "claim": "Both partitions give the 9:1 pattern in both acts."
+    },
+    {
+      "role": "Test",
+      "claim": "The same positive rows yield opposite rankings at the two ratios."
+    },
+    {
+      "role": "Test",
+      "claim": "A sealed list using the deposit as its own prior datum exhibits both verdicts."
+    }
+  ]
+}

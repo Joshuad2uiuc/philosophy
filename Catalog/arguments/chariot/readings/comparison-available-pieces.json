@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de96-7094-b33f-8fd868479477",
+  "title": "Comparison · Available pieces",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f04b6a19ebe",
+      "locator": "T 1670B, pp. 127–128, before n. 47",
+      "role": "Provides a Chinese parallel distinguishing assembly from loose parts.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d13b535d402",
+      "locator": "pp. 11–12",
+      "role": "Examines replacement and conventional reality.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2c92156ce0",
+      "locator": "VI.151–162 and 167, especially VI.161",
+      "role": "Asks how a part depends on the whole.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A part of this vehicle can be recognized through an assembled whole even when no additional owner is admitted."
+    },
+    {
+      "role": "Standard",
+      "claim": "Test the inference over every setup satisfying the stated facts. Current part means a constituent in the arrangement that warrants designation of this whole. It carries no claim of identity with the whole. No indicates failure of entailment."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Each role needs some piece in stock. An available component counts as a part unless installed elsewhere."
+    },
+    {
+      "role": "Test · travel",
+      "claim": "All required roles are filled together in one assembly and the king has traveled in it. One can truthfully report his journey by chariot."
+    },
+    {
+      "role": "Answer · travel",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pile",
+      "claim": "All the required pieces lie loose to one side. There is a present working assembly warranting designation as a chariot."
+    },
+    {
+      "role": "Answer · pile",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · divided",
+      "claim": "Every role is represented by some piece assigned to the project, but spread among incomplete and separate assemblies. The complete stock warrants one chariot."
+    },
+    {
+      "role": "Answer · divided",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · axle",
+      "claim": "A complete assembled chariot contains an installed axle. The axle counts as a part of that chariot."
+    },
+    {
+      "role": "Answer · axle",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · spare",
+      "claim": "A spare wheel is assigned to a complete chariot but has never been installed. This spare counts as a current part of that chariot."
+    },
+    {
+      "role": "Answer · spare",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · removed",
+      "claim": "After complete dismantling there is no current chariot. Its former wheel still exists and is reserved for rebuilding. No part of that chariot remains as such."
+    },
+    {
+      "role": "Answer · removed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · material",
+      "claim": "As in removed, a former component survives. Loss of the whole entails absence of all its physical pieces."
+    },
+    {
+      "role": "Answer · material",
+      "claim": "no"
+    },
+    {
+      "role": "Test · robes",
+      "claim": "All five aggregates are present together, receipt of robes is stipulated, and no independent owner is admitted. An ordinary report that the monk received robes is licensed."
+    },
+    {
+      "role": "Answer · robes",
+      "claim": "yes"
+    }
+  ]
+}

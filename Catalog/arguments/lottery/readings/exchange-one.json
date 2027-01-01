@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df10-7274-91c9-d3dc508295f8",
+  "title": "One · Can a policy join any two predictions licensed under a common question?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b51a28992e",
+      "locator": "§3.4, definition 3.17(i) and discussion",
+      "role": "Tests selection of the smallest nonempty stable set.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic over a finite weighted list. Events are predicates, so expressibility is an explicit condition."
+    },
+    {
+      "role": "Vocabulary · xs : List T",
+      "claim": "Tickets that can win."
+    },
+    {
+      "role": "Vocabulary · w : T → Nat",
+      "claim": "Weights, held fixed across changes in question."
+    },
+    {
+      "role": "Vocabulary · q,f : T → Nat",
+      "claim": "Which cell contains each ticket."
+    },
+    {
+      "role": "Vocabulary · Visible q p : Prop",
+      "claim": "p has the same truth value throughout each cell."
+    },
+    {
+      "role": "Vocabulary · Admits w xs q H : Prop",
+      "claim": "H is visible, meets the list, and has greater weight inside than outside on every visible event meeting H on the list."
+    },
+    {
+      "role": "Vocabulary · Allowed w xs q p : Prop",
+      "claim": "p is visible and true on some admissible support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "On question q use Allowed. A licensed belief has at least one live winner where it holds."
+    },
+    {
+      "role": "Premise",
+      "claim": "Fix the same partition and weights throughout the conjunction test."
+    },
+    {
+      "role": "Test",
+      "claim": "The narrower of the two supporting sets satisfies both predictions. Every licensed claim is possible."
+    },
+    {
+      "role": "Test",
+      "claim": "For nonempty support, admitting it under an injective question is equivalent to Reconstruction.stable."
+    },
+    {
+      "role": "Test",
+      "claim": "Each retained winner has unit weight. One omitted ticket is enough to defeat the strict inequality."
+    }
+  ]
+}

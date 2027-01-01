@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3a-72a0-9cf1-6afa62c3bb9f",
+  "title": "Comparison · Act after examination",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e413f2e7f2",
+      "locator": "pp. 4–5, 16–19, figures 2–3, and p. 23",
+      "role": "Contrasts varying a modeled decision function with conditioning on an observed act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed434b5372c0",
+      "locator": "§3.2.2, manuscript pp. 8–9",
+      "role": "The visible box separates advance commitment from choice at the boxes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a92aebd7cde",
+      "locator": "Newcomb’s Revenge discussion",
+      "role": "A reversed reward tests the advantage of installing a disposition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a948d805358",
+      "locator": "§2, manuscript p. 11, NP2*",
+      "role": "Later deliberation may reveal an earlier commitment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the specified move or plan strictly improve expected receipts over the alternative?"
+    },
+    {
+      "role": "Standard",
+      "claim": "The large box may hold 1,000,000. The other gives 1,000. Use linear money. For a free final choice, vary only that act. An earlier binding rule can affect the examination if installed in time. In ordinary play the prediction matches the targeted output 99 times in 100, with the remaining predictions reversed. When boxes are transparent the target is what one would do if full. An implemented binding plan leaves no further decision."
+    },
+    {
+      "role": "Assumption",
+      "claim": "A free act leaves the deposit fixed. An advance rule changes the forecast."
+    },
+    {
+      "role": "Test · ordinary",
+      "claim": "Opaque game, free final act. Examination already occurred and modeled your decision rule. Choosing only the opaque box is better now."
+    },
+    {
+      "role": "Answer · ordinary",
+      "claim": "no"
+    },
+    {
+      "role": "Test · early",
+      "claim": "Before examination install a binding one-box rule for ordinary opaque play, compared with installing a two-box rule. Predictor reads the rule. Binding to one is better."
+    },
+    {
+      "role": "Answer · early",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · late",
+      "claim": "The forecast predates birth. A new mechanical switch, unrelated to the rule modeled in that forecast, can now force either act in opaque play. Setting it to one is better."
+    },
+    {
+      "role": "Answer · late",
+      "claim": "no"
+    },
+    {
+      "role": "Test · full",
+      "claim": "Transparent ordinary game. Free choice, both boxes visibly contain money. The forecast modeled your response to seeing the large one full. Leaving the small box is better now."
+    },
+    {
+      "role": "Answer · full",
+      "claim": "no"
+    },
+    {
+      "role": "Test · empty",
+      "claim": "Same transparent game, free choice, large box visibly empty. Taking both is better."
+    },
+    {
+      "role": "Answer · empty",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · plan",
+      "claim": "Before examination the transparent ordinary forecast will read your full-box response. Compare one if full and both if empty against always taking only the large box. The conditional policy is better."
+    },
+    {
+      "role": "Answer · plan",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · revenge",
+      "claim": "Before examination, either ordinary opaque play or Schwarz’s Revenge, type weights unspecified. In Revenge take both either way. The predictor forecasts the ordinary disposition with the same accuracy but rewards predicted ordinary two-boxing. Binding to ordinary one-boxing is better whatever the type weights."
+    },
+    {
+      "role": "Answer · revenge",
+      "claim": "no"
+    },
+    {
+      "role": "Test · mostly",
+      "claim": "Same choice of binding ordinary disposition. Three chances of ordinary play for each chance of Revenge. Binding to ordinary one-boxing is better."
+    },
+    {
+      "role": "Answer · mostly",
+      "claim": "yes"
+    }
+  ]
+}

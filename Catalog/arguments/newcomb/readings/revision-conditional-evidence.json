@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3d-741b-87ad-12495359ffe2",
+  "title": "Revision · Conditional evidence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "p. 143 n. 1",
+      "role": "The predictor may forecast deliberate randomization without forecasting its result.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Compare the deposit under changes the examination can detect. Hold it fixed under a free later change of act."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The predictor always classifies the eventual act into exactly two categories."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply the earlier conditional accuracy to both eventual acts and average."
+    },
+    {
+      "role": "Test · assigned",
+      "claim": "An external lottery supplies either pure binding type equally before examination. Pure types are predicted correctly 99 times in 100. The player makes no random choice. This prospect yields more on average than the pure rule taking both boxes."
+    },
+    {
+      "role": "Answer · assigned",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · toss",
+      "claim": "Install a binding plan to toss a fair coin after examination for the same two acts. The predictor recognizes this procedure 99 times in 100, predicting one box otherwise. This prospect yields more on average than the pure rule taking both boxes."
+    },
+    {
+      "role": "Answer · toss",
+      "claim": "yes"
+    }
+  ]
+}

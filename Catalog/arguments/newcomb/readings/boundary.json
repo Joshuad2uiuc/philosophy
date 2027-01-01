@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df37-7200-b3a3-dd00fb478898",
+  "title": "How much do successful forecasts after a change of choice tell us about the two boxes?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e413f2e7f2",
+      "locator": "pp. 4–5, 16–19, figures 2–3, and p. 23",
+      "role": "Contrasts varying a modeled decision function with conditioning on an observed act.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Binary acts and full or empty deposits, common prize and bonus, weighted finite populations with the same players under both assignments."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Count correct forecasts after everyone switches, then subtract the original errors. Taking one box wins exactly when the prize times this difference exceeds all bonuses. Even matching the original and switched tables of a fixed-deposit model can conceal individual changes. Checking whether each person’s forecast changes from correct to incorrect or vice versa recovers deposit invariance."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The switched record is additional counterfactual evidence. The original observations supply neither that record nor the predictor’s mechanism. Payoffs are monetary totals."
+    }
+  ]
+}

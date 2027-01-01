@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df22-7402-b3bb-94dd2caf62fb",
+  "title": "Revising the wider system",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§VI, opening paragraphs, Elm Street and closing remarks",
+      "role": "Wider revision raises the question of how to measure conservatism.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When does a failed prediction rule out a theory if its supporting assumptions can change?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Under reversed wiring the reference input would read one, so its zero reading forces normal wiring. The signal must then be absent."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A present signal with normal wiring predicts the wrong signal reading. Reversing the wiring or denying the signal separately fits that reading. Only the absent signal can fit both readings."
+    }
+  ]
+}

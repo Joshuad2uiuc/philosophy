@@ -1,0 +1,34 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd89-7100-9341-e1af49682384",
+  "title": "No power to force falsity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241a1242d8f2",
+      "locator": "Part I, p. 2 (1)–(7), pp. 4–8 on overlap and pp. 8–10 on containment and Beta. Part II, pp. 14–17",
+      "role": "Supplies both readings of fixity and tests the law premise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0e6f0ee120",
+      "locator": "Coin example discussed in van Inwagen, part I, pp. 4–8",
+      "role": "Challenges unrestricted transfer using a mixed outcome.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-241a1242d8f2"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If no one can guarantee a different past or guarantee different laws, can someone still guarantee a different outcome?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Start with the past switch on and the laws switch off. A flip leaves the past unchanged in one possible result and the laws unchanged in the other. Both results make the switches agree, so the agent can guarantee changing the outcome."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At every history the actual past and laws together determine every actual truth, including the outcome. The conditional that the past implies that the laws imply the outcome holds necessarily and is fixed. The past, the conditional from laws to outcome and the laws are each fixed. The outcome is not fixed."
+    }
+  ]
+}

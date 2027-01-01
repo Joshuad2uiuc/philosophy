@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbf-709c-b3af-aa9a1d7ec89d",
+  "title": "Giving nonparticipation absolute priority",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does saving nineteen prisoners settle what Jim should do, or must he also consider what it means to kill one himself?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Refusal always costs twenty under the penalty rule. Acceptance costs one plus the penalty. The priority comparison is settled by who performs the killing."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Priority favors refusal. A zero penalty favors acceptance. A penalty of nineteen makes the two options tie."
+    }
+  ]
+}

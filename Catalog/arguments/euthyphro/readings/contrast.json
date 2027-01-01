@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddac-71d0-a0bd-cb8bc91a85bf",
+  "title": "Motives and grounds for a description",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245eb0cbf8b4",
+      "locator": "pp. 2–3, 8–13, especially pp. 11–12 and n. 22",
+      "role": "Separates motives for love from grounds for applying a description.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the gods’ reason for loving an act and the grounds for calling it beloved belong to one kind of explanation?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "On the first act the two relations point in opposite directions between the same two aspects. Once combined, each link violates the ban on its reverse. Keeping them separate permits a motive that Cohen rejects."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Unanimous love, beloved status and piety apply to just the first act. One relation explains love by piety and another explains beloved status by love. Each satisfies the constraints on explanation. No single relation can do both jobs."
+    }
+  ]
+}

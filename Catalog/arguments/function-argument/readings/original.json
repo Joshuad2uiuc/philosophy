@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df88-72ad-8197-081f8ae529d9",
+  "title": "Excellent activity across a life",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If two people exercise reason excellently throughout life, must their lives go equally well?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "In every period of the life under consideration, the person exercises reason and meets the standard of excellence for doing so."
+    }
+  ]
+}

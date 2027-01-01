@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de81-70a6-9eae-6872b765c7f0",
+  "title": "Necessity of the alternatives taken together",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If yesterday’s prediction is true, was the outcome already inevitable yesterday?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The actual voyage and a voyage with the same positive forecast but the opposite order still have identical records at time 1. At time 3 a voyage with the opposite outcome no longer matches."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At time 1 every live history gives either battle or no battle, and both outcomes remain possible. Each history gives a definite verdict that varies with the sailing order. Requiring agreement leaves both verdicts unsupported throughout the live histories. The forecast is settled, its correctness is open and by time 3 the battle is settled."
+    }
+  ]
+}

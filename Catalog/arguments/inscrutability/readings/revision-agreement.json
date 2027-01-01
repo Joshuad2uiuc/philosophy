@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de20-70d0-a073-c0a629effde1",
+  "title": "Revision · Agreement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8733c366ec",
+      "locator": "ch. II §9, pp. 37–38, compare §10",
+      "role": "Contrasts a recent private sighting with shared knowledge of the rabbit-fly.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Retain a coordinated manual when it fits the specified common response test and survives the given ranking."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Every elicited individual assent is part of a stable community response."
+    },
+    {
+      "role": "Change",
+      "claim": "Append every individual response to the exact fit test."
+    },
+    {
+      "role": "Test · glimpse",
+      "claim": "Tied grades and complete agreement on the older trials. An additional poor view gets assent only from a witness who recently spotted a rabbit. Matched controls without that private information withhold assent as the manual predicts. Keep the manual under the common response criterion."
+    },
+    {
+      "role": "Answer · glimpse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · fly",
+      "claim": "Same agreement and grades. With the local rabbit-fly visible all informants consistently assent on this poor view. The manual predicts no assent. There is no independent variation in knowledge of that clue. Keep the manual under the same common response criterion."
+    },
+    {
+      "role": "Answer · fly",
+      "claim": "no"
+    }
+  ]
+}

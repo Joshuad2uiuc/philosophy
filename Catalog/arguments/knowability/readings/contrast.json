@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda0-7077-8254-b3f5bdb7c49e",
+  "title": "Information can grow",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d0cd117cbc",
+      "locator": "Author manuscript p. 11 and pp. 23–24, propositions 5.12–5.13",
+      "role": "Tests growing information against the classical conclusion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If every truth is knowable, must every truth be known?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Make a claim true at the start and at its more informed extension, and false at a separate third state. Initially all three states are epistemic alternatives, so knowledge fails. At the extension only that extension is an alternative, so knowledge succeeds. This makes the negation of knowledge unavailable at the start as well."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Each state is its own epistemic alternative. For every permitted interpretation and formula, truth implies knowability and implies the double negation of knowledge. Truth does not always imply knowledge."
+    }
+  ]
+}

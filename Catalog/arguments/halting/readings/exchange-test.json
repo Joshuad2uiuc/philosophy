@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee4-71fc-a092-58173877b973",
+  "title": "Test · What verdict is forced for a copier when all approvals are correct?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§2, p. 233",
+      "role": "Defines continuing production of figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Boolean decision with both outcomes decisive."
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "type of descriptions"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "Nat → M, one selected description at each zero-based rank"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "diagonal description in M"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "W(q,i,b) says a finite derivation gives bit b at position i of description q"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "M → Bool, approval test"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Productive means that for every position some bit has a finite derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A copy step for W(p,i,b) needs W(L(i),i,b) as a strictly smaller derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Description coverage requires each productive q to equal some L(i)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every approved machine is productive."
+    },
+    {
+      "role": "Premise",
+      "claim": "The list contains all and only approvals."
+    },
+    {
+      "role": "Premise",
+      "claim": "p copies L."
+    },
+    {
+      "role": "Test",
+      "claim": "Approval would select the copier as its own dependency. Its rejection is a definite error."
+    }
+  ]
+}

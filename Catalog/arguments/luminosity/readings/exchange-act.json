@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def3-7153-9b65-e84272c5ff5c",
+  "title": "Act · Can the same behavior support different verdicts of practical safety?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Numerical comparison distinguishes taking an action from relying on a premise."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "R(i,a) says that decision a can use the claim of cold as a premise at time i"
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "M(i,a) makes a decision with threshold a available at i"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "confidence score s(i) = 100−i"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "minimum score for practical use as a premise"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Act at threshold a if M(i,a) and a ≤ s(i). Use the proposition as a premise there only if also f ≤ s(i)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require C(j) when K(i) and one decision uses the premise at both i and j within one step."
+    },
+    {
+      "role": "Premise",
+      "claim": "n = 100 and C(i) and K(i) each mean i ≤ 50."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare f = 49 with f = 50 using the same menu."
+    },
+    {
+      "role": "Test",
+      "claim": "Both scores clear 48. The inequality expresses a threshold and leaves open the agent’s interpretation of it."
+    },
+    {
+      "role": "Test",
+      "claim": "The fixed profile violates safety exactly if f ≤ 49 and both menus at 50 and 51 include the same a ≤ 49."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With threshold 48 the profile passes for floor 50 and fails for 49. Offering only threshold 50 restores safety even at floor 49."
+    }
+  ]
+}

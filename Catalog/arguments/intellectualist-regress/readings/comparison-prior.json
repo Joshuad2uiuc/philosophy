@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df70-7285-981c-f05ae1608014",
+  "title": "Comparison · Prior",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b43c327220",
+      "locator": "ch. II §3, pp. 29–32",
+      "role": "Selecting a pertinent maxim and applying it intelligently present distinct regress challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b374655ad6",
+      "locator": "pp. 2–3, arguments 1–2, and pp. 6–7",
+      "role": "Subdividing an intermediary differs from a pupil’s failure to draw a conclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bbe2304aeb",
+      "locator": "§3 and pp. 16–18",
+      "role": "Distinguishes regresses and contests Schroeder’s reading of understanding a rule.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f785b5881427",
+      "locator": "notebook additions C and D",
+      "role": "Adding propositions to a list need not move a reasoner to infer.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3196a05d8c",
+      "locator": "§§1.3–1.4",
+      "role": "Distinguishes evidence of knowledge from guidance by knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does supplying or accepting a rule warrant its intelligent use, and when must an earlier performance be postulated?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires the stated consequence, distinguishing competence, its exercise and a separate earlier intelligent performance. Accepting further statements alone supplies no exercise. On the primary reading genuine grasp of a rule implies ability on some suitable occasion. This licenses no claim of perfect execution. Treat application as drawing or acting on the rule, beyond merely repeating its formulation."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Every intelligent act requires a prior intelligent guide."
+    },
+    {
+      "role": "Test · recipe",
+      "claim": "The rescuer recites the apt maxim along with irrelevant recipes. No action has occurred. The recitation alone establishes intelligent application in the rescue."
+    },
+    {
+      "role": "Answer · recipe",
+      "claim": "no"
+    },
+    {
+      "role": "Test · notebook",
+      "claim": "The pupil accepts A, B and any fixed finite number of added conditionals linking the accepted premises to Z. The pupil actually infers Z."
+    },
+    {
+      "role": "Answer · notebook",
+      "claim": "no"
+    },
+    {
+      "role": "Test · all",
+      "claim": "Grant acceptance of every conditional in the continuing notebook sequence as a standing state. A corresponding infinite chain of distinct earlier intelligent performances is required."
+    },
+    {
+      "role": "Answer · all",
+      "claim": "no"
+    },
+    {
+      "role": "Test · execute",
+      "claim": "The pupil takes the accepted premises to Z by actually applying the apt rule. At least one application occurs."
+    },
+    {
+      "role": "Answer · execute",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · grasp",
+      "claim": "The pupil genuinely grasps the inference rule, beyond memorizing its formula. On some suitable occasion the pupil can apply the rule."
+    },
+    {
+      "role": "Answer · grasp",
+      "claim": "no"
+    },
+    {
+      "role": "Test · lapse",
+      "claim": "Same genuine grasp. A particular difficult occasion arises. The pupil must successfully apply it on this occasion."
+    },
+    {
+      "role": "Answer · lapse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · first",
+      "claim": "An intelligent rescue has a well-founded past of earlier operations. Some intelligent performance lacks a distinct earlier intelligent guide."
+    },
+    {
+      "role": "Answer · first",
+      "claim": "invalid"
+    },
+    {
+      "role": "Test · chooser",
+      "claim": "An intelligent selection guides a rescue, and the selector itself has no earlier intelligent guide. A requirement for each intelligent act to have such a guide fails."
+    },
+    {
+      "role": "Answer · chooser",
+      "claim": "invalid"
+    }
+  ]
+}

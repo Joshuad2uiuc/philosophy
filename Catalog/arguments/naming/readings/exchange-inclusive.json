@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3b-70c2-8f60-d67b7fad2634",
+  "title": "Inclusive · Can one lose each deed yet necessarily possess some clue?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3f4afdf1ba",
+      "locator": "pp. 170–172",
+      "role": "A disjunction of descriptive conditions offers a rival to single-role identification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal quantification over reachable worlds."
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "profile of the bearer at a world"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "test of profiles"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The inclusive rule accepts all nonempty profiles. An admissible test is upward closed and excludes the empty profile."
+    },
+    {
+      "role": "Premise",
+      "claim": "The bearer exists throughout."
+    },
+    {
+      "role": "Test",
+      "claim": "A disjunction can still identify the bearer."
+    },
+    {
+      "role": "Test",
+      "claim": "The inclusive rule realizes the converse."
+    }
+  ]
+}

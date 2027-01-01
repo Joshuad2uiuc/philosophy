@@ -1,0 +1,98 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda1-7534-af55-bb2ecb278bf1",
+  "title": "Original · Every truth at x is known there.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93defc0dc39c",
+      "locator": "§§3–3.1, pp. 112–114, proof 3.1 steps (1)–(11), p. 116",
+      "role": "Supplies the classical derivation. The reconstruction restores a missing negation at (6).",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "p. 139, theorem 5 as reproduced on p. 112",
+      "role": "Moves from an unknown truth to an unknowable one.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93defc0dc39c"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7beb8f9a951",
+      "locator": "pp. 264–265, 270–271",
+      "role": "Restricts knowability to truths consistently known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1cceed5f47",
+      "locator": "pp. 25–30, STORY and (12)–(20)",
+      "role": "Distinguishes logical consistency from metaphysical possibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational semantics. Separate d-targets of possible learning from E-alternatives of knowledge."
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "evaluation world in W"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "predicate on W"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowledge operator on predicates"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "relation of possible inquiry from x"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "parity predicate on W"
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "epistemic alternatives between worlds"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Kq holds at w iff q holds throughout E(w). E is reflexive."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Admit q iff some world agreeing with x on e knows q."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every admitted truth has a d-target knowing it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each d-target agrees with x on e."
+    },
+    {
+      "role": "Test",
+      "claim": "No regular comparison world can know it."
+    },
+    {
+      "role": "Test",
+      "claim": "Both admissions together violate regularity."
+    },
+    {
+      "role": "Test",
+      "claim": "Alternative b prevents a from knowing the pottery is present."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The restricted rule holds at a. Admitting across both parities falsifies it."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Restrict destinations to a and b. Neither can tell there is pottery. Admitting the even report now falsifies the rule."
+    }
+  ]
+}

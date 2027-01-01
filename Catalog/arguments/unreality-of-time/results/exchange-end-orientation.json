@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-ddfc-705b-af75-19c37e160b8e",
+  "title": "A primitive that merges orientations should fail, while an accepted identity signal succeeds.",
+  "reading": "01a2cf62-ddfb-7138-8311-3fea4acbef3f",
+  "declaration": "Philosophy.Arguments.UnrealityOfTime.Exchange.orientation"
+}

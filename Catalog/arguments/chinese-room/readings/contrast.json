@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd7-723d-bafa-9d99dc8de041",
+  "title": "A mind unknown to the operator",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae70fe49309",
+      "locator": "pp. 447–448, house fire and other minds",
+      "role": "Asks whether the larger system uses information to alter plans.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the person who memorizes the entire procedure understands no Chinese, whose understanding does that rule out?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "In the memorized case, requiring the process to understand would force the operator to understand. Instead, let only the virtual subject understand in both implementations. The transfer rules place no demand on that subject."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The operator’s lack of understanding refutes sufficiency when only the ledger system in one case and the memorized process in the other qualify. It leaves sufficiency open if a separate virtual subject also qualifies in both."
+    }
+  ]
+}

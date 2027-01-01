@@ -1,0 +1,49 @@
+{
+  "id": "01a2cf5c-8112-742e-976e-2713e766485a",
+  "kind": "reading",
+  "title": "Pain, awareness and explicit judgment",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Fourth Replies, pp. 74–75, infant awareness and later forgetting",
+      "role": "Immediate awareness without subsequent memory",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Hyperaspistes, August 1641, §2, pp. 137–138",
+      "role": "Conjecture of absorption in sensation",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 4 June 1648, §§1–3, p. 207",
+      "role": "Possibility of cessation and the requirement that an existing mind think",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 29 July 1648, §§1–4, pp. 208–209",
+      "role": "Direct thought, reflection and conditions for remembering a thought",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does awareness of pain entail an explicit rule or an explicit judgment of existence?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Distinguish an infant’s awareness, attention to a rule, statement of the rule, judgment about the self and later recall."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Grant awareness, absorption and no explicit statement of the universal. Preserve the two laws connecting thought with existence. Leave the singular judgment variable."
+    },
+    {
+      "role": "Limit",
+      "claim": "Absence of explicit formulation is a proposed reading of absorption. No premise links immediate awareness to a judgment that I exist. The comparison identifies that omission."
+    }
+  ]
+}

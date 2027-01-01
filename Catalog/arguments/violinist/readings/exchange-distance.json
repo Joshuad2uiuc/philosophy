@@ -1,0 +1,57 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de60-737a-8937-a57aff92e191",
+  "title": "Distance · Determine when every permitted plan gives the hour while effort varies.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "Opening, pp. 48–49",
+      "role": "The hospital director demands continued support for life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8abe1e1c1a",
+      "locator": "Rights and Duties, land example",
+      "role": "A legal claim correlates with a duty owed to the claimant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78031f29784",
+      "locator": "§2, third-party beneficiaries and lottery example",
+      "role": "A strong interest in performance may fall short of a claim.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantify over support plans at a fixed modest aid standard."
+    },
+    {
+      "role": "Vocabulary · e : Nat",
+      "claim": "Effort units to save the patient"
+    },
+    {
+      "role": "Vocabulary · b : Bool",
+      "claim": "An undertaking for one hour was given"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Plans meeting the limited life duty and title must also save the patient whenever e ≤ 1."
+    },
+    {
+      "role": "Premise",
+      "claim": "One hour needed without backup."
+    },
+    {
+      "role": "Test",
+      "claim": "An undertaking fixes N. Either that undertaking or low effort suffices for required aid. Full performance always works."
+    }
+  ]
+}

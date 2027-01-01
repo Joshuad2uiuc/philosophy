@@ -1,0 +1,101 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd9c-70b6-9b20-f60840a9ca44",
+  "title": "Comparison · Full pairwise independence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1e960af66f",
+      "locator": "Author manuscript §§4–6, especially §§4.1–4.2, pp. 3–4",
+      "role": "Tests the displayed independence assumption on one directed comparison.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7afd0650a27",
+      "locator": "§4.4, discussion of Hylland",
+      "role": "Reports Hylland’s challenge to inferring power from agreement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does Arrow's strict dictator have to leave any actual decision to a second voter?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Two voters, three options, all weak orders, a complete transitive social order, strict unanimity and a designated strict dictator. Yes means a universal consequence over admissible rules for must claims or existence of a rule and witness for can claims. Compare versions of independence. Main targets take seriously Arrow's prose that delegates something when the first voter ties."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Preserve both directions of every individual comparison."
+    },
+    {
+      "role": "Test · strict",
+      "claim": "The first voter ranks a above b. The second ranks b above a. Every admissible rule puts a above b."
+    },
+    {
+      "role": "Answer · strict",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · transfer",
+      "claim": "Both voters preserve the full comparison of a and b but may move c. The social comparison must be preserved."
+    },
+    {
+      "role": "Answer · transfer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · swing",
+      "claim": "The first voter ties a pair and keeps the ballot fixed. The second voter can reverse a strict social verdict on that pair by reversing their own strict preference."
+    },
+    {
+      "role": "Answer · swing",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · some",
+      "claim": "Consider all primary ties on all pairs. For every rule, there is at least one pair where the second voter can change the social comparison by changing their ballot alone on a primary tie."
+    },
+    {
+      "role": "Answer · some",
+      "claim": "no"
+    },
+    {
+      "role": "Test · all",
+      "claim": "The primary voter is indifferent on a pair and the other has a strict preference. Every admissible rule must follow that preference on every such pair."
+    },
+    {
+      "role": "Answer · all",
+      "claim": "no"
+    },
+    {
+      "role": "Test · match",
+      "claim": "The primary voter ties a and b and the other voter strictly favors a. Society ranks a above b. That observation alone establishes that the second voter can change the social comparison of a and b by changing their own ballot."
+    },
+    {
+      "role": "Answer · match",
+      "claim": "no"
+    },
+    {
+      "role": "Test · flat",
+      "claim": "Both voters are indifferent between every pair. The social ranking must also be flat."
+    },
+    {
+      "role": "Answer · flat",
+      "claim": "no"
+    }
+  ]
+}

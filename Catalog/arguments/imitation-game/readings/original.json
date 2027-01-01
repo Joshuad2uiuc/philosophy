@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df45-7425-8580-5d39f91a3d7f",
+  "title": "Direct identification",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a machine be hard to identify, or is it enough to fool the judge as often as a human imitator does?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At any question limit n, no judge can outscore always guessing the first list if and only if every transcript of up to n questions and answers can be produced by equally many entries from each list."
+    }
+  ]
+}

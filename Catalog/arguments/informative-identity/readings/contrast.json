@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2d-75c9-a1f9-98fa133928e7",
+  "title": "One way of believing suffices",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a report of someone’s belief change truth value when we switch between two names for Venus, Morning Star and Evening Star?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Morning and evening both present Venus. The observer recognizes Venus in the morning but admits a lamp in the evening. Both positive reports about Venus succeed via the morning presentation. Neither denial succeeds."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Substituting either presentation into the given context gives the same verdict on the direct report."
+    }
+  ]
+}

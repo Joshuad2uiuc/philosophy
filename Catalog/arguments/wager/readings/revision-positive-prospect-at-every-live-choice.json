@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd95-7643-a240-574e99c60152",
+  "title": "Revision · Positive prospect at every live choice",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed21d616c572",
+      "locator": "§§2–4, pp. 643–645. His n. 11 reference corresponds to Hájek’s n. 13 in the consulted text.",
+      "role": "Reconsiders remaining choices after a losing draw.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "At a decision, compare the remaining courses actually available using their conditional expected utilities."
+    },
+    {
+      "role": "Retraction",
+      "claim": "At every occasion where some choice remains, an effective bid for the infinite prize is feasible."
+    },
+    {
+      "role": "Change",
+      "claim": "Continue to require a positive chance at every reconsideration as if every alternative menu still offered such a chance."
+    },
+    {
+      "role": "Test · deadline",
+      "claim": "In a fair two-path plan one branch secures the qualifying conviction and the other reveals that it will lapse. On the latter the instruction is to stop studying. Starting a costly routine remains possible, but there is too little time for it to work. No other route remains. Stopping yields one finite unit and starting yields zero there. God has a positive chance independent of the draw. The entire plan can be followed as prescribed."
+    },
+    {
+      "role": "Answer · deadline",
+      "claim": "no"
+    },
+    {
+      "role": "Test · remedy",
+      "claim": "The identical plan prescribes stopping at the adverse decision, with the same finite advantage if neither action succeeds. Time now suffices for the costly routine to have a positive chance of sustaining qualifying conviction. God’s independent chance remains positive. The entire plan can be followed as prescribed."
+    },
+    {
+      "role": "Answer · remedy",
+      "claim": "no"
+    }
+  ]
+}

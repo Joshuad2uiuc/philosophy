@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd71-76f9-9a28-451d4f77fcd9",
+  "title": "A shared presupposition",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed676badf69d",
+      "locator": "IV.14–21, especially 16 and 18–19 (SBN 32–38), V.3–6, VI.4, X.4",
+      "role": "Questions projection from past bread and examines custom and mixed evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does predicting that the next loaf will nourish me require settling whether every later loaf will?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The evidence e grounds neither the principle u nor the target claim p."
+    }
+  ]
+}

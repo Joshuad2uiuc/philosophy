@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e015-7457-906f-69f9246e1a4b",
+  "title": "Does praising one’s restraint and persisting without sanctions reveal assent to a reactive valuation or show that teaching it changed conduct?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9400317b7632",
+      "locator": "Preface §6, I §§10–14 and II §§10, 12",
+      "role": "Forgetting, mercy and incapacity complicate inferences from restraint and self-praise to reactive valuation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f792d63e2e8a",
+      "locator": "n. 18 and discussion around nn. 20–21",
+      "role": "Contrasts forgetting with forgiveness and qualifies the role of public self-praise.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed47f3960eac",
+      "locator": "Genealogical Critique",
+      "role": "An origin can undermine grounds for belief even when conduct stays fixed.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The test separates the original grievance, the audience’s assent and the effect of transmitting the valuation. Force serves protection in specified cases. Improvement requires a gain with no losses."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A peer bound by honor, a powerless recipient and an able adopter can all give the same report and refrain. Even an adopter may act exactly as before if mercy suffices. With mixed duties, which recipient already refrains can reverse the appraisal of teaching restraint."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The proposed motives and the ability to vary them independently are assumptions. Assent leaves self-condemnation and the broader value of restraint open."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0f-729e-94f0-e1fbfbd74d69",
+  "title": "Can I keep the prediction that A loses when the other possible winners are distinguished?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three tickets with fixed integer weights across partitions, testing nonempty stable supports."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, sometimes through a different set of possible winners. With weights 1, 1, 3 the old pair is unstable after refinement, but C alone is stable and permits both A and B to lose. Full support remains stable too."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The uneven example changes the fairness assumption. Stability does not select a unique support."
+    }
+  ]
+}

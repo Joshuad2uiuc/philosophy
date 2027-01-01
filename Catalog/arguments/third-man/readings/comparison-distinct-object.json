@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de77-7424-a873-c831390b2c5c",
+  "title": "Comparison · Distinct object",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132a1–b2",
+      "role": "The enlarged survey includes Largeness with the large particulars.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24298bcd9a4f",
+      "locator": "132b–c",
+      "role": "Asks whether a thought requires a further Form as object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee8f42e672a",
+      "locator": "§2, argument (b) and discussion of Rickless",
+      "role": "Distinguishes a thought’s content from its object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2465b852acb6",
+      "locator": "§4.4",
+      "role": "Explores regress under the proposal that Forms are thoughts.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c656a2151d",
+      "locator": "ch. 4, §2, discussion of Parmenides 132a–b",
+      "role": "Questions whether a thought of largeness itself counts as large.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When the Form is considered in thought, does the enlarged survey still require further Forms?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Start with two distinct large particulars and a Form explaining both. No Form explains itself. An explanation means that all covered items participate in the explanatory Form. The cumulative regress requires infinitely many distinct Forms, each explaining both particulars and all earlier Forms. Say yes for entailment under the stated conditions. A thought about a Form by itself adds no item to a survey of large things."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Distinguish the next object and retain both original particulars. Do not add its thinker to the survey."
+    },
+    {
+      "role": "Test · original",
+      "claim": "Each Form counts as large. Every finite plurality of large things has a common Form. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · original",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · seed",
+      "claim": "A single first survey supplies a common Form. That Form counts as large. Nothing guarantees more surveys. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · seed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · content",
+      "claim": "A mental content has as its distinct object the one Form explaining the two large things. The object's being a Form implies a cumulative regress."
+    },
+    {
+      "role": "Answer · content",
+      "claim": "no"
+    },
+    {
+      "role": "Test · intentional",
+      "claim": "Each Form is a thought of a distinct Form explaining the two original things. No further survey rule. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · intentional",
+      "claim": "no"
+    },
+    {
+      "role": "Test · inherit",
+      "claim": "As in intentional. Retain the rule that every finite plurality of large things has a common Form. Self-predication is left open. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · inherit",
+      "claim": "no"
+    },
+    {
+      "role": "Test · restore",
+      "claim": "As in inherit, expressly counting each Form as large. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · restore",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · specific",
+      "claim": "As in restore. Select any given thought Form. Its particular object is required only to explain the original pair and differ from that thought. This very object must explain the thought Form too."
+    },
+    {
+      "role": "Answer · specific",
+      "claim": "no"
+    },
+    {
+      "role": "Test · coverage",
+      "claim": "Each Form is a thought. For every finite collection of earlier Forms with the original pair, some such thought has as object a Form explaining this entire collection, including the pair. The cumulative regress follows."
+    },
+    {
+      "role": "Answer · coverage",
+      "claim": "yes"
+    }
+  ]
+}

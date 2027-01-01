@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def0-719a-9888-1c6430df5e9b",
+  "title": "When belief ends with the feeling",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can you know you feel cold in the last cold moment if your confidence barely changes when the feeling ends?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Use steps 0 through 4 and cut off cold at 2. The subject knows it is cold at 2, then loses both the feeling and the belief at 3."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Cold gives way to warmth while confidence drops one unit per step. Knowledge is factive, ability to know yields knowledge, and every cold moment is known to be cold. Nearby beliefs are safe, yet knowledge fails to ensure cold at the next step or at every nearby step whose confidence is at most one unit lower."
+    }
+  ]
+}

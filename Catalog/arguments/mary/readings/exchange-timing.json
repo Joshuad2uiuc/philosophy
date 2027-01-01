@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde1-72f6-8e6c-34e443170df4",
+  "title": "Timing · Does Mary’s mature verdict locate learning at the first observation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e738d483ea",
+      "locator": "§2.2, claims (5)–(6), §§4.2 and 5.1",
+      "role": "Distinguishes novelty of a judgment from novelty of its object.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c0daaf7285",
+      "locator": "The Ability Hypothesis, manuscript pp. 17–18. Reprint pp. 88–90 and 99–100",
+      "role": "Separates acquired abilities, identifying a sample and excluding mixed alternatives.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Sequential restriction of epistemic alternatives"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "World, physical dossier, Mary’s sample, earlier quality in others and alien flag X"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "World → Prop, question about the world"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "World → Prop, genuinely possible worlds"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "World → Prop, prior alternatives for Mary"
+    },
+    {
+      "role": "Vocabulary · Y",
+      "claim": "World → Prop, others experienced the actual quality"
+    },
+    {
+      "role": "Vocabulary · align",
+      "claim": "World → Bool, whether Mary and others agree"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Learning q means q holds throughout the options matching the actual sample but fails in some prior option."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A contrary duplicate agrees with actual physics and falsifies q. A restricted duplicate must also lack X."
+    },
+    {
+      "role": "Meaning",
+      "claim": "After a signal retain options giving the actual signal value."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the two initial worlds with a prior also admitting an others-only inversion. In the latter case filter first by sample and then by alignment."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A later indication of alignment gives the same options as immediate learning in the narrower prior."
+    },
+    {
+      "role": "Test",
+      "claim": "A fixed physical bit prevents the required discrimination."
+    },
+    {
+      "role": "Test",
+      "claim": "Given actual possibility, realization has the same cost in both learning contexts."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "An others-only inversion survives the actual sample."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Under identity the corresponding fact was known. Neither prior has the requisite realization."
+    }
+  ]
+}

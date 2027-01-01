@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe0-776b-bee3-b0c6a1686d3c",
+  "title": "Authority in one direction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§II, p. 154, n. 3 to theorem II",
+      "role": "Tests a weaker power in one direction only.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a rule respect unanimity if two people can each settle a comparison in just one direction?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The pairs 0 over 1 and 0 over 2 share a winner and admit a rule. For 0 over 1 and 2 over 3, neither end matches and no rule exists."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Such a rule exists exactly when the powers have the same winner (a equals c) or the same loser (b equals d)."
+    }
+  ]
+}

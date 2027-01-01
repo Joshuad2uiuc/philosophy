@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd86-7129-94d8-cedb670e4adc",
+  "title": "Comparison · All undermining consequences",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d677694acd8",
+      "locator": "§II, pp. 466–468, condition (iv)",
+      "role": "Compares defeaters and independently surviving justifications.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b128eede50",
+      "locator": "§5, objection 2",
+      "role": "Questions whether unrelated misinformation defeats knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the given route sustain a claim to knowledge?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Grant the true conclusion, belief, initial justification and all stated changes to support. Treat listed threats as exhaustive. Except as specified, there are no extra undermining consequences. Count an undermining truth against knowledge when the positive justification depends on excluding it. An unrelated false belief cannot supply that dependence."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require grounds to deny each undermining consequence of the truth, including itself."
+    },
+    {
+      "role": "Test · job",
+      "claim": "Smith expects Jones to win with ten coins. He has strong grounds against the truth that Jones will lose, which would undermine his sole reason. Smith knows the winner has ten coins."
+    },
+    {
+      "role": "Answer · job",
+      "claim": "no"
+    },
+    {
+      "role": "Test · car",
+      "claim": "Nonownership undermines Smith’s sole route to (h), and he has strong grounds to deny it. Smith knows (h)."
+    },
+    {
+      "role": "Answer · car",
+      "claim": "no"
+    },
+    {
+      "role": "Test · clear",
+      "claim": "Jones owns a Ford, the car evidence is sound, and no true information undermines it. Smith knows (h)."
+    },
+    {
+      "role": "Answer · clear",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · class",
+      "claim": "Nogot’s signs of ownership are compelling but misleading. Havit alone owns a Ford. The observer relies solely on Nogot. Nonownership undermines the inference. The observer knows that a student owns a Ford."
+    },
+    {
+      "role": "Answer · class",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tom",
+      "claim": "The observer sees Tom take the book. Only news of the mother’s false story threatens the justification. The observer has no grounds to deny she said it. The observer knows that Tom took the book."
+    },
+    {
+      "role": "Answer · tom",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · package",
+      "claim": "In Tom’s case the observer is falsely but justifiably sure that he was born elsewhere than St. Paul. Conjoin the birthplace truth with the report. The combination still undermines his evidence. The observer knows that Tom took the book."
+    },
+    {
+      "role": "Answer · package",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · log",
+      "claim": "In Tom’s case a misleading log gives the observer excellent grounds to deny that the mother made a report. He relies solely on his sight of Tom. The observer knows that Tom took the book."
+    },
+    {
+      "role": "Answer · log",
+      "claim": "no"
+    }
+  ]
+}

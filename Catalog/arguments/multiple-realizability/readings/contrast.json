@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df52-70cf-89aa-f2d48bb7b9a0",
+  "title": "Comparable levels of detail",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8e47d032e4",
+      "locator": "pp. 202–204",
+      "role": "The hunger comparison challenges mismatched levels of physical and psychological detail.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If pain plays the same role in two species, can differences in their nervous systems rule out a shared physical kind?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Quiet states get levels 0 and 1, and alarms get 2 and 3. A level of at least 2 picks out every alarm. The same wire setting can signal an alarm in one design and quiet in the other."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The two example alarms have different levels. No single level identifies pain across all states. A threshold does, but no classification using only the wire setting can."
+    }
+  ]
+}

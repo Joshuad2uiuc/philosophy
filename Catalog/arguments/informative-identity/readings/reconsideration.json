@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de33-748e-8006-4acdb446ec7a",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b91fcf3302",
+      "locator": "pp. 297–298, Lauben and Lingens",
+      "role": "The hearer can understand the name without identifying an earlier speaker.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef8ff7330da",
+      "locator": "Discussion of Text 5(ii)–(iii)",
+      "role": "Relates the communicative use of the first person to Lauben’s earlier utterance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Withholding licenses an object-wide negative only when all eligible routes to assent are excluded."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every hearer inherits the reporter’s identification of two uses."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use the listener’s own response classes and representatives to assess whether withholding rules out belief of the object."
+    },
+    {
+      "role": "Effect",
+      "claim": "Agreement about a name leaves open assent under an earlier encounter. Coordinating both responses makes withholding cover both."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Assumes exhaustiveness and free completion on uncovered response classes. Recognizing identity need not itself coordinate judgment."
+    }
+  ]
+}

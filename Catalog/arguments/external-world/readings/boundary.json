@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df01-744a-a2c0-f9695d6ef190",
+  "title": "Must both hands coexist in one possibility without any experience?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed34027cce28",
+      "locator": "§§2–3.1 and 4",
+      "role": "Questions whether ordinary talk of hands entails independence from minds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two present hands, fixed identities across circumstances and a factive information set. The general test assumes a finite list covering all minds."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Each hand can exist in complete silence even if the pair cannot. Keeping both while silencing any one mind still falls short. Combining those possibilities while preserving the pair restores the stronger result for finitely many minds."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Ordinary hand-talk may already commit a speaker to individual independence. Joint independence is an extra demand."
+    }
+  ]
+}

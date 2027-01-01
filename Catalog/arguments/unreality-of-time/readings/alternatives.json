@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf9-725d-8171-662843dd8657",
+  "title": "Does a coherent tense table single out now?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e956c733aa",
+      "locator": "pp. 468–471, especially 468–470",
+      "role": "The regress concerns succession and the appeal to primitive time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dec0e769e9",
+      "locator": "pp. 8–9, Facts 2.7–2.8 and n. 8",
+      "role": "Indexes tenses by dates in response to circularity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An integer calendar with one event per date and selectors commuting with translations."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No absolute date survives all shifts as the unique present. A context-sensitive clock can always pick tomorrow while respecting those shifts. One correct reading then suffices to calibrate every reading."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Calibration is additional evidence. The argument leaves temporal passage and the legitimacy of a primitive date open."
+    }
+  ]
+}

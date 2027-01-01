@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df36-7447-8dfb-8c38a9a69060",
+  "title": "Revision · Dependence chains",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "example 3.2, manuscript p. 5",
+      "role": "Holding Billy’s miss fixed distinguishes two throws at an intact bottle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A suppressed intermediate event can expose or restore a backup, affecting credit for the initiating event."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The backup’s status is settled independently of the intermediate event."
+    },
+    {
+      "role": "Change",
+      "claim": "Use the same substitution and allow chains of actual dependence."
+    },
+    {
+      "role": "Test · suzy",
+      "claim": "Both throw accurately. Suzy hits first. Billy hits an intact bottle exactly if he throws and Suzy misses. Either hit suffices. No separate prevention device is supplied. Suzy’s throw is an individual cause of shattering."
+    },
+    {
+      "role": "Answer · suzy",
+      "claim": "no"
+    },
+    {
+      "role": "Test · billy",
+      "claim": "The same two throws and hit equations. Consider removing Billy’s throw and holding other variables only at their actual values. Billy’s throw is an individual cause of shattering."
+    },
+    {
+      "role": "Answer · billy",
+      "claim": "no"
+    }
+  ]
+}

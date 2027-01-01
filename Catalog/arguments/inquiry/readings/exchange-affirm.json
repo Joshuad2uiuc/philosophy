@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6f-73ae-822f-2066a57cc6fb",
+  "title": "Affirm · Can one settle every candidate using positive applications alone?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "80d–81a, especially 80d–e",
+      "role": "Meno asks how to target inquiry and recognize a discovery.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "84d–85d, especially 85a–d",
+      "role": "The boy points to the diagonal and Socrates credits him with true opinions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "96d–98a, especially 97e–98a",
+      "role": "Distinguishes correct guidance from knowledge secured by an account.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c9cd710ccd",
+      "locator": "I.1–2, 71a1–71b25, especially 71a17–71b8",
+      "role": "A known universal applies to a newly recognized instance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a90d02b657",
+      "locator": "Chapter summary only",
+      "role": "True belief offers a way to begin inquiry.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d48fd84e1a",
+      "locator": "Chapter summaries only, ch. 9 on 82b–85d and ch. 14 on true belief",
+      "role": "Distinguishes the geometry from its interpretation and considers stability of true belief.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5ff5709054",
+      "locator": "Introduction and ch. 1 §§2–3, especially p. 14",
+      "role": "Explores intermediate cognitive states and latent knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Typed predicate logic with inductive decision trees. A finite tree models bounded questioning, even though the instance space may be infinite."
+    },
+    {
+      "role": "Vocabulary · p : Problem W A Q",
+      "claim": "Live instances W with one target answer in A and yes or no replies to questions in Q."
+    },
+    {
+      "role": "Vocabulary · tag : Q → A",
+      "claim": "Conclusion authorized by an affirmative classification."
+    },
+    {
+      "role": "Vocabulary · Uniform p tag : Prop",
+      "claim": "Every affirmative classification on a live instance gives its correct answer."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Treat a question as testing membership in a kind. Failure of the test says nothing by itself about the conclusion."
+    },
+    {
+      "role": "Premise",
+      "claim": "Uniform p tag."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Two nonmembers with different answers return the same reply. Neither finding nor exact recognition of true follows."
+    },
+    {
+      "role": "Test",
+      "claim": "Every joint positive response fixes one answer for both tags."
+    }
+  ]
+}

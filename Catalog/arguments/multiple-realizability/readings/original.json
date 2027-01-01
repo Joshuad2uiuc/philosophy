@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df52-70cf-89aa-f2d2b3938912",
+  "title": "One physical kind for every instance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If pain plays the same role in two species, can differences in their nervous systems rule out a shared physical kind?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Both starting states are in pain and have different physical labels, yet they produce identical withdrawal responses for every finite input sequence. Within each design, one wire setting picks out exactly the states in pain. Across designs, a union of physical labels picks out exactly those states, but no single label does."
+    }
+  ]
+}

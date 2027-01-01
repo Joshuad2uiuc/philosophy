@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df91-702f-8ddb-3de284fccd7c",
+  "title": "Comparison · Existing threat",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5625ae6246",
+      "locator": "pp. 1397–1398, 1402–1403, 1408–1412, especially §VIII and n. 14, and p. 1414",
+      "role": "The loop, nail file and mayor’s guarantee test a provisional distinction between redirecting threats and infringing rights.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f4031c14ba",
+      "locator": "Tanner Lecture II, pp. 166–171, especially p. 169",
+      "role": "Loop and Tractor distinguish a returning threat from an independent danger and test an extra push.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Whether hitting the worker prevents a new danger or neutralizes an independent one can affect the permission to turn."
+    },
+    {
+      "role": "Standard",
+      "claim": "These are moral judgments about the specified intervention. All cases leave five dead without intervention and one dead with intervention. Assume no consent, special claims or other options. The principal judgments follow a proposed application of Kamm’s revised analysis. No means withhold permission."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Permit an effective turn of the existing threat with no additional infringement."
+    },
+    {
+      "role": "Test · spur",
+      "claim": "Turn a trolley onto a spur where it kills one. Its course cannot return to the five. Turning is permissible."
+    },
+    {
+      "role": "Answer · spur",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · loop",
+      "claim": "The same turn would loop back if the worker were absent. The impact stops it. Turning is permissible."
+    },
+    {
+      "role": "Answer · loop",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · push",
+      "claim": "Push a person onto the tracks to stop the trolley before it reaches the five. Pushing is permissible."
+    },
+    {
+      "role": "Answer · push",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tractor",
+      "claim": "The turn sends the trolley away from the five. Impact with the worker is needed to stop a tractor already headed toward them. Turning is permissible."
+    },
+    {
+      "role": "Answer · tractor",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · switch",
+      "claim": "As in Tractor, except that the turning trolley triggers an innocent switch stopping the tractor, independently of the impact. Turning is permissible."
+    },
+    {
+      "role": "Answer · switch",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · slide",
+      "claim": "Rotate the table carrying the five to safety. Their weight in the safe place dislodges rocks killing one. Turning the table is permissible."
+    },
+    {
+      "role": "Answer · slide",
+      "claim": "no"
+    },
+    {
+      "role": "Test · gas",
+      "claim": "The gas introduced as an instrumental means to save five also directly kills one innocent person. That death contributes nothing to saving the five. Introducing the gas is permissible."
+    },
+    {
+      "role": "Answer · gas",
+      "claim": "no"
+    }
+  ]
+}

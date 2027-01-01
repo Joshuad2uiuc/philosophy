@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfaf-7711-a043-2b91c589b5fe",
+  "title": "Revision · Equal units",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d42f9346280",
+      "locator": "V.ii §§2–3",
+      "role": "Tests equal pressure in taxation against the total sacrifice incurred.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A comparable unit of experienced welfare has the same social weight for either person."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Amounts of the resource are already comparable welfare units."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply equal transfer of experienced units after translating payments to costs."
+    },
+    {
+      "role": "Test · heavy",
+      "claim": "Each starts at fifteen. A paying two currency units and B one costs each six in welfare. All three paid by A cost A thirteen in total, with the last unit costing seven. The equal-sacrifice option has higher aggregate welfare than concentrating the charge on A."
+    },
+    {
+      "role": "Answer · heavy",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · light",
+      "claim": "Same start and equal-sacrifice option. All three paid by A now cost A eleven in total. A's successive costs are one, five and five. The equal-sacrifice option has higher aggregate welfare than concentrating the charge on A."
+    },
+    {
+      "role": "Answer · light",
+      "claim": "no"
+    }
+  ]
+}

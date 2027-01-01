@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df81-71a4-b4f4-7067ff26b343",
+  "title": "Degrees of belief about who one is",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed706d4fb11f",
+      "locator": "§XI, p. 533 and transition to §XII, p. 535",
+      "role": "Centered alternatives distinguish changing beliefs about identity from changing probabilities of worlds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the shopper be sure the sugar is spilling from his own cart before it makes sense to inspect it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "A possible miss puts the worst cost of inspection at 7. The two average costs of inspection are 2.5 and 4, on opposite sides of the cost of following."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The worst-case rule favors following. Inspection has lower average cost with success and failure weights of 6 and 2. It loses that advantage with weights of 4 and 4."
+    }
+  ]
+}

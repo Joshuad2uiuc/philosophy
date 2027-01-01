@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df40-7432-a265-e5d0a9d88370",
+  "title": "Dreams · What does learning of a waking today do?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f781ef87f28c",
+      "locator": "§§2, 5 and appendix A.1",
+      "role": "The lucid dream introduces a Tuesday perspective even on Heads.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite conditioning separates chance, independence and indifference."
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Weights HM, HT, TM, TT for the dreams"
+    },
+    {
+      "role": "Vocabulary · Fair",
+      "claim": "Equal positive sums by coin"
+    },
+    {
+      "role": "Vocabulary · Free",
+      "claim": "HM·TT=HT·TM"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Ordinary conditioning retains HM, TM and TT. A rival adds k units to HM before normalizing these three."
+    },
+    {
+      "role": "Premise",
+      "claim": "Vary day independence and the Tails distribution."
+    },
+    {
+      "role": "Test",
+      "claim": "Fairness, independence and full support give half on Monday without a waking half."
+    },
+    {
+      "role": "Test",
+      "claim": "The equivalence needs just fairness."
+    },
+    {
+      "role": "Test",
+      "claim": "Positive HT suffices with a fair prior."
+    },
+    {
+      "role": "Test",
+      "claim": "At positive fair dream weights ordinary Monday fairness is equivalent to independence."
+    },
+    {
+      "role": "Test",
+      "claim": "For fair totals and this additive family only k=HT works."
+    }
+  ]
+}

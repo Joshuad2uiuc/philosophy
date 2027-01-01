@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1f-76a9-97a1-be3d7666f22c",
+  "title": "Comparison · Comparative ranks",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2d0f7b82bc",
+      "locator": "ch. 2, pp. 31–35, especially pp. 32–33",
+      "role": "Sameness judgments constrain the translation manual as a whole.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bef6034478",
+      "locator": "pp. 227–228",
+      "role": "Introduces overall eligibility as a constraint beyond fit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ea8949520f",
+      "locator": "pp. 379–380",
+      "role": "Symmetries can preserve a pattern of eligibility.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Is this manual still a candidate for best interpretation?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Require agreement on the stated observations. Of those manuals retain each for which none does at least as well on both components and better on at least one. Pairs give independent eligibility scores for the noun and the sameness expression, higher is better. Without a stated exchange rate the scores supply only comparative judgments."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An exact fit must maximize summed eligibility on some pair of strictly increasing scales."
+    },
+    {
+      "role": "Test · literal",
+      "claim": "The manual treats each part as a separate individual with literal identity where two gestures indicate one rabbit. It does better on both eligibility measures. Keep that manual."
+    },
+    {
+      "role": "Answer · literal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · group",
+      "claim": "Translate identity as belonging to one rabbit and coordinate all remaining vocabulary. Both manuals are equally eligible in each respect. Keep the part manual."
+    },
+    {
+      "role": "Answer · group",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · noun",
+      "claim": "Two coordinated manuals fit. The whole interpretation scores (3,2), the part interpretation (1,2). Keep the part manual."
+    },
+    {
+      "role": "Answer · noun",
+      "claim": "no"
+    },
+    {
+      "role": "Test · trade",
+      "claim": "The whole scores (3,1) and the part scores (1,2) with perfect fit. Keep the part manual."
+    },
+    {
+      "role": "Answer · trade",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · internal",
+      "claim": "The manuals from noun each report both terms equally eligible inside their own translated theories. External scores remain unchanged. Keep the part manual."
+    },
+    {
+      "role": "Answer · internal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · mirror",
+      "claim": "Two complete interpretations exchanged by a symmetry preserve all best scores and every sentence. Keep the image under symmetry."
+    },
+    {
+      "role": "Answer · mirror",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · middle",
+      "claim": "Three fully coordinated manuals score (0,4), (4,0) and (1,1). Keep the third manual."
+    },
+    {
+      "role": "Answer · middle",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · line",
+      "claim": "Three fully coordinated manuals score (0,4), (4,0) and (2,2). Keep the third manual."
+    },
+    {
+      "role": "Answer · line",
+      "claim": "yes"
+    }
+  ]
+}

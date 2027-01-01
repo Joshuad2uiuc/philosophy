@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df16-70d8-8af1-7895c5f07a28",
+  "title": "Does reassembling the old planks in a different order still force a break in the working ship’s identity?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0ad56390ce",
+      "locator": "II.xi.7, pp. 136–138",
+      "role": "Reassembly in the original order challenges strict identity through repair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242d4ef31fb9",
+      "locator": "23.1",
+      "role": "Records the dispute about gradual replacement before the second ship enters.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed650a0f0fd6",
+      "locator": "1.4.6.10–13, especially ¶11, SBN 256–258",
+      "role": "Common purpose explains judgments of identity across repairs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed574ec145c6",
+      "locator": "§2.4, responses to ST2",
+      "role": "Two coincident bearers challenge the assumption of a single referent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Distinct physical planks, an ordered repair sequence and an alternative arrangement at reassembly. Controls compare purpose, use and temporary coincidence."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes if restoring the assembled stock suffices. If only exact placement requires restoration, moving any plank permits continuous identity for the ship in service. Allowing both final ships to have a bearer at the original stage requires at least two bearers there."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model assumes interchangeable positions in the example. Hobbes specifies original order and does not decide this variant."
+    }
+  ]
+}

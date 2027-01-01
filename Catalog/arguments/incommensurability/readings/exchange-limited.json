@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec3-71a0-a494-a654c86215e3",
+  "title": "Limited · Will linking descriptions for losses alone carry the effects from the first description?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§3–4, pp. 674–679",
+      "role": "Presents Kitcher’s local identifications and asks how a manual could preserve one explanatory principle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bb67d79abe",
+      "locator": "pp. 429–433 and 438–439",
+      "role": "Supplies uniform substitution and unique realization.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Typed predicate logic quantifies over all applications allowed by a policy, separating a correct instance from reusable substitution."
+    },
+    {
+      "role": "Vocabulary · t : Test",
+      "claim": "Enrich air, strip a suitable donor, enrich ore, or strip air."
+    },
+    {
+      "role": "Vocabulary · e : R → Test → Prop",
+      "claim": "Which description in R applies to the intervention at t."
+    },
+    {
+      "role": "Vocabulary · name : Test → R",
+      "claim": "The expression used in the local law."
+    },
+    {
+      "role": "Vocabulary · result : Test → Prop",
+      "claim": "The corresponding effect in the manual."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The local laws require e (name t) t → result t for every t."
+    },
+    {
+      "role": "Meaning",
+      "claim": "On either loss test e first t implies e second t."
+    },
+    {
+      "role": "Premise",
+      "claim": "The fixed wording uses the first label for air and the second for donor and ore."
+    },
+    {
+      "role": "Test",
+      "claim": "Universal transfer for that intervention requires the law's own label."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Impaired air and acid residue can both appear while ore enrichment under the first label fails to yield metal."
+    }
+  ]
+}

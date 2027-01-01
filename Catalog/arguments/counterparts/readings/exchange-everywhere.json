@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb7-7605-9eed-71a387759ad2",
+  "title": "Everywhere · Do combined links preserve the claims made under each respect?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "§4.2, pp. 199–201",
+      "role": "Uses a hand’s internal arrangement to challenge overlap between worlds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b8254acfc2",
+      "locator": "§I, pp. 114–118 and §IV, p. 124",
+      "role": "Tests tied twins, shared representatives and failures of transitivity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b99a6cba38",
+      "locator": "pp. 209–210",
+      "role": "Distinguishes personal and bodily resemblance for the same subject.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bd6b264dec",
+      "locator": "Discussion of counterpart theory",
+      "role": "Explains sensitivity to context and standards of resemblance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Modal language with trait tests, negation, conjunction and finite nesting of possibility over occupied counterparts."
+    },
+    {
+      "role": "Vocabulary · atWorld : W → A → Prop",
+      "claim": "Occupancy."
+    },
+    {
+      "role": "Vocabulary · has : W → A → Nat → Prop",
+      "claim": "Finger count."
+    },
+    {
+      "role": "Vocabulary · P, B : A → A → Prop",
+      "claim": "Personal and bodily representation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A possibility requires an occupied representative satisfying the embedded claim."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An intrinsic trait is constant across occurrences of a single bearer."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Pool by union as before. Agreement means equivalence of all claims in this language."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require agreement under P and B at every occupied position."
+    },
+    {
+      "role": "Test",
+      "claim": "It is both necessary and sufficient for union to agree everywhere with each relation."
+    },
+    {
+      "role": "Test",
+      "claim": "When all have five fingers, distinct unique selections coexist with global agreement."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff3-7700-99a9-4ebb3093f048",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a46fcdd3e1",
+      "locator": "Sensuous Certainty §§95–97 and 107, pp. 62 and 65",
+      "role": "Reassessing a nighttime inscription and comparing minutes test changing reference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a75eefc140",
+      "locator": "Notes on §§95–96",
+      "role": "Questions a shift between identifying the time and identifying the subject of the expression.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "At a fixed assessment the same bearer cannot have and lack presence in the same respect."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "An unchanged designation guarantees the same assessment and bearer."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A contrast in the same respect and assessment distinguishes the indicated times. To distinguish rules by that contrast, also hold the input fixed."
+    },
+    {
+      "role": "Effect",
+      "claim": "Two applications of one rule can indicate different times. A preserved inscription and a fresh application need not even preserve the same truth value."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The use and assessment analysis is an interpretive proposal. It does not turn the logical passage from being into nothing into a sequence of dates."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfce-74ed-9773-ab81a70d785a",
+  "title": "Weighted · When does comparison across ticket draws give exactly maximin on bounded role plans?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3a8887de99",
+      "locator": "§26, pp. 154–155, anthology excerpt pp. 590–591 and table 64.1",
+      "role": "Three conditions favor the maximin analogy. The example uses money as payoffs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d23566f4451",
+      "locator": "§IV, p. 316, nn. 16 and 18",
+      "role": "Equal chances include each person’s tastes. An unweighted mean needs interpersonal comparability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3baca79911",
+      "locator": "§16, pp. 81–85, §27, pp. 142–143 and §28, pp. 150–151",
+      "role": "Role labels, population shares and the unity of prospects complicate equiprobability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d22de93be85",
+      "locator": "Abstract only",
+      "role": "Direct challenge to the use of maximin.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparison by rational thresholds on ticket averages."
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "persons"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "social roles"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "function from P to R"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "plan paying each role a natural number"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "set of finite ticket lists"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Robust preference means preserving every lower bound secured across C."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Maximin compares all lower bounds met at every position."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Project C by mapping each ticket through f, preserving multiplicity."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every role has an occupant. Payoffs are constant within roles. Role equality is decidable."
+    },
+    {
+      "role": "Test",
+      "claim": "The robust ranking of role-valued plans transfers exactly."
+    },
+    {
+      "role": "Test",
+      "claim": "A surjection preserves all role minima."
+    },
+    {
+      "role": "Test",
+      "claim": "Exact agreement for bounded role plans requires and suffices for arbitrary concentration on each role in the projected draws."
+    },
+    {
+      "role": "Test",
+      "claim": "The robust and personal minimum rankings agree on every such pair."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "If all citizens occupy the high role, no person receives the low wager outcome."
+    },
+    {
+      "role": "Test",
+      "claim": "Both equal draws favor the upside. The grouped family of mixed draws ties the plans."
+    }
+  ]
+}

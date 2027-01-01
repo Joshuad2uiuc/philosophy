@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea7-7742-9f8e-3ac65a63fc0c",
+  "title": "One story travelling widely",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "E 10.16–19 and 10.30–31",
+      "role": "Describes wonder, rumour and the influence of a receptive audience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can enough people agreeing about a miracle overcome a very low initial probability?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Independent positives multiply the odds by nine each time. In the mixture the shared source alone leaves enough weight on a false report to block acceptance at every length."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "With conditionally independent reports, four positives fall short and five suffice. With a 1% chance that everyone repeats one source and a 99% chance of conditional independence, no run of unanimous positive reports suffices."
+    }
+  ]
+}

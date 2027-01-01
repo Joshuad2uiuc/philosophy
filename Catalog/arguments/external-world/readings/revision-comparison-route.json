@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df07-73c4-b6a1-1948797294d2",
+  "title": "Revision · Comparison route",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4d26a6c32a",
+      "locator": "pp. 618–619, (A)–(D) and (A′)–(C′)",
+      "role": "Compares appearances of a hand with readings of a fuel gauge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4c1af93ed8",
+      "locator": "pp. 518–519, Gas Gauge Case (1)–(6)",
+      "role": "Contrasts repeated reliance on one gauge with an independent dipstick check.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "For first independent backing, the proof must have a route that does not assume the target claim."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The standing background and any independent backing pertain to just one method of forming the premise."
+    },
+    {
+      "role": "Change",
+      "claim": "Require a finite route and usability at both ends"
+    },
+    {
+      "role": "Test · omar",
+      "claim": "An accurate gauge and a separately warranted dipstick repeatedly agree. Omar takes the gauge for granted but has no prior warrant for its reliability. He uses the dipstick to determine fuel levels. The agreement can supply a first independent evidential basis for trusting the gauge."
+    },
+    {
+      "role": "Answer · omar",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · roxanne",
+      "claim": "Same readings and agreement. Roxanne likewise takes the gauge for granted without prior warrant. Her only basis for judging the fuel levels is that very gauge. The agreement can supply a first independent evidential basis for trusting the gauge."
+    },
+    {
+      "role": "Answer · roxanne",
+      "claim": "no"
+    }
+  ]
+}

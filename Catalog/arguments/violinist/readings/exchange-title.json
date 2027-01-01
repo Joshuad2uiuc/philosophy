@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5e-7293-9f3b-cf917d205437",
+  "title": "Title · A harmless hour can be required without a title to it.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "Opening, pp. 48–49",
+      "role": "The hospital director demands continued support for life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8abe1e1c1a",
+      "locator": "Rights and Duties, land example",
+      "role": "A legal claim correlates with a duty owed to the claimant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78031f29784",
+      "locator": "§2, third-party beneficiaries and lottery example",
+      "role": "A strong interest in performance may fall short of a claim.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal tests on feasible plans under the qualified life policy."
+    },
+    {
+      "role": "Vocabulary · s : Situation",
+      "claim": "Duration, backup, history, relationship"
+    },
+    {
+      "role": "Vocabulary · m : Nat",
+      "claim": "Limit of modest aid in whole hours"
+    },
+    {
+      "role": "Vocabulary · N,W : Nat → Prop",
+      "claim": "Hours guaranteed by justice alone and by every permissible plan"
+    },
+    {
+      "role": "Meaning",
+      "claim": "N(t) iff every feasible plan respecting the title and limited life duty provides t or more hours."
+    },
+    {
+      "role": "Meaning",
+      "claim": "W(t) tests those plans that also meet the aid requirement. With no backup aid requires saving the patient when need ≤ m."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The life duty excludes additional harm and requires rescue if achieved at no greater cost."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Measure a claim by N."
+    },
+    {
+      "role": "Premise",
+      "claim": "No backup or special relationship. No title unless granted."
+    },
+    {
+      "role": "Premise",
+      "claim": "m = 1. Compare imposition and an undertaking to give the hour."
+    },
+    {
+      "role": "Test",
+      "claim": "For every threshold of quantity, title maps to N and generosity to W under the two gift assignments."
+    }
+  ]
+}

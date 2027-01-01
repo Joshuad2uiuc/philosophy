@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe0-776b-bee3-b0c49b89bc12",
+  "title": "Authority in either direction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§II, pp. 153–154, U, P, L* and theorem II",
+      "role": "Each of two people can settle one comparison either way.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a rule respect unanimity if two people can each settle a comparison in just one direction?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For some admissible profile, there is a nonempty finite menu with no unbeaten option."
+    }
+  ]
+}

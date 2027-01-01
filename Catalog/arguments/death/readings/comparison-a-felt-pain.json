@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de8c-778c-aa12-263c562de394",
+  "title": "Comparison · A felt pain",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eaee9f0e0c",
+      "locator": "§§124–126, also §§129–130 on pleasure",
+      "role": "Connects value to sensation and challenges fear of being dead.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0fb260f31d",
+      "locator": "pp. 74–75 and 77–80, especially pp. 78–79",
+      "role": "Locates the subject of possible deprivation and qualifies the symmetry with earlier birth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44f029e0dbdb",
+      "locator": "§V, pp. 486–488",
+      "role": "Uses painless dental treatment to test prospective fear.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ee05db8eec",
+      "locator": "pp. 34–36, after n. 31",
+      "role": "Asks what justifies present pleasure about the future after death.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the stated circumstances give some reason now for this particular fear or concern about one's own future?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes when the evidence supports a live prospect of the specified harm. For fear of an experience require pain of the subject during the specified episode. For concern about loss require an available better continuation of this same life. Treat a credible risk as sufficient for some concern. No withholds the reason, without denying someone actually feels afraid. Facts are known unless varied. Additional life has the value of its extra experiences in these constructions."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require pain of this subject during the period at issue in the actual life."
+    },
+    {
+      "role": "Test · dead",
+      "claim": "Death ends sensation. There is no better accessible continuation. Fear feeling pain in the state of being dead."
+    },
+    {
+      "role": "Answer · dead",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dying",
+      "claim": "The final conscious period is painful. Death then ends sensation. Fear pain during the final conscious period."
+    },
+    {
+      "role": "Answer · dying",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · after",
+      "claim": "Same painful dying. Fear pain during the ensuing state of being dead."
+    },
+    {
+      "role": "Answer · after",
+      "claim": "no"
+    },
+    {
+      "role": "Test · now",
+      "claim": "Anxiety is painful today, followed by painless dying and no further sensation. The agent imagines posthumous pain without evidence. Fear feeling pain after death."
+    },
+    {
+      "role": "Answer · now",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dental",
+      "claim": "Tomorrow’s dental treatment is known to be painless. The following week includes a painful injury unrelated to that treatment. Fear pain during the treatment."
+    },
+    {
+      "role": "Answer · dental",
+      "claim": "no"
+    },
+    {
+      "role": "Test · risk",
+      "claim": "Two equally credible prospects for the treatment, one painful and one painless. The painless one will occur. No other harm is at issue. Fear possible pain during treatment."
+    },
+    {
+      "role": "Answer · risk",
+      "claim": "no"
+    },
+    {
+      "role": "Test · loss",
+      "claim": "An early painless death would cut off an otherwise available continuation of this same life with two pleasant periods. No posthumous sensation. Be concerned about losing those goods."
+    },
+    {
+      "role": "Answer · loss",
+      "claim": "no"
+    },
+    {
+      "role": "Test · wrongObject",
+      "claim": "As in loss. Fear feeling pain in being dead."
+    },
+    {
+      "role": "Answer · wrongObject",
+      "claim": "no"
+    },
+    {
+      "role": "Test · burden",
+      "claim": "The only physically available extension consists entirely of painful periods. Death itself would be painless. Be concerned specifically that the ending deprives one of a better life."
+    },
+    {
+      "role": "Answer · burden",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def3-7153-9b65-e846855c9bed",
+  "title": "Any · Does some practical reliance on a false premise defeat safety when menus rotate?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Quantify separately over decision opportunities at the two times."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "R(i,a) says that decision a can use the claim of cold as a premise at time i"
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "M(i,a) makes a decision with threshold a available at i"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "confidence score s(i) = 100−i"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "minimum score for practical use as a premise"
+    },
+    {
+      "role": "Meaning",
+      "claim": "R(i,a) holds exactly when a is available and a,f ≤ s(i)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For adjacent i,j require C(j) if K(i) and any decision at j can rely on the proposition."
+    },
+    {
+      "role": "Premise",
+      "claim": "Take n = 100 and C(i) = K(i) = (i ≤ 50)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Set f = 49. Offer threshold 48 at 50 and 47 elsewhere."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Use at both times passes the common-action rule but fails the rule testing any reliance at the neighbor."
+    }
+  ]
+}

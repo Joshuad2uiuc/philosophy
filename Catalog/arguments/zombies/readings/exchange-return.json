@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de69-7636-ac84-c2dac593e4df",
+  "title": "Return · Does the negative or positive argument reach a full duplicate or the Russellian pattern?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§4 opening and §11(1), The Knowledge Argument",
+      "role": "Tests what Mary’s ignorance can support about conceivability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fbe130dcc1",
+      "locator": "§II(i), pp. 293–295",
+      "role": "Mary’s target includes the experiences of other people.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6a56c329fc",
+      "locator": "Slides headed The Missing-Concept Reply and Combined KA/CA",
+      "role": "Mary* has the concepts but lacks a judgment about their application.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a8da228931",
+      "locator": "The Conceptual Mastery Reply, beginning p. 151",
+      "role": "Separates term use from mastery sufficient for recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical two-dimensional consequence"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "Hypothesis with bits for own and other quality and the time"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Hypothesis → Prop, Mary’s starting range"
+    },
+    {
+      "role": "Vocabulary · Q",
+      "claim": "Hypothesis → Prop, other people have the actual red experience"
+    },
+    {
+      "role": "Vocabulary · I",
+      "claim": "Hypothesis → Prop, the time bit is actual"
+    },
+    {
+      "role": "Vocabulary · CPminus",
+      "claim": "Every negatively conceivable sentence has a verifying center"
+    },
+    {
+      "role": "Vocabulary · CPplus",
+      "claim": "Every positively conceivable sentence has a verifying center"
+    },
+    {
+      "role": "Vocabulary · q1",
+      "claim": "Center → Prop, quality when considered actual"
+    },
+    {
+      "role": "Vocabulary · q2",
+      "claim": "World → Prop, quality from the actual perspective"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every hypothesis satisfies the stipulated physical roles P and minimality T."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A demand requires P,T,I and absence of Q. A negative case survives at every stage, possibly with different witnesses. A positive one has one pictured witness throughout."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each stage retains exactly b at the actual time."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A full duplicate is minimal and matches roles and their fillers. The Russellian pattern fixes the verdict on all full duplicates while allowing a structural difference in verdict with changed fillers."
+    },
+    {
+      "role": "Premise",
+      "claim": "Mary* knows her own sample and leaves others open. Actual Q holds. At relevant centers q2 implies q1."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require CP− for the unpictured alternative or CP+ when all cases are pictured."
+    },
+    {
+      "role": "Test",
+      "claim": "The diagonal verdicts cover both other-quality labels."
+    },
+    {
+      "role": "Test",
+      "claim": "Negative with CP− or pictured with CP+ yields the qualified disjunction."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Ordinary and intrinsic models give the disjunction. A shifted verdict defeats it even with appropriate centers."
+    },
+    {
+      "role": "Test",
+      "claim": "A fact representing the primary verdict yields a modal alternative distinct from q2."
+    }
+  ]
+}

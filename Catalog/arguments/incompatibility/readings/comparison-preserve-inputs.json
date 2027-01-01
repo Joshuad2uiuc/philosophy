@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de25-7003-a48b-7244e71d6fd2",
+  "title": "Comparison · Preserve inputs",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "ch. 5, p. 128 and Appendix 1, pp. 141–142, n. 12 and §1.2",
+      "role": "Introduces conjunction and tests consequence against auxiliary sets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-00241ebf6b8a",
+      "locator": "§1.3",
+      "role": "Questions automatic monotonicity for material reasons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "locator": "ch. 2, pp. 73–75",
+      "role": "Contrasts changing command keys with stable color inferences.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the incompatibility test license what follows on the stated information, including a material reason that further information can defeat?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means the current premises suffice to support the conclusion. No withholds that inference. Keep the archived fruit clashes strict. For the program use the successive additions in Hlobil and Brandom's example, through disconnection of power, with no battery. Test the reason as it stands at each stage. Later stages are genuine possible additions. Unmentioned changes have not been established."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Allow extensions preserving the reported events."
+    },
+    {
+      "role": "Test · fruit",
+      "claim": "The fruit is a red blackberry. It is unripe."
+    },
+    {
+      "role": "Answer · fruit",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · bare",
+      "claim": "No fruit premises. It is a blackberry."
+    },
+    {
+      "role": "Answer · bare",
+      "claim": "no"
+    },
+    {
+      "role": "Test · color",
+      "claim": "A monochromatic swatch is crimson. Green excludes both crimson and red. Keep this exclusion fixed and assume no further challenges to red. It is red."
+    },
+    {
+      "role": "Answer · color",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · key",
+      "claim": "I press the designated key. No change is reported. The program starts."
+    },
+    {
+      "role": "Answer · key",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rewrite",
+      "claim": "Also, Dan changed the code to require another key. The program starts."
+    },
+    {
+      "role": "Answer · rewrite",
+      "claim": "no"
+    },
+    {
+      "role": "Test · stopped",
+      "claim": "As in rewrite. The program does not start."
+    },
+    {
+      "role": "Answer · stopped",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · restore",
+      "claim": "Ulf has subsequently restored the original code. The earlier facts remain. The program starts."
+    },
+    {
+      "role": "Answer · restore",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unplug",
+      "claim": "All preceding program facts. The computer is also unplugged and has no backup. The program starts."
+    },
+    {
+      "role": "Answer · unplug",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dead",
+      "claim": "As in unplug. The program does not start."
+    },
+    {
+      "role": "Answer · dead",
+      "claim": "yes"
+    }
+  ]
+}

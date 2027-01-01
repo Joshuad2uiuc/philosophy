@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de99-750c-ad16-73587d75fd21",
+  "title": "Revision · Mental inventory",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6451d24287",
+      "locator": "I.1 §§154–155 and 187–188, pp. 24 and 38",
+      "role": "Questions the attribution of personhood without material qualities.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bf839bfc2f",
+      "locator": "VI before §30, VII §§34–35 and guide to I, pp. 29–30",
+      "role": "Specifies the aggregates available in an immaterial realm.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The relevant constituents must be jointly attributable to a single case to ground a name on them."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The five roles of the embodied monk are required for designation in every plane of existence."
+    },
+    {
+      "role": "Change",
+      "claim": "Use only mental roles in a formless record"
+    },
+    {
+      "role": "Test · immaterial",
+      "claim": "A record in the immaterial plane attests all four mental aggregates together in a single episode. There is no material form. These records license a conventional designation of one being."
+    },
+    {
+      "role": "Answer · immaterial",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · fragments",
+      "claim": "In that plane four mental roles are documented, but only across two distinct streams. No single record supports attributing all four documented constituents to the same stream. These particular constituents jointly ground one such designation."
+    },
+    {
+      "role": "Answer · fragments",
+      "claim": "yes"
+    }
+  ]
+}

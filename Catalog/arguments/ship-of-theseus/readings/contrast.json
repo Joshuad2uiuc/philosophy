@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df15-768b-b5c1-6f10388d4ff6",
+  "title": "How far continuity can go",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242d4ef31fb9",
+      "locator": "23.1",
+      "role": "Records the dispute about gradual replacement before the second ship enters.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the ship rebuilt from the old planks is the original, how many repairs can the working ship survive?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "With three replacements, exempt the middle one. Switch labels there and give the rebuilt ship the starting label. Requiring all three steps would give the two final ships the same label."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A rule using two available identity labels can separate distinct simultaneous ships, give identical layouts the same identity and preserve identity at all required steps if and only if at least one replacement is exempt."
+    }
+  ]
+}

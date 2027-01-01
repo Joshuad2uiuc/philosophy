@@ -1,0 +1,107 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7f-763d-9f3b-e0577b5d4614",
+  "title": "Comparison · Persistent affirmative support",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.3–4, 1005b19–22 and 1006a28–1006b34",
+      "role": "Fixes the respect of predication and argues from the definition of human to exclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c5332db7c7",
+      "locator": "Chs. 6–7, 17a25–37 and 17b16–37, including Socrates",
+      "role": "Distinguishes singular and quantified oppositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240510d382a6",
+      "locator": "§§4–5",
+      "role": "Distinguishes identifying a subject from committing to an essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245d58425f51",
+      "locator": "pp. 369–370",
+      "role": "Questions whether lexical meaning suffices throughout the argument.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A true essential predication excludes its negation in the same case."
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means the inference must hold on the selected reading at every stated case, with the predicate matching its definition and affirmative support persistent across reflexive alternatives. Test the work of this step alone. Vary whether a genuine essence or only a stable description was granted."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Keep the defining features at every accessible case."
+    },
+    {
+      "role": "Test · keep",
+      "claim": "An affirmation of human applies here and an alternative is accessible. Its defining description is affirmed at that alternative."
+    },
+    {
+      "role": "Answer · keep",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · human",
+      "claim": "Human is a genuine essential predication, affirmed of Callias here. Negative support for human is excluded for Callias here."
+    },
+    {
+      "role": "Answer · human",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pale",
+      "claim": "The predicate pale of Callias is affirmed and stable across the chosen alternatives. It is accidental. This particular argument from essential nature rules out supported denial of pale here."
+    },
+    {
+      "role": "Answer · pale",
+      "claim": "no"
+    },
+    {
+      "role": "Test · same",
+      "claim": "A singular proposition applies human as an essential predicate to Callias at this time. The aligned affirmative and negative singulars cannot both have support."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "no"
+    },
+    {
+      "role": "Test · other",
+      "claim": "The first subject is Callias, the second a different individual. There is no accessibility restriction connecting the subjects. The affirmation of human of the first excludes its denial of the second."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    },
+    {
+      "role": "Test · gap",
+      "claim": "Consider the aligned essential singulars without a requirement of an answer. Exactly one has support."
+    },
+    {
+      "role": "Answer · gap",
+      "claim": "no"
+    },
+    {
+      "role": "Test · total",
+      "claim": "Consider the aligned essential singulars. At least one has support. Exactly one has support."
+    },
+    {
+      "role": "Answer · total",
+      "claim": "no"
+    }
+  ]
+}

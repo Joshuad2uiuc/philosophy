@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfe9-710d-af98-030a5b3acd50",
+  "title": "Complete recovery should break the strict chain at zero weight and preserve it at weight one.",
+  "reading": "01a2cf62-dfe9-710d-af98-0306af671cf2",
+  "declaration": "Philosophy.Arguments.RingOfGyges.Exchange.examples"
+}

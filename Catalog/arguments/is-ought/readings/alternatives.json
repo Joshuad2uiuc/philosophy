@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7b-7369-9e11-535db86c1136",
+  "title": "When an agent cannot do something, which changes in the moral standard preserve the absence of a duty, and which still permit disagreement about prohibition?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.1.1.26–27 (SBN 468–470), 3.1.2.3–4, 3.2.5.10–13, 3.3.1.15–21",
+      "role": "Demands an account of normative transitions and considers sentiment and promising.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b5616fa018",
+      "locator": "§4, theorem 2, p. 614 and §5.5, p. 627. Manuscript §1.1, DM2 and DM7",
+      "role": "Tests variation across moral standards and exceptions involving inability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b0814d437c",
+      "locator": "pp. 42–44, (1)–(2c), (2*), p. 43 n. 1",
+      "role": "Separates denial of a duty from prohibition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a88a35c18d5",
+      "locator": "Experiment 1, Materials and Results",
+      "role": "Challenges the assumed entailment from obligation to ability.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Nonempty ideal sets, fixed feasibility within each comparison, arbitrary shifts within each admitted family, and unrestricted action predicates. A separate result treats restrictions on the action language."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Inability rules out duty for every action exactly when every admitted standard includes a feasible world. It forces prohibition only under the stronger condition that every ideal world is feasible. Standards meeting the first condition can still disagree about forbidding an unavailable action precisely when they differ on an infeasible world."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Overlap is a proposed constraint on moral standards. Its logical effect cannot establish that an obligation lapses after a disabling event. The model has no time index."
+    }
+  ]
+}

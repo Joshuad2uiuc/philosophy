@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df02-76d5-8b45-fc0fd2011e5c",
+  "title": "Broad · Does a display of hands in the inclusive sense establish both the count and externality?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed34027cce28",
+      "locator": "§§2–3.1 and 4",
+      "role": "Questions whether ordinary talk of hands entails independence from minds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 35, 48 and 90",
+      "role": "Preserves ordinary objects through perception by another mind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite possible circumstances with fixed identities. Knowledge is truth throughout the admissible information set, which includes the actual circumstance."
+    },
+    {
+      "role": "Vocabulary · w : World",
+      "claim": "A circumstance fixing which objects are present, where they are and whether there is experience."
+    },
+    {
+      "role": "Vocabulary · x : Bool × Bool",
+      "claim": "A tracked object with a class marker and a position in an ordinary display."
+    },
+    {
+      "role": "Vocabulary · gestures s w : Prop",
+      "claim": "One present hand at each location under reading s."
+    },
+    {
+      "role": "Vocabulary · external s w : Prop",
+      "claim": "Two distinct objects now present, each capable of existing in some case without any experience."
+    },
+    {
+      "role": "Meaning",
+      "claim": "All four tracked objects count as hands. A quiet alternative with hands contains only tokens marked true."
+    },
+    {
+      "role": "Premise",
+      "claim": "A separate specimen capable of existing without experience is available."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the proof at ordinary, the audience admits ordinary, dependent and crowded cases."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The dependent display has broad hands at both locations and no independent pair."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same token is seen in the dependent case and remains present when missed. Neither case gives experience-free existence."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "On the three live cases the ordinary broad premise is known and distinct from the count. It neither entails externality nor gives knowledge of it."
+    }
+  ]
+}

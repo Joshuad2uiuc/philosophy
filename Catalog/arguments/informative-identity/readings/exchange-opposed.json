@@ -1,0 +1,80 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2e-76cc-ac79-9b4cd0068a32",
+  "title": "Opposed · When can the reported assents coexist in some assignment?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 25–27, Aristotle note",
+      "role": "One spelling can express different senses.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f790868d2849",
+      "locator": "Disquotation principle (DP), examples (1)–(3), §§3.1–3.2",
+      "role": "Tests restrictions on disquotation across uses of one name.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed7f099fed9",
+      "locator": "Paderewski example as discussed in examples (1)–(3) of Tarnowski and Głowacki",
+      "role": "Contrasts beliefs about the musician and the politician.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f790868d2849"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over assignments. Persons have a musical bit and one free bit."
+    },
+    {
+      "role": "Vocabulary · U",
+      "claim": "name occurrences"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "recognized links between occurrences"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "positive assents"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "negative assents"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "assignment of persons to occurrences"
+    },
+    {
+      "role": "Meaning",
+      "claim": "f agrees along L and assigns musical people on A and nonmusical people on D."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A path is a chain of links in either direction, including the empty path."
+    },
+    {
+      "role": "Premise",
+      "claim": "An occurrence may have links supplied by the interpretation."
+    },
+    {
+      "role": "Test",
+      "claim": "Consistency can be decided by paths."
+    }
+  ]
+}

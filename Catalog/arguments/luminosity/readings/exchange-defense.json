@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def4-7046-aaf7-822f81e5f108",
+  "title": "Defense · Must cold continue after every knowledge case even when the next action changes?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Infer the margin by transfer from confidence safety at a selected comparison."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "F(i) is cold in a comparison case associated with actual time i"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "confidence at actual i"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "confidence in the comparison case for i"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "R(i,a) says a decision in the comparison case uses the claim of cold"
+    },
+    {
+      "role": "Meaning",
+      "claim": "For each i < n, F(i) is evaluated in a chosen nearby case compared with i."
+    },
+    {
+      "role": "Premise",
+      "claim": "K(i) and s(i) ≤ u(i)+1 together imply F(i)."
+    },
+    {
+      "role": "Premise",
+      "claim": "The selected case satisfies s(i) ≤ u(i)+1 and F(i) → C(i+1) for every i < n."
+    },
+    {
+      "role": "Test",
+      "claim": "This route assumes confidence safety directly and only needs transfer of truth from the selected case to the next stage."
+    },
+    {
+      "role": "Test",
+      "claim": "Access and knowledge both hold through 49. Every knowledge case has a comparison use. At 50 cold remains and neither form of access holds."
+    }
+  ]
+}

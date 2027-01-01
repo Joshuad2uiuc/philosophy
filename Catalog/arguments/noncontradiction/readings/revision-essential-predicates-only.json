@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de80-70cb-ba4a-bdc294502891",
+  "title": "Revision · Essential predicates only",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c17309fa29",
+      "locator": "Ch. 10, 12a26–12b5 and 13a",
+      "role": "Requires a suitable subject and stage of life for blindness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Given an answer to an affirmative and negative pair, test when exclusion suffices to secure exactly one supported alternative."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the identification of the privative term blind with the simple denial of sight. Keep possession of sight contingent."
+    },
+    {
+      "role": "Change",
+      "claim": "Count blindness as denial of contingent sight under restricted exclusion."
+    },
+    {
+      "role": "Test · due",
+      "claim": "A creature is now at the stage when sight is natural. The sight question has an answer, affirmative or negative or both on a permissive reading. Require exactly one of having sight and being blind."
+    },
+    {
+      "role": "Answer · due",
+      "claim": "no"
+    },
+    {
+      "role": "Test · early",
+      "claim": "The same kind of creature is at the stage before sight is naturally present. The ordinary question about having sight still receives an answer. Require exactly one of having sight and being blind."
+    },
+    {
+      "role": "Answer · early",
+      "claim": "no"
+    }
+  ]
+}

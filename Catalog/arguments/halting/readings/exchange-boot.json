@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee4-71fc-a092-58192b506084",
+  "title": "Boot · Can an honest register tester answer all productivity questions for this family?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§2, p. 233",
+      "role": "Defines continuing production of figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical definition of a family of partial outputs from finite register runs."
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "register command"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "natural input"
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "H(c,x) means the command has a finite execution on x"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "output specification indexed by (c,x)"
+    },
+    {
+      "role": "Meaning",
+      "claim": "B(c,x) provides true at each position if H(c,x) and otherwise provides nothing."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every decisive register response correctly classifies productivity of the queried B(c,x)."
+    },
+    {
+      "role": "Test",
+      "claim": "Productivity is equivalent to a finite run on the queried pair by definition of the direct recipe."
+    },
+    {
+      "role": "Test",
+      "claim": "Such a tester would decide halting by the original theorem. This is a separate argument."
+    }
+  ]
+}

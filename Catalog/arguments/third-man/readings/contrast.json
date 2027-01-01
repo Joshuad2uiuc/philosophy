@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de75-71c2-a538-b957e6fa2855",
+  "title": "Having a nature and exemplifying it",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f7adb50d23",
+      "locator": "§§1–2 and 4, manuscript pp. 3–8, 12–13",
+      "role": "Distinguishes possessing a nature from exemplifying a property.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the Form of Largeness belong in the same group as the things whose size it explains?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The hill and tower each participate in Largeness. They alone qualify for the survey, so it always returns the same Form. The model uses just one kind of participation."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "At least two things exemplify largeness. Every plurality of such things shares a Form. There is just one Form and it does not participate in itself. It has largeness by nature without exemplifying it."
+    }
+  ]
+}

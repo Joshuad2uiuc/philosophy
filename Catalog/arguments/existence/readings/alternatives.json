@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde6-724b-8059-5b6125df2c08",
+  "title": "When does a recurring profile have an actual bearer here?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3ced4f9c94",
+      "locator": "p. 93, fig. 1, A2, D1–D3, T2 and A5, also observation 7",
+      "role": "Presents Scott’s formulation of essence and necessary exemplification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four possible individuals, a fixed binary feature and all everywhere-nonempty actuality assignments for the equivalence."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Actual recurrence guarantees a local match for every admissible assignment exactly at reflexive points in the test space. The bearer can vary."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Profile recurrence alone leaves actuality free. Scott’s full account of properties remains open."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "01a2cf53-4b71-72ca-bed0-a25a24a92503",
+  "kind": "reading",
+  "title": "Adding information can defeat either kind of reason",
+  "sources": [
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 110–111, 115–119, especially examples (1)–(10), base T and the five formulas on p. 118",
+      "role": "Weakening and Mixed-Cut, with counterexamples in a specified material base"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, p. 111 and ch. 5, p. 212",
+      "role": "Argument from Containment and Mixed-Cut to Weakening and the treatment of the completely empty candidate"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Local premise",
+      "claim": "In T a sequent of atoms holds if the two sides overlap or it is one of the five additional pairs listed on p. 118."
+    },
+    {
+      "role": "Interpretation",
+      "claim": "Each material judgment in this example is stipulated. The examples illustrate the shape of the relation without settling the truth of the judgments."
+    },
+    {
+      "role": "Comparison",
+      "claim": "Weakening would preserve every licensed sequent under arbitrary additions. Mixed-Cut would allow a conclusion from one sequent to supply a premise of another while combining their remaining contexts."
+    },
+    {
+      "role": "Additional assumption",
+      "claim": "To derive Weakening from Containment and Mixed-Cut we require that the sequent empty on both sides is bad. The proof needs a formula to cut on. A separate base tests the converse."
+    }
+  ]
+}

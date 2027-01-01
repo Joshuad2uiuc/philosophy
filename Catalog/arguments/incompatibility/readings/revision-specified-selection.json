@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de26-758a-8c6b-760075b3d5fb",
+  "title": "Revision · Specified selection",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244943da128d",
+      "locator": "p. 105",
+      "role": "An accidental regularity about pocket coins can support a limited counterfactual.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Test the conclusion against every relevant variation by inclusion of its incompatible challenges."
+    },
+    {
+      "role": "Retraction",
+      "claim": "One fixed range of additions serves every question at a given starting situation."
+    },
+    {
+      "role": "Change",
+      "claim": "Require an available draw and include all draws permitted by this question."
+    },
+    {
+      "role": "Test · draw",
+      "claim": "Only copper coins are in the pocket. Vary which existing coin is chosen, leaving the stock alone. The chosen coin must be copper."
+    },
+    {
+      "role": "Answer · draw",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · add",
+      "claim": "Same starting pocket. This time one may add a silver coin before choosing any coin in the pocket. The chosen coin must be copper."
+    },
+    {
+      "role": "Answer · add",
+      "claim": "no"
+    }
+  ]
+}

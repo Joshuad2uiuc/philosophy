@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de56-70fe-bc2b-9eb3d2abdca0",
+  "title": "What matters can branch",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§§I–II, pp. 10, 12, compare pp. 4–6, 20–21",
+      "role": "Wiggins’s operation allows branching continuity to preserve what matters.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If either half of a divided brain would preserve what matters in survival, does transplanting both preserve it for both recipients?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The left and right branches both receive concern, and the resulting survival relation cannot be interpreted as personal identity."
+    }
+  ]
+}

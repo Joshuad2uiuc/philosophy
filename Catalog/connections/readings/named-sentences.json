@@ -1,0 +1,68 @@
+{
+  "kind": "reading",
+  "id": "01a2cf6b-efb0-772a-8299-31efd8b5872b",
+  "title": "Interpreting a graph of named sentences in the two-component semantics",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "pp. 700, 708, sentences (9)–(10)",
+      "role": "Strong Kleene evaluation permits an undefined Liar and indirect self-reference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "pp. 223–224, discussion of the liar and truth attribution",
+      "role": "Reasoning from the identification of the truth values of a sentence and its truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "§§III–V, pp. 222–227, especially the truth tables and the counterexample to modus ponens.",
+      "role": "LP truth tables and the failure of material detachment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-902d-77e7-b093-afa8b41b8f9e",
+      "locator": "§1, pp. 1224–1226, Definitions 1 and 2 and Observation 3",
+      "role": "Formal reconstruction of four values and truth preservation between two formulas.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8feb-7006-835c-54adbcd81933",
+      "locator": "p. 156, as cited in Shramko, p. 1224, reference [11]",
+      "role": "Precedent for assigning subsets of the classical truth values.",
+      "access": "indirect",
+      "via": "01a2cf52-902d-77e7-b093-afa8b41b8f9e"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Translation",
+      "claim": "Use disjoint atoms for facts and for names. Fix factual assignments and require equality of both components at each defining equation. Classical decidability in Lean turns propositions into bits."
+    },
+    {
+      "role": "Local premise",
+      "claim": "The selected liar node names its own negation. The graph, rather than the propositional syntax alone, supplies this condition."
+    },
+    {
+      "role": "Contrast",
+      "claim": "Allow every fixed point, exclude gaps, or exclude gluts. Test whether two designated material implications can stand in for equality."
+    },
+    {
+      "role": "Scope",
+      "claim": "The correspondence concerns assignments satisfying the graph constraints. The unrestricted propositional language need not satisfy them."
+    }
+  ]
+}

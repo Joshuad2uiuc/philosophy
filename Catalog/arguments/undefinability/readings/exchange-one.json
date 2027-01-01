@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded5-7605-a484-8d7e66c06daf",
+  "title": "One · Identify a true sentence missed by a test admitting only truths.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§12, p. 354 and notes 17–18, pp. 372–373",
+      "role": "Connects definability of proof with the argument about truth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77c586648f4",
+      "locator": "Satz VI, pp. 187–189",
+      "role": "Distinguishes the uses of consistency and ω-consistency.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cfdcb3e690",
+      "locator": "§4.1",
+      "role": "Distinguishes internal provability from external truth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Keep the computed self-reference but require only one implication for accepted sentences."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "language level with unary predicate indices below n"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "interpretation of predicate indices as sets of natural numbers"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "closed sentence at level n"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "unary formula at level n"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "V(q) is truth of q in r"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "P(q) is truth of p on the numeral coding q"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "fixed point of the negation of p"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "set of accepted formulas"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Read P(q) as an exact test for membership in T."
+    },
+    {
+      "role": "Premise",
+      "claim": "p is a legal unary formula at n."
+    },
+    {
+      "role": "Premise",
+      "claim": "T(q) → V(q) for all closed q at that level."
+    },
+    {
+      "role": "Test",
+      "claim": "Completeness for truth would make the predicate correct throughout its own language."
+    }
+  ]
+}

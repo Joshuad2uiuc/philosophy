@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dfcf-7139-9671-6c88b0428f5b",
+  "title": "A missing occupant could invalidate the floor comparison.",
+  "reading": "01a2cf62-dfce-74ed-9773-ab81a70d785a",
+  "declaration": "Philosophy.Arguments.Maximin.Exchange.unoccupied"
+}

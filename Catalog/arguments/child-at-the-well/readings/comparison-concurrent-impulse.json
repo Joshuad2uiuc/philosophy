@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbc-70d8-8f69-2cf1c74c5aaf",
+  "title": "Comparison · Concurrent impulse",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ca873289bf",
+      "locator": "pp. 43–45, especially n. 23, and pp. 101–102",
+      "role": "Distinguishes a reflexive startle from apprehending danger to the child and wanting to help.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ed9e0592a3",
+      "locator": "draft pp. 8–10 and discussion of 2A6 and 6A10",
+      "role": "Interprets the development of an initial desire to save.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d15b79fb333",
+      "locator": "Discussion following the child at the well",
+      "role": "The feeling can be described without a completed rescue.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, beginning of benevolence, and 4A17, rescue by hand and aid to the realm",
+      "role": "Tests emergency action and the means appropriate to each task.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the first response manifest a compassionate beginning, and what does that license about intervention?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means a compassionate beginning is present on this occasion given the full specified response. Require apprehended danger, child-directed distress and a protective inclination issuing from that concern. No withholds the indicated inference. Distinguish doing from being required to act."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Add a protective urge present with distress."
+    },
+    {
+      "role": "Test · startle",
+      "claim": "A bang startles the passerby before any awareness of the child. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · startle",
+      "claim": "no"
+    },
+    {
+      "role": "Test · care",
+      "claim": "Recognizing danger causes immediate distress for the child and hence an impulse to protect. The child is saved. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · care",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · blocked",
+      "claim": "Same response. A barrier makes rescue impossible. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · blocked",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pity",
+      "claim": "Immediate distress for the endangered child, with no protective impulse. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · pity",
+      "claim": "no"
+    },
+    {
+      "role": "Test · rule",
+      "claim": "The same directed distress does not move the witness. An independent duty alone prompts rescue. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · rule",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · audience",
+      "claim": "An observer wants only praise and rescues. No distress for the child. Credit a compassionate beginning here."
+    },
+    {
+      "role": "Answer · audience",
+      "claim": "no"
+    },
+    {
+      "role": "Test · drowning",
+      "claim": "A relative with this full concern can save his drowning sister-in-law only by hand. Ordinary ritual limits contact. He is called upon to use his hand."
+    },
+    {
+      "role": "Answer · drowning",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · deed",
+      "claim": "Same case as drowning, but execution is unreported. He in fact uses his hand."
+    },
+    {
+      "role": "Answer · deed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · realm",
+      "claim": "A similarly concerned adviser faces political disorder described as drowning. He must assist by the same literal hand contact."
+    },
+    {
+      "role": "Answer · realm",
+      "claim": "no"
+    }
+  ]
+}

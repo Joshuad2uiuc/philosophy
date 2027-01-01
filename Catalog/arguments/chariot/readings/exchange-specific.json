@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de95-7279-a369-a40ec6236111",
+  "title": "Specific · All retaining assignments carry d from x to y iff x=y or a path keeps d throughout.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.1.1, Mil 25–28",
+      "role": "Grounds conventional designation in the parts and raises the question of deeds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.1, successive watches of the lamp",
+      "role": "Tests continuity through change.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b4f3f0edce",
+      "locator": "3.2.6, field and village fires",
+      "role": "Traces responsibility through causal succession.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d497546b27c",
+      "locator": "§2, pp. 94–95",
+      "role": "Uses fire and fuel to explain dependence without eliminating the person.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ddd7db5e29",
+      "locator": "Discussion at nn. 80–81",
+      "role": "Explores causal links within one series.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed45089a5541",
+      "locator": "p. 157",
+      "role": "Distinguishes consequences from punishment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational reasoning with induction on finite nonempty paths."
+    },
+    {
+      "role": "Vocabulary · via",
+      "claim": "D → X → X → Prop, succession indexed by a deed"
+    },
+    {
+      "role": "Vocabulary · stream",
+      "claim": "X → X → Prop, some deed supplies a link"
+    },
+    {
+      "role": "Vocabulary · burden",
+      "claim": "D → X → Prop, a deed remains consequential here"
+    },
+    {
+      "role": "Vocabulary · retains",
+      "claim": "a burden passes along each corresponding link"
+    },
+    {
+      "role": "Vocabulary · Chain",
+      "claim": "nonempty transitive closure"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Matching paths retain a fixed deed index."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare all locally retaining assignments with d initially at x."
+    },
+    {
+      "role": "Test",
+      "claim": "Induction suffices and a one-step chain recovers the premise."
+    },
+    {
+      "role": "Test",
+      "claim": "The matching endpoint is precisely the one reached along that deed."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The starting-only assignment stops despite the path."
+    },
+    {
+      "role": "Test",
+      "claim": "Equal stages or a matching path exhaust what every such rule must preserve."
+    },
+    {
+      "role": "Test",
+      "claim": "The assignment is forced there alone."
+    }
+  ]
+}

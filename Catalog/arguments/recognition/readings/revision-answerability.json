@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0c-7388-b4f5-7be2e887eb22",
+  "title": "Revision · Answerability",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9407d104095f",
+      "locator": "§§72–75, 78–79 and Remarks",
+      "role": "Tests the force of an undertaking before performance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep voluntary acknowledgment by a respected partner and the partner's standing to hold one to the particular undertaking."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the local coincidence of acknowledgment with performance. Separate the practical authority to demand reasons from contractual rights."
+    },
+    {
+      "role": "Change",
+      "claim": "Require authority over the payment promise."
+    },
+    {
+      "role": "Test · sale",
+      "claim": "Free peers. The buyer undertakes payment. The seller acknowledges this and can call for reasons. Both outwardly stipulate the sale of the specified goods at that price. Neither has performed. The buyer is already bound by the contract."
+    },
+    {
+      "role": "Answer · sale",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · promise",
+      "claim": "Same free peers, payment promise, acknowledgment, authority to demand an account and absence of performance. The seller acknowledges the personal promise but leaves the sale open. There is no joint stipulation. The buyer is already bound by the contract."
+    },
+    {
+      "role": "Answer · promise",
+      "claim": "yes"
+    }
+  ]
+}

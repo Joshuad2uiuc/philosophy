@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de2d-75c9-a1f9-98fc12460ec7",
+  "title": "Can every one-name report miss an informative identity?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ba7bcf9e40",
+      "locator": "pp. 32, 37–38",
+      "role": "The illumination example and indirect discourse motivate sensitivity to presentation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bcc3a1bad4",
+      "locator": "§5, p. 412, conditions (i)–(iii)",
+      "role": "Distinguishes assent under one guise from the absence of any assent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Universal acceptance over assignments and explicit two-name controls using one separating quality."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Unary tests recover possible referents but lose their pairing. One conditional with a fixed name can expose the difference, while the direct report remains true through another guise. Which name is fixed matters."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The examples stipulate both the predicate and which guises count in direct reports."
+    }
+  ]
+}

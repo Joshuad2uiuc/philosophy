@@ -1,0 +1,50 @@
+{
+  "kind": "reading",
+  "id": "01a2cf6b-efb1-764e-ae2d-2e71e91cc29e",
+  "title": "Positive support as the satisfaction relation in Foundation",
+  "sources": [
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "locator": "§§III–V, pp. 222–227, especially the truth tables and the counterexample to modus ponens.",
+      "role": "LP truth tables and the failure of material detachment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8f88-74be-86a2-b6bd384c12c5",
+      "locator": "§1, pp. 153–155",
+      "role": "Relational semantics and distinction between the material conditional and entailment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-902d-77e7-b093-afa8b41b8f9e",
+      "locator": "§1, pp. 1224–1226, Definitions 1 and 2 and Observation 3",
+      "role": "Formal reconstruction of four values and truth preservation between two formulas.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-8feb-7006-835c-54adbcd81933",
+      "locator": "p. 156, as cited in Shramko, p. 1224, reference [11]",
+      "role": "Precedent for assigning subsets of the classical truth values.",
+      "access": "indirect",
+      "via": "01a2cf52-902d-77e7-b093-afa8b41b8f9e"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Translation",
+      "claim": "Use admissible assignments as points. Test the positive component. Do not add classical truth conditions for negation."
+    },
+    {
+      "role": "Shared commitment",
+      "claim": "In FDE, add excluded middle for every atom to the shared premises. Leave all local premises unchanged."
+    },
+    {
+      "role": "Test",
+      "claim": "Transfer a supported inference between the LP model restriction and this FDE context. Verify that replacing the local premises preserves the correspondence."
+    },
+    {
+      "role": "Scope",
+      "claim": "The construction uses the constant-free language with negation, conjunction and disjunction."
+    }
+  ]
+}

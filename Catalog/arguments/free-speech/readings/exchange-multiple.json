@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfdb-7558-a7d9-912debc47ad5",
+  "title": "Multiple · When can a listener supply some adequate reply?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed42cf66117c",
+      "locator": "§§1–2, especially pp. 157–158",
+      "role": "Public discussion can enable knowledge without guaranteeing success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cd5e8d5f48",
+      "locator": "PDF pp. 119–120, indexed text only",
+      "role": "Distinguishes a lay listener’s testimonial warrant from an expert’s grounds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical choice over sets of acceptable answers."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "possible situation"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "record as a function of situation"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "nonempty set of replies"
+    },
+    {
+      "role": "Vocabulary · ok",
+      "claim": "predicate on situations and replies"
+    },
+    {
+      "role": "Meaning",
+      "claim": "One function from records to replies must give an acceptable reply in every situation."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep the doctrine true. In the three-reply example, exactly one reply fails per situation."
+    },
+    {
+      "role": "Test",
+      "claim": "A common reply per realized record is necessary and sufficient."
+    },
+    {
+      "role": "Test",
+      "claim": "Pairwise compatibility is necessary."
+    },
+    {
+      "role": "Test",
+      "claim": "With Boolean replies each compatible pair suffices collectively."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All pairs overlap and the true verdict survives. Each reply fails in one case."
+    },
+    {
+      "role": "Test",
+      "claim": "The critic or a faithful rehearsal supplies the required distinction among the three voices."
+    },
+    {
+      "role": "Test",
+      "claim": "The critic alone and an accurate substitute each suffice. The teacher alone and faulty rehearsal with the teacher fail."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Even all voices together leave b and c unresolved but supply a sound defense."
+    }
+  ]
+}

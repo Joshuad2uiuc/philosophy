@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df89-76ff-b44b-c36f14f7699a",
+  "title": "Preference · Each happy life is unbeaten.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.5, 1095b31–1096a2, I.7, 1097b22–1098a20, I.13, 1102b13–1103a10",
+      "role": "The lyre player and swallow illustrate excellent rational activity over a complete life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c311171f15",
+      "locator": "I.8, 1099a31–1099b8, and I.10, 1100b22–1101a21",
+      "role": "External goods and reversals of fortune can affect opportunities to act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2440145c9b38",
+      "locator": "§2 on 1099a31–b6 and 1153b17–19, §10, Three Lives Compared",
+      "role": "Interprets external goods as removing obstacles and ranks contemplative, mixed and political lives.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee13dde912f",
+      "locator": "letter 85, §§19–22 and 30–34",
+      "role": "The preference argument and the pilot defend virtue’s sufficiency against adverse fortune.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d293dc9e14",
+      "locator": "VII.127–128",
+      "role": "Records ancient disagreement over whether virtue suffices for happiness.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Relational consequence over arbitrary lives."
+    },
+    {
+      "role": "Vocabulary · S,H : Life → Prop",
+      "claim": "Feasible and happy lives"
+    },
+    {
+      "role": "Vocabulary · W,p : Life → Life → Prop",
+      "claim": "Strict improvement and desire to exchange"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Best x iff S x and no y in S satisfies W y x."
+    },
+    {
+      "role": "Premise",
+      "claim": "Happy lives are feasible."
+    },
+    {
+      "role": "Premise",
+      "claim": "For happy x and feasible y, W y x → p y x and ¬p y x."
+    },
+    {
+      "role": "Test",
+      "claim": "Every feasible happy life is unbeaten given both preference rules."
+    },
+    {
+      "role": "Test",
+      "claim": "A preference relation satisfying the rules exists iff all happy lives are best under the feasibility premise."
+    }
+  ]
+}

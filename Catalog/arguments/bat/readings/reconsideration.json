@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df52-70cf-89aa-f2d0e8697a52",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fa20157747",
+      "locator": "§I, pp. 128–130, and §III, p. 132",
+      "role": "Fred’s colors and Jackson’s reply to Nagel test transfer of first-person grasp.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Acquaintance with the same quality and a secure match allow attribution of the quality to another."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Identification of a quality settles every relevant first-person claim about the episode."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Apply the older rule to the quality. To retain Fred as the first-person subject too, every live center must be Fred."
+    },
+    {
+      "role": "Effect",
+      "claim": "The researcher can know which quality Fred sees. Her own judgment of seeing it cannot preserve Fred as its first-person subject."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Only a faithful first-person claim with the fixed referent is at issue. The case cannot choose between skills and retained access."
+    }
+  ]
+}

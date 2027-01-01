@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de27-7734-bf8e-5837879393f6",
+  "title": "The Liar remains undefined",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "pp. 700, 708, sentences (9)–(10)",
+      "role": "Strong Kleene evaluation permits an undefined Liar and indirect self-reference.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a sentence denying its own truth have both truth values or neither, and what would let us prove an arbitrary claim?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "In a dialogue with a Liar and a sentence affirming its own truth, the Liar can take both signs or neither. Giving the Liar positive support alone fails."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some solution gives this name the proposed value if and only if the value gives it both signs or neither."
+    }
+  ]
+}

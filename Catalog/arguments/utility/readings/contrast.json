@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfab-771f-8bd2-f5514868e33c",
+  "title": "More weight for gains at low levels",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cbb1574eb7",
+      "locator": "pp. 81–83, 101 and §§IX–X, pp. 104–106",
+      "role": "An equal benefit may count more at a lower absolute level of welfare.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If every person’s happiness counts, must one unit of happiness have the same social value whoever receives it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The two distributions score six and five respectively. Giving one of two units to a neighbor with none raises their combined score from three to four."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every individual gain raises the score. One unit each for three people beats four units for one and zero for two, despite the smaller total. Transfers between neighbors can change the score, and the ranking can differ from the ranking by totals even at a fixed population size."
+    }
+  ]
+}

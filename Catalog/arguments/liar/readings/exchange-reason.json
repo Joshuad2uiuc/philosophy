@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de29-76b3-b5e9-6387e712b1c6",
+  "title": "Reason · Can one withhold acceptance of each disjunct while accepting their disjunction?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§5.5 Fact 3, §§7.3–7.4 and 8.3, pp. 80, 97–98, 112–113",
+      "role": "Tests material detachment and rational rejectability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bf268ccd3a",
+      "locator": "pp. 4–5",
+      "role": "Challenges moving from denial to assertion of a negation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparisons of LP support at the two valuations."
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "list of assumptions"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "formula with named truth atoms"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "target formula"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "relation between assumption lists and disjuncts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "m(A,B) is ¬A ∨ B"
+    },
+    {
+      "role": "Vocabulary · yes",
+      "claim": "positive LP support, compatible with negative support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Accept when supported in both cases. A rejection certificate excludes support in every live case."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use a name that repeats itself, with both signs in one case and positive support alone in the other."
+    },
+    {
+      "role": "Test",
+      "claim": "A self-affirming name can carry either chosen value."
+    },
+    {
+      "role": "Test",
+      "claim": "The two disjuncts are supported in different cases. Lack of agreement is too weak to rule either out."
+    },
+    {
+      "role": "Test",
+      "claim": "For arbitrary support sets of the second disjunct, uniform elimination is equivalent to absence of first-disjunct support on live cases."
+    }
+  ]
+}

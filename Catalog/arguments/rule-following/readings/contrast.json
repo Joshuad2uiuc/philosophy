@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df08-73ff-bcd5-c0bb86422f3b",
+  "title": "A fixed counting rule",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What fixes the answer to a new sum if past examples leave several rules open?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Ordinary addition satisfies both equations. Quus agrees with addition below 57 in both inputs but gives 5 for 57 and 0, breaking the first equation."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The equations x ⊕ 0 = x and x ⊕ (y + 1) = (x ⊕ y) + 1 hold for every x and y if and only if ⊕ is ordinary addition."
+    }
+  ]
+}

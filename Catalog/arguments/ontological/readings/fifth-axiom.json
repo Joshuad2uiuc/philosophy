@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-5700-73ac-b656-16649d09e08f",
+  "kind": "reading",
+  "title": "How much does positivity of necessary existence already buy?",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§4, pp. 13–16",
+      "role": "Challenge to the independent justification of A5",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Relative to the other clauses, when does A5 already have the force of T3?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Keep Scott’s A1 through A4. Treat the assertion that NE is positive as the variable commitment."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "The admitted range contains G, NE and complements. First use a symmetric frame with a fixed population. Then allow directed edges and varying populations."
+    },
+    {
+      "role": "Limit",
+      "claim": "The equivalence is relative to a background. It does not by itself show that an argument for A5 would beg the question."
+    }
+  ]
+}

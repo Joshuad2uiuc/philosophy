@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5d-76db-9a6d-f75c96e9c178",
+  "title": "Does the last hour of prolonged involuntary support count as a fresh modest rescue?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "Opening, pp. 48–49",
+      "role": "The hospital director demands continued support for life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24168a23b5ef",
+      "locator": "p. 241",
+      "role": "Incremental sacrifice supplies a rival way to measure burdens.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Whole hours, a one-hour threshold, no backup, no commitment, no extra harmful act."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Counting only future burden requires the final hour. Counting the hours already endured permits withdrawal. Neither approach gives the violinist a claim to that hour."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The cumulative rule assumes every earlier hour exhausts part of a fixed allowance. Moral fatigue and changed circumstances are unmodelled."
+    }
+  ]
+}

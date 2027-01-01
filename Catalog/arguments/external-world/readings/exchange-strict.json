@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df02-76d5-8b45-fc1375068e6b",
+  "title": "Strict · Can a stricter meaning secure the entailment while leaving the known premise intact?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed34027cce28",
+      "locator": "§§2–3.1 and 4",
+      "role": "Questions whether ordinary talk of hands entails independence from minds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 35, 48 and 90",
+      "role": "Preserves ordinary objects through perception by another mind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite possible circumstances with fixed identities. Knowledge is truth throughout the admissible information set, which includes the actual circumstance."
+    },
+    {
+      "role": "Vocabulary · w : World",
+      "claim": "A circumstance fixing which objects are present, where they are and whether there is experience."
+    },
+    {
+      "role": "Vocabulary · x : Bool × Bool",
+      "claim": "A tracked object with a class marker and a position in an ordinary display."
+    },
+    {
+      "role": "Vocabulary · gestures s w : Prop",
+      "claim": "One present hand at each location under reading s."
+    },
+    {
+      "role": "Vocabulary · external s w : Prop",
+      "claim": "Two distinct objects now present, each capable of existing in some case without any experience."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Only tokens marked true count as hands. Their independence is established by the dark alternative."
+    },
+    {
+      "role": "Premise",
+      "claim": "The same world alternatives are available for semantic entailment."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require knowledge of the strictly interpreted display for the positive proof."
+    },
+    {
+      "role": "Test",
+      "claim": "Exactly tokens marked true can exist with no experience."
+    },
+    {
+      "role": "Test",
+      "claim": "The dark alternative supplies the silence premises for Reconstruction.moore. The differently positioned pair supplies distinctness."
+    }
+  ]
+}

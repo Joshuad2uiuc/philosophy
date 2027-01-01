@@ -1,0 +1,131 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa0-7604-8ecd-d1bd5358e665",
+  "title": "Comparison · Strict permission",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231–234, especially pp. 233–234",
+      "role": "Idle spectators, anticipated gifts and the unmet need after partial cooperation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243c6b9c005e",
+      "locator": "pp. 4–8 and n. 3, pp. 16–18 and n. 14",
+      "role": "Reports Murphy’s ceiling, tests it on a rescue and questions a common personal multiplier.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7867e4acea0",
+      "locator": "p. 280, quoted on Arneson pp. 4–5",
+      "role": "Full compliance limits required sacrifice when others fall short.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-243c6b9c005e"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee571851d47",
+      "locator": "pp. 250–251, especially the rich uncle",
+      "role": "Tests permission at equality and its extension to doing harm.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1783a39541",
+      "locator": "p. 137",
+      "role": "Transmits Scheffler’s formula for permissible personal advantage.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-246661d99c0e",
+      "locator": "p. 378 as reproduced by Mulgan",
+      "role": "Supports the permissive reading at equality.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f1783a39541"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the agent have to forgo the personal advantage to prevent this loss to others?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Treat each as a choice between two acts. Use a common upper multiplier of 3 on personal sacrifices as a proposed boundary of comparable importance. Permit retaining the benefit at weighted equality. In testing Kagan’s objection retain a prohibition on intentionally killing another for personal gain. Values are invented welfare units."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Personal saving multiplied by three must exceed others’ loss to permit the inferior option."
+    },
+    {
+      "role": "Test · pond",
+      "claim": "Save a nearby child at cost 1 with benefit 10. The rescuer alone must meet this cost even under full compliance. Require the rescue."
+    },
+    {
+      "role": "Answer · pond",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · idle",
+      "claim": "Idle bystanders leave the same rescue available. Its cost exceeds the agent’s share under full cooperation. Require the rescue."
+    },
+    {
+      "role": "Answer · idle",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · sixth",
+      "claim": "The assigned £5 has been given. A sixth pound has the same cost 1 and benefit 10 in present circumstances. Require the extra payment."
+    },
+    {
+      "role": "Answer · sixth",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · done",
+      "claim": "After £5 the need is met. The extra pound costs 1 and has benefit zero. Require the extra payment."
+    },
+    {
+      "role": "Answer · done",
+      "claim": "no"
+    },
+    {
+      "role": "Test · close",
+      "claim": "An additional payment beyond the assigned share would cost 3 and bring benefit 4. Require the payment."
+    },
+    {
+      "role": "Answer · close",
+      "claim": "no"
+    },
+    {
+      "role": "Test · tied",
+      "claim": "Giving beyond the share costs 2 and brings benefit 6. Require the payment."
+    },
+    {
+      "role": "Answer · tied",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ship",
+      "claim": "Arneson’s remaining rescue after ten lives are saved. With sacrifice 1090 cents secure 990 further lives, scored here at 10 units each. Require the extra rescue."
+    },
+    {
+      "role": "Answer · ship",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · allow",
+      "claim": "A stranger’s rescue would cost 4 and confer benefit 10. The agent may alternatively retain these resources for personal projects. Require the rescue."
+    },
+    {
+      "role": "Answer · allow",
+      "claim": "no"
+    },
+    {
+      "role": "Test · impose",
+      "claim": "Killing an uncle for an inheritance would confer 4 on the agent and impose a loss of 10 on the uncle. Require the agent to forgo this gain and refrain from killing."
+    },
+    {
+      "role": "Answer · impose",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc7-7069-97da-290d2b9f3c59",
+  "title": "Limited · Does revised agreement hold for this family?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b81df2b200",
+      "locator": "pp. 282–285 and 288–289, Vb, V′ and V′c",
+      "role": "Exempts extensions from their own membership comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edf726b223f",
+      "locator": "Seminar 2b, pp. 8–9",
+      "role": "Reports Quine’s 1955 objection that the revision permits at most one object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order quantification over concept indices and objects, both natural numbers."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "natural number naming both an object and the indicated extension"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "F₀ empty, F₁ universal, Fₙ₊₂ singles out n+1"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "m(x,n) iff x≠n and Fₙ(x)"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Concept n has extension n."
+    },
+    {
+      "role": "Test",
+      "claim": "All permitted pairs pass."
+    },
+    {
+      "role": "Test",
+      "claim": "Index 1 works with its own extension excluded."
+    },
+    {
+      "role": "Test",
+      "claim": "Successor gives a test no index supplies."
+    }
+  ]
+}

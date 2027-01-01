@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de66-7785-9f72-44124a722c68",
+  "title": "A duplicate of dispositions alone",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2238bd7340",
+      "locator": "pp. 5–7, especially the first reply on pp. 5–6 and n. 15",
+      "role": "Challenges whether a dispositional duplicate counts as a full duplicate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Would a world without experience that matches all the roles described by physics also match the properties that fill those roles?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The alternative world matches its own underlying properties automatically. Compared with the actual world, its properties differ in the second model, so it fails the full duplication test. The model leaves the relation between these properties and experience unexplained."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "In the second model each surviving pictured claim holds somewhere when that world is treated as actual, including the claim of a duplicate without experience. Actual experience is present. In either world, experience as a counterfactual alternative implies experience when that world is treated as actual. Full physical duplicates preserve actual experience. A match in roles alone can lack experience. The two models agree on every world evaluated as actual."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb8-7205-99a2-c4c93a178f68",
+  "title": "Revision · Shifted product by outcome",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c3db34a348",
+      "locator": "pp. 339–340 and 361",
+      "role": "Applies priority to individual prospects before uncertainty resolves.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d67e11f31e",
+      "locator": "Appendix A.2, example 7 and n. 18",
+      "role": "Contrasts ex ante choice with the foreseeable judgment after a coin toss.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Give greater marginal concern to a lower individual level. Ask for strict improvement without selecting an exact rate of trade."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The identities of the lower and higher recipients and their welfare were certain. Now the assignment can depend on a fair coin."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply the fixed priority ranking in both possible outcomes."
+    },
+    {
+      "role": "Test · fixed",
+      "claim": "Each of two equally likely histories starts with A at 2 and B at 4. In the proposed policy each person gets 3 for certain. Assess the change as a strict improvement in the distribution of individual prospects."
+    },
+    {
+      "role": "Answer · fixed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rotate",
+      "claim": "One history starts with A at 2 and B at 4, the other with A at 4 and B at 2. The proposed policy again gives each 3 for certain. Assess the change as a strict improvement in the distribution of individual prospects."
+    },
+    {
+      "role": "Answer · rotate",
+      "claim": "yes"
+    }
+  ]
+}

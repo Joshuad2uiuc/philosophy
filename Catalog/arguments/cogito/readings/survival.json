@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-810f-721a-8758-1387cc9effbd",
+  "kind": "reading",
+  "title": "Thinking throughout a mind’s existence",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 4 June 1648, §§1–3, p. 207",
+      "role": "Possibility of cessation and the requirement that an existing mind think",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Fifth Replies on Meditation II, reply 4, p. 92",
+      "role": "Continued thinking despite later forgetting",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does continuing thought as an essence of mind entail that I survive?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Compare the one-way thinker law with the additional condition that this mind thinks whenever it exists, and finally with an independent survival premise."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use two dates and an owned present performance. Hold the subject fixed when comparing existence and thinking at the later date."
+    },
+    {
+      "role": "Limit",
+      "claim": "Two sampled dates cannot establish uninterrupted existence. The converse law applies to the selected mind alone."
+    }
+  ]
+}

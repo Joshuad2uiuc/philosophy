@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd82-71ee-a715-84e8dd3f4479",
+  "title": "Accidental truth",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "pp. 121–123, (a), Case I (d)–(e) and Case II (f)–(i)",
+      "role": "Provides the two deductions yielding accidentally true beliefs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which possibilities must Smith rule out before a justified true conclusion counts as knowledge?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The beliefs ‘The job winner has ten coins’ and ‘Jones owns a Ford or Brown is in Barcelona’ both count as knowledge when the test considers the actual world and all normal worlds matching the observations. Neither counts as knowledge when the test considers every world matching the observations."
+    }
+  ]
+}

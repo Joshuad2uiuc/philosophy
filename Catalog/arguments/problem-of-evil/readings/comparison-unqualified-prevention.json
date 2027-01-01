@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6e-735b-aadf-a74d3b5c1e6b",
+  "title": "Comparison · Unqualified prevention",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8fc4a808d0",
+      "locator": "pp. 335–337, premise (2), clauses (i)–(iii), nn. 1–2",
+      "role": "Qualifies prevention by comparable harms and lost greater goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ab59adb51f",
+      "locator": "pp. 133–135, (9a), (1′)–(7′)",
+      "role": "Revises the connection between finite prevention and occurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a73e050776",
+      "locator": "The Problem of Evil, (f₃)–(f₄), pp. 120–121 in the consulted text. Rowe n. 2 cites p. 167.",
+      "role": "Motivates requiring a strictly better substitute for a good.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A good, knowledgeable agent must prevent the target harm when prevention has no qualifying cost."
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means all defensible feasible plans avoid A. No means at least one admissible plan contains A. An empty set of defensible plans invalidates the test for that reading. Every case offers A of severity 5 and one alternative. Unspecified goods are absent. When different goods are shown, each plan offers its own package only. In the network cases A is the sole target within Martin's named finite scope, the agent can carry out both plans and prevention succeeds."
+    },
+    {
+      "role": "Assumption",
+      "claim": "A good plan prevents every individually avoidable evil."
+    },
+    {
+      "role": "Test · clear",
+      "claim": "A alone or no harm. The agent prevents A."
+    },
+    {
+      "role": "Answer · clear",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · worse",
+      "claim": "A alone or B alone of severity 6. The agent prevents A."
+    },
+    {
+      "role": "Answer · worse",
+      "claim": "invalid"
+    },
+    {
+      "role": "Test · milder",
+      "claim": "A alone or B alone of severity 3. The agent prevents A."
+    },
+    {
+      "role": "Answer · milder",
+      "claim": "invalid"
+    },
+    {
+      "role": "Test · loss",
+      "claim": "A with good of rank 8 or no harm and no good. The agent prevents A."
+    },
+    {
+      "role": "Answer · loss",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · compound",
+      "claim": "A with a package of rank 8 or no harm with a distinct better package of rank 9. The agent prevents A."
+    },
+    {
+      "role": "Answer · compound",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · equal",
+      "claim": "A with a good of rank 8 or no harm with a different good of rank 8. The agent prevents A."
+    },
+    {
+      "role": "Answer · equal",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · scope",
+      "claim": "Martin's restricted target A with good 8, or no harm and no good. The agent prevents every finite target."
+    },
+    {
+      "role": "Answer · scope",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · repaired",
+      "claim": "Martin's restricted target A with package 8, or no harm with better package 9. The agent prevents every finite target."
+    },
+    {
+      "role": "Answer · repaired",
+      "claim": "yes"
+    }
+  ]
+}

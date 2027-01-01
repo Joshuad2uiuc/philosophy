@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd99-7406-9cbb-000055b7c39e",
+  "title": "Rank · Any owner of a one-way guarantee is a strict dictator. Two owners must coincide.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e1f3700039",
+      "locator": "§1.4.1, definitions 2.1–2.6, examples 3.4–3.5, theorems 3.2 and 3.6, pp. 3–7, 10",
+      "role": "Uses both comparison directions and permits deference when a voter ties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d697f89183a",
+      "locator": "Part III §§2–5, pp. 336–339, conditions 2–3, n. 16 and definition 5. Part IV, pp. 340–342",
+      "role": "Distinguishes strict preference from indifference under dictatorship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41acba7f9a8d",
+      "locator": "pp. 153–154, definition 3, U, P, L*, theorem II and n. 3",
+      "role": "Tests limited individual rights against Pareto choice.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed37fd6da8c9",
+      "locator": "§3.3.2",
+      "role": "Motivates testing transitivity of strict preference alone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical relational consequence over all weak orders on at least three alternatives and finitely many voters."
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "profile to complete transitive social order"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "voter"
+    },
+    {
+      "role": "Vocabulary · x,y",
+      "claim": "distinct alternatives"
+    },
+    {
+      "role": "Vocabulary · Own",
+      "claim": "unconditional strict authority on the ordered pair"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A dictator owns every ordered pair of distinct options."
+    },
+    {
+      "role": "Premise",
+      "claim": "All unanimous strict preferences prevail."
+    },
+    {
+      "role": "Premise",
+      "claim": "Full agreement on both individual pair comparisons preserves the corresponding social edge."
+    },
+    {
+      "role": "Premise",
+      "claim": "A voter owns one ordered pair. The historical reconstruction derives unanimity using positive association, menu independence and nonimposition."
+    },
+    {
+      "role": "Test",
+      "claim": "An opposed profile rules out every other possible dictator."
+    },
+    {
+      "role": "Test",
+      "claim": "Positive association, menu independence and nonimposition compel the two owners to coincide."
+    },
+    {
+      "role": "Test",
+      "claim": "Each nonempty list of the three alternatives has a weakly greatest element."
+    }
+  ]
+}

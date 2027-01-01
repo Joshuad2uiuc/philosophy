@@ -1,0 +1,112 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda4-72d2-8a50-3ef5b007ba14",
+  "title": "Comparison · Preserved knowledge",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cb5d748ba0",
+      "locator": "pp. 4–5, fig. 1, §§3–4, pp. 7–8 and theorem 1, pp. 16–17",
+      "role": "Compares Church and Fitch and tests ignorance after public announcement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ffe0fb1a86",
+      "locator": "p. 139, theorem 5 reproduced on pp. 4–5",
+      "role": "Distinguishes an unknown truth from the witness to unknowability.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5e-773c-a451-44cb5d748ba0"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79346c97910",
+      "locator": "Manuscript §§2–3, pp. 2–4 and n. 9",
+      "role": "Tests possible joint knowledge as a weaker replacement for extraction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do these assumptions exclude every history accessible from here in which the specified proposition is known?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Unless varied, p is true and nobody ever knows it in the initial history. The report conjoins p with q, where q denies knowledge of p by anyone at any time in the very history of assessment. Knowledge is factive except where varied. Apply only the stated extraction rules, whenever the report is known at a candidate history. A yes establishes impossibility for the stated proposition. No means that the assumptions admit a candidate. Do not assume transitivity."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Follow either extraction to a further point if its knowledge carries there. Apply factivity at that point."
+    },
+    {
+      "role": "Test · direct",
+      "claim": "Knowing the report entails knowing both parts there. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · direct",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · first",
+      "claim": "Only p can be extracted at the very same history. Knowledge of the whole remains factive. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · first",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · separate",
+      "claim": "Knowing the report would enable knowledge of p in one history and of q in another. Neither persists. No further relation is required. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · separate",
+      "claim": "no"
+    },
+    {
+      "role": "Test · joint",
+      "claim": "Knowing the report would permit knowledge of both parts together in some further history. There may be no direct access to it from the original history. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · joint",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · noTruth",
+      "claim": "As in joint, except that knowing q at the extraction history need not imply q there. Knowledge of the original report remains factive. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · noTruth",
+      "claim": "no"
+    },
+    {
+      "role": "Test · others",
+      "claim": "The report now says p and that a specified other observer never knows p. Both parts are directly known by its knower. Exclude knowledge of this modified report."
+    },
+    {
+      "role": "Answer · others",
+      "claim": "no"
+    },
+    {
+      "role": "Test · combine",
+      "claim": "Separate extractions are permitted. There is a further history to which knowledge of each part carries from its respective extraction history. Joint knowledge need not hold at the original candidate. Exclude knowledge of the report."
+    },
+    {
+      "role": "Answer · combine",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · fact",
+      "claim": "Direct extraction holds for the report. A person could discover p without acquiring the report. Exclude knowledge of p itself."
+    },
+    {
+      "role": "Answer · fact",
+      "claim": "no"
+    },
+    {
+      "role": "Test · witness",
+      "claim": "The initial ignorance claim is true. Direct extraction from the report holds. Infer the existence of a true proposition whose knowledge is impossible from here."
+    },
+    {
+      "role": "Answer · witness",
+      "claim": "yes"
+    }
+  ]
+}

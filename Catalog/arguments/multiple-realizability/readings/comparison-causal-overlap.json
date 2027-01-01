@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df58-75cf-b31f-7ae03bcc561b",
+  "title": "Comparison · Causal overlap",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77e74b0a56a",
+      "locator": "manuscript pp. 23–27",
+      "role": "Differences affecting performance may remain variations within one kind.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1947430762",
+      "locator": "pp. 108–109",
+      "role": "Laws for separate disjuncts need not supply a law for their disjunction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78240ebf1fc",
+      "locator": "pp. 131–134",
+      "role": "Shared causal powers offer a competing test for a genuine property.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does this common psychological type defeat the demand for a single physical type across species?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means every admissible physical candidate fails somewhere in the stipulated possibilities. No leaves the demand live, without proving identity. Two pains A,B and two quiet states C,D exhaust the test. Letters indicate the membership of a class. Unless stated otherwise each state has its own physical label. Grant independent physical classifications and, for a union of labels, a nonempty profile of common physical powers possessed jointly just by its members. The listed powers exhaust those available to support a union."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An additional union must coincide with possession of a nonempty set of common powers."
+    },
+    {
+      "role": "Test · common",
+      "claim": "One label covers AB and neither quiet state. No further comparison of powers. Pain defeats the universal type demand."
+    },
+    {
+      "role": "Answer · common",
+      "claim": "no"
+    },
+    {
+      "role": "Test · variation",
+      "claim": "Four fine labels differ. An independent physical classification also recognizes AB as one mechanism with varying parameters. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · variation",
+      "claim": "no"
+    },
+    {
+      "role": "Test · list",
+      "claim": "The two different realizers have powers A and B separately. Their only connection here is that they realize pain. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · list",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · leak",
+      "claim": "One common power ABC, also borne by a quiet state. No other shared powers. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · leak",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · joint",
+      "claim": "Powers ABC and ABD. No independent kind assigned to AB. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · joint",
+      "claim": "no"
+    },
+    {
+      "role": "Test · singlePower",
+      "claim": "Power AB. No independent kind assigned to AB. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · singlePower",
+      "claim": "no"
+    },
+    {
+      "role": "Test · mixed",
+      "claim": "Physical labels AC, B and D. No common powers. Pain defeats the demand."
+    },
+    {
+      "role": "Answer · mixed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · law",
+      "claim": "Each individual label has its own regular effects. No shared physical power or recognized broad kind connects the pains. Pain rules out the kind bridge required for Fodor's strict reduction in this inventory."
+    },
+    {
+      "role": "Answer · law",
+      "claim": "yes"
+    }
+  ]
+}

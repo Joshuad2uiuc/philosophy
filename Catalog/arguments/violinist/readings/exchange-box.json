@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de5e-7293-9f3b-cf8ccbccb373",
+  "title": "Box · Find minimum shares under title and generosity.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "Opening, pp. 48–49",
+      "role": "The hospital director demands continued support for life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8abe1e1c1a",
+      "locator": "Rights and Duties, land example",
+      "role": "A legal claim correlates with a duty owed to the claimant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78031f29784",
+      "locator": "§2, third-party beneficiaries and lottery example",
+      "role": "A strong interest in performance may fall short of a claim.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal lower bounds over natural numbers."
+    },
+    {
+      "role": "Vocabulary · k,n : Nat",
+      "claim": "Half the box and the number given"
+    },
+    {
+      "role": "Vocabulary · b : Bool",
+      "claim": "Gift held jointly"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Division requires n ≤ 2k and b → k ≤ n. Generosity adds n > 0."
+    },
+    {
+      "role": "Premise",
+      "claim": "k > 0."
+    },
+    {
+      "role": "Test",
+      "claim": "The sole owner owes zero by title. Generosity demands one. Both standards have witnesses."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "When k > 1, even generosity distinguishes the half-share from some share."
+    }
+  ]
+}

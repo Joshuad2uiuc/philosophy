@@ -1,0 +1,99 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddba-7632-8a63-4cf385e57b80",
+  "title": "Moore · Can Moore establish two hands by knowing where he indicates them while lacking an exhibit settling waking?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation I, AT VII 18–20, pp. 1–2 and Meditation VI, AT VII 89–90",
+      "role": "Opposes fireside certainty to dreaming and tests coherence with waking life.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94047465c3e0",
+      "locator": "pp. 166–167, 169–170",
+      "role": "Distinguishes knowing one is awake from exhibiting proof.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b9fe82f630",
+      "locator": "p. 7 n. 20",
+      "role": "Considers external warrant without introspective reassurance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical higher-order logic on worlds with all alternatives relevant. Knowledge requires assent, actual truth and truth at every world matching the chosen observation."
+    },
+    {
+      "role": "Vocabulary · obs : W → E",
+      "claim": "The observer’s total signs"
+    },
+    {
+      "role": "Vocabulary · showing : C → E → V",
+      "claim": "Each allowed exhibit maps signs to an audience report"
+    },
+    {
+      "role": "Vocabulary · dream,p : W → Prop",
+      "claim": "Sleep and the target claim, such as being by a fire"
+    },
+    {
+      "role": "Vocabulary · place,two : Stage → Prop",
+      "claim": "Two hands at the indicated places, and two hands somewhere"
+    },
+    {
+      "role": "Vocabulary · complete",
+      "claim": "An exhibit determines the whole observation at the actual stage."
+    },
+    {
+      "role": "Meaning",
+      "claim": "CanShow p holds when some single exhibit leaves p true at every world with the same report."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Two worlds are silent about their difference when every allowed report agrees."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The proof test requires knowledge of place, entailment from place to two, and a world satisfying two without place."
+    },
+    {
+      "role": "Premise",
+      "claim": "The speaker assents throughout. Seven stages encode the display, its alternatives, and three dreams."
+    },
+    {
+      "role": "Test",
+      "claim": "The local proof derives knowledge that two hands exist using a unique position function and the separate occupied sides."
+    },
+    {
+      "role": "Test",
+      "claim": "Each single exhibit fails but the speaker knows both positions and the weaker conclusion."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The combined pair excludes all sleepers while an awake alternative varies on the unused sign."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Even full disclosure then leaves waking unsettled although the place claim is demonstrable."
+    },
+    {
+      "role": "Test",
+      "claim": "The private match removes knowledge of position while knowledge of the pair survives."
+    },
+    {
+      "role": "Test",
+      "claim": "The dream now falsifies the existence of two hands."
+    },
+    {
+      "role": "Test",
+      "claim": "An idealized audience signal reads occupancy directly. It cannot be reconstructed from the speaker’s ambiguous signs."
+    },
+    {
+      "role": "Test",
+      "claim": "Inspection alone fails to settle waking. A different awake possibility can preserve wakefulness but falsify placement."
+    }
+  ]
+}

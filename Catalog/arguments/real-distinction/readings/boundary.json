@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedb-732c-9f4d-1f255e24e151",
+  "title": "Can the two opposed ideas disclose one substance with a single principal attribute?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f797e8b591db",
+      "locator": "pp. 34–35, §3 pp. 46–49 and §7 pp. 61–62, steps 4–11",
+      "role": "Reconstructs the appeal to principal attributes and tests a shared underlying property.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243599ba5301",
+      "locator": "AT VII 221–225",
+      "role": "Distinguishes conceiving a complete thing from exhaustive knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24217ae2f32d",
+      "locator": "Remarks on Meditation VI, AT VII 335–342",
+      "role": "Asks whether separation from the familiar body rules out subtler matter.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2439859fd721",
+      "locator": "AT VII 444",
+      "role": "Addresses modal dependence and the sufficiency of separation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two signed ideas, one common basis or separate bases, and a check on when removing individual bodies implies removing them all."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, if thought and extension can both depend on a third basis. Both ideas may even include it. Making extension essential to the body restores the distinction. A third basis for thought alone remains compatible with separate existence."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The comparison test needs grounds for detecting a shared principal attribute. The counterexample challenges the justification of the essence premise and does not refute the theorem that assumes it."
+    }
+  ]
+}

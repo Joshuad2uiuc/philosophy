@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb5-77a4-b860-11942fb41f85",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e133239339",
+      "locator": "§5, AA VII 135, lines 3–25",
+      "role": "Illustrates indirect awareness of parts in seeing a distant person.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d281ba0d30",
+      "locator": "p. 13",
+      "role": "Examines the difficulty of interpreting awareness of indistinct parts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A rational subject must be able to combine what is required for the given cognition. Allow indirect uptake of components."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Every contribution to this synthesis must be a justificatory reason or a judgment."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep finite synthesis. Permit indirect access to required constituents of the evidence even when the parts play no separate role as reasons."
+    },
+    {
+      "role": "Effect",
+      "claim": "Only the perceptual case requires this detail. A missing intermediate representation defeats the indirect route."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Necessary composition and indirect ownership are stipulated. No separate attention to a detail follows."
+    }
+  ]
+}

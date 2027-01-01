@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfba-70eb-975b-54ba581515ea",
+  "title": "When do repeated reports of silence rule out startle as an explanation of alarm?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7ca873289bf",
+      "locator": "pp. 43–45, especially n. 23, and pp. 101–102",
+      "role": "Distinguishes a reflexive startle from apprehending danger to the child and wanting to help.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a4c9137cb7",
+      "locator": "2A6, extract p. 1, second passage under On Human Nature",
+      "role": "Sudden perception and directed concern motivate a test of rival explanations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The same motives operate across encounters. A response is triggered whenever any listed active motive applies."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With at most one mistaken occasion, two different occasions force a caring explanation within the model. Two copies of one observation still admit pure startle. Publicly helping can also fit praise-seeking."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An error common to all noise controls or another motive for helping would change the test."
+    }
+  ]
+}

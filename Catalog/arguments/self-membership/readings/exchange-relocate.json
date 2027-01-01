@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc6-7372-bd15-a36c5b0c5a1c",
+  "title": "Relocate · All objects equal e(∅).",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b81df2b200",
+      "locator": "pp. 282–285 and 288–289, Vb, V′ and V′c",
+      "role": "Exempts extensions from their own membership comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edf726b223f",
+      "locator": "Seminar 2b, pp. 8–9",
+      "role": "Reports Quine’s 1955 objection that the revision permits at most one object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Higher-order consequence over all unary predicates. Assess the extension law as a local hypothesis. Classical equality cases construct the code."
+    },
+    {
+      "role": "Vocabulary · U",
+      "claim": "object type"
+    },
+    {
+      "role": "Vocabulary · e",
+      "claim": "function taking each predicate on U to an object"
+    },
+    {
+      "role": "Vocabulary · raw",
+      "claim": "raw(x,y) iff some f with e(f)=y holds of x"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "x≠y and raw(x,y)"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "D(x) iff ¬m(x,x)"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "i(x) is e(U) when x=e(∅), otherwise e({x})"
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "H(y) iff for some x, i(x)=y and ¬m(y,x)"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use m. H also has an extension."
+    },
+    {
+      "role": "Premise",
+      "claim": "e(f)=e(g) iff the predicates agree away from e(f) and e(g)."
+    },
+    {
+      "role": "Test",
+      "claim": "Given a second object, i is injective with no fixed point."
+    },
+    {
+      "role": "Test",
+      "claim": "The code identifies a, so membership reverses itself."
+    },
+    {
+      "role": "Test",
+      "claim": "The total law supplies H."
+    }
+  ]
+}

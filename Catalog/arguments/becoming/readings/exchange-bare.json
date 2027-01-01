@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfef-7055-ac63-f5042035a9e7",
+  "title": "Bare · Can the contents forcing both signs determine proper passage?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628, especially A599/B627",
+      "role": "The hundred thalers distinguish conceptual content from possession in a particular fortune.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning about signed endorsement keeps both signs available."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "distinct roles B and N, being and nothing"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "map from X to contents"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "predicate of endorsement on X"
+    },
+    {
+      "role": "Meaning",
+      "claim": "v has no positive entries at either role. Substitution requires equal content to preserve t."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Passage changes roles. Reading direction means distinguishing (B,N) from (N,B)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Grant two roles."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test endorsements giving at least one sign and respecting v."
+    },
+    {
+      "role": "Test",
+      "claim": "The forced endorsements also leave movement unproved. A static relation fails the movement test."
+    }
+  ]
+}

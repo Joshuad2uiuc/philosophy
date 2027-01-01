@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf5-70f0-b3c3-4b9963dc9632",
+  "title": "Objects · Two objects seen by one subject imply two acts by that subject.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.5–7, 9–11, 22–23",
+      "role": "Moves from two goings to two goers and questions the basis of the mover’s designation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "III.1–6",
+      "role": "Applies traversal to vision and distinguishes sight from the seer.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "III.3–6, pp. 92–94",
+      "role": "Explains doubling and considers sight as an instrument.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed49455b5f43",
+      "locator": "pp. 409–413",
+      "role": "Questions an explanatory reading of the argument about a bearer.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over episode relations. Equality counts distinct tokens within one occasion."
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "A → E → Prop, actor performs episode"
+    },
+    {
+      "role": "Vocabulary · Count",
+      "claim": "predicate of R requiring distinct actors on two distinct acts in every attended route with at least two episodes"
+    },
+    {
+      "role": "Vocabulary · Unique",
+      "claim": "predicate of R requiring at most one actor per episode"
+    },
+    {
+      "role": "Vocabulary · apart",
+      "claim": "predicate of R, actor a and label L. Some performed act e leaves L true on the other acts by a."
+    },
+    {
+      "role": "Vocabulary · active",
+      "claim": "label requiring a nonempty set"
+    },
+    {
+      "role": "Vocabulary · shows",
+      "claim": "E → X → Prop, an episode presents an object"
+    },
+    {
+      "role": "Vocabulary · seen",
+      "claim": "A → X → Prop, a performs an episode presenting x"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Remove one presented object while retaining the rest of the visual field."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two distinct objects are seen."
+    },
+    {
+      "role": "Test",
+      "claim": "The extra restriction allows the inference."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One act presents the whole field and supplies no residual act."
+    }
+  ]
+}

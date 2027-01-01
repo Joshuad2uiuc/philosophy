@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df14-76f8-a457-54ef98768009",
+  "title": "Revision · Separate support",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2f1632221f",
+      "locator": "pp. 383–384, 388–391, figure 8, and §6, pp. 399–400 n. 20",
+      "role": "Compares dependence among forecasts and asks whether they defeat their own newspaper source.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Retain initially supported claims unless a genuine conflict defeats them."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The lottery description cannot itself be challenged."
+    },
+    {
+      "role": "Change",
+      "claim": "Check only the requested report against possible outcomes."
+    },
+    {
+      "role": "Test · paper",
+      "claim": "The newspaper supports a fair draw with one winner. The only route to no winner joins every loss forecast derived from that same report. The background allows cancellation. Retain the reported draw."
+    },
+    {
+      "role": "Answer · paper",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · cancel",
+      "claim": "The newspaper and dependent forecasts remain. An independent equally credible bulletin reports cancellation and no draw. Neither source has a priority. Retain the reported draw."
+    },
+    {
+      "role": "Answer · cancel",
+      "claim": "yes"
+    }
+  ]
+}

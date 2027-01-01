@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de86-70e1-bf0d-7003aaed72be",
+  "title": "Comparison · Time of assessment",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d338e7a3c88",
+      "locator": "pp. 331–332",
+      "role": "Relates truth to histories through utterance and assessment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243bb8f2bdb3",
+      "locator": "§§2–3, especially nn. 32–35",
+      "role": "Defends determinate truth without necessity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does an opposed pair have a true member at this assessment, and can its truth establish antecedent necessity?"
+    },
+    {
+      "role": "Standard",
+      "claim": "For an open event use assessment at the stated date on all continuations still live through that point. Yes licenses the exact inference. No withholds it. Necessity at utterance always concerns its original continuations."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Test the earlier content on all histories passing through both dates."
+    },
+    {
+      "role": "Test · pair",
+      "claim": "At utterance both outcomes are possible. Necessarily there will be battle or no battle."
+    },
+    {
+      "role": "Answer · pair",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · side",
+      "claim": "Same case. One specified outcome is already necessary."
+    },
+    {
+      "role": "Answer · side",
+      "claim": "no"
+    },
+    {
+      "role": "Test · then",
+      "claim": "Both outcomes possible. Assess at the utterance date. One of the opposed individual assertions has a positive true verdict."
+    },
+    {
+      "role": "Answer · then",
+      "claim": "no"
+    },
+    {
+      "role": "Test · settled",
+      "claim": "All live continuations give battle at utterance. The positive assertion is then true."
+    },
+    {
+      "role": "Answer · settled",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · later",
+      "claim": "Open at utterance, battle has now occurred. The original assertion of battle is true assessed now."
+    },
+    {
+      "role": "Answer · later",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · other",
+      "claim": "Open at utterance, the day has now passed without battle. The original assertion of battle is true assessed now."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "Open at utterance. Later both event outcomes remain live despite new information. One of the opposed predictions already has a true verdict at this later point."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "no"
+    },
+    {
+      "role": "Test · back",
+      "claim": "Open at utterance, battle has now occurred. The battle prediction was true as assessed at utterance."
+    },
+    {
+      "role": "Answer · back",
+      "claim": "no"
+    },
+    {
+      "role": "Test · force",
+      "claim": "Open at utterance, battle has now occurred. The battle was necessary at utterance."
+    },
+    {
+      "role": "Answer · force",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9e-7087-a522-c1a543febf9a",
+  "title": "When should I commit a sixth pound before knowing whether another donor will pay?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231–234, especially pp. 233–234",
+      "role": "Idle spectators, anticipated gifts and the unmet need after partial cooperation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243c6b9c005e",
+      "locator": "pp. 4–8 and n. 3, pp. 16–18 and n. 14",
+      "role": "Reports Murphy’s ceiling, tests it on a rescue and questions a common personal multiplier.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7867e4acea0",
+      "locator": "p. 280, quoted on Arneson pp. 4–5",
+      "role": "Full compliance limits required sacrifice when others fall short.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-243c6b9c005e"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A £15 appeal with one uncertain pound, a loss of five units and a marginal payment cost of two."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "At a one-in-five risk, precaution calls for an immediate gift while the weighted cost test favors refraining if the decision is final. At three in five both fixed rules favor payment. A timely conditional pledge can match the actual need in either case."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The numbers and decision rules are stipulated. Forfeiting the reservation price removes the saving from cancellation."
+    }
+  ]
+}

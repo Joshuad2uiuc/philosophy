@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de56-70fe-bc2b-9ebdc4abb057",
+  "title": "Can adjacent stages settle which persons continue through division and reunion?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§I, pp. 4–7 and §IV, pp. 21–23",
+      "role": "Compares division, reunion and varying psychological connections.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bf53a3575c",
+      "locator": "pp. 24–25, fig. 1",
+      "role": "Overlapping continuants complicate tracking through a common stage.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three stages with explicit tracks or complete branching and reunion."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Sharing a stage can make two different histories agree on adjacent reports. In reverse order, reunion can restore one-to-one endpoints even though neither link admits identity with two distinct intermediate occupants."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The choice between two occupants and two streams of one occupant is supplied."
+    }
+  ]
+}

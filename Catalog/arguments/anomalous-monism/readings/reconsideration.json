@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df61-7164-8fc7-e61d1c0ca0e8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2aeb16ff34",
+      "locator": "pp. 166–167, Sebastian and the ball",
+      "role": "Questions causal individuation and tests coincident rotation and heating.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d857b2a300",
+      "locator": "reprint pp. 309–311",
+      "role": "Withdraws the causal criterion and distinguishes the persisting cloud from its changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Physical-law coverage supplies a physical predicate. Identification of the token requires an individuating description."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "An identifying physical description is supplied by the law itself."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A name transfers at exact coincidence within the event category. A coincident object can help if a physical description isolates the relevant event region."
+    },
+    {
+      "role": "Effect",
+      "claim": "The physical law supplies a predicate in each case. The independently identified heating suffices for the rotation. The cloud name alone leaves the event open."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The broad answer tests only predication. The finite vocabulary and exact event criterion are hypotheses of the application."
+    }
+  ]
+}

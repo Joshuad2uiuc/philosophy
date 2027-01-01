@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf54-de86-73cf-96a0-3f42981bf27e",
+  "title": "No formula of this constant-free language is valid without premises in FDE",
+  "reading": "01a2cf54-4525-7322-a1ea-1659d3bc5ea5",
+  "declaration": "Philosophy.Logic.Bilateral.not_fde_valid"
+}

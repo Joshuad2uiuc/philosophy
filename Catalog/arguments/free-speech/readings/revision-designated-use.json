@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe0-776b-bee3-b0bdd8ff25aa",
+  "title": "Revision · Designated use",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "IV, pp. 152–154 and V, pp. 186–190",
+      "role": "Advice about private risk differs from urging a breach of an existing obligation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "What the audience can learn is distinct from what the speaker does by addressing someone."
+    },
+    {
+      "role": "Retraction",
+      "claim": "An urgent solicitation in a setting of serious possible loss always urges misconduct against someone else."
+    },
+    {
+      "role": "Change",
+      "claim": "Check the actual unauthorized amount being urged"
+    },
+    {
+      "role": "Test · private",
+      "claim": "A disinterested friend urges a competent, informed adult to gamble a large sum immediately. Only the gambler risks loss, using uncommitted funds. A bystander also learns a relevant fact. The specific solicitation can lose ordinary immunity against interference on these facts."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "no"
+    },
+    {
+      "role": "Test · entrusted",
+      "claim": "The same friend knowingly urges the same immediate bet, now with money entrusted for payment to another, without permission. Immediate serious loss is again likely. The bystander learns the same fact. The specific solicitation can lose ordinary immunity against interference on these facts."
+    },
+    {
+      "role": "Answer · entrusted",
+      "claim": "yes"
+    }
+  ]
+}

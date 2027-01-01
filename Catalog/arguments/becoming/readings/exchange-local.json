@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff0-7725-a81a-430e7422fec0",
+  "title": "Local · Does selecting a reference from the passage suffice to name its direction?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bd4512e81c",
+      "locator": "§3, p. 202 and §4, pp. 203–204 including n. 15",
+      "role": "Uses identity to license substitution within a truth attribution.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a3d80dbdf3",
+      "locator": "Book I, ch. 1, §§132–134, 140–145, 147–151, 167–169 and 176–183, especially §§176–179",
+      "role": "The immediate moment distinguishes two directions of becoming. Their passage raises the question of what persists.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "A598–600/B626–628, especially A599/B627",
+      "role": "The hundred thalers distinguish conceptual content from possession in a particular fortune.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "A selection rule may refer to positions within the pair."
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "distinct roles B and N, being and nothing"
+    },
+    {
+      "role": "Vocabulary · v",
+      "claim": "map from X to contents"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "predicate of endorsement on X"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "comparison context in X"
+    },
+    {
+      "role": "Vocabulary · f",
+      "claim": "response X × X → Prop"
+    },
+    {
+      "role": "Vocabulary · o",
+      "claim": "exchange of B and N"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "selector X × X → X"
+    },
+    {
+      "role": "Meaning",
+      "claim": "On input x,y observe (f(x,c),f(y,c)) where c=u(x,y)."
+    },
+    {
+      "role": "Premise",
+      "claim": "Assume joint invariance."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test u(o(x),o(y)) = o(u(x,y)) against choosing one role for both orders."
+    },
+    {
+      "role": "Test",
+      "claim": "Choosing the first or second term commutes with exchange. Naming being in advance does not."
+    },
+    {
+      "role": "Test",
+      "claim": "The composed observations coincide if the selector moves with the terms."
+    },
+    {
+      "role": "Test",
+      "claim": "Equality of the chosen reference on the two proper passages is necessary and sufficient for distinct observations."
+    }
+  ]
+}

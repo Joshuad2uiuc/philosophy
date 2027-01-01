@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de93-753d-843b-7f8144b0dc79",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f789de33d8b0",
+      "locator": "III.843–861 and IV around lines 900–915",
+      "role": "Compares restored atoms with waking after sleep.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f13478da313",
+      "locator": "Discussion of Lucretius, nn. 103–106",
+      "role": "Reports competing readings of personal continuity after reassembly.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cd777900b9",
+      "locator": "p. 193",
+      "role": "Ties loss of identity to interrupted memory.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f13478da313"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ef3b34692d",
+      "locator": "pp. 502–503",
+      "role": "Leaves identity open while denying concern about recurrence.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2f13478da313"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Require a credible prospect of pain in the specified episode for a reason to fear that experience for oneself."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A sequence containing a later painful episode need not record the continued life of the subject now considering it."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A credible painful episode can ground personal concern here if that same prospect preserves the source of experience up to the episode."
+    },
+    {
+      "role": "Effect",
+      "claim": "The waking pain can concern the sleeper. Granting that the very same person returns after a complete break need not restore that reason for concern."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Continuity is an interpretive assumption. Numerical identity is varied independently. The argument does not settle whether personal concern morally requires a continuous process."
+    }
+  ]
+}

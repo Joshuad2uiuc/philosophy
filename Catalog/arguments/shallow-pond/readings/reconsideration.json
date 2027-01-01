@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa3-7169-85b9-da493b1ec2b6",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231, 239–240",
+      "role": "Refusing to give needs evidence that public assistance would replace the gift.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Compare the extra relief from this opportunity to the personal sacrifice."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Other relief is unaffected by whether I give."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Compare the private gain plus the change in public relief from giving with the weighted burden."
+    },
+    {
+      "role": "Effect",
+      "claim": "Ten units from the gift require action if forgone public relief is below seven. A full replacement defeats this ground."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The example assumes additive benefits, ample unmet need and credible effects. The weight and expected benefit rule each need a separate defense."
+    }
+  ]
+}

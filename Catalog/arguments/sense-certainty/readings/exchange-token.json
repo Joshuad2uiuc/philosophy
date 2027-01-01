@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de01-7647-9769-37442be7154c",
+  "title": "Token · Can a reusable rule return the original moment while a reader cannot identify it?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§95–97",
+      "role": "Revisits a nighttime inscription at noon.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§90, 105–107",
+      "role": "Indicating the present takes time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6d73fbbc6d",
+      "locator": "n. 12 and §VI",
+      "role": "Distinguishes the general character of a word from its content on an occasion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6b203259a8",
+      "locator": "§3.2, pp. 7–8",
+      "role": "Temporal indexing qualifies the claim of immediacy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical consequence over alternating integer instants."
+    },
+    {
+      "role": "Vocabulary · o",
+      "claim": "integer writing instant"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "integer consultation instant"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "rule from (o,r) to an instant"
+    },
+    {
+      "role": "Vocabulary · phase",
+      "claim": "even is night and odd is day"
+    },
+    {
+      "role": "Meaning",
+      "claim": "u(t,t) = t. Preservation means phase(u(o,r)) = phase(o)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Generality means u(f(o),f(r)) = f(u(o,r)) for every phase-preserving involution f."
+    },
+    {
+      "role": "Premise",
+      "claim": "Evaluate the convention at writing, u(o,r) = o."
+    },
+    {
+      "role": "Premise",
+      "claim": "The decoder sees r and the original phase only."
+    },
+    {
+      "role": "Test",
+      "claim": "The stored reading works but nights 0 and 2 supply identical phase profiles."
+    }
+  ]
+}

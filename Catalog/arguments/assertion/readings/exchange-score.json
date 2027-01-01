@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de10-754b-bd9a-20e7a27ee9bb",
+  "title": "Score · When does any one-score upper-bound representation exist?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§69(b), pp. 412–413 and translators’ note",
+      "role": "Distinguishes difficulty of use from physical weight.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef0e3f4d242",
+      "locator": "pp. 90–92",
+      "role": "Prior practical understanding can persist as attention narrows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f21ce8a48e",
+      "locator": "p. 3, fig. 1",
+      "role": "Mathematical precedent for the nested rows in the comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical finite counting over a list containing all jobs, arbitrary tools."
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "tools"
+    },
+    {
+      "role": "Vocabulary · J",
+      "claim": "jobs"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "T × J → Bool acceptance"
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "T → natural weight or score"
+    },
+    {
+      "role": "Vocabulary · l",
+      "claim": "J → natural cutoff"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A contrast s ≺ t occurs when one job accepts s and rejects t."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Nested means s ≺ t excludes t ≺ s."
+    },
+    {
+      "role": "Premise",
+      "claim": "Only the acceptance table and a complete list of jobs are given."
+    },
+    {
+      "role": "Test",
+      "claim": "Count rejections to assign each tool a score. Any upper-bound representation excludes reversals."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Weights 2 and 4 trade places on the ranges 1–2 and 3–5."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A grip constraint favors the heavier tool despite nested acceptance."
+    }
+  ]
+}

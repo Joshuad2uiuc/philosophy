@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df33-7799-bf29-d0fe9fa0fe0d",
+  "title": "Extent · Does avoiding a big violation and then maximizing total exact agreement always favor preserving the past?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b7bcf6d3f9",
+      "locator": "pp. 472–473",
+      "role": "Priorities for comparing alternatives permit limited violations of law.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae8c2ae0460",
+      "locator": "§§5–7",
+      "role": "Challenges the assumption that restoring later agreement requires a large miracle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Bounded orders give an explicit implementation of qualitative priorities and expose ties."
+    },
+    {
+      "role": "Vocabulary · Mark",
+      "claim": "Bool major violation and three digits 0–9 for prior mismatch, later mismatch, small violation cost"
+    },
+    {
+      "role": "Vocabulary · ahead",
+      "claim": "Mark × Mark → Prop for lexicographic preference"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare major first, sum of mismatch counts second and local cost third. Ignore approximate match."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Set cost to 200·major + 10·(prior + later) + small."
+    },
+    {
+      "role": "Premise",
+      "claim": "Take equally weighted cells for comparison. Permit perfect later match with either a major or a minor penalty."
+    },
+    {
+      "role": "Test",
+      "claim": "All pairs of marks obey the proposed order."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The local rescue loses only one cell, against three for interruption."
+    }
+  ]
+}

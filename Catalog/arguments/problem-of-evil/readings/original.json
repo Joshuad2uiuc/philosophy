@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd6a-744c-bfde-410d2f3bc6e2",
+  "title": "Prevention of each evil",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93da51c3a95a",
+      "locator": "pp. 4–6, (4)–(15), especially (7)–(14)",
+      "role": "Links the power and duty to prevent evil to its nonoccurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e8430d7ba1",
+      "locator": "pp. 200–201, 206–209",
+      "role": "Motivates the connecting principles and challenges the free will defense.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a good agent prevent each harm it can prevent, even when avoiding one makes another unavoidable?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A contradiction follows. At least one bad thing exists and no bad thing exists."
+    }
+  ]
+}

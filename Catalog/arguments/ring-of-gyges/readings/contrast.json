@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe7-7208-9158-9fd1f4070bc5",
+  "title": "From a just soul to just acts",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the ring guarantees secrecy, does caring first about the order of one’s soul rule out a profitable theft?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Both courses leave the keeper with five units of self-command. Taking the prize pays eight while declining pays zero, which settles the tie."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Taking the prize is optimal and declining it is not."
+    }
+  ]
+}

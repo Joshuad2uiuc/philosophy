@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de07-77f5-a568-210d9a8ea49e",
+  "title": "Gift · Does sacrificing enjoyment for a task establish positive care for the worker's project?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§182–185, 190–193, especially 191–192",
+      "role": "Sets reciprocal recognition against the dependence achieved in lordship.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§2.1, pp. 5–7, published §3.1",
+      "role": "Questions whether the master seeks approval beyond submission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeb7c3bd6c3",
+      "locator": "§4.2, especially pp. 14–15",
+      "role": "Distinguishes command of a worker from enjoyment of goods.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44ad848de78f",
+      "locator": "ch. 1, p. 24",
+      "role": "Reports Pippin’s alternative interpretation of freedom through social conditions for exchanging reasons.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical comparisons of natural-number scores for a single encounter."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "units of current enjoyment"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "assured future access"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "command"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "worker’s project"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "weight on future access"
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "weight on mastery"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "weight on care"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Score equals n + Lr + Mm + Cp. Strictly greater scores are preferred."
+    },
+    {
+      "role": "Premise",
+      "claim": "Grant gives (0,r,1,1), withholding (1,0,1,0). Compare r=0 with r=1."
+    },
+    {
+      "role": "Test",
+      "claim": "No return requires C>1. One unit of return requires L+C>1."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "L=2 and C=0 produce the apparent concession."
+    }
+  ]
+}

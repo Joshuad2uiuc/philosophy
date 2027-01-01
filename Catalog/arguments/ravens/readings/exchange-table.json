@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1c-7719-9aaa-498a6b69eb63",
+  "title": "Table · Does local confirmation ensure a probability gain given symmetric positions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Exact arithmetic on finite weights. Cross multiplication compares conditional probabilities on positive events."
+    },
+    {
+      "role": "Vocabulary · w : Item → Item → Nat",
+      "claim": "Weight of each ordered pair of complete descriptions."
+    },
+    {
+      "role": "Vocabulary · law x y : Prop",
+      "claim": "Neither position contains a pale raven."
+    },
+    {
+      "role": "Vocabulary · good w x, bad w x : Nat",
+      "claim": "Weights of pairs beginning with x where the law holds or fails."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The prior is total good weight over all weight. After observing x it is good w x over the weight of the row for x."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both object positions have exchangeable weights. The formal examples use full support."
+    },
+    {
+      "role": "Test",
+      "claim": "Excluding pale ravens at both positions is equivalent to the universal conditional on them."
+    },
+    {
+      "role": "Test",
+      "claim": "The good and bad weights come from those pairs satisfying and violating the law respectively."
+    },
+    {
+      "role": "Test",
+      "claim": "The joint table has the required marginals."
+    },
+    {
+      "role": "Test",
+      "claim": "Extensionally equal conditionals yield the same gain test."
+    },
+    {
+      "role": "Test",
+      "claim": "Both calculations agree with the report for every weight table."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "On discovering blackness alone, universal blackness gains support and its consequence loses it."
+    },
+    {
+      "role": "Test",
+      "claim": "For two independent draws from the same positive distribution blackness supports the raven law and the two full observations tie."
+    }
+  ]
+}

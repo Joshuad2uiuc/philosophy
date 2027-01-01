@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-56f5-7671-a8cc-55ec58b01066",
+  "kind": "reading",
+  "title": "Gödel’s essence clause under ordinary necessary implication",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e188eb6e5b",
+      "locator": "Appendix A, pp. 144–145, definition of essence",
+      "role": "Earlier formulation reconstructed through the manuscript discussion",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Fig. 1 and §4, especially §§4.2–4.5",
+      "role": "Manuscript, consistency problem and competing repairs",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e5bcb589d2",
+      "locator": "§§4.1–4.3, Figs. 1 and 5",
+      "role": "Precedent for the empty essence argument and the comparison with Scott",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What follows when the bearer need never have the candidate essence?"
+    },
+    {
+      "role": "Reading",
+      "claim": "An essence necessarily implies every property the individual actually has. The empty property meets this implication test."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use global exclusion of opposite positives, transfer under necessary implication, and positivity of necessary exemplification of every such essence. A world suffices for the contradiction."
+    },
+    {
+      "role": "Limit",
+      "claim": "The reconstructed route to T3 uses stronger assumptions in an inconsistent theory. Only this reading of implication and essence is refuted."
+    }
+  ]
+}

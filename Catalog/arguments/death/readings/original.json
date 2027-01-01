@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de88-77cb-a1e9-8e2c7a1d65f0",
+  "title": "Harm requires sensation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93eaee9f0e0c",
+      "locator": "§§124–126, also §§129–130 on pleasure",
+      "role": "Connects value to sensation and challenges fear of being dead.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can dying earlier make a person worse off if there is no time when that person feels worse?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For every life, the policy says that being dead does not matter to the subject of that life."
+    }
+  ]
+}

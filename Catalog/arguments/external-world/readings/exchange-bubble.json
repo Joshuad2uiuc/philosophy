@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df04-75db-b637-4964ca908296",
+  "title": "Bubble · Does ceasing to see an object when it vanishes settle whether it could exist unnoticed or without experience?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed34027cce28",
+      "locator": "§§2–3.1 and 4",
+      "role": "Questions whether ordinary talk of hands entails independence from minds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 35, 48 and 90",
+      "role": "Preserves ordinary objects through perception by another mind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Two times in a given history and alternative histories at each time separate actual duration from possibility."
+    },
+    {
+      "role": "Vocabulary · h : History",
+      "claim": "Actual, gaze averted or silent."
+    },
+    {
+      "role": "Vocabulary · allow : Prop",
+      "claim": "Whether the bubble exists in the silent history."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An unnoticed object may still require the observer to be conscious."
+    },
+    {
+      "role": "Premise",
+      "claim": "The actual bubble bursts when the observer looks away. With gaze averted the bubble exists at either time."
+    },
+    {
+      "role": "Test",
+      "claim": "The silent-history parameter alone decides independence. Unseen presence is possible either way."
+    }
+  ]
+}

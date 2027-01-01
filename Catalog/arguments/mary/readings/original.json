@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddde-76cf-9b7f-9fce92494bd7",
+  "title": "A fact missing from the physical account",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When Mary first sees red, does she learn a new fact about what others experienced before she left the room?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Consider the requirement that every initially open scenario match some metaphysically possible scenario in both physical profile and the claim’s truth value. This holds if and only if the claim is false in some metaphysically possible scenario with the actual physical profile."
+    }
+  ]
+}

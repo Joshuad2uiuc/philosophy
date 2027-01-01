@@ -1,0 +1,34 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbf-721c-84a5-b4bb801b757a",
+  "title": "A rule can escape notice",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c06e651b5d",
+      "locator": "§§2.7–2.8, especially PDF p. 14, and part I (C), enforcement and psychologist examples",
+      "role": "Challenges universal knowledge of the maxim and reliance on sincerity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3dfff6b219",
+      "locator": "pp. 170–171, quoted in §2.7",
+      "role": "Appeals to experience and memory in learning a universal practice.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7c06e651b5d"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If everyone in need promises repayment insincerely, must every lender realize what the borrower is doing?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "From the lender’s perspective the sincere exception counts twice and the actual deception once. Two entries for routine credit drop out because the borrower has no need in those cases."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Everyone in need actually promises insincerely. Both people recognize the borrower’s need, yet universal deception in need is not public knowledge. The lending policy is prudent and the borrower gets a loan."
+    }
+  ]
+}

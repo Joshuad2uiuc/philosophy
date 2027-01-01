@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfda-714c-98d6-ed157a171115",
+  "title": "Can a bystander recover the critic’s share of the truth when the critic has permission to speak but goes unheard?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4150583cc8",
+      "locator": "II, pp. 66–72, 96–102 and n. 6 on tyrannicide, III, pp. 103–104",
+      "role": "Distinguishes access to reasons, effective hearing, immediate danger and grounds for punishment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed42cf66117c",
+      "locator": "§§1–2, especially pp. 157–158",
+      "role": "Public discussion can enable knowledge without guaranteeing success.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2433d2803c31",
+      "locator": "pp. 314–316 and 318",
+      "role": "Separates intimidation, failed effects and failed speech acts.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a18dabba63",
+      "locator": "§1, p. 1",
+      "role": "Precedent for belief revision when a report is absent.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A single rule must work across all admitted cases. For every earlier yes or no question to remain answerable, missing reports must agree whenever the rest of the evidence agrees, even across patterns of deterrence."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Visible silence can identify a missing verdict if the listener knows which replies are deterred. Each of two opposite patterns permits recovery on its own. A listener who cannot tell which pattern applies loses that guarantee. Even a known pattern can leave the relevant objection unidentified."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Deterrence is stipulated. Identifying an objection falls short of hearing the argument or learning to answer it. The test supplies no legal criterion for restricting speech."
+    }
+  ]
+}

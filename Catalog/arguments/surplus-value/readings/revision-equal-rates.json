@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00b-710b-b6d3-5e9e57476e74",
+  "title": "Revision · Equal rates",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d60e6fab659",
+      "locator": "ch. 12, sixpence example through the shoemaker",
+      "role": "Distinguishes a cheaper subsistence basket from a wage cut below its value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Distinguish a commercial gain from time worked beyond the cost of normal reproduction."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The wage always equals the value of labour-power."
+    },
+    {
+      "role": "Change",
+      "claim": "Allocate the pooled gain across two identical books by equal rates per wage, then read off hours."
+    },
+    {
+      "role": "Test · cheaper",
+      "claim": "A twelve-hour day adds six shillings. The wage is four and a half. Improved production makes the same daily basket available for that amount. The product sells at value. Three hours remain beyond reproducing the full basket."
+    },
+    {
+      "role": "Answer · cheaper",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · cut",
+      "claim": "Keep the day, sale, new value and wage fixed. The basket still costs five shillings and the worker goes short. Three hours remain beyond reproducing the full basket."
+    },
+    {
+      "role": "Answer · cut",
+      "claim": "yes"
+    }
+  ]
+}

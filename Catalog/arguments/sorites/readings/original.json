@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deba-7267-8f3d-bceefb6b9381",
+  "title": "Agreement across sharpenings",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d7122d139b5",
+      "locator": "pp. 275–276 and 285–286",
+      "role": "Distinguishes a cutoff in each sharpening from one shared cutoff.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When no one can say which grain makes a heap, is the boundary unsettled or simply unknown?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "There is a count i below n at which every reading classifies i grains as a nonheap and i + 1 grains as a heap if and only if all readings agree at every grain count."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df76-73d5-8958-2717c7c3d876",
+  "title": "Comparison · Decision alone",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "pp. 45–46 and 49–52, group B (3) and group C (1a)",
+      "role": "The southern France reply raises a clash between giving enough information and respecting one’s evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2454944157f2",
+      "locator": "examples 61–62",
+      "role": "Reports Sperber and Wilson’s account of unwillingness to disclose versus limited ability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a96f920ef6d",
+      "locator": "§2.1.2, p. 32, example 14",
+      "role": "Contrasts interest in a country with a traveler’s need for the town.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2451f30800d8",
+      "locator": "§§2.6–2.7, pp. 8–9",
+      "role": "Partial reduction of uncertainty can itself help a decision.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a truthful regional reply establish that the speaker cannot warrant greater precision, and when might it reveal reluctance?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Conditional entailment given a nonempty set of explanations of the truthful answer. Normally the speaker is willing to help, knows the needs, can state a town or a road corridor when known, and can describe the detour directly without naming a location. Only individual town and corridor descriptions are literal refinements of the region on the menu. The direct visit advice can also apply out of region. Each of two southern corridors has both a near town and a far town. The regional reply normally leaves the detour and corridor unresolved. A town determines both. Accept partial knowledge including two towns on one road or two towns equally far away. Reluctance and ability denote separate conditions."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An unmet decision requires the available decisive answer if the willing speaker knows it."
+    },
+    {
+      "role": "Test · town",
+      "claim": "The ordinary itinerary. Both parties seek a manageable detour. The speaker gives the region. The speaker cannot warrant any single town."
+    },
+    {
+      "role": "Answer · town",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · advice",
+      "claim": "Same exchange. A direct near or far answer would suffice. A town name might be unwarranted even when direct advice can be given. The speaker cannot settle whether to visit."
+    },
+    {
+      "role": "Answer · advice",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · country",
+      "claim": "They need only the region. The same words settle the issue. Precise names remain available. The speaker cannot warrant a town name."
+    },
+    {
+      "role": "Answer · country",
+      "claim": "no"
+    },
+    {
+      "role": "Test · intermediate",
+      "claim": "The visit remains the final decision. Both understand that the traveler could use the corridor to choose a local directory to check next. No separate request for this clue is made. The speaker cannot settle which corridor."
+    },
+    {
+      "role": "Answer · intermediate",
+      "claim": "no"
+    },
+    {
+      "role": "Test · irrelevant",
+      "claim": "Only the yes or no detour matters. Neither party can use corridor information for anything else, and either corridor leaves both answers possible. The speaker cannot settle which corridor."
+    },
+    {
+      "role": "Answer · irrelevant",
+      "claim": "no"
+    },
+    {
+      "role": "Test · signal",
+      "claim": "The only goal is a detour decision. A shared use of these regional words successfully communicates that the detour is short. The speaker cannot warrant a town name."
+    },
+    {
+      "role": "Answer · signal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · unable",
+      "claim": "An equipment limit allows only sending a region. Both know this. There is no signal beyond these words. The speaker cannot warrant a town name."
+    },
+    {
+      "role": "Answer · unable",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reserve",
+      "claim": "The original need is unmet. The speaker is known to know the town, and can freely provide it. Willingness is now open. The parties recognize that learning whether the speaker is reluctant would matter. The speaker is unwilling to supply the needed detail."
+    },
+    {
+      "role": "Answer · reserve",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reserveBlock",
+      "claim": "Retain the known town and open willingness. The equipment limit permits only the region. The speaker is unwilling to supply the detail."
+    },
+    {
+      "role": "Answer · reserveBlock",
+      "claim": "no"
+    }
+  ]
+}

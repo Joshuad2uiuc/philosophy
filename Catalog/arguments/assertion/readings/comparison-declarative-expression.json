@@ -1,0 +1,123 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de11-70b6-aaad-40d82a25e75f",
+  "title": "Comparison · Declarative expression",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§33, H. 154–158, pp. 196–201, especially p. 200",
+      "role": "Silent tool replacement exemplifies practical interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§69(b), pp. 412–413 and translators’ note",
+      "role": "Distinguishes difficulty of use from physical weight.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef0e3f4d242",
+      "locator": "pp. 90–92",
+      "role": "Prior practical understanding can persist as attention narrows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24616ff60935",
+      "locator": "Accepted manuscript pp. 5–7 on SZ 154–158",
+      "role": "Challenges equating propositional content with isolating a property.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dbafe86336",
+      "locator": "pp. 76–77, 211–212",
+      "role": "Distinguishes situational features, isolated properties and what survives communication.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Has the transition lost the practical distinction needed to decide whether to keep using the tool?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes when at least two live situations indistinguishable to the recipient after the transition call for opposite decisions. No when the recipient can still determine the choice for every live situation. Use only the communicated content and specified background. By default the tool weighs 3 and the job limit could be 2 or 4. At or below the limit it fits, above the limit it must be exchanged. The worker knows how to decide beforehand."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Treat the use of an explicit declarative sentence as sufficient and necessary for losing the practical distinction."
+    },
+    {
+      "role": "Test · silent",
+      "claim": "The partner observes the worker keep or replace the hammer as appropriate. Infer loss."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · task",
+      "claim": "A complete declarative sentence says whether this hammer is too heavy for the current job. Both responses are transmitted correctly. Infer loss."
+    },
+    {
+      "role": "Answer · task",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · lab",
+      "claim": "A declarative assertion about the hammer specifies its physical weight alone. The job is unknown. Infer loss."
+    },
+    {
+      "role": "Answer · lab",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · warnings",
+      "claim": "The same sentence about heaviness is used as a deliberative warning about difficulty of wielding it. It is warranted and sent at both limits, even on the harder yet feasible job. Infer loss."
+    },
+    {
+      "role": "Answer · warnings",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · signal",
+      "claim": "The team uses the same sentence about heaviness only as a practical verdict for exchange and sends an explicit all-clear otherwise. Infer loss."
+    },
+    {
+      "role": "Answer · signal",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · scale",
+      "claim": "There is no sentence. An isolated reading on the scale gives physical weight alone and the limit remains unknown. Infer loss."
+    },
+    {
+      "role": "Answer · scale",
+      "claim": "no"
+    },
+    {
+      "role": "Test · shared",
+      "claim": "The job limit is publicly fixed at 2. Weights 2 and 3 are both live. The declarative report gives the physical weight alone. Infer loss."
+    },
+    {
+      "role": "Answer · shared",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · relay",
+      "claim": "Both default jobs remain live. Someone elsewhere receives both the physical weight report and the actual limit from the work order. The assertion itself concerns only the physical property. Infer loss."
+    },
+    {
+      "role": "Answer · relay",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · cut",
+      "claim": "As in relay but the relay omits the limit and there is no other way of learning it. Infer loss."
+    },
+    {
+      "role": "Answer · cut",
+      "claim": "yes"
+    }
+  ]
+}

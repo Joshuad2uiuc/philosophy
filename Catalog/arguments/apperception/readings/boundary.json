@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaf-7144-8c91-5bcdd3316b95",
+  "title": "Can a faithful report make two private occurrences jointly accessible?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b3c7d24a8f",
+      "locator": "§4.2, discussion of A108 and B133",
+      "role": "Interprets the unity required for synthesis.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two owners, each with an original and a report. The general result allows arbitrary finite token collections."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Both subjects can cover every content while neither can combine both originals. Given a common content act, finite tokens and fusion, joint token access holds exactly when access transfers between tokens of the same content for that subject."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Matching content cannot certify ownership or awareness of synthesis. Transfer of access is an additional condition."
+    }
+  ]
+}

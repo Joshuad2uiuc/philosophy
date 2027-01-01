@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df15-768b-b5c1-6f0b1d4548cb",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2f1632221f",
+      "locator": "pp. 383–384, 388–391, figure 8, and §6, pp. 399–400 n. 20",
+      "role": "Compares dependence among forecasts and asks whether they defeat their own newspaper source.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Retain initially supported claims unless a genuine conflict defeats them."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The lottery description cannot itself be challenged."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Test minimal conflicts against a claim using only opponents with a route independent of that claim."
+    },
+    {
+      "role": "Effect",
+      "claim": "The draw survives rebuttal by its own forecasts. A separate cancellation bulletin defeats it. No individual forecast survives."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Ancestry and equal initial support are inputs. This is a local answer to figure 8, leaving general networks of defeat open."
+    }
+  ]
+}

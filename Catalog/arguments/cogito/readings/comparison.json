@@ -1,0 +1,56 @@
+{
+  "id": "01a2cf5c-8110-756c-aa48-17d505fb8c0f",
+  "kind": "reading",
+  "title": "Comparing prior grasp and later thought together",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf823c9c29b8",
+      "locator": "Reply 3, AT VII 140–141, argument about the major premise",
+      "role": "Distinguishes particular recognition from syllogistic deduction and explains learning the general rule",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.7–11, especially articles 9 and 10",
+      "role": "Sensation counts as thought and the thinker already understands the connection with existence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 4 June 1648, §§1–3, p. 207",
+      "role": "Possibility of cessation and the requirement that an existing mind think",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf86d0090f47",
+      "locator": "AT V 147, reported exchange on prior knowledge",
+      "role": "Reported distinction between implicit and explicit grasp",
+      "access": "indirect",
+      "via": "01a2cf5c-80ff-71fe-b469-cf87eb67fe84"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf87eb67fe84",
+      "locator": "pp. 115–116, quotation and interpretation of the Burman report",
+      "role": "Interpretive precedent for inference within intuition",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which combinations of initial understanding and possible futures meet an explicit interpretive standard?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Compare mandatory citation, no prior requirement and implicit grasp. Cross them with one-way grounding, guaranteed later thought or coexistence of later thought and existence."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use the stated target allowing implicit grasp, explicit grasp and citation. Permit both cessation and continued thought. Vary requirements for two disputed cases and then observe assent after attention."
+    },
+    {
+      "role": "Limit",
+      "claim": "The chosen classification is an interpretation of the evidence. The finite comparison tests its implications. It cannot validate that interpretation or explain how assent arises."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9a-70b2-ac2d-3e39ab057e11",
+  "title": "Surpassing actual rivals",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44acd7a8a5b0",
+      "locator": "Gaunilo §§2–6 and Reply III, V, VIII–IX",
+      "role": "Presses the lost island comparison and distinguishes actual rivals from conceivable ones.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does describing something greater than every actual rival give us a candidate no conceivable rival can surpass?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Compare 1 with the sole actual level 0. For any proposed greatest level, the next level gives a conceivable rival."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Level 1 is merely conceived yet surpasses every actual island. There is an actual island. Every nonactual candidate can be imagined as real, keeping its kind and gaining wealth. No conceivable island is unsurpassable."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de47-70d1-8c47-b81010b15b79",
+  "title": "Stable · Prefer green given its greater record and reverse advice when both the record and colors are translated.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. III, pp. 73–75, 79–80",
+      "role": "Equal fit before the cutoff and reversed definitions challenge projection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. IV, pp. 94–95 and n. 4, 104–105",
+      "role": "Connects past projection with coextension and available information.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef3bf1d4a48",
+      "locator": "pp. 4–5, 7–10",
+      "role": "Tests how new predicate names inherit credit and whether avoiding override suffices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicate logic with finite lists. Quantification over color assignments tests what a rule could know."
+    },
+    {
+      "role": "Vocabulary · a,early : E → Bool",
+      "claim": "Green and examined before t respectively."
+    },
+    {
+      "role": "Vocabulary · h : List Entry",
+      "claim": "Each use has a role and label."
+    },
+    {
+      "role": "Vocabulary · R : Word → Word → Prop",
+      "claim": "When a recorded label counts toward a candidate."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Return some true for more green credit, some false for more grue credit, none for a tie. Only projections as consequent count."
+    },
+    {
+      "role": "Meaning",
+      "claim": "R means full agreement under every assignment matching the sample. Translation exchanges green with grue and their aliases, leaving marked fixed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "With a nonempty green sample and a fresh stone, prefer a supported hypothesis against an equally eligible rival if they do not conflict or the first has the higher count."
+    },
+    {
+      "role": "Premise",
+      "claim": "Green and grue agree early and differ everywhere else. Assume a fresh stone for strict separation."
+    },
+    {
+      "role": "Test",
+      "claim": "For each fixed history, assignments agreeing on observed stones give identical advice."
+    },
+    {
+      "role": "Test",
+      "claim": "The aliases and the two main predicates exchange credit under recoding."
+    },
+    {
+      "role": "Test",
+      "claim": "The particular asymmetric history breaks it. A translation-invariant list forces silence."
+    },
+    {
+      "role": "Test",
+      "claim": "One projection each of geen and grue yields silence."
+    },
+    {
+      "role": "Test",
+      "claim": "Preference for green is equivalent to positive green advice on every history under support and freshness. The empty history fails."
+    },
+    {
+      "role": "Test",
+      "claim": "Equal fit and the original impossibility coexist with opposite advice for the translated records."
+    }
+  ]
+}

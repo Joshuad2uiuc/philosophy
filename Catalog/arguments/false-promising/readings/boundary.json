@@ -1,0 +1,40 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbf-721c-84a5-b4c11ec1e39c",
+  "title": "Can a perfect record of defaults establish that everyone in need promises insincerely?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c06e651b5d",
+      "locator": "§§2.7–2.8, especially PDF p. 14, and part I (C), enforcement and psychologist examples",
+      "role": "Challenges universal knowledge of the maxim and reliance on sincerity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3dfff6b219",
+      "locator": "pp. 170–171, quoted in §2.7",
+      "role": "Appeals to experience and memory in learning a universal practice.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7c06e651b5d"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The three-state bank with recognized need, repeated identical reports and two fixed sets of weights. Routine credit remains available in its own state."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Repeated missed payments leave room for a sincere borrower who suffers an unforeseen loss. A past audit of intention blocks credit if the same type persists. Even a perfect audit can miss a sincere exception today."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The reports are stipulated. No independent sampling, changing beliefs about default rates or moral verdict is modeled."
+    }
+  ]
+}

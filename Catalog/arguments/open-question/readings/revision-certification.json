@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9c-70d1-b0b4-1ed2cd8f7e63",
+  "title": "Revision · Certification",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §42, pp. 68–70",
+      "role": "The port wine example distinguishes cause and object of desire, a contrast Moore credits to Bradley.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A live considered disagreement can support provisional rejection of a proposed meaning. Correcting its sole evidential basis removes that ground."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that a correction's reach follows an individual review number. Different entries can rely on one ambiguous way of identifying a desire."
+    },
+    {
+      "role": "Change",
+      "claim": "Uncertified objection is insufficient."
+    },
+    {
+      "role": "Test · independent",
+      "claim": "Two reviewed objections report the positive further desire and deny goodness of the targeted wish. A clarification exposes the first reader's mistaken inference from a pleasant thought. The second directly considers wanting the specified state, without relying on that inference. This doubt is unanswered but uncertified. No contrary world is supplied. There is still provisional evidence against the proposed meaning."
+    },
+    {
+      "role": "Answer · independent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · shared",
+      "claim": "Same two verdicts and same clarification on the first entry. Both readers rely exclusively on the very same inference from a pleasant thought to the object's being desired. No contrary world or independent doubt is supplied. There is still provisional evidence against the proposed meaning."
+    },
+    {
+      "role": "Answer · shared",
+      "claim": "no"
+    }
+  ]
+}

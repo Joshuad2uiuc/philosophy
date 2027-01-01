@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd90-73bb-b89f-e23ca4addd1b",
+  "title": "When does a positive chance of accepting the wager suffice if the draw also gives the agent information?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1f51e7b556",
+      "locator": "Brunschvicg 233, pp. 65–69, especially 66–68. Fragments 240, 245–248, 250 and 252",
+      "role": "Poses the forced wager and distinguishes practice, custom and faith.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41978307bfda",
+      "locator": "§§3.1–3.3, pp. 30–33 and p. 54 n. 13",
+      "role": "Uses coin and die strategies to challenge unique rational commitment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite rational signal trees with observed signals, unrestricted signal-dependent policies, independent randomization within each signal and the conventional infinite payoff. The branch tests separately compare pure terminal choices and lotteries over later action."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "For every policy, positive overall acceptance guarantees infinite expectation exactly when no reachable signal rules out God. With the same prior and acceptance rate, changing what the draw reveals can eliminate the gain or make declining on tails optimal."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model leaves the available signals and opportunities to reconsider open. A chance of later conversion is assumed in one test, without establishing that a present refusal produces it."
+    }
+  ]
+}

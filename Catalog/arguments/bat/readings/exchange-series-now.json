@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4c-76a0-9608-747726e13c97",
+  "title": "Series now · Can the initial subject reach k and decode the two precise reports?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f10804bb6cb",
+      "locator": "pp. 438–439, 441–442 n. 8, 446 and 449",
+      "role": "Understanding a qualitative ascription may require access to a shareable type of standpoint.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c137ceadfc",
+      "locator": "ch. 5, pp. 78, 98–102 and manuscript pp. 17–18",
+      "role": "Tests the roles of recognition, memory, imagination and traces of experience.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed666a7a731f",
+      "locator": "§2.8, SBN 20–21",
+      "role": "A missing shade tests imaginative extension from familiar examples.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b0f33d762a",
+      "locator": "ch. 7, §§5–6",
+      "role": "Skilled recombination may bridge gaps in experience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction on finite sequences plus the frozen decoder criterion"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "Nat, last quality"
+    },
+    {
+      "role": "Vocabulary · stock",
+      "claim": "Nat → Nat → Prop, recipe i available to subject j at stock j i"
+    },
+    {
+      "role": "Vocabulary · Imagine",
+      "claim": "Recipe → Nat → Prop, reachability for one fixed stock"
+    },
+    {
+      "role": "Vocabulary · viewpoint",
+      "claim": "Recipe → Nat → Mode → Prop, access for a given target"
+    },
+    {
+      "role": "Vocabulary · Decodes",
+      "claim": "Existence of a correct assignment from issued reports to possessed concepts"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Zero is reachable. A reachable i and recipe i yield i+1. These are the only moves."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Vision is accessible. Echo access means reaching k. Grant all concepts in accessible modalities."
+    },
+    {
+      "role": "Premise",
+      "claim": "For each i below k, subject i can reach i+1 from zero."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two precise reports distinguish the two echo qualities."
+    },
+    {
+      "role": "Test",
+      "claim": "For a locally successful chain, this is necessary and sufficient for reaching k."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Later subjects can have strictly more resources. Universal reuse succeeds on the same lengths above one."
+    },
+    {
+      "role": "Test",
+      "claim": "A local chain can leave every feature report insufficient. With full reuse the precise report works and a constant report still fails."
+    }
+  ]
+}

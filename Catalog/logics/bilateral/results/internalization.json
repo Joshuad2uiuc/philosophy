@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf55-11ce-7758-acef-d3902caeb6d8",
+  "title": "LP validity of ¬(A ∧ B) ∨ C is equivalent to classical entailment of C from A and B",
+  "reading": "01a2cf54-4546-75a3-b4d0-132609c5a6fd",
+  "declaration": "Philosophy.Logic.Bilateral.lp_material_pair_iff_classical_entails"
+}

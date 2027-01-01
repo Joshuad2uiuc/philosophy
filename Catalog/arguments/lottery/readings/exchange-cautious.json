@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df12-7551-b7a6-f34850cc0b70",
+  "title": "Cautious · Does a high confidence floor let us combine permissions freely?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b51a28992e",
+      "locator": "§3.4, definition 3.17(i) and discussion",
+      "role": "Tests selection of the smallest nonempty stable set.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic over a finite weighted list. Events are predicates, so expressibility is an explicit condition."
+    },
+    {
+      "role": "Vocabulary · xs : List T",
+      "claim": "Tickets that can win."
+    },
+    {
+      "role": "Vocabulary · w : T → Nat",
+      "claim": "Weights, held fixed across changes in question."
+    },
+    {
+      "role": "Vocabulary · q,f : T → Nat",
+      "claim": "Which cell contains each ticket."
+    },
+    {
+      "role": "Vocabulary · Visible q p : Prop",
+      "claim": "p has the same truth value throughout each cell."
+    },
+    {
+      "role": "Vocabulary · Admits w xs q H : Prop",
+      "claim": "H is visible, meets the list, and has greater weight inside than outside on every visible event meeting H on the list."
+    },
+    {
+      "role": "Vocabulary · Allowed w xs q p : Prop",
+      "claim": "p is visible and true on some admissible support."
+    },
+    {
+      "role": "Vocabulary · pooled p : Prop",
+      "claim": "Some question allows p."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Within a question require visibility and inclusion of a nonempty stable support with mass greater than 99 percent of the uniform total."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Pool over all questions only in the second evaluation."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use equal weights. Return to one million distinct tickets."
+    },
+    {
+      "role": "Test",
+      "claim": "Nested supports keep the more restrictive support and its original mass."
+    },
+    {
+      "role": "Test",
+      "claim": "The exact condition is strict probability above 99 percent."
+    },
+    {
+      "role": "Test",
+      "claim": "Every ticket's loss is available on some question. The pooled policy fails conjunction."
+    }
+  ]
+}

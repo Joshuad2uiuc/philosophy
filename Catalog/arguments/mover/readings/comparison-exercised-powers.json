@@ -1,0 +1,93 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf7-7765-890c-fb20dc76dc8c",
+  "title": "Comparison · Exercised powers",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.5–7, 9–11, 22–23",
+      "role": "Moves from two goings to two goers and questions the basis of the mover’s designation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "II.6, p. 80",
+      "role": "Devadatta can exercise several powers as one bearer.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "II.22–23, p. 88",
+      "role": "Questions a mover already constituted before the act.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5f0232005d",
+      "locator": "pp. 11–12",
+      "role": "Distinguishes simultaneous powers from successive journeys.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the stated activities require two agents?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Count agents as powers exercised on particular occasions following Bhattacharya’s reading. Distinguish the person bearing the powers. Two readings of a single exercise do not generate two powers. A positive verdict on the pair of simultaneous like motions is a conditional count in the reductio, with no presumption that one person actually has both."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Each distinct exercise individuates its own role-agent even with one bearer."
+    },
+    {
+      "role": "Test · name",
+      "claim": "Two descriptions refer to the very same step. Two agents are required."
+    },
+    {
+      "role": "Answer · name",
+      "claim": "no"
+    },
+    {
+      "role": "Test · two",
+      "claim": "Two distinct simultaneous traversals in the same place and respect are posited. Two agents are required."
+    },
+    {
+      "role": "Answer · two",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · speech",
+      "claim": "Standing Devadatta simultaneously speaks and looks. Speaking and looking require two agents."
+    },
+    {
+      "role": "Answer · speech",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · later",
+      "claim": "Devadatta traverses one path on two separate occasions. The traversals require two agents."
+    },
+    {
+      "role": "Answer · later",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reuse",
+      "claim": "The role of mover is grounded in this motion, also named by the predicate. The grounding and predication require two agents."
+    },
+    {
+      "role": "Answer · reuse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · extra",
+      "claim": "An already grounded mover is assigned a numerically different simultaneous going in the very same respect and place. The posited pair requires two agents."
+    },
+    {
+      "role": "Answer · extra",
+      "claim": "yes"
+    }
+  ]
+}

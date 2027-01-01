@@ -1,0 +1,77 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de29-76b3-b5e9-637e1c088562",
+  "title": "Weak · Does accepting A and m(A,B) permit accepting B?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§5.5 Fact 3, §§7.3–7.4 and 8.3, pp. 80, 97–98, 112–113",
+      "role": "Tests material detachment and rational rejectability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bf268ccd3a",
+      "locator": "pp. 4–5",
+      "role": "Challenges moving from denial to assertion of a negation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "LP acceptance across a pair of valuations."
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "list of assumptions"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "formula with named truth atoms"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "target formula"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "relation between assumption lists and disjuncts"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "m(A,B) is ¬A ∨ B"
+    },
+    {
+      "role": "Vocabulary · yes",
+      "claim": "positive LP support, compatible with negative support"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Acceptance means support in both cases."
+    },
+    {
+      "role": "Premise",
+      "claim": "A and m(A,B) are accepted."
+    },
+    {
+      "role": "Premise",
+      "claim": "¬A is unsupported in some case."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The target fails in the case where A has both signs."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3f-745d-9428-e363304c49d8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "Manuscript pp. 2–3, 15–16, (8)–(11)",
+      "role": "Distinguishes interpretations of rigidity when the bearer does not exist.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Anchor an actual description at its context. Require substitution through all modal tests, including whether a term has a bearer."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop universal existence in the two fresh namings. At each site only its own teacher exists."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "At fresh naming sites compare the entire denotation profile including absences."
+    },
+    {
+      "role": "Effect",
+      "claim": "A obstinately rigid description fails where the matching name falls silent. The original renew case survives."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The result presupposes that unguarded tests of denotation count."
+    }
+  ]
+}

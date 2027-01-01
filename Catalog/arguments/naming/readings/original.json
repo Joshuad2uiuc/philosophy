@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3a-728b-badd-b61a06452846",
+  "title": "A role that can change hands",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the description of Alexander’s teacher track Aristotle even in situations where someone else teaches Alexander?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The name of a and the term t are interchangeable without affecting truth in every context at w if and only if they denote exactly the same objects at w and at every world reachable from w in finitely many steps."
+    }
+  ]
+}

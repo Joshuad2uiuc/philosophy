@@ -1,0 +1,37 @@
+{
+  "id": "01a2cf5c-8102-7171-a19f-80e91eaf7727",
+  "kind": "reading",
+  "title": "What the recognized act settles",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Sixth Replies, first answer, PDF p. 149",
+      "role": "Immediate awareness and the threatened regress of reflective knowledge",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does a genuine performance establish when it is recognized?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Treat information as a set of possible points. A conclusion is settled when the actual point remains and the claim holds throughout the set. Acceptance requires a nonempty set but can omit actuality."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Updating intersects the prior with evidence of a particular performance. Reflective acts are grounded. Embodiment and the truth of the content are independently interpreted."
+    },
+    {
+      "role": "Limit",
+      "claim": "The account of information supplies no explanation of psychological recognition. Mere inability to accept a claim does not establish its falsity."
+    }
+  ]
+}

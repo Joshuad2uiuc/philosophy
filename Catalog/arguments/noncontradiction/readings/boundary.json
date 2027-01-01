@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7c-74b7-b731-2524bd70d961",
+  "title": "Can ‘human’ exclude a rival description while still supporting its own denial in one case?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.3–4, 1005b19–22 and 1006a28–1006b34",
+      "role": "Fixes the respect of predication and argues from the definition of human to exclusion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bb7f5496ab",
+      "locator": "§4 opening and §4.2",
+      "role": "Separates supporting a negation from rejecting the assertion and questions what exclusion proves.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The archived three-case semantics with separate affirmative and negative support, plus a test of an incidental marker."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. The disputed animal can receive both verdicts even though the beast is excluded. Making the beast available as a counterexample to every denial breaks the persistence of the definition."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The stronger coverage rule recovers consistency when its marker tracks every absence of affirmation. That equivalence supplies no independent defense of the rule."
+    }
+  ]
+}

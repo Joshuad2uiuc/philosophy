@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def1-7385-aa4f-5b068f16afdd",
+  "title": "When can nearby mistakes defeat luminosity despite perfect alignment on the actual morning?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An actual last cold index k before the end of the morning. A relevant alternative has a last cold index c and a last belief index b. The comparison holds time fixed across mornings and retains ordinary coarse safety along the actual one."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A possible false belief at any actually cold observation defeats luminosity under full attention. Recovering the margin at the last cold observation specifically requires an admitted mistake there. Joint and independent variations give opposite verdicts even with identical ranges of feeling and belief."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Which alternative combinations are relevant on the same basis remains a premise. The model treats safety as necessary and permits one comparison family throughout the morning."
+    }
+  ]
+}

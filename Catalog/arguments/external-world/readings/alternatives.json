@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df01-744a-a2c0-f964dfae8517",
+  "title": "Does presupposing two external things let Moore know he has displayed two hands?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41baf60ced4c",
+      "locator": "Manuscript pp. 4–5 and 21–23",
+      "role": "Distinguishes presupposing an external world from having prior warrant for it.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The five modeled cases, four persistent objects and factive knowledge as truth over all retained cases."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "In the expanded example it rules out the objectless illusion. Props defeat knowledge of two hands, and two hands on one side defeat knowledge of the display. Excluding both errors suffices."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The assumption exceeds mere external existence. The model gives no warrant for excluding convincing errors."
+    }
+  ]
+}

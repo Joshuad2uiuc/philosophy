@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de23-7773-ad04-8c73a8ab7d9e",
+  "title": "Enough · E coincides with P for every nonempty list of conclusions.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "Appendix 4, p. 166",
+      "role": "Includes an empty right side among the tests.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44f22d9db936",
+      "locator": "pp. 107–108",
+      "role": "Uses membership in a maximal story for truth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b1e8340acd",
+      "locator": "pp. 73–74, PW",
+      "role": "Adopts maximality for modal evaluation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical set semantics with arbitrary challenges and persistent incoherence. Existence of maximal extensions is tested separately."
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "predicate on sets of claims, meaning incoherent"
+    },
+    {
+      "role": "Vocabulary · X",
+      "claim": "set of premises"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "finite list of conclusions"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "coherent set containing each claim it can accept coherently"
+    },
+    {
+      "role": "Vocabulary · E",
+      "claim": "X entails V if whenever Z clashes with each member of V separately, Z clashes with X"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "Each W containing X includes some member of V"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Two sets clash iff their union satisfies B."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Truth at a world means membership. A list of conclusions is disjunctive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each coherent set that clashes with a single added claim extends to some world."
+    },
+    {
+      "role": "Test",
+      "claim": "Agreement for all single conclusions is equivalent to the restricted extension property."
+    },
+    {
+      "role": "Test",
+      "claim": "Any one blocked claim makes that challenge eligible for extension."
+    },
+    {
+      "role": "Test",
+      "claim": "Zero and an unbounded set clash. No world extends zero alone, but coherent sets that block an addition still extend."
+    }
+  ]
+}

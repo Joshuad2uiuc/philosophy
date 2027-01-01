@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd7-7287-98f5-73d4ccb42db9",
+  "title": "Comparison · Specified dates",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10 and 16, discussion of gifts and limits on departures",
+      "role": "Tests limits on payments and on already wealthy recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2418a9bae726",
+      "locator": "ch. 19, PDF p. 6, Wilt Chamberlain discussion",
+      "role": "Questions the inference from occasional to continual interference.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does securing the chosen pattern require at least one involuntary restriction or redistribution?"
+    },
+    {
+      "role": "Standard",
+      "claim": "In each finite scenario both accounts begin at 3 quarters. A ticket moves one from fan to player, a return gift moves one back. Each letter is a separate voluntary transfer. The unencumbered payment terms and rights to the quarters are granted. A guarantee covers all stated histories at the dates specified. A need for intervention means that preserving the pattern at those dates is incompatible with allowing every stated transfer to stand on every such history. A yes licenses the particular inference asked, not moral condemnation."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Allow temporary departures only between specified checks."
+    },
+    {
+      "role": "Test · sale",
+      "claim": "One ticket, exact equality required at close. At least one intervention is required."
+    },
+    {
+      "role": "Answer · sale",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · return",
+      "claim": "One ticket and a subsequent return gift are both carried out. Equality is assessed at closing. At least one intervention is required."
+    },
+    {
+      "role": "Answer · return",
+      "claim": "no"
+    },
+    {
+      "role": "Test · continuous",
+      "claim": "The same ticket and gift. Exact equality is required after each transfer. At least one intervention is required."
+    },
+    {
+      "role": "Answer · continuous",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · possible",
+      "claim": "Either the ticket alone or the ticket followed by the gift may occur. Equality is required at close. A guarantee across choices requires intervention on some path."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · every",
+      "claim": "Same alternatives and closing requirement as possible. Both paths require an intervention."
+    },
+    {
+      "role": "Answer · every",
+      "claim": "no"
+    },
+    {
+      "role": "Test · room",
+      "claim": "One ticket. The pattern allows either holding to exceed the other by up to two quarters at any time. At least one intervention is required."
+    },
+    {
+      "role": "Answer · room",
+      "claim": "no"
+    },
+    {
+      "role": "Test · over",
+      "claim": "Two successive tickets and the same two-quarter tolerance. At least one intervention is required."
+    },
+    {
+      "role": "Answer · over",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · each",
+      "claim": "Same two tickets and tolerance as over. Every payment must be restricted or reversed to maintain the tolerance."
+    },
+    {
+      "role": "Answer · each",
+      "claim": "no"
+    }
+  ]
+}

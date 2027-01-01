@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de34-768f-97d1-b0e0f17253f4",
+  "title": "Can the predicate itself resolve an ambiguous description?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "pp. 332–333, table example",
+      "role": "Context can restrict which object is meant.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three tables and two restrictions, with Russell’s quantifier and a partial reading."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Using what is asserted to select its own subject can make opposing assertions seem successful by changing the selection. An independent cue can instead expose an erroneous assertion."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The cue’s accuracy about speaker intention is a local input."
+    }
+  ]
+}

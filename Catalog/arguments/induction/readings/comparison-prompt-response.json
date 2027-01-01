@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd78-7726-816f-0bb2e7287fea",
+  "title": "Comparison · Prompt response",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed676badf69d",
+      "locator": "IV.14–21, especially 16 and 18–19 (SBN 32–38), V.3–6, VI.4, X.4",
+      "role": "Questions projection from past bread and examines custom and mixed evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8b4685e31c",
+      "locator": "II.8, paras. 84–87",
+      "role": "Challenges pragmatic vindication when rival rules also succeed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cac24928fc",
+      "locator": "ch. V, §39, pp. 353–356",
+      "role": "Admits multiple estimates converging to the same limit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "What does vindication of a forecasting method establish about the immediate forecast?"
+    },
+    {
+      "role": "Standard",
+      "claim": "For factual questions yes requires entailment by the cited evidence without assuming its extension. For method questions yes requires eventual error-free predictions on every eventually steady binary stream. All finite histories are permitted. A no withholds the consequence."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Guarantees for claims and correct advice as soon as the stream has settled, whenever that happens."
+    },
+    {
+      "role": "Test · next",
+      "claim": "All loaves so far nourished. The next loaf looks the same. The next loaf must nourish."
+    },
+    {
+      "role": "Answer · next",
+      "claim": "no"
+    },
+    {
+      "role": "Test · strong",
+      "claim": "All loaves through the next one nourish. Every subsequent loaf must nourish."
+    },
+    {
+      "role": "Answer · strong",
+      "claim": "no"
+    },
+    {
+      "role": "Test · given",
+      "claim": "A positive history plus an independent guarantee that the very next loaf has the same nourishing effect as its predecessor. The next loaf nourishes."
+    },
+    {
+      "role": "Answer · given",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · habit",
+      "claim": "The record is positive. The agent is disposed to repeat the projection because of custom. The disposition by itself establishes the outcome."
+    },
+    {
+      "role": "Answer · habit",
+      "claim": "no"
+    },
+    {
+      "role": "Test · repeat",
+      "claim": "After the first observation predict the most recently observed outcome. The method meets the pragmatic demand."
+    },
+    {
+      "role": "Answer · repeat",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · delay",
+      "claim": "Follow the same rule except at a chosen positive time, when the opposite is predicted. The method meets the pragmatic demand."
+    },
+    {
+      "role": "Answer · delay",
+      "claim": "no"
+    },
+    {
+      "role": "Test · always",
+      "claim": "Ignore all evidence and predict nourishment forever. The method meets the pragmatic demand."
+    },
+    {
+      "role": "Answer · always",
+      "claim": "no"
+    },
+    {
+      "role": "Test · license",
+      "claim": "The last-outcome rule meets the pragmatic demand and all observations so far are positive. The stream eventually stabilizes at an unspecified time. The next loaf is thereby certain to nourish."
+    },
+    {
+      "role": "Answer · license",
+      "claim": "no"
+    }
+  ]
+}

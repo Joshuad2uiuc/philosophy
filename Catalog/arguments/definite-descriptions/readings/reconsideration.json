@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3a-728b-badd-b618ee062743",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5e48e5c2e4",
+      "locator": "pp. 290–291, (52)–(53), especially (53b)",
+      "role": "Explores whether a general law can support a negative verdict.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An ordinary rejection after reference failure requires an admissible repair restoring uniqueness and exclusion of the predicate throughout the surviving repairs."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Remove the local assumption of a separate register or inquiry into the specified individual's property. Background constraints on possible ownership may have an independent basis."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Retain the coherent exclusion rule and admit an independently grounded restriction on what can be owned."
+    },
+    {
+      "role": "Effect",
+      "claim": "An empty animal inventory excludes ownership without excluding a king. Excluding all kings would defeat the repair itself."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Whether a belief has an independent basis is supplied. The construction does not determine speakers’ judgments."
+    }
+  ]
+}

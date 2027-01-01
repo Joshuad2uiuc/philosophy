@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-5705-751a-b8b6-bc6e27e6a440",
+  "kind": "reading",
+  "title": "Properties that distinguish worlds",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§3–5, especially notes 21, 22 and 34",
+      "role": "Role of property formation and alternatives to unrestricted comprehension",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What if the property range can distinguish arbitrary pairs of worlds?"
+    },
+    {
+      "role": "Reading",
+      "claim": "For distinct worlds require an admitted predicate true of every candidate at the first and false of every candidate at the second. A terminal world has no successor distinct from itself."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Keep directed frames and local populations. Test the existence of a compatible range and separately that of a full-range interpretation."
+    },
+    {
+      "role": "Limit",
+      "claim": "Agreement about whether models exist need not make the ranges identical. A counterexample for a smaller range requires a fresh feasibility check."
+    }
+  ]
+}

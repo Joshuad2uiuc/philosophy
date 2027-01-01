@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd2-75ec-a816-101ed9998f82",
+  "title": "No independent check",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a blood pressure reading show that a diarist was wrong to record the same sensation twice?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Take any admission and review rules that depend only on the record. No test using the review can flag even one permitted diary for an error on the chosen date without also flagging a permitted diary that is correct on that date."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dffb-7532-b999-32373238348a",
+  "title": "Can the present pitch and unordered past reveal a final rise when repetitions are allowed?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d017adeeb9",
+      "locator": "§§1.1, 4.1–4.2 and 5.1–5.2, especially fig. 5.2",
+      "role": "Contrasts retention and direct overlap, separating shared experience from direction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Natural-number pitch samples with a present marker and unordered past occurrences. A rise is strict."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes for weakly monotone runs of either direction. More generally, if every final rise must reach a new high, the report suffices. Distinct pitches alone fail because two different orders can reverse the last interval."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The admissible melody restriction is external. The result concerns discrimination and leaves the experience of retention open."
+    }
+  ]
+}

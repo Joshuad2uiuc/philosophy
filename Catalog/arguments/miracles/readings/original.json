@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea7-7742-9f8e-3ac40b0e0619",
+  "title": "Independent witnesses",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed68f7584d10",
+      "locator": "§X, E 10.7 and 10.11–15, including the note to 10.12",
+      "role": "Weighs testimony against experience and distinguishes an event from its cause.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2b9ffbd848",
+      "locator": "§6, pp. 100–103, especially (4)–(6)",
+      "role": "Specifies conditional independence and considers competing natural explanations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can enough people agreeing about a miracle overcome a very low initial probability?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "After n positive reports, the claim carries strictly more than half the combined weight of the claim and its negation."
+    }
+  ]
+}

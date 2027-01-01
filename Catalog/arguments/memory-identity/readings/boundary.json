@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee9-741c-a84b-d086145a522c",
+  "title": "Does forgetting the punishment sever the general’s connection to childhood if another childhood episode is accessible?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§11–12 and 28 in Gutenberg numbering",
+      "role": "Connects appropriation of particular deeds with accountability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.6, pp. 147–149, officer and observations 1–2",
+      "role": "Uses forgetting to challenge direct recall as an identity test.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.4, pp. 140–142",
+      "role": "Separates recollection from evidence available to third parties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1c873c6429",
+      "locator": "Discussion of the brave officer objection",
+      "role": "Examines the scope of the memory interpretation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240b85c9db55",
+      "locator": "Abstract",
+      "role": "Supplies the model for removing every link from a common source.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A general criterion for withdrawing a source from consistent recall histories. The examples compare three stages with multiple events and two routes through different intermediate dates."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "In the three-stage example, an exact recall account is possible precisely when the second childhood episode counts. A first-person memory can supply that link without restoring access to the punishment. An eyewitness trace supplies it only under a broader rule. The added link also protects identification against one disputed report if the reports have separate sources."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model distinguishes an attributed action from first-person access. It settles neither moral responsibility nor whether the reported experiences are genuine. A shared record can undermine multiple reports at once."
+    }
+  ]
+}

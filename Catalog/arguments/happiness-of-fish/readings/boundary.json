@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e00d-7616-b85d-f1e950f8ed82",
+  "title": "Can both questions on the bridge grant knowledge while keeping their parallel form?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9946082f46",
+      "locator": "ch. 17, Hao bridge exchange, lines 1–6, especially 2–5",
+      "role": "The second Chinese question embeds a negation. Jordan’s English asks more broadly whether Zhuangzi knows.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c5c4930ca1",
+      "locator": "§§2–3, pp. 9–13 and 15–18",
+      "role": "The parallel challenges and return to shared observation motivate a rival reading.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245c1402c570",
+      "locator": "Discussion of Chinn following the fish dialogue",
+      "role": "Reports an argument from knowledge presupposed by questioning and doubts its validity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77f7929056d",
+      "locator": "Author PDF pp. 7–8 and 10–11, nn. 19, 27, 29 and 31",
+      "role": "The Song variant and uncertainty about the final referent complicate claims beyond human recognition.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two signal-based observers, one time and separately tested question readings. An exact structural criterion concerns the existence of some proposition, with a separate example for joy."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With the same joy claim and an embedded denial, treating both questions as factive source requests is inconsistent. Fallible grants can coexist only on disjoint assumptions. A weaker question about whether Zhuangzi knows can coexist with his knowledge if Huizi knows that he knows."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The possible scenes and conversational commitments are constructed. A visible display cannot establish private joy on its own."
+    }
+  ]
+}

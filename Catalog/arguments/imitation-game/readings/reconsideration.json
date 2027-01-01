@@ -1,0 +1,48 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4a-71d3-8b3c-3a8e479f5f5a",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cead65a7d3",
+      "locator": "pp. 524–525",
+      "role": "Reproduces and interprets the shift to sequential jury judgments.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4198ca0c20cc",
+      "locator": "jury passage reproduced on p. 525",
+      "role": "Repeated judgments motivate distinguishing jurors from encounters.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5b-702b-aef4-41cead65a7d3"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2b042953ba",
+      "locator": "p. 15, experimental procedure and repeat exposures",
+      "role": "Paired questioning allows repeated encounters with a persona.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the five-minute paired assignment and honor definite marks. Require a nonempty feasible record. A threshold is established only if all admissible completions meet it."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "One trial per person makes a uniform draw of rows equivalent to drawing a judge first. Remove that equality."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A pooled upper bound describes the uniformly chosen judge when recorded trial counts are equal. With unequal counts, weight the trials within each judge’s sheet first."
+    },
+    {
+      "role": "Effect",
+      "claim": "The same twelve entries support a bound in one assignment to judges and fail it in another. In the new test, switching to an expectation can still conceal a feasible completion above the threshold."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Paired assignments with independent blanks, two judges in the unequal case. Neither the population chance nor the 1952 unpaired scoring rule is determined."
+    }
+  ]
+}

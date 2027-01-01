@@ -1,0 +1,62 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd88-7738-aeec-aeb0b587646a",
+  "title": "Revision · Reliance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d677694acd8",
+      "locator": "§II, pp. 466–468, condition (iv)",
+      "role": "Compares defeaters and independently surviving justifications.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a5e1b59af4",
+      "locator": "n. 8",
+      "role": "Challenges justification based solely on the lawyer’s cards.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d663ffa4028",
+      "locator": "§1, discussion of the lawyer",
+      "role": "Reports the distinction between recognizing and using a reason.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d6831582b59",
+      "locator": "pp. 124–125",
+      "role": "Supplies the lawyer with competing grounds for belief.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d663ffa4028"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A complete ground can survive a threat that it does not depend on excluding."
+    },
+    {
+      "role": "Retraction",
+      "claim": "An independently available complete justification is automatically a basis of this belief."
+    },
+    {
+      "role": "Change",
+      "claim": "Require dependence on exclusion of the threat."
+    },
+    {
+      "role": "Test · retained",
+      "claim": "The client is innocent. A mistaken witness report initially convinces the lawyer. He justifiably denies the mix-up. He then uses an independent proof that now also sustains his belief. Credit knowledge through the proof."
+    },
+    {
+      "role": "Answer · retained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · idle",
+      "claim": "Same facts, report, denial and available sound proof. The lawyer never reasons from that proof and maintains the belief solely because of the report. Credit knowledge through the proof."
+    },
+    {
+      "role": "Answer · idle",
+      "claim": "yes"
+    }
+  ]
+}

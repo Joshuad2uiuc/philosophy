@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6b-768c-bf17-a01bd10c6d51",
+  "title": "Comparison · Constitution or intelligible emergence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6c4bd5fc1a",
+      "locator": "§3, revised argument (1)–(5) and following notes, §5 objection (3)",
+      "role": "Distinguishes structural and intrinsic duplication and controls for location.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2238bd7340",
+      "locator": "pp. 5–7, especially the first reply on pp. 5–6 and n. 15",
+      "role": "Challenges whether a dispositional duplicate counts as a full duplicate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2105fb427d",
+      "locator": "§§1.1, 4.2",
+      "role": "Distinguishes constitution from causal emergence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241cebe46837",
+      "locator": "pp. 19–20, intelligible emergentism (i)–(ii), n. 48",
+      "role": "Offers intelligible causal dependence as a rival to constitution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Which full duplicates would refute physical necessitation, and when is the Russellian explanation for their absence independently warranted?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Actual Q is true and at least one possible minimal structural duplicate lacks Q at the fixed location, even considered counterfactually. All tests use this same Q. Yes requires entailment across the stipulated possible worlds and explanatory commitments. Russellian answer means actual intrinsic fillers help account for Q and no full duplicate lacks it. Treat constitution and Goff's intelligible emergence as eligible explanations, with modal covariance alone insufficient."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Admit also causal grounding between fundamental facts with nonvacuous transparent entailment."
+    },
+    {
+      "role": "Test · full",
+      "claim": "A displayed role duplicate without Q has the actual fillers. A counterexample to full physical necessitation exists."
+    },
+    {
+      "role": "Answer · full",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · open",
+      "claim": "The displayed duplicate without Q has different fillers. No information about other duplicates is given. Every full duplicate has Q."
+    },
+    {
+      "role": "Answer · open",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pattern",
+      "claim": "All full duplicates preserve Q and the only role duplicates without Q have changed fillers. No causal or constitutive story is supplied. The Russellian explanatory answer is warranted."
+    },
+    {
+      "role": "Answer · pattern",
+      "claim": "no"
+    },
+    {
+      "role": "Test · ground",
+      "claim": "All full duplicates preserve Q and the actual intrinsic grounds jointly constitute Q in this structure. The Russellian explanatory answer is warranted."
+    },
+    {
+      "role": "Answer · ground",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · law",
+      "claim": "All full duplicates preserve Q solely through a brute necessary law linking distinct properties. There is no intrinsic grounding explanation. The Russellian explanatory answer is warranted."
+    },
+    {
+      "role": "Answer · law",
+      "claim": "no"
+    },
+    {
+      "role": "Test · emerge",
+      "claim": "All full duplicates preserve Q through intelligible causal grounding by their intrinsic bases in Goff's sense. The macro facts are fundamental. The Russellian explanatory answer is warranted."
+    },
+    {
+      "role": "Answer · emerge",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reply",
+      "claim": "The only displayed duplicate without Q matches roles but changes fillers. That case alone supplies Alter and Coleman's challenger with a full physical zombie for the target Q."
+    },
+    {
+      "role": "Answer · reply",
+      "claim": "no"
+    },
+    {
+      "role": "Test · block",
+      "claim": "All full duplicates preserve Q through the necessary law alone. The alleged counterfactual full duplicate lacking this Q is ruled out."
+    },
+    {
+      "role": "Answer · block",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de9f-7143-a749-f0a79e8e5ae9",
+  "title": "Revision · Separate local access",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bc3ba86b24",
+      "locator": "IV, fire and water",
+      "role": "Separates inward verbal denial from understanding.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Under reflexivity a genuinely possible noncontingent proposition holds."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Possibility in words and possibility in the understanding automatically have the same witnesses."
+    },
+    {
+      "role": "Change",
+      "claim": "Evaluate the possibility in words and noncontingency on genuine alternatives."
+    },
+    {
+      "role": "Test · same",
+      "claim": "At two situations genuine access is by self-loops only. Each can entertain an affirmative form of words. Every such possibility carries its content into genuine access. The proposition is genuinely noncontingent at both. Infer actuality at the first situation."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · words",
+      "claim": "The genuine loops and noncontingency remain. Both situations can still entertain the words. The first also has verbal access to the second without corresponding genuine access. Infer actuality at the first situation."
+    },
+    {
+      "role": "Answer · words",
+      "claim": "no"
+    }
+  ]
+}

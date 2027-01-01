@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df32-7620-aa08-81d76bded4ac",
+  "title": "Absence · Does denying the objector suffice to restore the chain?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b7bcf6d3f9",
+      "locator": "pp. 472–473",
+      "role": "Priorities for comparing alternatives permit limited violations of law.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae8c2ae0460",
+      "locator": "§§5–7",
+      "role": "Challenges the assumption that restoring later agreement requires a large miracle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite counterfactual semantics with strict comparison against each counterinstance. This accommodates equally near disagreements."
+    },
+    {
+      "role": "Vocabulary · events",
+      "claim": "lead, reserve, flight d, shatter are distinct actual events"
+    },
+    {
+      "role": "Vocabulary · rate",
+      "claim": "Case → Nat, actual 0 and all other costs positive"
+    },
+    {
+      "role": "Vocabulary · would",
+      "claim": "(Case → Prop) → (Case → Prop) → Prop at the actual history"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Dependence requires both positive and negative would-conditionals. A chain is a nonempty path of such links."
+    },
+    {
+      "role": "Meaning",
+      "claim": "In this centered domain a negative comparison suffices between distinct actual events."
+    },
+    {
+      "role": "Premise",
+      "claim": "In lead, reserve, d, effect order use 1111, 0101, 1011, 1100, 1101 at ranks 0, a+1, 1, i+1, r+1."
+    },
+    {
+      "role": "Premise",
+      "claim": "Deny that absent d would entail absent lead."
+    },
+    {
+      "role": "Test",
+      "claim": "The simplification needs distinct actual events."
+    },
+    {
+      "role": "Test",
+      "claim": "Each has a unique winner."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "For a=i<r the objection fails without retention or a chain."
+    }
+  ]
+}

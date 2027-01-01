@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df37-7200-b3a3-dcf89da579a6",
+  "title": "The deposit stays fixed",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a predictor’s success tell me what I would gain by changing my choice of boxes?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Two populations reproduce the same observed table. In one, assigning everyone the opaque box alone yields a strictly higher weighted total payoff than assigning everyone both boxes. In the other, assigning everyone both boxes yields a strictly higher weighted total payoff."
+    }
+  ]
+}

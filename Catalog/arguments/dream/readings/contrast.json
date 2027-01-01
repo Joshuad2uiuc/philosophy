@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb8-7316-b109-88b3d8549a28",
+  "title": "Relevant alternatives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93baac936d16",
+      "locator": "pp. 553, 556–557 and 559–560, rules of resemblance and attention",
+      "role": "Asks which matching alternatives may be ignored.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a dream that matches my present experience count against my knowledge that I am by a fire?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The two hearths and a fireless dream look alike. Reading in bed while awake looks different. The dream defeats the claim about fire only under the rule that admits it."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Under the waking comparison, the person knows they are by a fire. A different hearth remains possible, so the person does not know that it is this particular hearth. Under the unrestricted comparison, even being by a fire is unknown."
+    }
+  ]
+}

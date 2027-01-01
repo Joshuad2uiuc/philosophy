@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deaf-7144-8c91-5bc8a8675ae7",
+  "title": "Can successive recipients share contents while only the final recipient can combine everything?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "Second edition, §16, B131–135",
+      "role": "Requires possible combination of representations in one self-consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e2329cdc4c",
+      "locator": "First edition, Third Paralogism, A363–364 note",
+      "role": "Imagines transmission of consciousness across successive recipients.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b3c7d24a8f",
+      "locator": "§4.2, discussion of A108 and B133",
+      "role": "Interprets the unity required for synthesis.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "At least two ordered perspectives, a finite list of content items, and possible acts bounded by an item index."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. In a growing sequence of prefixes the last recipient alone can combine everything. Advancing each prefix by one item yields two recipients with identical full access while preserving the final recipient’s acts."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The test identifies access profiles and abstracts from the activity of synthesis and identity of the bearer."
+    }
+  ]
+}

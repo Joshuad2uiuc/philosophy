@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de17-7697-b2ce-352fa76be8df",
+  "title": "Now · Can a first successful defense coexist with a direct token, and what is required to apply the law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ee436b3045",
+      "locator": "Manuscript pp. 23–24 and n. 11",
+      "role": "Questions what earlier experiences must supply for later recollection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Two colors and a deterministic response."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "natural date"
+    },
+    {
+      "role": "Vocabulary · fault",
+      "claim": "whether every object triggers green"
+    },
+    {
+      "role": "Vocabulary · neutral",
+      "claim": "Boolean lamp status"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "observable tests"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A token reports green on green, fault or abnormal light."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Recognition requires a reliable law and neutral light throughout compatible setups."
+    },
+    {
+      "role": "Premise",
+      "claim": "The first two stocks contain only a green trial. The third includes a white trial."
+    },
+    {
+      "role": "Premise",
+      "claim": "In the archived recognition test hold faults fixed across time and make the lamp record optional."
+    },
+    {
+      "role": "Test",
+      "claim": "Defense first holds at date 2. A separate conditional connects a fitted detector to the green sample."
+    },
+    {
+      "role": "Test",
+      "claim": "The stable setup still needs lightSeen."
+    }
+  ]
+}

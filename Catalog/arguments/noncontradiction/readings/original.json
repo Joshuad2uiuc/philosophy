@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de7c-74b7-b731-25192cac40fe",
+  "title": "Necessity of the definition",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c28c5e2e1a",
+      "locator": "IV.3–4, 1005b19–22 and 1006a28–1006b34",
+      "role": "Fixes the respect of predication and argues from the definition of human to exclusion.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a word keeps the same definition, must every application exclude its denial?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The predicate is consistent if and only if every case supporting denial of the definition has an accessible case where the definition lacks affirmative support. Consistency means that no case supports both affirmation and denial of the predicate."
+    }
+  ]
+}

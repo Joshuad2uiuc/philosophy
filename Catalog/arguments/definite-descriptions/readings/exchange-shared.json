@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de34-768f-97d1-b0ef070ef5fc",
+  "title": "Shared · When does a single filter give all the right replies?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41db9ec88cf0",
+      "locator": "pp. 489–490",
+      "role": "Primary and secondary occurrences separate denial of the predicate from denial of the whole claim.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cb8b4c3726",
+      "locator": "§III, pp. 330–331",
+      "role": "A missing king can prompt rejection of the presupposition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d65e85d2828",
+      "locator": "Smith’s murderer and the subsequent martini question",
+      "role": "A mistaken description can guide identification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eda5a88a64d",
+      "locator": "§1, example (1) and p. 266",
+      "role": "The man meant and the man satisfying the description can receive opposite verdicts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical choice over scenes."
+    },
+    {
+      "role": "Vocabulary · w",
+      "claim": "scene"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "person per scene"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "proxy per scene"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "qualification by scene"
+    },
+    {
+      "role": "Vocabulary · G",
+      "claim": "family of predicates by scene"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "one filter on people"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require local agreement for every predicate in every scene."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each proxy must qualify locally. Any other chosen proxy qualifying here must be identical to it."
+    },
+    {
+      "role": "Premise",
+      "claim": "The predicate family is nonempty."
+    },
+    {
+      "role": "Test",
+      "claim": "The range of the proxies gives a single filter, and the converse holds."
+    },
+    {
+      "role": "Test",
+      "claim": "Identity tests recover the intended people."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Local success survives. A fixed target or only constant tests restores joint success."
+    }
+  ]
+}

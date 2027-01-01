@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df09-72c9-aeec-e4ce532719e5",
+  "title": "Does a correction to 125 tell us which operation a speaker meant in the past?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Reprinted selection 37, p. 533, points (3)–(4)",
+      "role": "Questions whether dispositions justify answers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24635a2b1d19",
+      "locator": "pp. 13–15",
+      "role": "Discusses a teacher’s assessment and McDowell’s objection to a skeptical reading.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A correction to the same question. First compare two proposed operations under a single permissible lapse. Then admit reinterpretations of successor and addition under the frozen laws."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Both plus and quus fit all the low-input cases and each vindicates a different answer in the same correction. Trusting 125 as continuous with past use selects plus between them. Even then, a different lawful arithmetic can match the past and any finite follow-up while disagreeing later."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Quus itself violates the zero law. The lawful alternative changes successor. Neither construction represents all facts about the speaker’s past intentions."
+    }
+  ]
+}

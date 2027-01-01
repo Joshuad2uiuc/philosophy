@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df7a-744c-95f8-c76bc976195c",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c5e4ca7142",
+      "locator": "p. 51, group A (1) and group B (3)",
+      "role": "A nearby garage may merit investigation even when fuel availability is uncertain.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep the purpose public, the speaker helpful and the literal information warranted. Test each conclusion against every evidential state compatible with the reply."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the requirement that help settle a final answer. An intermediate lead can matter while success remains uncertain."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A suggestion relevant only as a source of petrol requires a live joint possibility. Evidence from omission depends separately on what detail was requested."
+    },
+    {
+      "role": "Effect",
+      "claim": "The garage can be relevant without certainty. A mere ignorance rule can instead disallow certainty, or permit a lead known to be useless."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The sole purpose and known location are stipulated. Availability, access and other practical obstacles are outside the two features."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df38-76cc-927d-5ba7948e8202",
+  "title": "Paternal · Can the act with lower utility in both states have a higher conditional average?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite rational expectations respect the constant translation of all four utilities."
+    },
+    {
+      "role": "Vocabulary · rows",
+      "claim": "Baseball and academia, each with natural frequency weights in T and S"
+    },
+    {
+      "role": "Vocabulary · utility",
+      "claim": "Baseball 120 if T and 0 if S, academia adds five"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare the conditional means by multiplying by both positive row totals. The shift by 25 adds the same amount to either mean."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use T shares 9/10 for baseball and 1/10 for academia. Paternity is fixed when comparing acts."
+    },
+    {
+      "role": "Test",
+      "claim": "All four utility cells translate exactly."
+    },
+    {
+      "role": "Test",
+      "claim": "The means are 83 and −8. In the sealed comparison academia wins."
+    }
+  ]
+}

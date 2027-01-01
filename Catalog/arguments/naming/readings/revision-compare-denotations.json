@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3f-745d-9428-e361de13895f",
+  "title": "Revision · Compare denotations",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "Manuscript pp. 2–3, 15–16, (8)–(11)",
+      "role": "Distinguishes interpretations of rigidity when the bearer does not exist.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Anchor an actual description at its context. Require substitution through all modal tests, including whether a term has a bearer."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop universal existence in the two fresh namings. At each site only its own teacher exists."
+    },
+    {
+      "role": "Change",
+      "claim": "Renew the anchor and require agreement including emptiness."
+    },
+    {
+      "role": "Test · together",
+      "claim": "Two contexts introduce a name for their respective unique teachers, A and B. Each teacher exists only at that site. Both expressions designate that teacher where present and go empty elsewhere. Allow substitution of the actual teacher in both utterances, evaluating each at both worlds."
+    },
+    {
+      "role": "Answer · together",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · apart",
+      "claim": "Use those same namings. The name still goes empty where the bearer is absent. The description continues to denote the teacher of its own context there. Allow substitution in both utterances across both worlds."
+    },
+    {
+      "role": "Answer · apart",
+      "claim": "no"
+    }
+  ]
+}

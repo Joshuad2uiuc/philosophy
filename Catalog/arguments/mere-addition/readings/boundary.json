@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfb1-7530-8cd7-880deec0fed9",
+  "title": "Can one large addition block Parfit’s two-step reversal without chaining nonworsening?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cd6925e22b",
+      "locator": "§§142–148, especially pp. 420, 425–426 and 431–436",
+      "role": "A single large addition above a threshold permits further fixed-size comparisons.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f20b34d04b5",
+      "locator": "§2",
+      "role": "Precedent for a large addition followed by same-person improvements.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four equal blocks of positive size, an additional comparison with three new blocks at once, and two alternative warrants for strict equalization."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes, if that larger addition is harmless and the first matched improvement survives the presence of unchanged poorer groups. A ranking preserving the old comparisons but rejecting that transfer still permits reversal. Even a successful route can leave the endpoints unranked."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The route assumes a permissible starting level for the added lives and a regrouping rule. The sequence has precedents in Parfit and Francis."
+    }
+  ]
+}

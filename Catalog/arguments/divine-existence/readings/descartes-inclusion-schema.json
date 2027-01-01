@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-6478d3768194",
+  "title": "From inclusion to a judgment of existence",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Meditation V, AT VII 65–68, Bennett PDF pp. 25–26, divine nature, perfection and the objections concerning inseparability",
+      "role": "Formulation and internal objections",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Whole claims are Lean propositions. This schematic comparison makes the relevant conditional premises explicit.",
+      "role": "Method"
+    },
+    {
+      "claim": "The rule making a judgment from inclusion is separately assumed. Predicate inclusion alone can have an empty subject.",
+      "role": "Premises"
+    }
+  ]
+}

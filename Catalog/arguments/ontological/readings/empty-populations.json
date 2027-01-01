@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-5705-751a-b8b6-bc6842539d60",
+  "kind": "reading",
+  "title": "Allowing an empty local population",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can removing a population force a witness somewhere else?"
+    },
+    {
+      "role": "Reading",
+      "claim": "A world is viable if every world reachable from it, including that world itself, has an inhabitant. Only viable successors can supply required witnesses."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Allow directed edges and empty local domains. Let the range vary subject to Scott’s restricted postulates."
+    },
+    {
+      "role": "Limit",
+      "claim": "The condition for a model must be separated from truth in all models. Neither condition requires all successors to be viable."
+    }
+  ]
+}

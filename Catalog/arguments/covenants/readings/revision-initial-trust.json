@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfcc-7404-aad6-2f5f98f84d97",
+  "title": "Revision · Initial trust",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0c3dfec9c1",
+      "locator": "XIV, sections on agreements through fear and on renouncing self-defence",
+      "role": "Tests return performance after ransom against the limit on giving up resistance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Separate the danger of performing first from a debt arising after accepted performance."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The right implicated in the promised return is always transferable."
+    },
+    {
+      "role": "Change",
+      "claim": "Require a surviving bond formed in security."
+    },
+    {
+      "role": "Test · ransom",
+      "claim": "No common power. Despite reasonable fear of default the captor gives the promised release for an affordable ransom. The captive accepts on those terms under fear for his life. The captive is bound to pay."
+    },
+    {
+      "role": "Answer · ransom",
+      "claim": "no"
+    },
+    {
+      "role": "Test · resistance",
+      "claim": "Same unprotected release and acceptance. Instead the captive promises that if attacked with lethal force later, he will offer no resistance. The captive is bound to refrain from defending himself."
+    },
+    {
+      "role": "Answer · resistance",
+      "claim": "no"
+    }
+  ]
+}

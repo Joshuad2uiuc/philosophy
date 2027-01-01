@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf3-775d-8521-2c39e5b8650a",
+  "title": "One person in several roles",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2df35b7c9d",
+      "locator": "II.6, p. 80",
+      "role": "Devadatta can exercise several powers as one bearer.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If we count two acts of going, do we have to count two walkers?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Remove one of the two episodes. The other still records motion on the same path by the same person. A pair of distinct walkers would require a second person in the model."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every episode on the route has an agent. The route and the walker can each lose a recorded episode and still have one left. No two episodes on that route involve distinct walkers."
+    }
+  ]
+}

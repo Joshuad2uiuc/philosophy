@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf54-e512-740a-a191-5189f2ec27fb",
+  "kind": "result",
+  "title": "A negated premise can be exchanged for its unnegated formula on the right",
+  "reading": "01a2cf53-4b71-72ca-bed0-a2595e41f571",
+  "declaration": "Philosophy.Logic.Reasons.neg_left_iff"
+}

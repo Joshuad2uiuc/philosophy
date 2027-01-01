@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dff4-7369-877a-07f87ab3930d",
+  "title": "Can a single credibility grade track a lost hearing and credit for distinct contributions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b686fbe8c3",
+      "locator": "§1.3, pp. 17–20, ch. 2, pp. 35, 44–45 and ch. 6, pp. 130–133",
+      "role": "Prejudice can block consultation or participation before a report is even heard.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aa0344795d",
+      "locator": "pp. 104, 108–109",
+      "role": "Recognizing responsibility for testimony can coexist with denying reciprocal standing.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae98da54636",
+      "locator": "Mr Gilmer’s use of Robinson’s answer after Nussbaum’s list",
+      "role": "Instrumental treatment can coexist with recognition of agency.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b79f88149f",
+      "locator": "pp. 1–3, Greenleaf and Ripley",
+      "role": "Distinguishes biased assessment from knowing manipulation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A prior trust threshold, a hearing as an informant and two independently creditable contributions. Loss requires the same treatment to be warranted, restored and absent."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A first grade for being heard preserves the old test on heard reports. A single scale with nested responses can report a loss when one claim deserves credit but only a different claim gains it. Applying the old test separately to each claim avoids that error."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The counterexample permits an imperfect targeted repair. Counting grants works when repair matches warrant and adds only grants. Whether a hearing or influence on inquiry is owed remains open."
+    }
+  ]
+}

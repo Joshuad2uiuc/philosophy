@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de13-72c6-91e4-f9ac98544b2d",
+  "title": "Revision · Recipient",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§44(b), pp. 266–267",
+      "role": "Communication can convey a discovery without first-hand involvement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f798dbcd0591",
+      "locator": "§35, pp. 211–214, especially p. 212",
+      "role": "Retelling can detach a claim from the original practical setting.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Test the tool against the current task. A split in the appropriate choices matters even if the original words stay the same."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that the job stays fixed through uptake and that possible decoding alone measures the listener's practical access."
+    },
+    {
+      "role": "Change",
+      "claim": "Assess possible decoding of the original decision."
+    },
+    {
+      "role": "Test · repeat",
+      "claim": "A weight 3 hammer and either limit 2 or 4. The worker sends the right practical verdict for the first job. Reassignment to either job is possible and announced. The recipient uses the transmitted verdict even after reassignment, without checking again. There is a live change of job on which the recipient loses the practical distinction."
+    },
+    {
+      "role": "Answer · repeat",
+      "claim": "no"
+    },
+    {
+      "role": "Test · try",
+      "claim": "Same jobs, report and announced reassignments. The recipient tests the hammer on the assigned work and uses an accurate practical check of weight against its current limit. There is a live change of job on which the recipient loses the practical distinction."
+    },
+    {
+      "role": "Answer · try",
+      "claim": "no"
+    }
+  ]
+}

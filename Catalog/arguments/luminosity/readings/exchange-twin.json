@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def3-7153-9b65-e848c0c51c8d",
+  "title": "Twin · Can the margin survive when actual next behavior is uninformative?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "One comparison case per transition suffices for a one-way safety rule."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · F",
+      "claim": "F(i) is cold in a comparison case associated with actual time i"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "confidence at actual i"
+    },
+    {
+      "role": "Vocabulary · u",
+      "claim": "confidence in the comparison case for i"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "R(i,a) says a decision in the comparison case uses the claim of cold"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A close score satisfies s(i) ≤ u(i)+1. Truth in the comparison case transfers when F(i) → C(i+1)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Practical safety requires F(i) when K(i) and some R(i,a)."
+    },
+    {
+      "role": "Premise",
+      "claim": "At each i < n use a relevant comparison with a close score and truth transfer."
+    },
+    {
+      "role": "Premise",
+      "claim": "If K(i) and the score stays close, some such premise use is possible."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require practical safety."
+    },
+    {
+      "role": "Test",
+      "claim": "A relevant possible use with truth transfer suffices to derive the margin."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The score 49 case with floor 49 violates safety if it matches next feeling. Keeping the old feeling instead restores safety but loses transfer. Floor 50 also restores safety."
+    },
+    {
+      "role": "Test",
+      "claim": "An actual drop to zero passes actual confidence safety. The stipulated alternative with score 49 blocks knowledge at 50."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df96-7304-beb6-f04fd772caf0",
+  "title": "Weight · When does D support G?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "I §§6, 9–10, 13(1)–(2), especially pp. 15–17",
+      "role": "Repeated desire tests whether substitution preserves the question of goodness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9403cb15a104",
+      "locator": "III §40",
+      "role": "Bad desires challenge the inference from desire to value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d44ed182812",
+      "locator": "IV.1–4",
+      "role": "Asks what evidence can support the claim that something is an end.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5ec10feafb",
+      "locator": "§2.11, The Proof of Utility",
+      "role": "Reflectively acceptable desires may offer defeasible evidence of value.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Strict cross-product comparison."
+    },
+    {
+      "role": "Vocabulary · s : Case",
+      "claim": "A first-order desire D, a desire to desire E and an evaluation G, each Boolean"
+    },
+    {
+      "role": "Vocabulary · q : Test",
+      "claim": "Finite branching questionnaire over D and E"
+    },
+    {
+      "role": "Vocabulary · w : Case → Nat",
+      "claim": "Weight in a constructed sample"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Cases are live iff given positive weight. Support means the proportion with G among positive answers exceeds the proportion among negative answers. Both groups must exist."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each D=G case receives weight a and each mismatch weight e. Both positive."
+    },
+    {
+      "role": "Test",
+      "claim": "D confirms G exactly for a > e. E gives no positive support in this family."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Weights 3 to 1 support D as evidence for G. Reversing them favors absence of D."
+    }
+  ]
+}

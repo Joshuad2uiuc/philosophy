@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0e-71fc-9a40-24f9e16efd9c",
+  "title": "Limit conjunction",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If I accept a loss for each ticket separately, must I accept that all tickets will lose?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "There are two claims the policy accepts separately whose conjunction it does not accept."
+    }
+  ]
+}

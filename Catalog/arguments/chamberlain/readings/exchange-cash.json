@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfd4-7336-863e-13833e10549b",
+  "title": "Cash · Do purchases that each exceed their marginal cost upset the initial pattern?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244e2b3abbf6",
+      "locator": "ch. 7, How Liberty Upsets Patterns, pp. 160–166, especially pp. 160–161, 164 and note continuing on p. 165",
+      "role": "Voluntary transfers alter holdings. Rights, outsider effects, coordination and the timing of intervention are distinct issues.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-94016e6ec15f",
+      "locator": "pp. 10–15, especially pp. 12–13 on speculative purchases",
+      "role": "Willingness to attend may coexist with opposition to concentrated purchasing power.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "pp. 153–154, definition 3 and conditions P, L and L*",
+      "role": "Tests social priority for individual choices on restricted menus.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Arithmetic of quarters and induction over finite transfers."
+    },
+    {
+      "role": "Vocabulary · J",
+      "claim": "predicate on lists of natural balances"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "number of spectators"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "minimum balance per fan"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A transfer moves a quarter between distinct accounts. Preserved judgments pass across every such transfer."
+    },
+    {
+      "role": "Premise",
+      "claim": "Start all accounts at r+1. Each fan buys once. Net benefit exceeds the marginal cost and falls short of total cost."
+    },
+    {
+      "role": "Test",
+      "claim": "Each ticket is licensed, equality fails and every transfer-preserving judgment accepting the start accepts the end."
+    }
+  ]
+}

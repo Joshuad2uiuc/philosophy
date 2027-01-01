@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df55-74d1-a652-4408a471a5e8",
+  "title": "Unequal · Which weights yield all six strict comparisons?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bc53d80a25",
+      "locator": "pp. 219–221",
+      "role": "Tests how a population supplies the relevant role for exceptional individuals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240c4baca9dd",
+      "locator": "pp. 73–75",
+      "role": "The robot comparison tests overlapping criteria for population membership.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6305590d65",
+      "locator": "ch. 8, pp. 146–148",
+      "role": "Questions how to choose among candidate groups containing the same subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Linear arithmetic with strict rankings"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Nat, favor our population"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Nat, favor membership"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Nat, favor typicality"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Nat, favor a natural kind"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assign each population the sum of the weights of its applicable criteria. Ask for strict preference."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For an exceptional human compare a+b+d with genus b+c+d and a special group b+c. For a robot compare b+c with a+d. For a mad Martian compare b+d against a+d and b+c. For an ordinary Martian compare b+c+d with a+d."
+    },
+    {
+      "role": "Premise",
+      "claim": "Permit membership to receive more weight than natural kind. Test examples where our population and typicality each rank below both other considerations."
+    },
+    {
+      "role": "Test",
+      "claim": "The full rankings hold exactly when a exceeds c, b exceeds d plus the difference a−c, and d exceeds c."
+    },
+    {
+      "role": "Test",
+      "claim": "The tuple (2,5,1,3) works. The tuple (2,3,1,3) fails on the robot and equal weights tie the mad Martian case."
+    }
+  ]
+}

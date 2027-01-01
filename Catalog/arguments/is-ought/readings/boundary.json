@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd7b-7369-9e11-5367d7c08c68",
+  "title": "When fortune prevents a benevolent person from helping, does weaker approval make the person less virtuous?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed64dff8c892",
+      "locator": "3.1.1.26–27 (SBN 468–470), 3.1.2.3–4, 3.2.5.10–13, 3.3.1.15–21",
+      "role": "Demands an account of normative transitions and considers sentiment and promising.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d5c9f29f6d7",
+      "locator": "ch. 4, p. 22",
+      "role": "Offers a disputed separation of general verdict from actual feeling.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One spectator, one kind of external obstacle and ordered responses. Private hurt, moral feeling, comparative merit and a present duty to help are distinguished."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A spectator can esteem the same disposition under two fortunes yet feel more when it succeeds. Ranking by present feeling then conflicts with equal merit. Ignoring external obstacles and respecting comparisons when both can act jointly fix a ranking by responses under opportunity. A favorable verdict still leaves practical duty open."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Treating opportunity as the common standpoint assumes other distortions are absent. Even complete agreement on corrected rankings leaves open whether the spectator must feel any present approval."
+    }
+  ]
+}

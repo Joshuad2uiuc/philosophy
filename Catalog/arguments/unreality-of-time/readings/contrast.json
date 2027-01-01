@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf9-725d-8171-6626ba7ae77d",
+  "title": "Tenses assessed at different dates",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44dec0e769e9",
+      "locator": "pp. 8–9, Facts 2.7–2.8 and n. 8",
+      "role": "Indexes tenses by dates in response to circularity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does giving each tense a date resolve McTaggart’s difficulty, or does it presuppose the succession under dispute?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "At date −1 the event dated zero is future. At date zero it is present. A reader given a single constant code would have to produce both answers from the same input."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Keeping the assessment date lets a reader recover every tense. Giving every date the same code makes this impossible. The event dated zero is present exactly at zero."
+    }
+  ]
+}

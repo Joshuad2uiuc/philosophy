@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df10-7274-91c9-d3d63ac944e8",
+  "title": "Least · Can a previously rejected visible claim return on further splitting with the smallest support?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b51a28992e",
+      "locator": "§3.4, definition 3.17(i) and discussion",
+      "role": "Tests selection of the smallest nonempty stable set.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Predicate logic over a finite weighted list. Events are predicates, so expressibility is an explicit condition."
+    },
+    {
+      "role": "Vocabulary · xs : List T",
+      "claim": "Tickets that can win."
+    },
+    {
+      "role": "Vocabulary · w : T → Nat",
+      "claim": "Weights, held fixed across changes in question."
+    },
+    {
+      "role": "Vocabulary · q,f : T → Nat",
+      "claim": "Which cell contains each ticket."
+    },
+    {
+      "role": "Vocabulary · Visible q p : Prop",
+      "claim": "p has the same truth value throughout each cell."
+    },
+    {
+      "role": "Vocabulary · Admits w xs q H : Prop",
+      "claim": "H is visible, meets the list, and has greater weight inside than outside on every visible event meeting H on the list."
+    },
+    {
+      "role": "Vocabulary · Selects w xs q H : Prop",
+      "claim": "H is admitted and included on the list in every other admitted support."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A claim is accepted when visible and true on the selected support."
+    },
+    {
+      "role": "Premise",
+      "claim": "Nonempty stable supports exist on both questions."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each new cell lies in an old one. The old question can express the prediction."
+    },
+    {
+      "role": "Test",
+      "claim": "A nonempty list without duplicates and positive weights admits the whole set."
+    },
+    {
+      "role": "Test",
+      "claim": "Conditioning on their symmetric difference would otherwise require opposite strict inequalities."
+    },
+    {
+      "role": "Test",
+      "claim": "Finite selection and nesting give an included support."
+    },
+    {
+      "role": "Test",
+      "claim": "It captures exactly the claims true throughout at least one admissible support."
+    },
+    {
+      "role": "Test",
+      "claim": "The original visible claim cannot return once the least support ceases to license it."
+    }
+  ]
+}

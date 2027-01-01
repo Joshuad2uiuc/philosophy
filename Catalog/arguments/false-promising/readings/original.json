@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddbf-721c-84a5-b4b98f415dd8",
+  "title": "A promise defeats its purpose",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e45a46efa4",
+      "locator": "Ak. 4:402–403, 4:421–422 example 2, 4:424 and 4:429–430",
+      "role": "Tests whether a false promise can secure a loan and respect its recipient.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If everyone in need promises repayment insincerely, must every lender realize what the borrower is doing?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The designated borrower makes an insincere promise, and no prudent policy lets anyone else lend to that borrower on the strength of the promise."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df2d-76d0-800c-a47fcb6fd4c1",
+  "title": "Comparison · Progressive successor",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§12, p. 38 and n. *1, §18, p. 56 n. 2, and pp. 108–109",
+      "role": "The overloaded thread requires initial conditions and an interpretation of the measurement.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§21–22, pp. 65–67 and notes, §§29–30, pp. 85, 91, §39, pp. 114–115",
+      "role": "Combined observations may contradict a law before a reproducible effect is corroborated.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2420487e9c48",
+      "locator": "II.vi §II, Wiener’s test of Neumann",
+      "role": "The theory identifying the observed effect may itself be revised.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e6e8bdcf2a",
+      "locator": "Sophisticated versus Naive Methodological Falsificationism, opening through n. 59 and nn. 74–80",
+      "role": "A progressive successor must retain successes and corroborate some excess content.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Is there a basis here for counting the tested theory as falsified in scientific practice?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires a conflict with the theory under every retained reading of the evidence and corroboration of a testable effect yielding such a conflict. Treat the other conditions of acceptance as met. No withholds this conclusion. Unless stated otherwise the law and initial conditions are settled for the test, an overloaded thread must break, the observed holding is confirmed as a reproducible effect under those conditions, and no successor theory is available."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require one rival to preserve unrefuted predictions and predict a surprising corroborated result in a previously uncovered domain. Permit elimination without a prior conflict."
+    },
+    {
+      "role": "Test · single",
+      "claim": "A single accepted instance of an overloaded thread holding. No lower-level empirical hypothesis about a repeatable effect has been corroborated. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · single",
+      "claim": "no"
+    },
+    {
+      "role": "Test · repeat",
+      "claim": "The default corroborated effect. No replacement available. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · repeat",
+      "claim": "no"
+    },
+    {
+      "role": "Test · shake",
+      "claim": "Repeated instrument signals. One retained interpretation reports an overloaded thread holding. The other consistently indicates a normal result. Only the signal pattern is corroborated. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · shake",
+      "claim": "no"
+    },
+    {
+      "role": "Test · zoo",
+      "claim": "For the universal about black ravens, a testable claim about a particular family of white ravens at the zoo has been corroborated. No successor. Count the universal as falsified."
+    },
+    {
+      "role": "Answer · zoo",
+      "claim": "no"
+    },
+    {
+      "role": "Test · improved",
+      "claim": "The default effect plus a rival retaining the unrefuted content and predicting a further surprising result that is corroborated. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · improved",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · patch",
+      "claim": "The default effect plus a rival retaining earlier successes but accommodating just this known result by an exception and yielding no additional predictions. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · patch",
+      "claim": "no"
+    },
+    {
+      "role": "Test · unconfirmed",
+      "claim": "The default effect plus a successor retaining the unrefuted content with further predictions still untested. No additional result is corroborated. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · unconfirmed",
+      "claim": "no"
+    },
+    {
+      "role": "Test · lost",
+      "claim": "The default effect plus a rival with a novel corroborated result that gives up a separate unrefuted prediction outside observational tolerance. Count the theory as falsified."
+    },
+    {
+      "role": "Answer · lost",
+      "claim": "no"
+    },
+    {
+      "role": "Test · novel",
+      "claim": "No violation of the old predictions. A new theory retains them and predicts a surprising result beyond their scope, now corroborated. Count the old theory as falsified."
+    },
+    {
+      "role": "Answer · novel",
+      "claim": "yes"
+    }
+  ]
+}

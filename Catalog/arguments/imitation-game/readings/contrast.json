@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df45-7425-8580-5d3b087e2147",
+  "title": "Comparison with a human imitator",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef7e36f6ef8",
+      "locator": "§1, pp. 542–545",
+      "role": "Distinguishes direct identification from comparing a machine with a human imitator.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a machine be hard to identify, or is it enough to fool the judge as often as a human imitator does?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The counter changes neither reply. Each possible first answer occurs equally often under each assignment. Ask the first speaker twice and identify that speaker as the repeater exactly when the answers match."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Adding a hidden turn counter preserves every judge’s score. No judge asking at most one question gets more than four right. A two-question judge gets all eight right, so the bound fails at depth two."
+    }
+  ]
+}

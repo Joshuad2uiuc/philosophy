@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e005-75a2-a281-61532dc30ebd",
+  "title": "What prices leave open",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b2c5ea079a",
+      "locator": "§2, manuscript pp. 7–8, on Capital I ch. 5",
+      "role": "Distinguishes creating surplus from appropriating it through prices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a profitable sale of yarn show that the spinner worked longer than the time needed to reproduce the value of a day’s labour-power?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "A twelve-hour batch worth 30 leaves stock worth 1. Receipts of 29 exceed input payments of 24 and wages of 3 by 2. The alternative assigns 27 to inputs and six hours to work. The owner gains 3 including stock and the other parties together lose 3."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The alternative account remains feasible and gives the same output value with only necessary hours worked. The wage still covers exactly those hours and receipts equal the value of the sold output. The input payment falls below the revised input value, so exchange at value fails. The other parties’ combined gain equals the negative of the owner’s net gain."
+    }
+  ]
+}

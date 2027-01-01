@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de3b-70c2-8f60-d6719b0952ed",
+  "title": "Can two rigid expressions still pick out different people after a name has been passed on?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 295–296, thesis (6), book pp. 74–75",
+      "role": "Aristotle could have lacked the entire cluster of achievements.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed84539508d",
+      "locator": "Reprint pp. 299–300, 303–304 and n. 13, compare book p. 96 n. 42",
+      "role": "Gödel and Schmidt test mistaken descriptions and the intention to preserve reference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1290bc84f7",
+      "locator": "§V, manuscript pp. 19–20",
+      "role": "The actual teacher can remain fixed as the role changes hands.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A chain of borrowed and fresh uses, plus two possible authorship histories with both people present and a unique author. The frozen modal tests include identity."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. In Kripke’s hypothetical case the inherited name keeps the claimant while the actual author description keeps Schmidt. Changing the description to the public claimant repairs the match for borrowing. Deliberately naming the author reverses the result."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model supplies the intention and the original bearer. It does not infer either from the speaker’s beliefs or establish synonymy."
+    }
+  ]
+}

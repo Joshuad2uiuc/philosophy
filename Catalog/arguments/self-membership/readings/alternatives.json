@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddc5-7319-9978-a2ef0436dad3",
+  "title": "Does taking the power set after diagonal separation preserve all the original members?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41deedbcd12c",
+      "locator": "ch. X, §101 ¶¶1–3, especially ¶3. Appendix B §§497–498 and §500 ¶¶2–4",
+      "role": "Tests self-application to a single class and to products of propositions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f1453ed12e",
+      "locator": "pp. 263–265, axioms II–IV and theorem 10, p. 276, theorem 32",
+      "role": "Restricts separation to an existing set and tests successive power sets.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An arbitrary membership relation with a local separator and a local power object."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A power object contains the escaping subset. It retains every old member exactly when the original set is transitive. Two local power steps in one extensional table separate these claims."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The five-object table tests two bounds and supplies no global power set axiom."
+    }
+  ]
+}

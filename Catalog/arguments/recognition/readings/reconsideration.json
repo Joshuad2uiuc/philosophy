@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de0e-748d-891f-0199279c3f64",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9407d104095f",
+      "locator": "§§72–75, 78–79 and Remarks",
+      "role": "Tests the force of an undertaking before performance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Keep voluntary acknowledgment by a respected partner and the partner's standing to hold one to the particular undertaking."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Withdraw the local coincidence of acknowledgment with performance. Separate the practical authority to demand reasons from contractual rights."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Authority to ask for an account can support contractual standing only with a common outward stipulation in the cases tested."
+    },
+    {
+      "role": "Effect",
+      "claim": "This blocks the move from a witnessed promise to a binding sale before any delivery. The agreed case still binds after a private change of mind."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Agreement is represented by matching public acts in one negotiation. The model leaves other sources of obligation open."
+    }
+  ]
+}

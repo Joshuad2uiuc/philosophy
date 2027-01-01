@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dda7-73fb-aba9-a21247cd0c0c",
+  "title": "A temporary lead",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If Achilles reaches the tortoise’s previous position at each checkpoint, must the runners meet at the limit of those checkpoints?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The runners occupy the same position at the finish if and only if the signed gap approaches its value at the finish as time approaches the finish from below."
+    }
+  ]
+}

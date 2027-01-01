@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1c-74e0-b5c0-a47777f991c5",
+  "title": "Can two gesture reports agree separately but conflict as a pair?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2d0f7b82bc",
+      "locator": "ch. 2, pp. 31–35, especially pp. 32–33",
+      "role": "Sameness judgments constrain the translation manual as a whole.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d186f9ebc8",
+      "locator": "pp. 214–217, especially pp. 214–215, (9) and interpretations (a)–(d)",
+      "role": "The nearby rabbit exposes mismatches between the noun and identity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Fixed covering map, agreed manuals, one additional binary relation and the frozen formula language."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Literal part identity permits every part in either position but fails the joint test. Full agreement survives exactly for relations invariant under same-owner replacements."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The trial fixes an observation independently of the translation. Whether such an anchor is available remains open."
+    }
+  ]
+}

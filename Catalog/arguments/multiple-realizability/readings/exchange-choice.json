@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df56-77c6-ba8b-a4105fdfb564",
+  "title": "Choice · Does successful ranking settle the exceptional case and restore one common physical kind?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bc53d80a25",
+      "locator": "pp. 219–221",
+      "role": "Tests how a population supplies the relevant role for exceptional individuals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240c4baca9dd",
+      "locator": "pp. 73–75",
+      "role": "The robot comparison tests overlapping criteria for population membership.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6305590d65",
+      "locator": "ch. 8, pp. 146–148",
+      "role": "Questions how to choose among candidate groups containing the same subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Arithmetic ordering and extensional predicates"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Member, lineage plus current Physical state"
+    },
+    {
+      "role": "Vocabulary · fixed",
+      "claim": "Member → Bool, wire setting"
+    },
+    {
+      "role": "Vocabulary · current",
+      "claim": "Member → Design, current organization"
+    },
+    {
+      "role": "Vocabulary · body",
+      "claim": "Member → Design, lineage design"
+    },
+    {
+      "role": "Vocabulary · occupies",
+      "claim": "Design → Bool → Prop, setting matches damage and prompts unopposed withdrawal"
+    },
+    {
+      "role": "Vocabulary · byGroup",
+      "claim": "(Member → Design) → Member → Prop, the observed wire occupies the role for the designated type"
+    },
+    {
+      "role": "Vocabulary · kind",
+      "claim": "Assignment and member → Design × Bool, designated type and current wire"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Nat, favor our population"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "Nat, favor membership"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "Nat, favor typicality"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "Nat, favor a natural kind"
+    },
+    {
+      "role": "Vocabulary · selected",
+      "claim": "Weights → Member → Design, lineage if human beats genus and current otherwise"
+    },
+    {
+      "role": "Meaning",
+      "claim": "On cues without urgency or warning, the candidate setting occurs after update exactly for damage and suffices for withdrawal at rest with either memory value."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A local correlate classifies by a wire value within each assigned design. One global atom would need a single design and wire for every positive case and no negative cases."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assign each population the sum of the weights of its applicable criteria. Ask for strict preference."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For an exceptional human compare a+b+d with genus b+c+d and a special group b+c. For a robot compare b+c with a+d. For a mad Martian compare b+d against a+d and b+c. For an ordinary Martian compare b+c+d with a+d."
+    },
+    {
+      "role": "Premise",
+      "claim": "Assume all strict comparisons. Interpret the genus as the design typical of the exceptional member’s current responses."
+    },
+    {
+      "role": "Test",
+      "claim": "The exceptional case is positive. A union including group information works. Neither one atom nor any classifier on current physical state alone works."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Interchanging the first and third weights preserves the robot and mad Martian preferences while reversing the exceptional attribution."
+    },
+    {
+      "role": "Test",
+      "claim": "If that predicate has no correlate among the allowed properties, neither can every target in a family containing it have such a correlate."
+    }
+  ]
+}

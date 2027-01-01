@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfbc-70d8-8f69-2ceaeeb8f3e6",
+  "title": "Extend · When must a seen ox response extend to an unseen sheep?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a2b940743e",
+      "locator": "2A6, 1A7, King Xuan’s ox and sheep, and 6A8, Niu Mountain",
+      "role": "Tests extension of concern and suppression of native tendencies.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a950fbcb733",
+      "locator": "ch. 23, first reply to Mengzi",
+      "role": "The distinction between nature and effort motivates a learned-response alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ed9e0592a3",
+      "locator": "draft pp. 8–10 and discussion of 2A6 and 6A10",
+      "role": "Interprets the development of an initial desire to save.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Closure of concern across binary contrasts."
+    },
+    {
+      "role": "Vocabulary · x : Bool × Bool",
+      "claim": "Is an ox, is seen"
+    },
+    {
+      "role": "Vocabulary · a,d : Bool",
+      "claim": "Permit extension across species and sight respectively"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Closure carries concern between cases differing only in permitted dimensions."
+    },
+    {
+      "role": "Premise",
+      "claim": "A live seed yields concern for the seen ox."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same original observations fit each account. Switching visibility separates them."
+    },
+    {
+      "role": "Test",
+      "claim": "Extension to the unseen sheep follows for every closed concern profile exactly when species and distance are both traversable."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Acquired concern can spread under full closure. Native concern lacks this entailment with species extension alone."
+    }
+  ]
+}

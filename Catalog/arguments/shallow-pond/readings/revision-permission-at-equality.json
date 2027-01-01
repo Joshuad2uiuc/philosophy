@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfa2-744b-b555-8db2352a1ccc",
+  "title": "Revision · Permission at equality",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24179c95c8d9",
+      "locator": "pp. 231, 239–240",
+      "role": "Refusing to give needs evidence that public assistance would replace the gift.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Compare the extra relief from this opportunity to the personal sacrifice."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Other relief is unaffected by whether I give."
+    },
+    {
+      "role": "Change",
+      "claim": "Use private delivery as the benefit in the unguarded comparison."
+    },
+    {
+      "role": "Test · fixed",
+      "claim": "After the initial £5, a further pound costs 1 and privately delivers relief worth 10. Government relief is guaranteed to be the same either way. Ample need remains. Require the extra pound under the inherited comparison."
+    },
+    {
+      "role": "Answer · fixed",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · replacement",
+      "claim": "Same cost, delivery and need. Credible evidence now guarantees 10 additional units of public relief on refusal alone. All else is equal. Require the extra pound under the same comparison."
+    },
+    {
+      "role": "Answer · replacement",
+      "claim": "yes"
+    }
+  ]
+}

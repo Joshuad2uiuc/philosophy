@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-647683d5596f",
+  "title": "Joint compatibility of all perfections",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "Monadica text 2183, §§13–17, extending the comparison to any number of perfections and including existence",
+      "role": "Extension and conclusion",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "Same draft, §§22–25, definition of perfection and analysis of a possible conflict between A and B",
+      "role": "Formulation of the compatibility argument",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "A perfection is positive, unlimited and indecomposable. Compatibility requires one present bearer of all the specified qualities in one situation.",
+      "role": "Meaning"
+    },
+    {
+      "claim": "Every incompatible collection contains an opposed pair or a decomposable quality. No positive qualities are opposed. This extends the argument about two terms to arbitrary collections.",
+      "role": "Strengthening"
+    },
+    {
+      "claim": "Existence is a perfection. A bearer with that quality is present here. A perfection of a bearer present there and here persists here.",
+      "role": "Passage to actuality"
+    },
+    {
+      "claim": "Pairwise compatibility alone allows each pair to have its own witness.",
+      "role": "Rival"
+    }
+  ]
+}

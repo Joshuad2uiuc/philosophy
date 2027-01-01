@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de15-7340-8aa6-0f6e18cf7ed9",
+  "title": "Recognizing a report’s authority",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must someone who immediately reports green also be able to defend the reliability of that report?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every matching case has neutral light and a detector that never reports white as green under neutral light if and only if the record includes a light check plus either a fresh white-card test or, given stability, an earlier white-card test. Both white-card tests use controlled neutral light."
+    }
+  ]
+}

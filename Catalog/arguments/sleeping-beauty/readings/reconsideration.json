@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df44-70a7-8c1f-eb8c693aa700",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d4e36db0c9",
+      "locator": "§8, pp. 12–14, SRL and Sunday calculation",
+      "role": "Includes the silent Tuesday in a modified calculation of Reflection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Check the weighted contribution of prospective assessments against the probability at the standpoint being forecast."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "All relevant alternatives are occasions on which Beauty actually gives a report."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Distinguish calibration among speakers from recovering a prior across day and coin alternatives."
+    },
+    {
+      "role": "Effect",
+      "claim": "With equal day weights and one silent Heads possibility valued at certainty, three reports of one third recover one half. Their own mean stays one third."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The silent entry is a potential conditional assessment. No actual credence is attributed to an unconscious subject."
+    }
+  ]
+}

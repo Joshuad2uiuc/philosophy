@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dffc-7051-b4f1-6ec6d56ba7db",
+  "title": "Can a report of the melody determine how its contents recede, even if the music stops?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93dfbd91b9df",
+      "locator": "§§10–12, pp. 389–392, especially p. 391 n. 1, §16 and §§19–20, 22, pp. 404–408",
+      "role": "Changing presentation of one onset, continuing modification in silence and possible errors in reproduction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee41024af96",
+      "locator": "End of §3.2",
+      "role": "Access to succession need not involve separately experiencing each retention.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3d16fbcfea",
+      "locator": "pp. 400–402",
+      "role": "A succession of judgments can fall short of temporal experience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "At least two pitches, sampled ages, full counts and equal observation times. The finite window result presumes a sharp cutoff. Without a cutoff even two alternating past marks can support an update."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "On unrestricted pitch histories, updating from equal reports requires that lost phases stay lost and that equally marked occurrences change or disappear together. With a fixed finite window this forces distinct marks throughout the surviving window. Advancing once into silence gives the same test."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A listener's report might omit information carried in awareness. Advancing agreement is a condition on reports and does not explain how succession is experienced."
+    }
+  ]
+}

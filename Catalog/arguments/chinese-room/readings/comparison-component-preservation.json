@@ -1,0 +1,111 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dddb-77cc-812e-1cefc5b3bdea",
+  "title": "Comparison · Component preservation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d399d71b7eb",
+      "locator": "pp. 417–421, especially systems reply p. 419 and robot reply p. 420",
+      "role": "Tests understanding after internalizing the program or adding sensory links.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3819abbc5a",
+      "locator": "pp. 453–454, responses to Pylyshyn, Fodor, Sloman and Croucher",
+      "role": "Distinguishes causal powers from execution of a formal procedure.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a98e42e6929",
+      "locator": "pp. 442–443",
+      "role": "Tests whether replacing cells with chips preserves content.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a realization of the formal procedure establish a counterexample to understanding by the indicated subject?"
+    },
+    {
+      "role": "Standard",
+      "claim": "For a refutation or inability claim, yes requires forced failure. For an explicitly modal possibility probe, yes requires at least one compatible case of loss. A no withholds the indicated inference. Searle leaves nonbiological power empirical. Its absence excludes understanding only when independently required."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Complete functional preservation carries over the original competence."
+    },
+    {
+      "role": "Test · operator",
+      "claim": "The operator realizes the program, lacks Chinese and memorizes every entry without learning the meanings. Refute a guarantee for the operator himself."
+    },
+    {
+      "role": "Answer · operator",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · part",
+      "claim": "Same operator. The only other eligible subject is the executing system. No implication from system understanding to operator understanding is granted. Refute a guarantee that someone eligible understands."
+    },
+    {
+      "role": "Answer · part",
+      "claim": "no"
+    },
+    {
+      "role": "Test · shared",
+      "claim": "Same implementation, but any understanding by the only other eligible subject entails understanding by the operator. Refute the existential guarantee."
+    },
+    {
+      "role": "Answer · shared",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · guest",
+      "claim": "The ordinary system would pass understanding to the operator. An additional eligible virtual subject need not. Refute the existential guarantee."
+    },
+    {
+      "role": "Answer · guest",
+      "claim": "no"
+    },
+    {
+      "role": "Test · missing",
+      "claim": "A replacement system realizes the program but independently lacks a power stipulated necessary for understanding, for every eligible subject. Refute the existential guarantee."
+    },
+    {
+      "role": "Answer · missing",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · silicon",
+      "claim": "An artificial replacement realizes the program. Nothing is known about its powers or actual understanding. Infer that the replacement cannot understand."
+    },
+    {
+      "role": "Answer · silicon",
+      "claim": "no"
+    },
+    {
+      "role": "Test · transcript",
+      "claim": "The original competent speaker is replaced. Public answers are preserved while internal organization may change. It remains possible that the replacement has lost understanding."
+    },
+    {
+      "role": "Answer · transcript",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · units",
+      "claim": "Replace every unit of an originally competent system, preserving each complete functional transition, interconnection and environment. Further powers remain unspecified. It remains possible that the replacement has lost understanding."
+    },
+    {
+      "role": "Answer · units",
+      "claim": "no"
+    },
+    {
+      "role": "Test · powers",
+      "claim": "As in units, now explicitly preserve a complete jointly sufficient basis of the original speaker’s understanding. It remains possible that the replacement has lost understanding."
+    },
+    {
+      "role": "Answer · powers",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dd81-7539-b48c-2408a38ddd36",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c2dd24ee42",
+      "locator": "pp. 115–119, 131–132, 136–137, §§IV.3–4",
+      "role": "Tests detaching advice about the miners under incomplete information.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An agent must see to a result if each ideal choice secures it and a failure remains possible."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The agent can distinguish the actual location before acting."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Keep the agency requirement. Select the standard using the rescuer’s information, applying the fully informed ranking only once the location is given."
+    },
+    {
+      "role": "Effect",
+      "claim": "The new probes leave expected lives and guaranteed lives tied as accounts of advice. At odds of ten to one the two rankings favor different actions."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Neither the historical demand for an explanation nor the semantics of the conditionals fixes this particular ranking."
+    }
+  ]
+}

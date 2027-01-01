@@ -1,0 +1,34 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df9d-7486-83e4-df90fc870cfc",
+  "title": "A limit set by full cooperation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243c6b9c005e",
+      "locator": "pp. 4–8 and n. 3, pp. 16–18 and n. 14",
+      "role": "Reports Murphy’s ceiling, tests it on a rescue and questions a common personal multiplier.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7867e4acea0",
+      "locator": "p. 280, quoted on Arneson pp. 4–5",
+      "role": "Full compliance limits required sacrifice when others fall short.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-243c6b9c005e"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If £5 from everyone would suffice, must I give a sixth pound when others fall short?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Two other donors have given £9 of a £15 target. A sixth pound from the remaining donor would still help. Whether it counts as a light sacrifice depends on the cutoff."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "When gifts through £10 count as light, no admissible gift is at most £5. When the cutoff for light sacrifice falls to £5, giving £5 is admissible."
+    }
+  ]
+}

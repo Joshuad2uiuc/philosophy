@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de15-7340-8aa6-0f724ab61664",
+  "title": "Does an accessible check that sometimes misses green defeat an otherwise reliable report?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8d1730bfb5",
+      "locator": "VIII §§35–38, especially §§35–36",
+      "role": "Requires recognition of reporting authority and confronts a regress of prior knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 6A, discussion of access on p. 15",
+      "role": "Offers reliable production as a ground for justification.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a69235d089",
+      "locator": "Principle 10 and following qualification",
+      "role": "Tests the role of available corrective processes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two phases under neutral light. Credibility requires no false positives and at least one true positive. A credible check’s silence suspends belief."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A silent detector passes the white trials vacuously. Requiring a genuine positive excludes it. A second checker with intermittent misses still qualifies and, in its silent phase, changes retention exactly when available."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The suspension rule and threshold for credibility are modeling choices. The original observer’s records and access to a second check vary independently."
+    }
+  ]
+}

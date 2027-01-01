@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde9-73d5-abcd-178f6cf15d88",
+  "title": "Comparison · Retained marks",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44e35e3068e4",
+      "locator": "A219/B266 and A592–602/B620–630, especially A598–600/B626–628",
+      "role": "Contrasts the complete concept with positing an object in the hundred-thaler example.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2437351424e7",
+      "locator": "Meditation V, AT VII 66–68",
+      "role": "Treats the perfect being as exceptional among inseparable descriptions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44a50514e97f",
+      "locator": "§23",
+      "role": "Questions whether thinking of God establishes genuine possibility.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d27bd143bd",
+      "locator": "pp. 106–109, (1), (2) and (5)",
+      "role": "Distinguishes consistency across models from possibility within one model.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c7c25053f4",
+      "locator": "pp. 957–958 and 970",
+      "role": "Reports Leibniz’s 1676 requirement of compatibility in one subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "A model fitting the description with a witness does not establish actual existence absent a bridge to possibility in this model."
+    },
+    {
+      "role": "Standard",
+      "claim": "An inference holds if all models satisfying the stated facts contain the asserted witness. Worlds in a given model are mutually accessible. A divine description here requires each present bearer to be divine and present in all worlds of that model. Consistency means an instance somewhere in the comparison class."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An individual bearing the concept retains the marks wherever present. This leaves presence itself open."
+    },
+    {
+      "role": "Test · triangle",
+      "claim": "Wherever a triangle exists it has three angles. There must be a triangle here."
+    },
+    {
+      "role": "Answer · triangle",
+      "claim": "no"
+    },
+    {
+      "role": "Test · kept",
+      "claim": "A triangle exists here. Wherever there is a triangle it has three angles. A triangle here has three angles."
+    },
+    {
+      "role": "Answer · kept",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · sum",
+      "claim": "The concept of the sum is internally complete. In one world of this model the hundred thalers are among my assets. I have that sum here."
+    },
+    {
+      "role": "Answer · sum",
+      "claim": "no"
+    },
+    {
+      "role": "Test · bare",
+      "claim": "The divine conditional holds throughout this model. There is a divine being here."
+    },
+    {
+      "role": "Answer · bare",
+      "claim": "no"
+    },
+    {
+      "role": "Test · possible",
+      "claim": "The divine conditional holds throughout this model. A divine example is consistent with such a conditional. The present model has a world containing a divine being."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · leibniz",
+      "claim": "The divine conditional holds. Some admissible model has a divine example. A divine being exists here."
+    },
+    {
+      "role": "Answer · leibniz",
+      "claim": "no"
+    },
+    {
+      "role": "Test · local",
+      "claim": "The divine conditional holds. Some world of the current model has a divine example. A divine being exists here."
+    },
+    {
+      "role": "Answer · local",
+      "claim": "no"
+    },
+    {
+      "role": "Test · same",
+      "claim": "As in local. One and the same divine bearer occurs in all worlds of this model."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "no"
+    }
+  ]
+}

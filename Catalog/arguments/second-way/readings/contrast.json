@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddb2-74f4-bd3f-bfccbb453118",
+  "title": "Removal and regress come apart",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f11cf76463b",
+      "locator": "Discussion of Kerr around nn. 27–30, manuscript pp. 8–9 and of Cohoe on p. 10",
+      "role": "Challenges a regress inference in the First Way. Its use for efficient causes is an analogy.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If removing a cause disables its effect, must every active chain of causes have a first member?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Every number requires its successor. This rules out any first member and lets the empty set satisfy the admission rule. Since the empty set contains no number, no number meets the test for grounding."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "This dependence relation has no cycles and is transitive. Zero requires one. Taking every item to be active meets the rule that each active effect has all its causes active. There is no first cause and no item is grounded."
+    }
+  ]
+}

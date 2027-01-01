@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-e013-775e-8cda-7d0714950a84",
+  "title": "Revision · Public movement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9abf3f6ec8",
+      "locator": "ch. 18 至樂 §5 and parallel in 莊子翼, indexed excerpts",
+      "role": "Contrasting responses to music challenge human projection across species.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a9bd6c98a4c",
+      "locator": "Book XVIII §5, closing sentences",
+      "role": "Differences of taste and habitat bear on what signs of ease warrant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d16e25cd4f5",
+      "locator": "§5.4.3.2, Knowing by Analogy",
+      "role": "Develops a defeasible inference to enjoyment from structural parallels.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Credit a public judgment of ease in an appropriate context. Keep felt joy and the general rule distinct."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that an easy-looking motion always displays free activity by these fish."
+    },
+    {
+      "role": "Change",
+      "claim": "Enter the easy appearance directly as happy activity."
+    },
+    {
+      "role": "Test · return",
+      "claim": "A smooth dive in safe water accompanies music that people enjoy. A further check shows voluntary return to the source and continued free play, independently distinguishing such play from withdrawal. Apply the judgment of happy activity to these fish."
+    },
+    {
+      "role": "Answer · return",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · dive",
+      "claim": "The same smooth dive in safe water. People seek out the music, but this motion alone could equally be withdrawal. No further check on the fish is available. Apply the judgment of happy activity to these fish."
+    },
+    {
+      "role": "Answer · dive",
+      "claim": "yes"
+    }
+  ]
+}

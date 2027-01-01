@@ -1,0 +1,97 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dde2-7647-bdd0-dea9dc1004e1",
+  "title": "Comparison · Process facts",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93fcd75fc231",
+      "locator": "pp. 291–295, especially §II(i)–(ii), the ripe tomato and premise (2)′",
+      "role": "Tests whether Mary learns a new fact about others and answers Churchland.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d6d12d6938",
+      "locator": "pp. 23–25, also reprint p. 63",
+      "role": "Tests a parallel argument from exhaustive descriptions of ectoplasmic processes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the release case refute the specified theory’s claim to cover every fact about others’ prior experience?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires exclusion of factual completeness of the theory. A genuinely new fact was unknown under every presentation. Distinguish what the lectures were capable of conveying, what Mary mastered about underlying processes and what she knew of the whole theoretical story. A no withholds the inference."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Treat processes as exhaustive and count equivalent expressions on genuine cases."
+    },
+    {
+      "role": "Test · full",
+      "claim": "Mary knows every fact recognized by physicalism before release. At release she learns a genuinely new fact about others’ earlier red experiences. Reject physicalist factual completeness."
+    },
+    {
+      "role": "Answer · full",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · ability",
+      "claim": "Same prior knowledge, but only a new capacity to imagine red is gained. Reject physicalist factual completeness."
+    },
+    {
+      "role": "Answer · ability",
+      "claim": "no"
+    },
+    {
+      "role": "Test · alias",
+      "claim": "Same prior knowledge. Mary first uses a phenomenal description for a fact about others known already in neural terms. Reject physicalist factual completeness."
+    },
+    {
+      "role": "Answer · alias",
+      "claim": "no"
+    },
+    {
+      "role": "Test · process",
+      "claim": "All physical process facts about vision are mastered. Further facts admitted by the theory are left unspecified. Release gives a genuinely new fact about others. Reject physicalist factual completeness."
+    },
+    {
+      "role": "Answer · process",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · possible",
+      "claim": "The physical lectures could communicate the full story. Mastery is not stipulated. Mary learns a new fact about others. Reject physicalist factual completeness."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dualProcess",
+      "claim": "All ectoplasmic process facts are mastered. Further facts admitted by dualism are unspecified. Release gives a genuinely new fact about others. Reject dualist factual completeness."
+    },
+    {
+      "role": "Answer · dualProcess",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · dualFull",
+      "claim": "Every fact dualism recognizes is already known. Release grants a genuinely new fact about others. Reject dualist factual completeness."
+    },
+    {
+      "role": "Answer · dualFull",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · acquaint",
+      "claim": "Mary masters all ectoplasmic process descriptions and first becomes acquainted with red on release. No novel fact is granted. Reject dualist factual completeness."
+    },
+    {
+      "role": "Answer · acquaint",
+      "claim": "no"
+    }
+  ]
+}

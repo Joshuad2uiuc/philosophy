@@ -1,0 +1,147 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec8-720c-8bd9-5594679a750c",
+  "title": "Comparison · Across encountered applications",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§3–4, pp. 674–679",
+      "role": "Presents Kitcher’s local identifications and asks how a manual could preserve one explanatory principle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1",
+      "locator": "§3.1, pp. 9–12",
+      "role": "Distinguishes local assignments of reference from recovering a historical grouping.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f79bd9fa2019",
+      "locator": "p. 707, as reported in Hricko §3.1",
+      "role": "Asks why the instances counted as one kind.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243fea08f7aa",
+      "locator": "pp. 39 and 56, as discussed in Hricko §3.1",
+      "role": "Provides the prediction concerning fixed air in Hricko’s account of Lavoisier.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241d081da494",
+      "locator": "p. 691 as discussed by Hricko §3.1",
+      "role": "Allows a local identification of phlogiston with hydrogen.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f15608d97c3",
+      "locator": "p. 712 as discussed by Hricko §3.1",
+      "role": "Rejoins the question of recovering the old classification.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5f-76b6-8023-4d4e31e394f1"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the offered rendering preserve this historical grouping, or secure the more limited identification where specified?"
+    },
+    {
+      "role": "Standard",
+      "claim": "For the grouping require one matching category for each old kind, preserving applications and distinctions and the stipulated pattern of similarities over the community’s actual range of experience. No other target categories are available. By default two uses of K group distinct samples together, neighbor N and contrast D are distinct, K is related to N but not to D, and the manual preserves this whole fragment. All unvaried comparisons match. A local identification asks only whether a particular sample or term is matched."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Preserve categories and similarities on the range the community encounters. Direct identification requires only a local match."
+    },
+    {
+      "role": "Test · match",
+      "claim": "The default correspondence uses different words for the same categories. Preserve the grouping."
+    },
+    {
+      "role": "Answer · match",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · criteria",
+      "claim": "The parties use different observable criteria but classify every actual and imagined sample alike and preserve all connections. Preserve the grouping."
+    },
+    {
+      "role": "Answer · criteria",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · split",
+      "claim": "Each occurrence of K is correctly rendered for its own sample by a different unrelated category covering only that sample. No target category groups both. Preserve the grouping."
+    },
+    {
+      "role": "Answer · split",
+      "claim": "no"
+    },
+    {
+      "role": "Test · synonyms",
+      "claim": "Different renderings in the two occurrences name the same category, with all original applications and connections. Preserve the grouping."
+    },
+    {
+      "role": "Answer · synonyms",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · neighbor",
+      "claim": "All applications agree and both uses of K remain together. The recognized connection to N is absent. Preserve the grouping."
+    },
+    {
+      "role": "Answer · neighbor",
+      "claim": "no"
+    },
+    {
+      "role": "Test · extra",
+      "claim": "All applications agree. The manual adds a similarity between K and D that the original comparison rules out. Preserve the grouping."
+    },
+    {
+      "role": "Answer · extra",
+      "claim": "no"
+    },
+    {
+      "role": "Test · imagined",
+      "claim": "Only a merely conceivable specimen outside either community’s range would be classified differently. All stipulated similarities are intact. Preserve the grouping in those communities."
+    },
+    {
+      "role": "Answer · imagined",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · arrives",
+      "claim": "Exactly that contrast occurs in an encountered specimen. The application now disagrees on an actual comparison. Preserve the grouping on this enlarged field."
+    },
+    {
+      "role": "Answer · arrives",
+      "claim": "no"
+    },
+    {
+      "role": "Test · kirwan",
+      "claim": "Grant Hricko’s evidence about the passage where Lavoisier uses his hydrogen vocabulary to report Kirwan’s view. The stipulated rendering succeeds there, with no unified category supplied for other uses. Secure this local reference assignment."
+    },
+    {
+      "role": "Answer · kirwan",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · extend",
+      "claim": "A constructed extension of the successful local assignment renders a second old use by an unrelated category that cannot be joined to the first in this manual. Preserve the original grouping across both uses."
+    },
+    {
+      "role": "Answer · extend",
+      "claim": "no"
+    }
+  ]
+}

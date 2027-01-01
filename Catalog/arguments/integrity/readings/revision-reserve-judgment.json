@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc5-73e7-a846-eef832ff0488",
+  "title": "Revision · Reserve judgment",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419cf8c1eb3d",
+      "locator": "Discussion of Foot’s Rescue II after the pedestrian example, Jones and Smith",
+      "role": "A dispatcher’s recall raises the question of which harmful sequence is underway.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-241edcf1afcf",
+      "locator": "Oxford abstract only",
+      "role": "Gives the distinction at issue. The detailed case comes from Norcross.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Require authorization only when every undefeated option involves it. Deliberately imposing death on someone otherwise safe raises a separate objection to a strict requirement."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Refusing the offer is the only way for Jim to avoid arranging a killing."
+    },
+    {
+      "role": "Change",
+      "claim": "Use bare refusal to decide whether an innocent victim is added. Withhold a duty to impose a new death if the only reason is a smaller toll."
+    },
+    {
+      "role": "Test · remains",
+      "claim": "Six prisoners A through F. On bare refusal Pedro kills all six. A nonlethal recall saves B only, with Pedro killing the other five. On Jim’s explicit order A alone is killed and the other five go free. These are the only options. Require Jim to give this order."
+    },
+    {
+      "role": "Answer · remains",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · rescued",
+      "claim": "Keep the same three options and totals. The nonlethal recall now saves A alone. Pedro kills B through F. The order still singles out A. Require Jim to give this order."
+    },
+    {
+      "role": "Answer · rescued",
+      "claim": "yes"
+    }
+  ]
+}

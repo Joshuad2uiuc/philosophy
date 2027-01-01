@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddab-7046-a5e2-0aef4ab72d99",
+  "title": "Revision · Elapsed time",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c830bc573d",
+      "locator": "VI.1–2, VI.7 237b23–238a, VI.9 239b14–29 and 239b33–240a18",
+      "role": "Reports Achilles and the moving rows. Tests speed, traversal and overtaking.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c7d07f8ea2",
+      "locator": "VI.7, 237b26–33, indexed passage only",
+      "role": "Checks the uniform-speed comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A finite bound on all finite arrival times answers the objection that the schedule itself demands unlimited time."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The runner has a fixed speed while moving."
+    },
+    {
+      "role": "Change",
+      "claim": "Feed the actual pause sequence to the inherited unit-speed clock."
+    },
+    {
+      "role": "Test · slower",
+      "claim": "No rests. The successive legs have lengths one half, one quarter, one eighth and so on. The speed on each equals the length of that leg per unit time. The finite arrival times have no common finite upper bound."
+    },
+    {
+      "role": "Answer · slower",
+      "claim": "no"
+    },
+    {
+      "role": "Test · vary",
+      "claim": "The same marked legs without rest. Speed alternates between one and one half. The finite arrival times have no common finite upper bound."
+    },
+    {
+      "role": "Answer · vary",
+      "claim": "no"
+    }
+  ]
+}

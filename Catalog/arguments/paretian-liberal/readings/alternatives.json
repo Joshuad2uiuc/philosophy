@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe1-71eb-9325-07eb568ab49b",
+  "title": "Does private control of an action entail authority over the resulting social comparison?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ab4c789b3d",
+      "locator": "§§II–IV, pp. 153–156, theorem II, nn. 3 and 6 and the book example",
+      "role": "Personal powers and unanimity induce a cycle. The book example motivates reconsideration.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24100f6f409c",
+      "locator": "§§4–5, especially pp. 6–7",
+      "role": "Distinguishes securing a result by strategy from settling a social comparison.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two independent binary actions, specified prisoner’s dilemma scores and choice by unbeaten outcomes on all nonempty finite menus."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Each player controls a move. Making every profitable defection socially decisive conflicts with unanimity on three outcomes. Unanimous comparisons alone still admit choices."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The game form supplies control without a social ranking. This trial does not derive a choice mechanism or Hammond’s general theory."
+    }
+  ]
+}

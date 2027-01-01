@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de84-71a2-9b81-44e4e0c7f676",
+  "title": "Guard · Does a reliable conditional forecast force the announced battle?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18a28–18b25",
+      "role": "Reconstructs the fatalist's argument from opposed predictions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41c4b9750ede",
+      "locator": "Ch. 9, 18b26–19b4, especially 19a23–19b4",
+      "role": "Appeals to deliberation and separates necessity of the disjunction from necessity of each alternative.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a91534cc9d5",
+      "locator": "Q. I, objection 8 and reply, p. 44, assumptions 3 and 5–6, pp. 46–48 and n. 45",
+      "role": "Separates certain knowledge and conditional revelation from necessity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed699179384a",
+      "locator": "Discussion of Adams and Fischer on Ockhamism",
+      "role": "Questions whether a past record fixes its future implications.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Restrict prediction to continuations where the command remains in force."
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "type of complete histories"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "subset of H sharing the record through date t with selected h"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "H → Bool giving whether the battle occurs"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "H → Bool for a verdict’s content"
+    },
+    {
+      "role": "Vocabulary · c",
+      "claim": "H → Bool for the condition under which d applies"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A condition is active in k just when c(k) = true."
+    },
+    {
+      "role": "Premise",
+      "claim": "The forecast d is fixed."
+    },
+    {
+      "role": "Premise",
+      "claim": "At all live k where the condition is active, p(k) = d(k)."
+    },
+    {
+      "role": "Premise",
+      "claim": "It is active in the chosen history."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "With sailing itself taken as battle, the warning holds, both outcomes remain possible and the fatalist witness is impossible."
+    },
+    {
+      "role": "Test",
+      "claim": "At date 2 the order holds throughout L. A contrary wind at the same order violates conditional accuracy for the wind."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Danger arises from sailing or wind. Wind alone can suffice. Danger stays open at date 1 and is settled at date 2."
+    }
+  ]
+}

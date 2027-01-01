@@ -1,0 +1,131 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de64-74b1-9fd8-909fd2df6afa",
+  "title": "Comparison · Treatment options and welfare",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§§3–5, pp. 55–57, 59–61",
+      "role": "The violinist, the harmless hour and ownership cases separate decency from a claim against someone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d54599f44bd",
+      "locator": "§5, pp. 59–60 and §§6–7, pp. 64–65",
+      "role": "Considers assumed responsibilities and the possibility of arranging substitute care.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5bb8f502d4",
+      "locator": "§4.4, pp. 173–176, Imperfect Drug I–III",
+      "role": "Distinguishes causing existence, causing dependence and making someone worse off.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b77f8614a2",
+      "locator": "Discussion of the responsibility objection and qualification on Boonin p. 176",
+      "role": "Checks the proposed exception for a remedial obligation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4c2ed656c1",
+      "locator": "Manuscript pp. 11–14, especially n. 13",
+      "role": "The collision and button cases challenge transfer of the responsibility test.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Can need and the origin of dependence warrant demanding continued aid from this host?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes requires the specified consequence in every relevant plan, with some eligible plan. A claim concerns directed duties, an obligation concerns all permissible plans. Count no promise unless stated. Support is prolonged, costly, feasible and the only rescue unless specified. A rescue duty to repair wrongful harm can be stringent under the reconstruction. Death after simple separation is distinguished from a further lethal act."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Keep the welfare baseline at omission and count an earlier safe treatment only for the same patient and chooser."
+    },
+    {
+      "role": "Test · kidnap",
+      "claim": "An unconsenting stranger is attached as in the opening. The violinist may claim the full period of support."
+    },
+    {
+      "role": "Answer · kidnap",
+      "claim": "no"
+    },
+    {
+      "role": "Test · hour",
+      "claim": "The attachment is imposed. A harmless hour suffices to rescue. The host is morally required to stay for that hour."
+    },
+    {
+      "role": "Answer · hour",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · title",
+      "claim": "The same harmless hour. The violinist may claim that hour."
+    },
+    {
+      "role": "Answer · title",
+      "claim": "no"
+    },
+    {
+      "role": "Test · assume",
+      "claim": "The host explicitly undertook to ensure rescue and has not been released. The dependent may claim the full period from that host."
+    },
+    {
+      "role": "Answer · assume",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · backup",
+      "claim": "The same undertaking to ensure rescue. A safe immediate transfer is possible at no cost. The dependent may claim the full period of personal support from the host."
+    },
+    {
+      "role": "Answer · backup",
+      "claim": "no"
+    },
+    {
+      "role": "Test · only",
+      "claim": "Imperfect Drug I. The agent voluntarily provided the sole treatment knowing the risk. Without it the patient would have died earlier. Additional life has been a benefit even without future aid. The host now has an obligation to provide prolonged assistance."
+    },
+    {
+      "role": "Answer · only",
+      "claim": "no"
+    },
+    {
+      "role": "Test · better",
+      "claim": "Imperfect Drug II. Same outcome after treatment, but the agent knowingly passed over a safe cure for this same patient through indifference. The host now has an obligation to provide prolonged assistance."
+    },
+    {
+      "role": "Answer · better",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · worse",
+      "claim": "Imperfect Drug III. No safe alternative existed. The agent foresaw that decline after suffering without follow-up would leave the patient worse off than no treatment. Assistance would remove the net loss. The host now has an obligation to provide prolonged assistance."
+    },
+    {
+      "role": "Answer · worse",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · collision",
+      "claim": "A deliberate injury independently saves the victim from an imminent fatal event and leaves the victim needing support. No better option for the victim was available to the agent. Even without later aid the victim is no worse off. The host now has an obligation to provide prolonged assistance."
+    },
+    {
+      "role": "Answer · collision",
+      "claim": "no"
+    },
+    {
+      "role": "Test · creation",
+      "claim": "A voluntary button press for pleasure foreseeably creates a person dependent on the agent. Without the act the person would never exist. No independent worsening or undertaking is granted. The host now has an obligation to provide prolonged assistance."
+    },
+    {
+      "role": "Answer · creation",
+      "claim": "no"
+    }
+  ]
+}

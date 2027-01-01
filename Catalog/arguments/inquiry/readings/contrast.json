@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de6e-7757-a418-360ca9a3c41f",
+  "title": "True opinion before knowledge",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24283ac6d165",
+      "locator": "84d–85d, especially 85a–d",
+      "role": "The boy points to the diagonal and Socrates credits him with true opinions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must a learner already know the answer to recognize it when it turns up?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Choose four units if its second subtotal is four. Otherwise choose three units if its second subtotal is five. If both tests fail, choose the diagonal. Comparing this result with a proposal tests that proposal."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No answer is initially correct in all three cases. One plan finds the correct answer in each, and each proposed answer has a finite test for correctness."
+    }
+  ]
+}

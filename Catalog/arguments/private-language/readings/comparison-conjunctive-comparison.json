@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddd5-70d7-80d4-f46bcdf277ff",
+  "title": "Comparison · Conjunctive comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78c860317c9",
+      "locator": "§§243, 257–261, 265, particularly §§258 and 265 on diary entries, timetables and repeated copies",
+      "role": "Questions how a private sign could acquire a criterion of correct recurrence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef617ac7a89",
+      "locator": "§§3.3–3.4, The Second Answer and The Closing Stages",
+      "role": "Questions whether the initial naming has fixed any rule.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78d62a7a91f",
+      "locator": "§§28–30 and opening of §33",
+      "role": "Tests whether pointing distinguishes the intended aspect of a sample.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f83892acc4",
+      "locator": "§§2.1–2.2 and 3",
+      "role": "Reports Stroud’s aspect objection and asks what enables reidentification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Do the act of naming and the surrounding practice settle whether a positive diary mark on this occasion is right?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes licenses the particular verdict stated across every grouping allowed by the facts. No withholds it. Use episodes A=00, B=01, C=10, D=11 with A the initial sample. Training means an independently given correct classification. Perfect recall supplies the sample. Unless a practice is specified do not constrain the possible equivalence relations. The contrast exercises teach that either the first or the second dimension governs, without saying which. A dimension matches when its value is unchanged."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Allow matching one or both dimensions in contrast exercises."
+    },
+    {
+      "role": "Test · memory",
+      "claim": "Bare sample with perfect memory of A and a later positive mark at B. The mark is correct."
+    },
+    {
+      "role": "Answer · memory",
+      "claim": "no"
+    },
+    {
+      "role": "Test · copies",
+      "claim": "Repeated accurate copies of the original association. Mark at B. The mark is wrong."
+    },
+    {
+      "role": "Answer · copies",
+      "claim": "no"
+    },
+    {
+      "role": "Test · trained",
+      "claim": "B independently taught as different from A. Mark at B. The mark is wrong."
+    },
+    {
+      "role": "Answer · trained",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · diagonal",
+      "claim": "Contrast exercise. D taught as different. Mark at B. The mark is correct."
+    },
+    {
+      "role": "Answer · diagonal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · transfer",
+      "claim": "Contrast exercise. C taught as different. Mark at previously unseen B. The mark is correct."
+    },
+    {
+      "role": "Answer · transfer",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reverse",
+      "claim": "Contrast exercise. B taught as different. Mark at unseen C. The mark is correct."
+    },
+    {
+      "role": "Answer · reverse",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sepia",
+      "claim": "A is a sepia square, B a sepia circle. The role of the word as a color name is understood. The learner should apply the word to B."
+    },
+    {
+      "role": "Answer · sepia",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · object",
+      "claim": "Same objects with no such background. The speaker simply points and the learner uses the word at B. That use is established as correct."
+    },
+    {
+      "role": "Answer · object",
+      "claim": "no"
+    }
+  ]
+}

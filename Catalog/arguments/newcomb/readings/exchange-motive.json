@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df39-74c1-b541-8f7a7057f02f",
+  "title": "Motive · What additional evidence can an action supply when its basis is already known?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite posterior comparisons model informational redundancy without assuming it follows from introspection."
+    },
+    {
+      "role": "Vocabulary · high",
+      "claim": "Table conditioned on a favorable signal"
+    },
+    {
+      "role": "Vocabulary · low",
+      "claim": "Table conditioned on an unfavorable signal"
+    },
+    {
+      "role": "Vocabulary · join",
+      "claim": "Cellwise addition that forgets the signal"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The action is redundant for the state if its supported rows yield the same state shares within each signal."
+    },
+    {
+      "role": "Premise",
+      "claim": "Fix the pooled frequencies. Compare conditionally informative and redundant signals. Test whether both acts remain possible."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The algebraic equality survives with a zero row but yields neither a verdict for both nor a tie."
+    },
+    {
+      "role": "Test",
+      "claim": "With 9:1 and 1:9 reports, a 9:1 pooled baseball row and screening in each, both reports cannot have overlap."
+    },
+    {
+      "role": "Test",
+      "claim": "The two populations agree on the report by state table at 95% and act by state table at 90%."
+    }
+  ]
+}

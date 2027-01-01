@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee9-741c-a84b-d08166e1982c",
+  "title": "Can separately available cues rescue the direct memory test if no single cue restores every link?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§9–10",
+      "role": "Relates personal identity to the reach and interruption of consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§22–23 and 26, especially the drunkenness objection",
+      "role": "Distinguishes human evidence of responsibility from final judgment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.6, pp. 147–149, officer and observations 1–2",
+      "role": "Uses forgetting to challenge direct recall as an identity test.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Four successive stages, spontaneous immediate recall, and an independently specified capacity for earlier events."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes in a four-stage chain. Retrieving only the earliest event at the end still fails. Different cues covering every missing link together suffice even though each fails alone."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The model cannot establish that a forgotten event remains recoverable or distinguish recollection from confabulation."
+    }
+  ]
+}

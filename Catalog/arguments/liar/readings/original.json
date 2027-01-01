@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de27-7734-bf8e-583591d236a3",
+  "title": "The Liar is both true and false",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§19.3, pp. 264–265, formulas 1–2",
+      "role": "Distinguishes denial from asserting negation in reasoning about the Liar.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44bca0ae7c3a",
+      "locator": "§§6.2–6.3, especially pp. 83–84",
+      "role": "Curry tests whether detachment licenses arbitrary conclusions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a sentence denying its own truth have both truth values or neither, and what would let us prove an arbitrary claim?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some valuation agrees with every sentence definition and assigns each named sentence truth, falsity or both. In it the Liar is both true and false, and the basic false statement lacks truth. From no assumptions, the calculus cannot derive that false statement without detachment and can derive every formula with detachment."
+    }
+  ]
+}

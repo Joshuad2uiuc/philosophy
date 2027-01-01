@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfe7-7208-9158-9fd9c64449d6",
+  "title": "If fear of worse rule gets someone to serve, will the philosopher whose turn it is accept a second call?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ec11066f18",
+      "locator": "§§2.2–2.3, especially the objection from David Sachs and discussion of 442e–444e",
+      "role": "Reports Sachs’s objection and tests whether order of soul explains both restraint and positive duties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242ba20c2c4a",
+      "locator": "I 347b–d, II 360b–d, IV 442e–443b, VI 489b–c, VII 519e–520e and 540a–b, IX 591a–592b",
+      "role": "Separates fear of a worse ruler from a philosopher’s obligation to serve.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24572547545c",
+      "locator": "p. 111",
+      "role": "Disputes the need for an extra principle when indebted philosophers are asked to govern.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two equally able residents compare time for study with the external cost of worse government, holding self-command fixed. The cost exceeds a positive study gain. Obligations are personal and the second resident can cover the office."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "When each philosopher makes a definite best choice given the other’s choice, exactly one serves. Either can be the one who declines. If the other responds to a vacancy, the first can strictly prefer to skip a fair second turn. An invitation without a law also separates continuing debt from statutory duty."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A substitute might discharge the duty with authorization. The original ranking needs a separate link from concealed omission to psychic damage to exclude refusal under every reward."
+    }
+  ]
+}

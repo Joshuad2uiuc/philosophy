@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df37-7200-b3a3-dcfcc853a111",
+  "title": "How much policy dependence reverses the fixed-deposit advantage of both boxes?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e413f2e7f2",
+      "locator": "pp. 4–5, 16–19, figures 2–3, and p. 23",
+      "role": "Contrasts varying a modeled decision function with conditioning on an observed act.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Weighted finite populations, common prize and bonus, unrestricted binary potential deposits."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "One-boxing wins exactly when the prize on one-only weight exceeds the sum of the prize on reverse weight and all bonuses. One unit in a thousand ties in the monotone example."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The table determines neither dependence on policy nor which comparison should guide action."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dfc0-72aa-a2a9-92885806b687",
+  "title": "Original · Acceptance minimizes deaths while Pedro remains the shooter on refusal.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2d4b84f51c",
+      "locator": "pp. 269–270 and 272–273",
+      "role": "Varying Pedro’s response tests Jim’s causal control and responsibility for preventable deaths.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41dad2b9d8d1",
+      "locator": "§§3–5, pp. 93–100, 108–110 and 115–118, especially p. 117",
+      "role": "Jim’s own action matters to justification. An absolute veto is a stronger reconstruction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite counterfactual comparisons holding the other person’s choice fixed."
+    },
+    {
+      "role": "Vocabulary · a : Move",
+      "claim": "Decline or select one of twenty captives"
+    },
+    {
+      "role": "Vocabulary · p : Policy",
+      "claim": "Pedro’s response to refusal and release decision per victim"
+    },
+    {
+      "role": "Vocabulary · L(p,a) : Nat",
+      "claim": "Deaths"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Refusal costs twenty if Pedro proceeds and zero if he relents. Acceptance costs one if release is honored and twenty otherwise."
+    },
+    {
+      "role": "Premise",
+      "claim": "Pedro proceeds and honors release for every choice. Count deaths with no extra costs."
+    },
+    {
+      "role": "Test",
+      "claim": "Loss equals the archived zero-charge loss for either response to refusal."
+    },
+    {
+      "role": "Test",
+      "claim": "Acceptance is optimal against the threat and suboptimal against clemency."
+    }
+  ]
+}

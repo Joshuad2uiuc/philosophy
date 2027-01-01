@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddf3-775d-8521-2c379af8b632",
+  "title": "From two goings to two goers",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c6430d2046",
+      "locator": "II.5–7, 9–11, 22–23",
+      "role": "Moves from two goings to two goers and questions the basis of the mover’s designation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If we count two acts of going, do we have to count two walkers?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Each actor takes part in at most one episode if and only if the following holds for every route. If the route has at least two episodes and each has an actor, it contains two distinct episodes with different actors."
+    }
+  ]
+}

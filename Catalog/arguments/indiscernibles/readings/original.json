@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dea0-77b6-9cb6-c2cd7b1a96df",
+  "title": "The same descriptions apply to each",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7a01583355f",
+      "locator": "pp. 156–159",
+      "role": "Challenges the use of names or observers to distinguish symmetric spheres.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can distance show that there are two spheres even if no description singles either one out?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every formula has the same truth value when all its free variables refer to the first sphere as when they all refer to the second. Agreement on all such tests therefore does not imply identity in this model."
+    }
+  ]
+}

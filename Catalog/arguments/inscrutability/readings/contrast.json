@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de1b-70be-beba-b753e3fe5626",
+  "title": "What goes wrong with literal identity",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d186f9ebc8",
+      "locator": "pp. 214–217, especially pp. 214–215, (9) and interpretations (a)–(d)",
+      "role": "The nearby rabbit exposes mismatches between the noun and identity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If one gesture points to a rabbit’s ear and another to its tail, can two different translations justify counting just one?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Both parts map to the single rabbit. They can witness a count of two only under literal identity. With grouping, all basic tests agree with the rabbit reading and that agreement extends through the formulas, including counting."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Grouping by rabbit preserves every formula’s truth for every assignment of parts mapped to rabbits. The rabbit reading treats the gestures as picking out the same object and rejects a count of at least two objects of the indicated kind. Literal identity of parts reverses both answers. Grouping the parts also rejects the count."
+    }
+  ]
+}

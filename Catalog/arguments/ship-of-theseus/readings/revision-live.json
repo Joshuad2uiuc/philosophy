@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1a-7650-9bc2-7ae39b96f2c6",
+  "title": "Revision · Live",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§4–5, pp. 442–443",
+      "role": "A growing or pruned oak tests the distinction between living organization and a mass of matter.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Keep one history and strict identity within the specified kind of thing."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The question is always about a ship with its matter in its particular figure."
+    },
+    {
+      "role": "Change",
+      "claim": "Use an unbroken active history for each question."
+    },
+    {
+      "role": "Test · oak",
+      "claim": "An oak grows and is pruned. Some material has changed. One organized life continues throughout. It is the same living oak."
+    },
+    {
+      "role": "Answer · oak",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · mass",
+      "claim": "Exactly the same history. Compare the whole mass of matter constituting the tree at each endpoint. The initial and final masses are identical."
+    },
+    {
+      "role": "Answer · mass",
+      "claim": "yes"
+    }
+  ]
+}

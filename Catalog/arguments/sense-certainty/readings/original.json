@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ddff-7678-8274-61bef6882ef2",
+  "title": "What survives in words",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9406b9369e2a",
+      "locator": "§§95–97",
+      "role": "Revisits a nighttime inscription at noon.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can the word now in an inscription refer to a particular night even when a reader cannot tell which night it was?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The descriptions true on the chosen date single it out if and only if every rule preserving the stock always takes “now” written on that date to refer to it. Singling it out means that no other date satisfies all those descriptions."
+    }
+  ]
+}

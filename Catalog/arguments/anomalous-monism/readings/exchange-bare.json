@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5b-7418-8b30-e79e06b2d6b3",
+  "title": "Bare · Do the laws and unique causal positions suffice for even one mentally and physically named event?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef43378a48a",
+      "locator": "§5.1, Token Identity",
+      "role": "Yalowitz reads Davidson’s later replies as relaxing the requirement of unique description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d9fc79a1c2",
+      "locator": "§5",
+      "role": "Causal positions offer an early test of event identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2aeb16ff34",
+      "locator": "pp. 166–167, Sebastian and the ball",
+      "role": "Questions causal individuation and tests coincident rotation and heating.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245378eea6c1",
+      "locator": "§3",
+      "role": "Traces Davidson’s change of position on the causal criterion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d857b2a300",
+      "locator": "reprint pp. 309–311",
+      "role": "Withdraws the causal criterion and distinguishes the persisting cloud from its changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Structural induction on formulas with converse causal queries"
+    },
+    {
+      "role": "Vocabulary · Event",
+      "claim": "Tokens, two pulses, two decisions and one movement"
+    },
+    {
+      "role": "Vocabulary · cause",
+      "claim": "Event → Event → Prop, directed causal links"
+    },
+    {
+      "role": "Vocabulary · SameLinks",
+      "claim": "Event → Event → Prop, equality of all incoming and outgoing neighbors by token"
+    },
+    {
+      "role": "Vocabulary · Formula",
+      "claim": "Physical descriptions built from kinds, a marker, negation, conjunction and existential tests on a cause or effect"
+    },
+    {
+      "role": "Vocabulary · Physical",
+      "claim": "Event → Prop, uniquely satisfies some physical description"
+    },
+    {
+      "role": "Vocabulary · Mental",
+      "claim": "Event → Prop, uniquely satisfies some mental description"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each intention description picks out just its own decision. Movement is unique."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A candidate law is strict if each event fitting its antecedent causes an event fitting its consequent."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every physical predicate counts as a potential description. To name a token it must apply to that token alone."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each pulse causes the decision of its index and both decisions cause the same movement. There are no other links."
+    },
+    {
+      "role": "Premise",
+      "claim": "Admit signal to activation and activation to movement as the two candidate laws in purely physical terms."
+    },
+    {
+      "role": "Premise",
+      "claim": "The physical marker is empty."
+    },
+    {
+      "role": "Test",
+      "claim": "Both decisions interact with the physically described movement. All causal links have nonmental physical coverage."
+    },
+    {
+      "role": "Test",
+      "claim": "The swap preserves kind and both directions of causal inquiry at every finite depth."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Even existential identity fails with this vocabulary. The missing condition is individuation."
+    }
+  ]
+}

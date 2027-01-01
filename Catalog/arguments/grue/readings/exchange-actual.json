@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-de47-70d1-8c47-b80d3a930e62",
+  "title": "Actual · Distinguish the candidates in a way determined by the sample and the same history.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. III, pp. 73–75, 79–80",
+      "role": "Equal fit before the cutoff and reversed definitions challenge projection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7bf9b249d0b",
+      "locator": "ch. IV, pp. 94–95 and n. 4, 104–105",
+      "role": "Connects past projection with coextension and available information.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef3bf1d4a48",
+      "locator": "pp. 4–5, 7–10",
+      "role": "Tests how new predicate names inherit credit and whether avoiding override suffices.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical predicate logic with finite lists. Quantification over color assignments tests what a rule could know."
+    },
+    {
+      "role": "Vocabulary · a,early : E → Bool",
+      "claim": "Green and examined before t respectively."
+    },
+    {
+      "role": "Vocabulary · h : List Entry",
+      "claim": "Each use has a role and label."
+    },
+    {
+      "role": "Vocabulary · R : Word → Word → Prop",
+      "claim": "When a recorded label counts toward a candidate."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Return some true for more green credit, some false for more grue credit, none for a tie. Only projections as consequent count."
+    },
+    {
+      "role": "Meaning",
+      "claim": "R means agreement on every stone under a."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Marked applies to all stones regardless of color."
+    },
+    {
+      "role": "Premise",
+      "claim": "Green and grue agree early and differ everywhere else. Assume a fresh stone for strict separation."
+    },
+    {
+      "role": "Test",
+      "claim": "A fresh stone separates full extensions and also defeats guaranteed agreement."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "After one projection of marked the vote changes between all green and its recoding, with the sample unchanged. Guaranteed equivalence abstains."
+    }
+  ]
+}
