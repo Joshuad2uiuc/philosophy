@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Lewis — Counterfactual causation and preemption
@@ -80,15 +81,13 @@ inductive Chain (R : E → E → Prop) : E → E → Prop
 
 theorem last_link {R : E → E → Prop} {x y : E} (h : Chain R x y) :
     ∃ z, R z y := by
-  cases h with
-  | edge h => exact ⟨_,h⟩
-  | step _ h => exact ⟨_,h⟩
+  obtain ⟨z, _, last⟩ := Relation.TransGen.tail'_iff.mp ((Logic.Paths.nonempty Chain.rec).mp h)
+  exact ⟨z, last⟩
 
 theorem first_edge {R : E → E → Prop} {x y : E} (h : Chain R x y) :
     ∃ z, R x z := by
-  induction h with
-  | edge h => exact ⟨_,h⟩
-  | step _ _ ih => exact ih
+  obtain ⟨z, first, _⟩ := Relation.TransGen.head'_iff.mp ((Logic.Paths.nonempty Chain.rec).mp h)
+  exact ⟨z, first⟩
 
 -- Lead and reserve throws, a later stage of the lead stone's flight,
 -- and a coarse shattering event. All sixteen histories are available.
@@ -147,7 +146,8 @@ theorem without_reserve {price : Nat} (pos : 0 < price) :
   refine ⟨by simp [missing,on,solo],?_⟩
   rintro ⟨a,b,c,d⟩
   cases a <;> cases b <;> cases c <;> cases d <;>
-    simp [missing,on,solo,distance] <;> omega
+    simp [missing,on,solo,distance]
+  omega
 
 theorem interruption_closest (late : Bool) {price : Nat} (cost : 2 < price) :
     StrictBest (distance late price) (missing .flight) (intercepted late) := by

@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Parfit — Personal identity and fission
@@ -203,9 +204,9 @@ inductive Continuous (g : Life T) : T → T → Prop where
 
 theorem transitive {g : Life T} {x y z : T}
     (a : Continuous g x y) (b : Continuous g y z) : Continuous g x z := by
-  induction b with
-  | step h => exact .add a h
-  | add _ h ih => exact .add ih h
+  have path {u v} : Continuous g u v ↔ Relation.TransGen (Direct g) u v :=
+    Logic.Paths.nonempty Continuous.rec
+  exact path.mpr ((path.mp a).trans (path.mp b))
 
 theorem directed {g : Life T} {x y : T} (h : Continuous g x y) : g.age x < g.age y := by
   induction h with

@@ -1,6 +1,7 @@
 module
 
 public import Philosophy.Arguments.Chariot.Reconstruction
+import Philosophy.Logic.Paths
 
 /-!
 # Nāgasena — The chariot and the self
@@ -101,7 +102,7 @@ theorem allocation {R : Type} (route : R → Bool) (r : R) (i : Bool) :
 theorem no_duplication {R : Type} (route : R → Bool) :
     ∀ x, ¬ (inventory (branch route false) x ∧ inventory (branch route true) x) := by
   rintro ⟨r,b⟩
-  cases a : route r <;> simp [inventory,branch,scene,a] <;> intro h <;> simp_all
+  cases a : route r <;> simp [inventory,branch,scene,a]
 
 def splitCase : Vehicle → Bool
   | .pole | .wheels | .ropes | .spokes => false
@@ -250,10 +251,9 @@ theorem source_and_end {starts : P → X → Prop} {spread : X → X → Prop}
 def stream (via : D → X → X → Prop) (x y : X) := ∃ d, via d x y
 
 theorem carries {via : D → X → X → Prop} (d : D) {x y : X}
-    (h : Chain (via d) x y) : Chain (stream via) x y := by
-  induction h with
-  | first a => exact .first ⟨d,a⟩
-  | more _ b ih => exact .more ih ⟨d,b⟩
+    (h : Chain (via d) x y) : Chain (stream via) x y :=
+  (Logic.Paths.nonempty Chain.rec).mpr
+    (Relation.TransGen.mono (fun _ _ edge => ⟨d, edge⟩) x y ((Logic.Paths.nonempty Chain.rec).mp h))
 
 def retains (via : D → X → X → Prop) (burden : D → X → Prop) :=
   ∀ d x y, burden d x → via d x y → burden d y
@@ -263,9 +263,9 @@ theorem passage (via : D → X → X → Prop) (burden : D → X → Prop) :
     ∀ d x y, burden d x → Chain (via d) x y → burden d y := by
   constructor
   · intro step d x y start path
-    induction path with
-    | first a => exact step d _ _ start a
-    | more _ b ih => exact step d _ _ ih b
+    have steps := (Logic.Paths.nonempty Chain.rec).mp path
+    exact Logic.Paths.forward (p := burden d) steps.to_reflTransGen
+      (fun u v edge h => step d u v h edge) start
   exact fun all d x y h next => all d x y h (.first next)
 
 def marked (d : Bool) (x y : Fire) :=

@@ -2,6 +2,7 @@ module
 
 public import Std
 public import Philosophy.Logic.Scott
+import Philosophy.Logic.Paths
 
 @[expose] public section
 namespace Philosophy.Arguments.Ontological
@@ -969,11 +970,8 @@ theorem connected_iff (r : Access W) : connectedSuccessors r ↔ globalStep r :=
   constructor
   · intro cond f persist x possible z xz
     obtain ⟨y, xy, fy⟩ := possible
-    have reaches := cond x y z xy xz
-    clear xz
-    induction reaches with
-    | refl => exact fy
-    | step _ edge ih => exact persist _ ih _ edge
+    have path := (Logic.Paths.directed Reach.rec).mp (cond x y z xy xz)
+    exact Logic.Paths.forward (p := f) path (fun u v edge h => persist u h v edge) fy
   · intro h x y z xy xz
     exact h (Reach r y) (fun _ reach _ edge => .step reach edge) x ⟨y, xy, .refl⟩ z xz
 
@@ -1188,10 +1186,9 @@ def guardedPaths (e : Property W I) (r : Access W) : Prop :=
   ∀ x y z, r x y → r x z → (∀ u, Reach r y u → ∃ i, e i u) → Reach r y z
 
 theorem along_path (f : Sentence W) (persist : ∀ u, f u → box R f u)
-    {y z : W} (fy : f y) (path : Reach R y z) : f z := by
-  induction path with
-  | refl => exact fy
-  | step _ edge ih => exact persist _ ih _ edge
+    {y z : W} (fy : f y) (path : Reach R y z) : f z :=
+  Logic.Paths.forward (p := f) ((Logic.Paths.directed Reach.rec).mp path)
+    (fun u v edge h => persist u h v edge) fy
 
 theorem guarded_iff (e : Property W I) (r : Access W) :
     guardedPaths e r ↔ guardedStep e r := by

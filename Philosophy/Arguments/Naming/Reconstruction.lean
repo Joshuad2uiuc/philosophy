@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Kripke — Names and descriptions
@@ -128,9 +129,8 @@ theorem reach_test (t : Term W D) (p : Context D) (w : W) :
   constructor
   · intro all v path
     suffices each : ∀ n, holds R alive P t v (iterate p n) from each 0
-    induction path with
-    | here => exact all
-    | next _ r ih => exact fun n => ih (n+1) _ r
+    exact Logic.Paths.forward (p := fun u => ∀ n, holds R alive P t u (iterate p n))
+      ((Logic.Paths.directed Path.rec).mp path) (fun _ _ r ih n => ih (n+1) _ r) all
   · intro all n
     suffices each : ∀ v, Path R w v → holds R alive P t v (iterate p n) from each _ .here
     induction n with

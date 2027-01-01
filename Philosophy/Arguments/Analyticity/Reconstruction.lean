@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Quine — The attack on analyticity
@@ -119,13 +120,12 @@ inductive Path (s : Rel T) : Rel T where
   | turn {x y : T} : Path s x y → Path s y x
   | join {x y z : T} : Path s x y → Path s y z → Path s x z
 
+theorem agreement_equivalence (v : Reading T D) : Equivalence (Agree v) :=
+  ⟨fun _ _ => Iff.rfl, fun h d => (h d).symm, fun h k d => (h d).trans (k d)⟩
+
 theorem sound {s : Rel T} (h : Path s x y) (hv : Respects s v) :
-    Agree v x y := by
-  induction h with
-  | id => exact fun _ => Iff.rfl
-  | step e => exact hv _ _ e
-  | turn _ ih => exact fun d => (ih d).symm
-  | join _ _ i j => exact fun d => (i d).trans (j d)
+    Agree v x y :=
+  Logic.Paths.respects (agreement_equivalence v) hv ((Logic.Paths.reversible Path.rec).mp h)
 
 theorem closure [Nonempty D] {s : Rel T} (hv : Respects s v) (x y : T) :
     Again s v x y ↔ Path s x y := by
@@ -143,15 +143,8 @@ theorem closure [Nonempty D] {s : Rel T} (hv : Respects s v) (x y : T) :
 theorem round_trip [Nonempty D] {s : Rel T} (eq : Equivalence s) (hv : Respects s v)
     (x y : T) : Again s v x y ↔ s x y := by
   rw [closure hv]
-  refine ⟨fun path => ?_, Path.step⟩
-  induction path with
-  | id => exact eq.refl _
-  | step h => exact h
-  | turn _ ih => exact eq.symm ih
-  | join _ _ i j => exact eq.trans i j
-
-theorem agreement_equivalence (v : Reading T D) : Equivalence (Agree v) :=
-  ⟨fun _ _ => Iff.rfl, fun h d => (h d).symm, fun h k d => (h d).trans (k d)⟩
+  exact ⟨fun h => Logic.Paths.respects eq (fun _ _ => id)
+    ((Logic.Paths.reversible Path.rec).mp h), Path.step⟩
 
 def Stable (v : Reading T D) (s : Rel T) : Prop :=
   Respects s v ∧ ∀ a b, Again s v a b ↔ s a b

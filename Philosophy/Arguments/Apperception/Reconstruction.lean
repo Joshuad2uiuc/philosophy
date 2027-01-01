@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Kant — Unity of apperception
@@ -43,19 +44,18 @@ def Connected (edge : X → X → Prop) : Prop := ∃ a, ∀ x, Path edge a x
 
 theorem carry (own : Exclusive m) {x y : X} (p : Path (Linked m) x y)
     (s : S) : Can m s x ↔ Can m s y := by
-  induction p with
-  | stay _ => exact Iff.rfl
-  | reverse _ ih => exact ih.symm
-  | chain _ _ ih jh => exact ih.trans jh
-  | @link a b h =>
-    obtain ⟨t, e, u, v⟩ := h
-    constructor
-    · intro ha
-      have st := own a s t ha ⟨e,u⟩
-      exact ⟨e, st.symm ▸ v⟩
-    · intro hb
-      have st := own b s t hb ⟨e,v⟩
-      exact ⟨e, st.symm ▸ u⟩
+  have same : Equivalence (fun a b => Can m s a ↔ Can m s b) :=
+    ⟨fun _ => Iff.rfl, Iff.symm, Iff.trans⟩
+  refine Logic.Paths.respects (s := fun a b => Can m s a ↔ Can m s b) same ?_
+    ((Logic.Paths.reversible Path.rec).mp p)
+  rintro a b ⟨t, e, u, v⟩
+  constructor
+  · intro ha
+    have st := own a s t ha ⟨e,u⟩
+    exact ⟨e, st.symm ▸ v⟩
+  · intro hb
+    have st := own b s t hb ⟨e,v⟩
+    exact ⟨e, st.symm ▸ u⟩
 
 theorem common_perspective (own : Exclusive m) (access : ∀ x, ∃ s, Can m s x)
     (net : Connected (Linked m)) :

@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Paths
 
 /-!
 # Aquinas — The Second Way
@@ -22,10 +23,11 @@ inductive Route (R : N → N → Prop) : N → N → Prop where
 
 variable {R : N → N → Prop} {a b c : N}
 
-theorem join_routes (ab : Route R a b) (bc : Route R b c) : Route R a c := by
-  induction ab with
-  | same => exact bc
-  | step h _ ih => exact .step h (ih bc)
+private theorem route_iff : Route R a b ↔ Relation.ReflTransGen R a b :=
+  Logic.Paths.from_head Route.rec
+
+theorem join_routes (ab : Route R a b) (bc : Route R b c) : Route R a c :=
+  route_iff.mpr ((route_iff.mp ab).trans (route_iff.mp bc))
 
 def Source (R : N → N → Prop) (a : N) := ∀ z, ¬R z a
 def Productive (R : N → N → Prop) (a : N) := ∃ b, R a b
@@ -36,10 +38,8 @@ def Supported (R : N → N → Prop) (active : N → Prop) :=
   ∀ x y, R x y → active y → active x
 
 theorem removal {active : N → Prop} (rule : Supported R active)
-    (path : Route R a b) (off : ¬active a) : ¬active b := by
-  induction path with
-  | same => exact off
-  | step h _ ih => exact ih (fun on => off (rule _ _ h on))
+    (path : Route R a b) (off : ¬active a) : ¬active b :=
+  fun on => off (Logic.Paths.backward (route_iff.mp path) rule on)
 
 theorem no_self (acyc : Acyclic R) (x : N) : ¬R x x :=
   fun h => acyc x x h (.same x)
@@ -78,10 +78,8 @@ theorem well_founded_iff : WellFounded R ↔ Foundation R := by
   exact ⟨fun wf x _ closed => wf.induction x closed,
     fun all => ⟨fun x => all x (Acc R) (fun y h => .intro y h)⟩⟩
 
-theorem prior (edge : R a b) (route : Route R b c) : Relation.TransGen R a c := by
-  induction route generalizing a with
-  | same => exact .single edge
-  | step e _ ih => exact .trans (.single edge) (ih e)
+theorem prior (edge : R a b) (route : Route R b c) : Relation.TransGen R a c :=
+  Relation.TransGen.head' edge (route_iff.mp route)
 
 theorem no_cycles (foundation : Foundation R) : Acyclic R := by
   have trans := well_founded_iff.mp (well_founded_iff.mpr foundation).transGen

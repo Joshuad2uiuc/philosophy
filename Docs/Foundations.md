@@ -1,10 +1,10 @@
 # Where the hundred arguments can share mathematics
 
-The Gödel–Scott and Kant studies now share [five proofs](../Philosophy/Logic/Scott.lean). Fourteen other applications use [observation rules](../Philosophy/Logic/Observation/Basic.lean) to test whether a claim or value can be recovered after losing information.
+The Gödel–Scott and Kant studies now share [five proofs](../Philosophy/Logic/Scott.lean). Fourteen other applications use [observation rules](../Philosophy/Logic/Observation/Basic.lean) to test whether a claim or value can be recovered after losing information. [Path translations](../Philosophy/Connections/Paths.lean) connect eighteen local definitions to three Mathlib closures.
 
 [Find a family and its checked example](FoundationRegister.md) · [Read the design principles](../DESIGN.md) · [Follow existing dependencies](Connections.md)
 
-This audit covers the formalizations at [20f89e5](https://github.com/Joshuad2uiuc/philosophy/tree/20f89e598dd58873c0e61b4f3dffd1cae923725d). The counts below describe that snapshot. [The original audit](https://github.com/Joshuad2uiuc/philosophy/pull/7) added comparisons in Tests. The sections below track how the library uses them. Source fidelity and the warrant for each premise still require independent review.
+This audit covers the formalizations at [20f89e5](https://github.com/Joshuad2uiuc/philosophy/tree/20f89e598dd58873c0e61b4f3dffd1cae923725d). The search table records that snapshot. [The original audit](https://github.com/Joshuad2uiuc/philosophy/pull/7) added comparisons in Tests. The sections below track how the library uses them. Source fidelity and the warrant for each premise still require independent review.
 
 ## Reuse decisions
 
@@ -45,17 +45,46 @@ Suppose two cases look the same through a view. When must they give the same ans
 
 **Boundary.** If there are no cases and no possible answers, agreement is vacuous. A single unused observation prevents a total decoder. With zero observations a total decoder exists. The [examples](../Tests/Reuse/Observation.lean) check both directions, collisions, admissibility and missing concepts. They also compare other uses that keep their own definitions, including the fixed actual class in Zombies and world-relative centers in the essential indexical.
 
-### 3. Reuse existing operations where the rules agree
+### 3. Which paths count?
 
-The [path tests](../Tests/Reuse/Paths.lean) check ten ordinary reflexive transitive closures, four nonempty transitive closures and four equivalence closures. The same file treats derived edges, bounds and other restrictions separately.
+Preemption requires a chain of causes to contain at least one edge. In Naming a world reaches itself in zero steps. Informative Identity permits reversing a link between names. The [translations](../Philosophy/Connections/Paths.lean) state exactly which of these rules the local constructors permit.
 
-| Question | Existing operation | Small separating case |
-| --- | --- | --- |
-| Can a path have zero steps? | `Relation.ReflTransGen` | A lone vertex with no edges reaches itself. |
-| Must at least one step occur? | `Relation.TransGen` | That vertex has no nonempty path to itself. |
-| Can a step be reversed? | `Relation.EqvGen` | A single one-way edge connects its endpoints in both directions. |
+| Local rules | Mathlib closure | Public theorem suffix | Cases |
+| --- | --- | --- | ---: |
+| Zero or more directed steps | `Relation.ReflTransGen` | `iff_refl_trans_gen` | 10 |
+| At least one directed step | `Relation.TransGen` | `iff_trans_gen` | 4 |
+| Reflexivity, reversal and composition | `Relation.EqvGen` | `iff_eqv_gen` | 4 |
 
-Use translations first. Replacing a local inductive type with an equivalent proposition can break clients that pattern-match on constructors or use a particular induction rule. Check those clients before changing the type. For [modalities](../Tests/Reuse/Modalities.lean), more clients can already use the shared `box` and `dia`. Keep the relation and any frame conditions in the study.
+**Using an existing proof.** Import `Philosophy.Connections.Paths` for all the named translations above. The following [compiled example](../Tests/Reuse/Paths.lean) joins paths that grow at opposite ends. It fixes the *same* relation `r` throughout. Anyone applying this to two historical readings still needs to justify sharing the relation.
+
+```lean
+module
+
+import Philosophy.Connections.Paths
+open Philosophy.Arguments
+
+example {X : Type} {r : X → X → Prop} {x y z : X}
+    (a : Naming.Reconstruction.Path r x y) (b : SecondWay.Reconstruction.Route r y z) :
+    ChineseRoom.Reconstruction.Path r x z :=
+  ChineseRoom.Reconstruction.Path.iff_refl_trans_gen.mpr
+    ((Naming.Reconstruction.Path.iff_refl_trans_gen.mp a).trans
+      (SecondWay.Reconstruction.Route.iff_refl_trans_gen.mp b))
+```
+
+**Adding a study.** Start with `module`. Use `import Philosophy.Logic.Paths` when only the proof needs [the path helpers](../Philosophy/Logic/Paths.lean). This keeps the extra names out of downstream modules. A file without `module` can still see private imports. Pass the induction rule directly, as in `(Logic.Paths.directed Path.rec).mp path`. Lean infers the constructors. Use `from_head` when the first edge is exposed, `nonempty` when a path must contain an edge and `reversible` for equivalence closure. A constructor with extra conditions may require a separate proof. The existing studies retain all their constructors and induction principles.
+
+**Where the simple translations stop.** Six further results keep the original restrictions visible.
+
+| Study | What survives translation |
+| --- | --- |
+| Conceivability | `Linked` follows pairs of worlds with a shared predecessor. A directed edge alone can fail this test. |
+| Intellectualist Regress | A chain of *some* length gives reachability. A zero-step path need not supply a one-step guide. |
+| Unreality of Time | Reaching a basic level within *some* budget leaves the required depth open. |
+| Assertion | A path needs a starting judgment. Switching modes requires the separate link. |
+| Death | Taking paths preserves the condition that time runs forward. |
+| Ship of Theseus | Tolerance is closed under chains exactly at zero or at least the size of the ship. Two individually tolerable repairs can exceed the threshold together. |
+
+The [tests](../Tests/Reuse/Paths.lean) also use the Second Way’s existing `local_grounding` to distinguish induction on predecessors from following a path. For the related question of how to interpret a single modal step, see [modalities](../Tests/Reuse/Modalities.lean).
 
 ## Other decisions supported by the tests
 
@@ -83,10 +112,12 @@ The [numbered register](Arguments.md) identifies 100 families across 422 Lean fi
 | Definitions, including abbreviations | 8,572 | 570 | 157 | 86 |
 | Theorem statements | 8,002 | 14 | 7 | 6 |
 
-* **Existing use.** The inventory records public project references in compiled bodies separately from mentions in types. Gettier and Knowability use `Logic.Relational`. No numbered family directly refers to a public body in another numbered family under this filter. Modules outside the hundred refer to seven families. These counts exclude Tests, Lean and dependency packages.
+* **Use at the audited revision.** The inventory records public project references in compiled bodies separately from mentions in types. Gettier and Knowability use `Logic.Relational`. No numbered family directly refers to a public body in another numbered family under this filter. Modules outside the hundred refer to seven families. These counts exclude Tests, Lean and dependency packages.
 * **Matching.** [FindReuse](../Tools/FindReuse.lean) normalizes universe parameter names, strips annotations, expands project abbreviations and unfolds up to two further layers of project definitions. It groups similar expressions, then checks original types with the kernel. For definitions it also checks the constants themselves. Confirmed definition representatives can expose more matches on a later pass. For theorems only the statements are compared.
 * **Limits.** The search can miss reordered arguments, different encodings, restricted domains and logically equivalent claims. The largest group consists of 37 names for `Bool × Bool`. Keep those local names when they explain different things. All 14 families with no definition match have a checked comparison in the register.
 * **Review.** Each register entry points to a declaration used in a compiled test. Lean checks the displayed implication, equivalence or counterexample. A use of a declaration does not establish that a premise is necessary or that two interpretations mean the same thing.
+
+**Reading the counts after extraction.** All seven pairs still match because the public statements stayed in place. The proof bodies now call common results. To check the distinction, compare the final two traces below. The first starts at a policy for Fission and the second starts at a decoder for Twin Earth. Both end at the same theorem.
 
 ## Reproduce the audit
 
@@ -97,9 +128,11 @@ Run from the repository root. The full check rebuilds the inventory and the temp
 python3 Tools/reuse.py
 python3 Tools/reuse.py --family Chariot
 python3 Tools/reuse.py --all
+python3 Tools/proof_trace.py Fission.Comparison.policy --to Logic.Observation.recovers_iff
+python3 Tools/proof_trace.py TwinEarth.Reconstruction.decoder_iff --to Logic.Observation.recovers_iff
 ```
 
-For a focused review, run `lake build Tests.Reuse.Scott Tests.Reuse.Observation --wfail`. After changing Lean source locations, rebuild and refresh the line links before running the full check. Review any changed recommendations by hand.
+For a focused review, run `lake build Tests.Reuse.Scott Tests.Reuse.Observation Tests.Reuse.Paths --wfail`. After changing Lean source locations, rebuild and refresh the line links before running the full check. Review any changed recommendations by hand.
 
 ```sh
 lake build Philosophy Tests --wfail
@@ -107,4 +140,4 @@ lake env lean -DwarningAsError=true Tools/Inventory.lean
 python3 Tools/reuse.py --refresh-links
 ```
 
-The comparison method follows the [MathEconLib-inspired design guidance and attribution](../DESIGN.md#attribution). The linked studies and their catalog records credit the sources, interpreters and earlier formalizations. The probes use Lean, Mathlib and the existing project modules. Codex assisted with the scan, comparison proofs and recommendations.
+The comparison method follows the [MathEconLib-inspired design guidance and attribution](../DESIGN.md#attribution). The linked studies and their catalog records credit the sources, interpreters and earlier formalizations. The path adapters use Mathlib’s `Logic.Relation` by Johannes Hölzl and the local induction rules. The value proofs use `Logic.Function.Basic` by Johannes Hölzl and Mario Carneiro. The probes use Lean, Mathlib and the existing project modules. Codex assisted with the scan, comparison proofs and recommendations.
