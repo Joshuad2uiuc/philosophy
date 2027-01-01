@@ -1,5 +1,6 @@
 import Lean
 import Philosophy
+import Tests.BeautyBridge
 import Tests.Boolean.All
 import Tests.Cogito
 import Tests.Context
@@ -8,6 +9,7 @@ import Tests.Independent
 import Tests.Ontological
 import Tests.Persistence.All
 import Tests.ReadingExamples
+import Tests.SleepingBeauty
 
 /- Collect declarations by defining module, including those outside the root namespace.
    Reference lists are for navigation. They do not establish premise independence. -/

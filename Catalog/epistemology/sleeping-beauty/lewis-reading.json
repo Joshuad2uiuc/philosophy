@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf51-e0f4-75bb-96c7-8495ae4781d7",
+  "title": "Lewis carries the Sunday half forward",
+  "sources": [
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§2 and §3 n. 3, author’s PDF pp. 3–4",
+      "role": "Rival inference and sense of new information",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, common claims (1)–(6), E6, L1–L7 and the chance proviso",
+      "role": "Reply, explicit common ground and comparison of the two changes in credence",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared assumptions",
+      "claim": "On waking, Heads excludes Tuesday, each day has positive weight and each Tails awakening has equal weight. Both arguments use the waking conditional on Monday for the later Heads credence."
+    },
+    {
+      "role": "Common starting point",
+      "claim": "On Sunday Beauty gives Heads one half. By the first awakening she has no new relevant evidence about which world is actual, apart from any role her location within it might play."
+    },
+    {
+      "role": "Lewis’s added premise L1",
+      "claim": "A change in belief about Heads requires relevant evidence. Learning that this is an experimental awakening supplies no relevant evidence about Heads."
+    },
+    {
+      "role": "Scope",
+      "claim": "L1 concerns the change from Sunday to awakening. Lewis allows the subsequent news about the day to affect credence despite the known chance."
+    },
+    {
+      "role": "Comparison",
+      "claim": "Elga’s later half and Lewis’s earlier half constrain separate assignments of weights. The calculation of their common increase uses each argument on its own assumptions."
+    }
+  ]
+}

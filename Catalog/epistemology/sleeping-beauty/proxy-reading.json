@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cf55-2f4c-725e-bc93-72705d007213",
+  "title": "A rival test using an earlier question with matching answers",
+  "sources": [
+    {
+      "source": "01a2cf51-e09d-7257-8ecc-8e3dbd7eaa3e",
+      "locator": "p. 299 n. 12 and pp. 310–311",
+      "role": "Challenge about the identity of a belief when a sentence keeps its truth value",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "p. 173, (2)–(3)",
+      "role": "Numerical criterion recovered by the proposed alternative",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Consider two moments of one interview. No change of date occurs between them. The Monday question therefore has the same answer at both moments for each possible day."
+    },
+    {
+      "role": "Proposed alternative",
+      "claim": "Allow an accessible earlier Monday question to stand in for the later one if their answers coincide on every alternative. This is the formalizers’ reconstruction."
+    },
+    {
+      "role": "Comparison",
+      "claim": "The stricter reading demands the very item learned later. Agreement across alternatives need not supply identity on the time-indexed reading."
+    },
+    {
+      "role": "Limit",
+      "claim": "No claim is made that matching answers are generally sufficient for rational updating."
+    }
+  ]
+}

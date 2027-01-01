@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf53-2233-7193-894d-b80771ce1463",
+  "title": "Can Beauty condition on what she learns later?",
+  "sources": [
+    {
+      "source": "01a2cf51-e09d-7257-8ecc-8e3dbd7eaa3e",
+      "locator": "pp. 299 n. 12, 310–311 and §§VI–VII, pp. 312–315. Author’s manuscript pp. 9, 34–36.",
+      "role": "Objection from the identity of temporal objects of belief. The Doppelganger case provides a contrast.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§2, p. 173, (2)–(3) and §4, p. 174, L5–L6",
+      "role": "Distinction between the earlier conditional and the update using it",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Pust’s objection",
+      "claim": "Essentially temporal knowledge involves an item outside the earlier domain of belief, even if the same sentence stays true."
+    },
+    {
+      "role": "Interpretive assumption",
+      "claim": "Represent the present moment as part of the object. The earlier table can supply a row for Monday at that moment only. A missing row differs from a row of zero weight."
+    },
+    {
+      "role": "Test of applicability",
+      "claim": "A later answer obtained by direct restriction needs a row for the newly learned item in the earlier domain and agreement with its conditional. This test does not decide what else Beauty learns."
+    },
+    {
+      "role": "Control",
+      "claim": "Reinterpret the same partition as original person versus duplicate. The identity of a continuing person is available at both moments in this reconstruction. The toss has already occurred."
+    },
+    {
+      "role": "Limit",
+      "claim": "The examples test a proposed account of sameness across moments. They cannot establish it against rival accounts."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "reading",
+  "id": "01a2cf51-e111-771d-85f5-733789e9a9e6",
+  "title": "Two half answers and the cost of retaining both",
+  "sources": [
+    {
+      "source": "01a2cf51-e0b9-72e2-aaab-1afff8fd851f",
+      "locator": "pp. 292–293, (1)–(5) and proof",
+      "role": "Inconsistency argument. Dorr accepts (3).",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e09d-7257-8ecc-8e3dbd7eaa3e",
+      "locator": "§I, pp. 297–299, (1)–(5) and nn. 8, 10, 12, and §VII, p. 315 n. 45. Author’s manuscript pp. 6–9, 36–37 n. 39.",
+      "role": "Challenge to the use of conditionalization and limit on the double-halfer defense",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "pp. 173–174, (1)–(4), E6 and L1–L7",
+      "role": "Earlier half and common update equation",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§2, author’s PDF pp. 3–4",
+      "role": "Later half in the future toss case",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Protocol",
+      "claim": "In the waking distribution both days have positive weight. There is no Tuesday Heads awakening."
+    },
+    {
+      "role": "Test of consistency",
+      "claim": "Grant one half for Heads at waking and after learning the day. Ask whether the waking conditional on Monday can equal that later half. Equal Tails weights are unnecessary for this test."
+    },
+    {
+      "role": "Reconstruction",
+      "claim": "For a concrete comparison, keep Lewis’s waking distribution and stipulate a later half. This separates the earlier conditional of two thirds from the later belief."
+    },
+    {
+      "role": "Boundary tests",
+      "claim": "Giving Tuesday Heads positive weight or making Tuesday impossible changes the experiment. The second change also leaves the Tuesday conditional undefined."
+    },
+    {
+      "role": "Scope",
+      "claim": "Consistency without the update equation leaves the rationality of both half answers open."
+    }
+  ]
+}
