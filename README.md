@@ -6,11 +6,22 @@ A public Lean 4 library for studying what follows from philosophical commitments
 
 **Logical pluralism.** A contributor can work within a logic, compare rival logics, or question the rules of inference themselves. Share definitions and proofs where their assumptions agree. Make the differences visible where they diverge.
 
-**[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Logic.md)**
+**[Read your first proof](Docs/GettingStarted.md)** · **[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Logic.md)**
 
 In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree about the initial probability of Heads. Their reconstructions predict the same increase on learning the day. Joel Pust questions a premise both use. You can follow the dependency in Lean, remove that premise and see which conclusions survive.
 
 ## Start here
+
+| I want to… | Start with |
+| --- | --- |
+| See why a premise matters | [Can a necessary claim be false here?](Docs/GettingStarted.md#use-philosophy-in-a-lean-project) |
+| Read an argument without installing Lean | [Fitch’s paradox](Docs/GettingStarted.md#does-knowable-mean-known) · [Catalog lookup](Docs/GettingStarted.md#look-up-a-reading) |
+| Compare interpretations | [Cogito](Docs/Cogito.md) · [Ontological arguments](Docs/Comparisons.md#ontological-arguments) |
+| Reuse a result in my own project | [Lake setup](Docs/GettingStarted.md#use-philosophy-in-a-lean-project) · [Shared proofs](Docs/Foundations.md) |
+| Correct a source or challenge a reading | [Report a correction](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=correction.yml) · [Contribute](CONTRIBUTING.md) |
+
+<details>
+<summary>More examples, design notes and review guides</summary>
 
 | I want to… | Start with |
 | --- | --- |
@@ -40,19 +51,20 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 | Work with an agent | [Computational hermeneutics skill](skills/computational-hermeneutics/SKILL.md) |
 | Understand what the checks can miss | [Adversarial review](Docs/Review.md) |
 
+</details>
+
 ## Build
 
 Install [Lean via elan](https://lean-lang.org/install/), Git and Python 3.10 or newer. The toolchain file selects Lean 4.37.1. From a checkout, run
 
 ```sh
 lake exe cache get Foundation.Logic.Semantics
-lake build
 ./Tools/check.sh
 ```
 
 The first command downloads selected Mathlib artifacts to speed up the first build. The check script builds the library and tests with warnings treated as errors, checks public imports, audits axioms and validates the catalog. Both the Lean kernel and Lean4Lean replay all named library and test theorems, including private helpers. [What the checks cover](Docs/Design.md#proof-replay).
 
-To trace a dependency after building the inventory, run
+For a smaller first build, run `lake build Tests.FirstSteps --wfail`. To trace a dependency after the full check, run
 
 ```sh
 python3 Tools/proof_trace.py Pust.three_policies --to Elga.restriction --sources
@@ -79,6 +91,8 @@ Their [discussion of Rudolf Carnap’s meaning postulates](https://arxiv.org/pdf
 
 See the [design notes](Docs/Design.md) for implementation details and the [catalog guide](Catalog/README.md) for crediting individual interpretations and formalizations.
 
-## License
+## Citation and license
+
+Cite [the software](CITATION.cff) at the revision you used. For a particular claim, include the permanent result ID from the [catalog](Catalog/README.md), the reading and the cited scholars.
 
 Philosophy is licensed under the [Apache License, Version 2.0](LICENSE).

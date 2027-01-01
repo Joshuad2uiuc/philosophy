@@ -1,10 +1,10 @@
 """Check the SEP reading guide offline against the source tree and compiled Lean spans."""
-from functools import lru_cache
 import json
 from pathlib import Path
 import re
 import unittest
 
+from lean_index import locations as spans
 from proof_trace import INVENTORY, ROOT, declarations, resolve, route
 
 DOCS = ROOT / "Docs"
@@ -18,13 +18,6 @@ PROOF = re.compile(r"\[`([^`]+)`\]\(([^)]+\.lean)#L(\d+)\)")
 
 def read(path):
     return path.read_text(encoding="utf-8")
-
-
-@lru_cache(None)
-def spans(module):
-    # Lean 4.37 records the zero-based start of the name at offset 4.
-    index = ROOT / ".lake" / "build" / "lib" / "lean" / module.replace(".", "/")
-    return json.loads(read(index.with_suffix(".ilean")))["decls"]
 
 
 class GuideTests(unittest.TestCase):
