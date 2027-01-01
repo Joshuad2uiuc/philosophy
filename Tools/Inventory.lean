@@ -14,6 +14,7 @@ import Tests.ReadingExamples
 import Tests.Reasons
 import Tests.ReasonsBridge
 import Tests.SleepingBeauty
+import Tests.Studies
 import Tests.Translations
 
 /- Collect declarations by defining module, including those outside the root namespace.

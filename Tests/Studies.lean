@@ -1,0 +1,69 @@
+module
+
+import Tests.InformationExamples
+import Tests.ParadoxExamples
+import Tests.ParcelExamples
+import Tests.ReasonsExamples
+import Tests.StudyAbstraction
+import Tests.StudyAdaptive
+import Tests.StudyAgency
+import Tests.StudyAlgebras
+import Tests.StudyArgumentation
+import Tests.StudyAttack
+import Tests.StudyChannels
+import Tests.StudyChoice
+import Tests.StudyCombinators
+import Tests.StudyConditionals
+import Tests.StudyConsistency
+import Tests.StudyDeduction
+import Tests.StudyDefaults
+import Tests.StudyDegrees
+import Tests.StudyDialogue
+import Tests.StudyDiscussion
+import Tests.StudyEpsilon
+import Tests.StudyExtensions
+import Tests.StudyGames
+import Tests.StudyGraphs
+import Tests.StudyHarmony
+import Tests.StudyHigherOrder
+import Tests.StudyIndeterminacy
+import Tests.StudyInfinitary
+import Tests.StudyIntensions
+import Tests.StudyIntermediate
+import Tests.StudyJustification
+import Tests.StudyKnowledge
+import Tests.StudyLambda
+import Tests.StudyMally
+import Tests.StudyMinimalLP
+import Tests.StudyModal
+import Tests.StudyModalAlternatives
+import Tests.StudyNorms
+import Tests.StudyOntology
+import Tests.StudyPlurality
+import Tests.StudyPortRoyal
+import Tests.StudyProbability
+import Tests.StudyPrograms
+import Tests.StudyPropositions
+import Tests.StudyProvability
+import Tests.StudyQuantifiedModal
+import Tests.StudyQuantifiers
+import Tests.StudyQuantum
+import Tests.StudyQuestions
+import Tests.StudyRelevance
+import Tests.StudyRepairs
+import Tests.StudyResources
+import Tests.StudyRevision
+import Tests.StudySequent
+import Tests.StudySyllogisms
+import Tests.StudyTeams
+import Tests.StudyTime
+import Tests.StudyTolerance
+import Tests.StudyTraditions
+import Tests.StudyTruth
+import Tests.StudyTypes
+import Tests.StudyVariation
+import Tests.StudyWeakKleene
+
+/-!
+Clients of the logic studies and worked examples.
+-/
