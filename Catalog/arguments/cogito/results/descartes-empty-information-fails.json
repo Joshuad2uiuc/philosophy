@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf5c-8104-731a-91d2-73afc514603f",
+  "kind": "result",
+  "title": "An empty information state fails to settle the claim",
+  "reading": "01a2cf5c-8102-7171-a19f-80e91eaf7727",
+  "declaration": "Philosophy.Arguments.Cogito.Cartesian.Tests.empty_information_fails"
+}

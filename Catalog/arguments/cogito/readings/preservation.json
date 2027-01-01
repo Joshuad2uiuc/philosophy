@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-8110-756c-aa48-17dbf5ff960d",
+  "kind": "reading",
+  "title": "Why existence now would need a sustainer",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation III, AT VII 48–50, discussion of preservation",
+      "role": "The problem of dependence and present power to sustain oneself",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "First Replies, AT VII 108–111, pp. 7–9",
+      "role": "Positive independence and power to continue",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Fifth Replies on Meditation III, reply 9, pp. 116–117",
+      "role": "Objection from inertial persistence and reply by continuous dependence",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "How can the absence of a recognized power to preserve myself support dependence on another?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Distinguish being sustained now, sustaining oneself later and possessing power now to sustain oneself later. The two dates are samples."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Assume sustained existence requires an agent. Present self-support is taken to imply current power to continue. For the later conditional, exclude acquiring that power only later. Assume such power would be noticed and that none is noticed."
+    },
+    {
+      "role": "Limit",
+      "claim": "Neither the causal necessity nor the claim about awareness follows from mere thinking. The argument leaves the identity of the other cause and future survival unresolved."
+    }
+  ]
+}

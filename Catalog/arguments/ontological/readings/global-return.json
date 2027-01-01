@@ -1,0 +1,50 @@
+{
+  "id": "01a2cf57-5704-74ae-b7a2-8dd0e2e0c063",
+  "kind": "reading",
+  "title": "Possible exemplification at every world",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e862c7e066",
+      "locator": "pp. 16–17, finite return",
+      "role": "Earlier sufficient return condition",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e79379a4a5",
+      "locator": "§4, Macro 37",
+      "role": "Comparison with a local frame condition",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When do global possibilities and Scott’s clauses force a bearer here?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Call a world occupied when some existing individual there has G. An admissible occupied region is closed under forward steps and every world sees one of its members."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Allow directed frames and choose the range and positivity together, with complements, G and NE admitted. For the simplest return test require an inhabitant everywhere."
+    },
+    {
+      "role": "Limit",
+      "claim": "These universal consequences may hold vacuously. Check that an admissible region exists first. The construction need not work with a prescribed richer language."
+    }
+  ]
+}

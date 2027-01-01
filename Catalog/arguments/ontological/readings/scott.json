@@ -1,0 +1,69 @@
+{
+  "id": "01a2cf57-56f7-73c5-9028-fe2c2a491e8f",
+  "kind": "reading",
+  "title": "Scott’s possession clause with the full property range",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5e-21fe-70a5-8d87-8c9455fc3107",
+      "locator": "Chapter on Gödel, §6, p. 132 ff., and Appendix C",
+      "role": "Precedent for the objection from modal collapse",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§2, pp. 7–8",
+      "role": "Presentation of Sobel’s proof using the property formed from a sentence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Linked document, T1, C, T2, T3, C2 and the unfinished MC entry",
+      "role": "Isabelle/HOL predecessor of the Lean reconstruction",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e5bcb589d2",
+      "locator": "Fig. 1",
+      "role": "Numbered steps in the automated reconstruction",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Do the positive properties require a Godlike bearer at each accessible world, and is there one here?"
+    },
+    {
+      "role": "Reading",
+      "claim": "G collects every positive property. An essence must be possessed and must necessarily imply all properties of its bearer. NE requires every essence to have some instance at every successor."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use all individual-by-world predicates and a fixed individual type. A1 decides between each property and its complement. A2 transfers positivity under necessary entailment. A3 and A5 make G and NE positive. A4 preserves positivity along edges. Symmetry supplies the return step."
+    },
+    {
+      "role": "Limit",
+      "claim": "These global assumptions need philosophical defense. Collapse is a consequence of this reconstruction. Worldwise uniqueness alone cannot identify one bearer across disconnected worlds."
+    }
+  ]
+}

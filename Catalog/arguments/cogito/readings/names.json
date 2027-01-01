@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-810d-7015-a053-f67e57eaee61",
+  "kind": "reading",
+  "title": "Identifying a past thinker by a reported name",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8ae394f77c",
+      "locator": "Publisher excerpt, PDF p. 7, discussion of the past tense",
+      "role": "Objection to confining the argument to a present performance",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 29 July 1648, §§1–4, pp. 208–209",
+      "role": "Direct thought, reflection and conditions for remembering a thought",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a true report about an earlier namesake identify me?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Allow names to vary with time. A report matches the name of an earlier performer with the name of the current center."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "For the uniform test use distinct dates, an available world and token, an owned present act, one agent per token and the two laws connecting the mind with thought."
+    },
+    {
+      "role": "Limit",
+      "claim": "The report is granted as evidence. Establishing its reliability would require a further argument. A prior can exclude some name collisions."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-8100-7520-8be1-1397a381af49",
+  "kind": "reading",
+  "title": "The self-defeating performance",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf891a15aa59",
+      "locator": "§§6–10, existential inconsistency and the speaker of a denial",
+      "role": "Performative interpretation and contrast with a denial about someone else",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8ae394f77c",
+      "locator": "Publisher excerpt, PDF pp. 2–3",
+      "role": "Challenge to a strict division between inference and performance",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can conceiving or avowing a first-person denial defeat the denial?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Separate what an act says from its occurrence. A first-person expression picks out the person at the center. Conceptions and conscious avowals count as performances."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "For the uniform result vary the text of the performance. Ground the performer’s existence for reflective acts only. Mechanical playback is excluded."
+    },
+    {
+      "role": "Limit",
+      "claim": "The model assumes an actual performer under the first-person description. The reflective rule can miss a thinker whose only act is a sensation."
+    }
+  ]
+}

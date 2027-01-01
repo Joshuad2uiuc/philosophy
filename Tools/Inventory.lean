@@ -1,7 +1,11 @@
 import Lean
 import Philosophy
+import Tests.Cogito
 import Tests.Context
+import Tests.DivineExistence
 import Tests.Independent
+import Tests.Ontological
+import Tests.ReadingExamples
 
 /- Collect declarations by defining module, including those outside the root namespace.
    Reference lists are for navigation. They do not establish premise independence. -/

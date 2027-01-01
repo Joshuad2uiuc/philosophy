@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-647569da5b8c",
+  "title": "A beginning from the onsets of dependent episodes",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6472c7805795",
+      "locator": "First Treatise, First Proposition, PDF pp. 45–46, the two principles and the argument from motion and rest",
+      "role": "Formulation and account of causation",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6472c7805795",
+      "locator": "First Treatise, First Proposition, PDF pp. 50–51, beginningless occurrents and celestial revolutions",
+      "role": "Defense of the premise excluding an endless past",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6472c7805795",
+      "locator": "Yaqub, interpretive essay, PDF pp. 212–213, the First Proposition",
+      "role": "Translator’s reconstruction and scope of the conclusion",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "A single world history aggregates bodies. A beginning is a least occupied integer time. A cause must be distinct from its effect.",
+      "role": "Meaning"
+    },
+    {
+      "claim": "The world is present at some time. Every occupied time has a dependent episode. Every episode that occurs has a first time.",
+      "role": "Observations"
+    },
+    {
+      "claim": "There is no infinite descending succession of episode onsets. Every item that begins has a cause.",
+      "role": "Local premises"
+    },
+    {
+      "claim": "Causation is primitive. The model tests neither the physical premises nor the arguments about actual infinity.",
+      "role": "Limit"
+    }
+  ]
+}

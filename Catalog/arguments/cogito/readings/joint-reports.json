@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-810e-7310-ac45-cc9a41d973d8",
+  "kind": "reading",
+  "title": "Combining two truthful descriptions",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8ae394f77c",
+      "locator": "Publisher excerpt, PDF p. 7, discussion of the past tense",
+      "role": "Objection to confining the argument to a present performance",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf845da25a18",
+      "locator": "To Arnauld, 29 July 1648, §§1–4, pp. 208–209",
+      "role": "Direct thought, reflection and conditions for remembering a thought",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When do two partial matches establish one person who satisfies both?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Distinguish two reports about one act from one report apiece about two acts. A joined report requires a common performer who meets both descriptions."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "At distinct dates test all proposition-valued labels. Compare agreement of all possible bearers across the earlier acts with mere uniqueness per act."
+    },
+    {
+      "role": "Limit",
+      "claim": "Agreement across two acts is vacuous if either lacks a bearer. The control histories give each act an actual owner. The descriptions are constructed probes."
+    }
+  ]
+}

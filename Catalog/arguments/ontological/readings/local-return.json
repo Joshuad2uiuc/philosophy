@@ -1,0 +1,56 @@
+{
+  "id": "01a2cf57-56fe-7705-9525-52c26bc4f9e5",
+  "kind": "reading",
+  "title": "Local and global versions of the final modal step",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e79379a4a5",
+      "locator": "§4, Macros 33–37, PDF pp. 9–10",
+      "role": "Second-order elimination for a simplified local inference",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e862c7e066",
+      "locator": "pp. 16–17, finite return",
+      "role": "Path-based alternative to one-step reversal",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "How much accessibility does a single possibility need to yield necessity?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Test an arbitrary sentence in place of the existence claim. Require its forward persistence at the source and the selected witness, then at every world."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Paths have finite length and may have length zero. For global persistence keep only one starting possibility, allowing the other worlds to lack witnesses."
+    },
+    {
+      "role": "Limit",
+      "claim": "Scott’s full argument supplies possibilities everywhere. An exact test for the isolated step can be too demanding for that argument."
+    }
+  ]
+}

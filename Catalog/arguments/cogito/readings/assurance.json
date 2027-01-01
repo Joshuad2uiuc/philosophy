@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-8113-7447-9ace-ca726cdc82f8",
+  "kind": "reading",
+  "title": "A first proof of divine nondeception",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Second Replies, reply 3, AT VII 140–141, and Fourth Objections and Replies, exchange 4, p. 75",
+      "role": "Arnauld’s circle objection and the reply distinguishing attention from recollection",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf804e6bd9b8",
+      "locator": "Meditation V, AT VII 69–70, triangle demonstration",
+      "role": "Loss of assurance after attention shifts",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.13 and I.43–45",
+      "role": "Attention to premises and the possibility of mistaken recollection",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a demonstration establish the guarantee needed to authorize reliance on memories?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Represent a currently understood last inference by a finite list of sufficient grounds. Distinguish permission to use a present insight from reliance on a previously established guarantee."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Only well-founded warrant derivations count. A guarantee can be independently supplied. A remembered ground needs both actual former clarity and present recollection, and its use depends on a guarantee."
+    },
+    {
+      "role": "Limit",
+      "claim": "An interruption before the first proof is complete is a proposed challenge. The proof assumes the admissible routes and leaves the adequacy of the Cartesian demonstration unresolved."
+    }
+  ]
+}

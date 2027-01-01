@@ -1,0 +1,50 @@
+{
+  "id": "01a2cf57-5701-72b7-8609-7e2a2e8ae7d6",
+  "kind": "reading",
+  "title": "Distinguishing individuals within each world",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, especially IN1–IN3",
+      "role": "Precedent for restricting properties, closing under negation and intersection, and questioning individual identity predicates",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§3–5, especially notes 21, 22 and 34",
+      "role": "Role of property formation and alternatives to unrestricted comprehension",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55ebbf9022d7",
+      "locator": "PDF p. 5, interpretation of abstraction in Henkin models",
+      "role": "Reason to distinguish a selected range from a full semantics for typed abstraction",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which additional claims about bearers and necessity follow alongside T3?"
+    },
+    {
+      "role": "Reading",
+      "claim": "For any two distinct individuals in one world require some admitted property to distinguish them there."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Use nonempty worlds, a fixed inhabited population and symmetric accessibility. Restrict Scott’s axioms to predicates including G and NE and closed under complements and arbitrary intersections over fixed families."
+    },
+    {
+      "role": "Limit",
+      "claim": "A local test need not identify individuals across worlds. The same property can mark different bearers."
+    }
+  ]
+}

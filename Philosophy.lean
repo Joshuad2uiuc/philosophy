@@ -1,5 +1,6 @@
 module
 
+public import Philosophy.Arguments
 public import Philosophy.Foundation.Context
 
 /-!

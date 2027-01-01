@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-56fb-7044-b7d8-5fade948eace",
+  "kind": "reading",
+  "title": "Existing witnesses within a fixed type of candidates",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What changes if witnesses must exist at the world of exemplification?"
+    },
+    {
+      "role": "Reading",
+      "claim": "An existence predicate selects individuals locally. Necessary entailment quantifies over existing individuals at each successor. Properties can still be evaluated on all candidates."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Vary the populations while keeping all predicates available. The comparison of premise selections requires an inhabitant at each world."
+    },
+    {
+      "role": "Limit",
+      "claim": "Allowing the populations to vary gives no law of increasing or decreasing domains. An empty population is treated separately."
+    }
+  ]
+}

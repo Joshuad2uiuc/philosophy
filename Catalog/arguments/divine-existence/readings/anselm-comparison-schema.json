@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-13ff-74f8-8383-6477bfeae0f0",
+  "title": "A limit on conceivable greatness",
+  "sources": [
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapter II, the painter and the argument from existence in the understanding",
+      "role": "Formulation of the reality comparison",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapter III, the comparison using inconceivability of absence",
+      "role": "Formulation of the second ranking",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Whole claims are Lean propositions. This schematic comparison makes the relevant conditional premises explicit.",
+      "role": "Method"
+    },
+    {
+      "claim": "Both absence comparisons would contradict one prohibition on a greater conceivable candidate. Reality is recovered by classical contradiction.",
+      "role": "Premises"
+    }
+  ]
+}

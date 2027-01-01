@@ -1,0 +1,49 @@
+{
+  "id": "01a2cf5c-810c-7654-89dd-f3b63f1aed50",
+  "kind": "reading",
+  "title": "Teaching a universal through first-person trials",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf823c9c29b8",
+      "locator": "Reply 3, AT VII 140–141, argument about the major premise",
+      "role": "Distinguishes particular recognition from syllogistic deduction and explains learning the general rule",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.7–11, especially articles 9 and 10",
+      "role": "Sensation counts as thought and the thinker already understands the connection with existence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf88aa8ff283",
+      "locator": "pp. 149–154, particularly the discussion of implicit knowledge",
+      "role": "Account of how attention can make a universal principle explicit",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What would a family of trials have to cover to establish the universal thinker rule?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Treat a trial as requiring existence at a subject, world and date. Initially allow all existence assignments. Then ask how the criterion changes when acts can be withdrawn individually."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "The update equivalence requires the prior to admit the minimal assignment demanded by the trial rule. For the stronger comparison allow every restriction of the selected cases."
+    },
+    {
+      "role": "Limit",
+      "claim": "The trial family is a modern reconstruction. The thinker’s ability to imagine or evaluate every trial remains open."
+    }
+  ]
+}

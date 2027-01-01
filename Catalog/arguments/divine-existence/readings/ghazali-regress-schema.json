@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf56-1400-727d-9dc5-47c0428a15ab",
+  "title": "From excluding a regress to a cause",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6472c7805795",
+      "locator": "First Treatise, First Proposition, PDF pp. 45–46, the two principles and the argument from motion and rest",
+      "role": "Formulation and account of causation",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6472c7805795",
+      "locator": "First Treatise, First Proposition, PDF pp. 50–51, beginningless occurrents and celestial revolutions",
+      "role": "Defense of the premise excluding an endless past",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Whole claims are Lean propositions. This schematic comparison makes the relevant conditional premises explicit.",
+      "role": "Method"
+    },
+    {
+      "claim": "Lack of a beginning would entail an endless past. Reject that regress and assume that a beginning entails a cause.",
+      "role": "Premises"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "01a2cf5c-8114-7288-80ca-4cfc88d46e73",
+  "kind": "reading",
+  "title": "Preserving arguments across descriptions of the same cases",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation III, AT VII 48–50, discussion of preservation",
+      "role": "The problem of dependence and present power to sustain oneself",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8e9e23a06d",
+      "locator": "§§3.5 and 4",
+      "role": "Methodological precedent for checking a local reading against its other uses",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8fe22adc4b",
+      "locator": "PDF pp. 14–18, structures, views and theory morphisms",
+      "role": "Analogy for explicit mappings between formal accounts",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When can a simpler proof and its counterexamples survive an enriched description?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Treat support as an entailment with at least one admissible premise case. A challenge is a witness to premise truth and conclusion failure. Read simpler claims on richer cases by projection."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Require each original case to have a richer representative. In the example remove proof-attention and retention variables to recover the underlying history."
+    },
+    {
+      "role": "Limit",
+      "claim": "The passage concerns claims pulled back along a surjective map. Arbitrary translations of modal languages or a general theory of interpretation would require additional proofs."
+    }
+  ]
+}

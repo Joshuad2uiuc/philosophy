@@ -1,0 +1,62 @@
+{
+  "id": "01a2cf5c-810b-725e-ab26-13db7973564f",
+  "kind": "reading",
+  "title": "Implicit grasp, explicit assent and citation",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf823c9c29b8",
+      "locator": "Reply 3, AT VII 140–141, argument about the major premise",
+      "role": "Distinguishes particular recognition from syllogistic deduction and explains learning the general rule",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.7–11, especially articles 9 and 10",
+      "role": "Sensation counts as thought and the thinker already understands the connection with existence",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.49–50",
+      "role": "The thinker principle as a common notion and the conditions of recognition",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf86d0090f47",
+      "locator": "AT V 147, reported exchange on prior knowledge",
+      "role": "Reported distinction between implicit and explicit grasp",
+      "access": "indirect",
+      "via": "01a2cf5c-80ff-71fe-b469-cf87eb67fe84"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf87eb67fe84",
+      "locator": "pp. 115–116, quotation and interpretation of the Burman report",
+      "role": "Interpretive precedent for inference within intuition",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf88aa8ff283",
+      "locator": "pp. 149–154, particularly the discussion of implicit knowledge",
+      "role": "Account of how attention can make a universal principle explicit",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "How could Descartes allow recognition without reciting a rule yet require antecedent understanding?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Distinguish a universal holding throughout the prior from explicitly endorsing it and from citing it in an argument."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Keep the general rule throughout a stricter prior. The justification policy requires an explicit entry to cite the rule. Direct recognition can use the narrower reflective link."
+    },
+    {
+      "role": "Limit",
+      "claim": "Prior truth across alternatives may overstate tacit understanding. Permission to cite an entry is stipulated. The model leaves acquisition and psychological use open."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "01a2cf57-56f8-73f8-ab21-ef4dc35af8d2",
+  "kind": "reading",
+  "title": "Which parts of the full proof can be omitted?",
+  "sources": [
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146, Godlikeness, essence and necessary existence",
+      "role": "Historical target as reconstructed by the two authors, including Scott himself",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "§§4–5, especially the transition to Scott’s version and Fig. 12",
+      "role": "Scott’s possession requirement and the distinction between the two arguments",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e6e2da9f5c",
+      "locator": "PDF pp. 3–5, modal systems and results for T3 and MC",
+      "role": "Earlier proof using symmetric accessibility and comparison of domain conventions",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Which selections of the global clauses force each target over all nonempty world and individual types?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Split A1 into exclusion (A1a) and completeness (A1b). Treat symmetry B as independently selectable alongside A2 through A5."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "Retain full property quantification, including a predicate singling out an individual at a particular world. Test all subsets of these seven assumptions."
+    },
+    {
+      "role": "Limit",
+      "claim": "The necessity claims concern this menu of assumptions. A different language or an alternative frame axiom changes the problem."
+    }
+  ]
+}

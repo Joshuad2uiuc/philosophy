@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-8114-7288-80ca-4cf980e1c3ce",
+  "kind": "reading",
+  "title": "Remembering the guarantee after a completed proof",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf852782c9f7",
+      "locator": "AT III 64, lines 20–30, and 65, lines 1–15",
+      "role": "Distinction between persuasion and knowledge, and retention of the conclusion about nondeception",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf804e6bd9b8",
+      "locator": "Meditation V, AT VII 69–70",
+      "role": "Retaining knowledge of a triangle proof after attention shifts",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf83e220efa3",
+      "locator": "I.44",
+      "role": "Mistaken belief in prior clarity as a control",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "When can the conclusion of an earlier proof support a remembered demonstration after attention has moved on?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Model a later state with no live route or premises. Import an earlier guarantee only if it was established and the conclusion is retained."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "The trial grants genuine recollection of the triangle proof. Vary access to the second ground during the original proof, availability of another route and later retention of nondeception."
+    },
+    {
+      "role": "Limit",
+      "claim": "The model stipulates how proof and retention supply later warrant. It leaves open why retention of the guarantee itself is trustworthy."
+    }
+  ]
+}

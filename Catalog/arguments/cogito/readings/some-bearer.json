@@ -1,0 +1,43 @@
+{
+  "id": "01a2cf5c-8109-74d0-ae85-cf3393d63ac3",
+  "kind": "reading",
+  "title": "At least one substantial subject",
+  "sources": [
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf7f34123f1a",
+      "locator": "Meditation II, AT VII 25–29, from the deceiver to the analysis of sensing",
+      "role": "First-person performance and its temporal limits",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf8178f24f53",
+      "locator": "Third Objections and Replies, objection II and reply, pp. 42–44",
+      "role": "Hobbes’s material challenge and Descartes’s distinction between an act, its subject and the nature of that subject",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf5c-80ff-71fe-b469-cf804e6bd9b8",
+      "locator": "Meditation VI, AT VII 78 and 81, pp. 29–30",
+      "role": "Later work needed to address distinction and union",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What does a thought commit us to about its subject?"
+    },
+    {
+      "role": "Reading",
+      "claim": "Each thought has at least one nominated subject that both exists and is a substance."
+    },
+    {
+      "role": "Formal assumptions",
+      "claim": "The reconstruction separates a nominated candidate, existence, being a substance and being material. Some controls admit several candidates for one act. Every policy has a case with an actual attributed thought."
+    },
+    {
+      "role": "Limit",
+      "claim": "Any transfer to a particular candidate still needs a reason for choosing that candidate. Multiple nominations test the formalization."
+    }
+  ]
+}
