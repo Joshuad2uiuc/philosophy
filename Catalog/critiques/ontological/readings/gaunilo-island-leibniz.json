@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de0-76a8-aa40-2f6a93e55aaa",
+  "title": "Gaunilo on the lost island · Leibniz",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §6 and Anselm’s Apologetic III and V, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "The island is Gaunilo’s parody of Anselm. A parallel argument must preserve the kind of thing being compared.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-647165bd277d",
+      "locator": "1676, A VI,3 no. 80, pp. 575–577, especially steps 13–14",
+      "role": "The move to an arbitrary number of perfections motivates the finite and unrestricted compatibility tests.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "Can all the perfections belong to the same thing?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Compatibility requires one possible individual with every listed quality together. The move from that situation to this one needs separate support."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo tries the reasoning on a land richer than all others. Anselm asks whether the whole inference transfers. The later comparisons test what changes when a description is restricted to one kind."
+    },
+    {
+      "role": "test",
+      "claim": "In two situations the rich candidate always exists. The coastline is a limited feature. All the original assumptions hold whether it disappears here or stays. The full island description has an actual instance exactly when it stays."
+    },
+    {
+      "role": "limit",
+      "claim": "This model treats the coastline as limited. Leibniz’s rule for retaining perfections cannot by itself preserve such a feature."
+    }
+  ]
+}

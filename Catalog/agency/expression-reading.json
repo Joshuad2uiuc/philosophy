@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd1-35ab-7324-86a4-20f459f78c4d",
+  "title": "Can every physical fact be represented on whole agential histories?",
+  "sources": [
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d8ac9b5e53d",
+      "locator": "§9, p. 19 and n. 20",
+      "role": "List singles out inverse images of sets of agential histories and keeps the two truth predicates distinct.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§4, pp. 15–17, projection, accessibility and Figures 1–2",
+      "role": "List projects physical histories point by point and tests alternatives against the entire history up to the given time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Translation",
+      "claim": "Ask whether an agential predicate agrees with a physical predicate on all complete lawful paths. This does not place a physical formula directly under an agential operator."
+    },
+    {
+      "role": "Positive test",
+      "claim": "When each complete agential path identifies one physical path, every physical predicate has a representative. No requirement of practical definability is imposed."
+    },
+    {
+      "role": "Our additional test",
+      "claim": "Add one physical path with a distinct tag whose complete projection duplicates the first path. Keep every original projected path and the action reading fixed."
+    },
+    {
+      "role": "Consequence",
+      "claim": "The tag cannot be expressed on the projected histories. The options for X survive unchanged."
+    }
+  ]
+}

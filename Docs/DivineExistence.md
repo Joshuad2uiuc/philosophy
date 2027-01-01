@@ -1,5 +1,7 @@
 # Four arguments about divine existence
 
+[Test six objections](Comparisons.md#ontological-arguments) or [try to supply the Cartesian possibility premise from Leibniz](Perfections.md).
+
 A thought may supply a description without supplying an instance. These reconstructions ask which additional premise supplies a bearer, an actual instance or a cause. The conclusions differ even where two authors use a similar comparison.
 
 Import `Philosophy.Arguments.DivineExistence.All`. Each of the following modules has its own namespace under `Philosophy.Arguments.DivineExistence`. They use Lean propositions and explicit predicates for each interpretation. Some proofs use classical contradiction. No historical premise is a global axiom.

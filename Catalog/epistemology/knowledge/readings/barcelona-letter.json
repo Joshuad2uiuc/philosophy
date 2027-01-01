@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd3-228a-71df-b44c-13eae92a090e",
+  "title": "What would a letter from Barcelona change?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "Case II, pp. 122–123, (h)",
+      "role": "The original rental and Brown’s location stay fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4f7c-7619-965e-52c04e4d8af6",
+      "locator": "pp. 357–358, especially the postmarked letter on p. 358",
+      "role": "Goldman contrasts Smith’s actual inference with one based on a letter from Brown.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fff-73d1-854d-3e83b8b534aa",
+      "locator": "Ford.actual, Ford.reasoning and Ford.f",
+      "role": "Imported facts about the ride and the accepted deduction. The letter supplies a second possible route.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "A connection uses a warranted step from a true immediate ground with transmission from that fact. Each route carries a proof that its ground suffices for the conclusion. The source and the agent’s use are inputs.",
+      "role": "meaning postulate"
+    },
+    {
+      "claim": "Limit the choice to the ride and the letter. With Jones a nonowner, the ride cannot connect the true disjunction to Smith’s belief. Warrant for the letter inference is an independent parameter.",
+      "role": "scope"
+    },
+    {
+      "claim": "Vary actual use, genuine transmission and warrant separately. A convincing counterfeit and an unwarranted inference from a genuine letter test opposite directions.",
+      "role": "constructed controls"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cfe4-5c69-700e-a938-6976f57b8002",
+  "title": "Can Beauty condition on the thought she gains later?",
+  "sources": [
+    {
+      "source": "01a2cf51-e09d-7257-8ecc-8e3dbd7eaa3e",
+      "locator": "p. 299 n. 12 and pp. 310–311. Author’s manuscript p. 9 n. 12 and pp. 35–36.",
+      "role": "Pust challenges conditioning on the later thought. We reuse the time-specific reading in Pust.indexical_barrier.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§2, author’s PDF pp. 2–4, method 2",
+      "role": "Equal weights for the two Tails awakenings and the backward argument from a future fair toss. The reconstruction retains Elga.one_third.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 173–175, (1)–(6), E1–E5 and L1–L6",
+      "role": "Lewis separates the earlier conditional from its use after the news. The reconstruction retains Lewis.half_then_two_thirds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Use the existing Sleeping Beauty table of relative weights. Both days remain possible, Heads excludes Tuesday, and the two Tails awakenings have equal weights. Elga obtains that equality from the hypothetical Tails interview.",
+      "role": "shared assumptions"
+    },
+    {
+      "claim": "Grant each author the shared equation. Elga begins with a later half. Lewis carries forward Sunday’s half because he denies that waking brings relevant evidence about Heads.",
+      "role": "numerical control"
+    },
+    {
+      "claim": "The thought that it is Monday now includes its moment. Direct restriction requires a row for that very thought at waking. The row for a later thought is absent, even if the earlier conditional has the desired value.",
+      "role": "interpretation"
+    },
+    {
+      "claim": "The objection concerns the reason for using the equation. Each calculation remains valid on its own assumptions. The choice of what counts as the same thought remains disputed.",
+      "role": "limit"
+    }
+  ]
+}

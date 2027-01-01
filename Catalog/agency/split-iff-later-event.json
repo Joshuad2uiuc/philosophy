@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd1-35a9-7314-8e7f-072ea7936ef8",
+  "title": "A split occurs exactly when a later state test has two possible answers",
+  "reading": "01a2cfd1-35a9-7314-8e7f-072af47d201d",
+  "declaration": "Philosophy.Agency.Histories.split_iff_later_event"
+}

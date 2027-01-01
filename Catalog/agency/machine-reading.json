@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd1-35a9-7314-8e7f-07339d0f072d",
+  "title": "What changes when the update rule stays fixed?",
+  "sources": [
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d886689e344",
+      "locator": "pp. 127–129, computers made from different materials",
+      "role": "Putnam considers implementations that preserve functional organization, including the order of transitions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1947430762",
+      "locator": "Special Sciences, Synthese 28 (1974), pp. 110–112, especially discussion of (5) and (6). https://doi.org/10.1007/BF00485230",
+      "role": "Fodor distinguishes a disjunction of physical kinds from the laws connecting particular realizers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§4, pp. 15–17, projection, accessibility and Figures 1–2",
+      "role": "List projects physical histories point by point and tests alternatives against the entire history up to the given time.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common input",
+      "claim": "Fix one input stream across all runs of the inherited machine. Role consists of the alarm and learned response."
+    },
+    {
+      "role": "Dynamics",
+      "claim": "The inherited physical update induces a single next functional role for the current role and input."
+    },
+    {
+      "role": "Comparison",
+      "claim": "Allow a different deterministic family of histories on the same physical state space. A later split then becomes possible even with the same role map."
+    },
+    {
+      "role": "Separate test",
+      "claim": "The alarm alone also allows opposite outcomes for some history family. That family need not obey the inherited update rule."
+    }
+  ]
+}

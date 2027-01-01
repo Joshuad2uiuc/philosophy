@@ -1,0 +1,51 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-c315-766a-bd0e-cd2b3c94bb98",
+  "title": "Which grounds does a deduction inherit?",
+  "sources": [
+    {
+      "source": "01a2cfd2-4f5d-7152-b073-7f6db47977fe",
+      "locator": "Reprint pp. 447–448, opening discussion and conditions (iv) and (iv′)",
+      "role": "Motivation for checking grounds at increasing depth while retaining the other conditions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "Case II, pp. 122–123, from (f) to (h)",
+      "role": "Original test for the proposed correction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fff-73d1-854d-3e83b8b534aa",
+      "locator": "Route.infer, Route.TrueLemmas, Route.closes and Ford.start",
+      "role": "Existing inductive representation of prior claims, adoption and transfer of warrant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fc0-7027-965e-3e7641869cfd",
+      "locator": "Opening definition Episode, lines 1–24",
+      "role": "Independent treatment of used premises that can include indirect grounds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fe0-757a-8bed-dfae328c6ff4",
+      "locator": "Publisher’s abstract, https://academic.oup.com/logcom/article-abstract/31/4/1079/5911851",
+      "role": "Formal precedent for distinguishing true grounds from a well-founded chain of true grounds. The finite list here makes no claim about Shi’s argumentation semantics.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Take one supplied finite chain. The immediate test adds truth of the last premise to justified true belief. The revision also checks every deeper entry.",
+      "role": "meaning postulate"
+    },
+    {
+      "claim": "For a deduction, list the prior conclusions in reverse order, excluding the final target. Only the route used contributes entries.",
+      "role": "translation"
+    },
+    {
+      "claim": "Given justified acceptance of the prior claim and actual adoption of an entailed conclusion, the full list suffices for the revision. Testimony can fail the entailment assumption.",
+      "role": "scope"
+    }
+  ]
+}

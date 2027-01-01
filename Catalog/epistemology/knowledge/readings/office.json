@@ -1,0 +1,44 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd3-6d19-7687-a96e-03e6374c4062",
+  "title": "Can a mistaken belief about Brown spoil knowledge about the office?",
+  "sources": [
+    {
+      "source": "01a2cfd2-4f9f-74f3-b6e0-bf1ef2182717",
+      "locator": "As credited in Goldman, p. 357 n. 1 and p. 367, then presented on pp. 367–369",
+      "role": "Source of the office objection by attribution. The names and formulation here follow Goldman.",
+      "access": "indirect",
+      "via": "01a2cfd2-4f7c-7619-965e-52c04e4d8af6"
+    },
+    {
+      "source": "01a2cfd2-4f7c-7619-965e-52c04e4d8af6",
+      "locator": "pp. 367–369, four claims (q)–(t) on p. 367 and Figure 5 on p. 369",
+      "role": "Direct source of the example and the proposal that the Jones branch can suffice despite the false ownership claim about Brown.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4f5d-7152-b073-7f6db47977fe",
+      "locator": "Reprint p. 448, condition (iv′)",
+      "role": "The full chain test extended by Goldman to all the grounds used.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Jones and Brown work in the office. Only Jones owns a Ford. Both routes have prima facie warrant. The conclusion requires a single employee who meets both conditions.",
+      "role": "premise"
+    },
+    {
+      "claim": "Transmit ownership and employment from their respective facts about the same person. The choice of which branches Smith uses is unrestricted. A true report can fail to originate in its fact.",
+      "role": "interpretive choice"
+    },
+    {
+      "claim": "Check one full, warranted chain instead of every chain, then compare that verdict to the causal test for arbitrary choices of sources and use.",
+      "role": "constructed rival"
+    },
+    {
+      "claim": "When only Jones supplies grounds, remove transmission of ownership while preserving the truth of both premises. This separates truth on a used chain from its origin.",
+      "role": "constructed control"
+    }
+  ]
+}

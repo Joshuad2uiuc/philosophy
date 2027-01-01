@@ -1,5 +1,7 @@
 # A hundred arguments
 
+See how the readings change when [a later paper uses an earlier proof](Connections.md) or [one objection meets several arguments](Comparisons.md).
+
 Choose a question to see its rival readings, the assumptions they change and the Lean results. Start with [Descartes](Cogito.md) for a close reading, [the problem of evil](../Catalog/arguments/problem-of-evil/README.md) for a comparison, or [Sleeping Beauty](SleepingBeauty.md) to see a later argument depend on earlier proofs.
 
 ## How to read a case

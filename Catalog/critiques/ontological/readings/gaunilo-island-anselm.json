@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de0-76a8-aa40-2f6640df29b9",
+  "title": "Gaunilo on the lost island · Anselm",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §6 and Anselm’s Apologetic III and V, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "The island is Gaunilo’s parody of Anselm. A parallel argument must preserve the kind of thing being compared.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13fe-7456-966b-bd5763ed49d7",
+      "locator": "Chapters II–III, translation by Sidney Norton Deane",
+      "role": "Distinguishes existence in reality from the inability to conceive absence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "Gaunilo is addressing Anselm. The particular cases and tests are modern."
+    },
+    {
+      "role": "target",
+      "claim": "Can something unsurpassable exist only in the understanding?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The object of comparison is a conceivable content. Realization means that some individual answers to it here."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo tries the reasoning on a land richer than all others. Anselm asks whether the whole inference transfers. The later comparisons test what changes when a description is restricted to one kind."
+    },
+    {
+      "role": "test",
+      "claim": "For the best land, requiring a better land only if it is absent is equivalent here to assuming it exists. A stronger rule says every counterpart of any land must be land. With the original comparison premises, that rule proves the best land exists."
+    },
+    {
+      "role": "limit",
+      "claim": "Two tests keep the best land real and a lesser land absent. Changing only the counterparts makes the missing land’s rival either the best land or a good outside the class. Only the first test preserves the kind."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Sleeping Beauty and the Monday announcement
 
+[Try Pust’s objection and the replies against both proofs](Comparisons.md#the-monday-announcement).
+
 **How confident should Beauty be in Heads when she wakes?** She knows the plan on Sunday. Researchers will wake her on Monday, tell her the day a little later, then put her back to sleep. A fair coin decides whether to wake her again. Only Tails brings a Tuesday awakening, with no memory of Monday.
 
 [Adam Elga, §2, author’s PDF pp. 2–4](https://swh.princeton.edu/~adame/papers/sleeping/sleeping.pdf#page=2) asks what Beauty would believe if told the day. [David Lewis, §§1–2, pp. 171–173](https://joelvelasco.net/teaching/3865/lewis%20-%20sleeping%20beauty%20reply%20to%20elga.pdf) includes that announcement in the experiment. We place the toss after Monday’s interview. Both expect the waking answer to survive a change in toss timing. We leave this open.

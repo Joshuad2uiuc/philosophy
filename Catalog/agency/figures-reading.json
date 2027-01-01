@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd1-35aa-72db-96e5-2be50bf02494",
+  "title": "List’s six physical paths and their projected alternatives",
+  "sources": [
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§4, pp. 15–17, projection, accessibility and Figures 1–2",
+      "role": "List projects physical histories point by point and tests alternatives against the entire history up to the given time.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§4, pp. 17–18, proposition and n. 32",
+      "role": "List permits a later action to separate the histories and sets aside a stronger success-if-tried test suggested by David Storrs-Fox.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Transcription",
+      "claim": "Index six paths left to right at time 1. Columns 1 through 5 exclude the time labels. A physical state identifies the path and time, an agential state the time and grid column."
+    },
+    {
+      "role": "Unresolved endpoint",
+      "claim": "The first path leaves the displayed grid at the dashed segment. Leave its last column unspecified. The results cover an outside endpoint and every assignment to a column."
+    },
+    {
+      "role": "Action reading",
+      "claim": "Stipulate that reaching column 1 at time 4 constitutes doing X. Test alternatives to the first path through time 3."
+    },
+    {
+      "role": "Rival reading",
+      "claim": "Count either of the first two columns at time 4 as doing the action. Both continuations now count as performances."
+    },
+    {
+      "role": "Limit",
+      "claim": "A physical point carries its path label, so physical determinism follows from the encoding. No underlying physical law is inferred. The diagram does not establish which action description applies or whether the agent would succeed if they tried."
+    }
+  ]
+}

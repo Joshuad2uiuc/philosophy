@@ -1,0 +1,82 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-5266ce448cf8",
+  "title": "Kant on existence as a predicate · Scott · restricted",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A598–601/B626–629, especially A599/B627",
+      "role": "The test of which instances a predicate separates follows a disputed reading of Kant. Compare Stang and Bader.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, IN1–IN3",
+      "role": "The restriction of properties and closure conditions motivate this variation. Our examples leave open which properties count as intrinsic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1922a386f587",
+      "locator": "Chapter 1, §1.6, esp. p. 39",
+      "role": "Stang asks whether a determination can divide the possible instances of a concept. The tests of necessity here adapt that idea.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1923fffc2ad6",
+      "locator": "§2.1, Determination as extension-dividing predication",
+      "role": "Bader questions whether this test handles features shared necessarily by every instance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "What if properties cannot always pick out a particular person?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The quantifiers over properties have a restricted range shared by the rules and definitions. This family of tests allows several different choices of range."
+    },
+    {
+      "role": "objection",
+      "claim": "Actual possession of a hundred thalers changes the owner’s wealth. Does it change what a hundred thalers are? Separate bare existence from necessary existence."
+    },
+    {
+      "role": "test",
+      "claim": "Hold the two worlds and positivity rule fixed. If an outsider has a feature unique to one world, its essence can fail to recur. Restrict properties to those fixed for each person and everyone’s essences recur."
+    },
+    {
+      "role": "limit",
+      "claim": "Neither range lets this feature divide Godlike bearers. The test uses recurrence of essences and leaves Kant’s criterion open."
+    }
+  ]
+}

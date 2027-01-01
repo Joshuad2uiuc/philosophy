@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd6-bfc2-7029-bb8e-13dbdf2d5803",
+  "title": "Filtering any finite list retains exactly its candidates with a matching past through the selected time",
+  "reading": "01a2cfd1-35aa-72db-96e5-2be50bf02494",
+  "declaration": "Philosophy.Agency.Continuations.mem_matching"
+}

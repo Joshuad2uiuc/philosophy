@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd8-4f74-770c-a6a9-02f74080d6e1",
+  "title": "Keeping the inherited update and one input stream rules out later alarm splits",
+  "reading": "01a2cfd1-35a9-7314-8e7f-07339d0f072d",
+  "declaration": "Philosophy.Agency.Histories.FixedInput.no_alarm_split"
+}

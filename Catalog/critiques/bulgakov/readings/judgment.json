@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6760-74b9-8c6e-7ee230524269",
+  "title": "Does mutual presupposition preclude determination?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.1, pp. 325–326 and I.2, p. 329",
+      "role": "The three moments of judgment, their inseparability and the classification by starting point",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Source claim",
+      "claim": "Bulgakov takes the subject to disclose its nature in an actual union. The three moments remain distinct and require one another."
+    },
+    {
+      "role": "Interpretive choice",
+      "claim": "Test only co-presence. Each role has its own slot. Whenever one slot is occupied, all are occupied. Absence is possible in both examples."
+    },
+    {
+      "role": "Formal criterion",
+      "claim": "Recovery requires a single function taking the given information to the intended answer across all admitted cases. Agreement on each shared input suffices given a fallback for unused inputs and classical choice."
+    },
+    {
+      "role": "Controls",
+      "claim": "In one display the middle bit reverses the other two. In another display the three bits vary independently. Both obey the same condition on presence."
+    },
+    {
+      "role": "Limit",
+      "claim": "These examples separate presence from determination by information. Neither supplies an ontology of the copula or a theory of dialectical explanation."
+    }
+  ]
+}

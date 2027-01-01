@@ -4,6 +4,8 @@ Start with the [argument register](../Docs/Arguments.md), the [logic studies](..
 
 [Argument families](arguments/) can share records from [sources](sources/). The [logic studies](logics/), [Sleeping Beauty papers](epistemology/sleeping-beauty/) and [connections](connections/) also have their own records. Identifiers resolve across the entire catalog. Open a reading for the assumptions, role and location of the source evidence. Use the [trace tool](../Docs/Connections.md#following-a-proof) to follow a declaration back to its sources and proofs.
 
+The [knowledge](epistemology/knowledge/), [agency](agency/) and [critique](critiques/) records support the [paper comparisons](../Docs/Connections.md) and [objection tables](../Docs/Comparisons.md). A proof can use a source indirectly while still depending directly on another Lean proof.
+
 Store one JSON object per file under this directory. Use a readable lower-case, hyphenated filename. Group related material by family when useful. Every record has `kind`, `title` and `id`. Use a lower-case, hyphenated UUIDv7 for the ID. Generate one with `python3 Tools/catalog.py --new-id` on Python 3.14+. IDs survive file moves. Give a substantively changed claim a new ID and document its relationship to the earlier claim.
 
 | Kind | Additional required fields |

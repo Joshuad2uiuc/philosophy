@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd1-35a8-7398-9bcd-8d8b1826f771",
+  "title": "Which distinctions survive a change of description?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1947430762",
+      "locator": "Special Sciences, Synthese 28 (1974), pp. 110–112, especially discussion of (5) and (6). https://doi.org/10.1007/BF00485230",
+      "role": "Fodor distinguishes a disjunction of physical kinds from the laws connecting particular realizers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d886689e344",
+      "locator": "pp. 127–129, computers made from different materials",
+      "role": "Putnam considers implementations that preserve functional organization, including the order of transitions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d89549f10bf",
+      "locator": "§5, p. 19 n. 36",
+      "role": "List cites Fodor and Putnam while qualifying the sense in which reduction is unrealistic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd1-35a8-7398-9bcd-8d8ac9b5e53d",
+      "locator": "§9, p. 19 and n. 20",
+      "role": "List singles out inverse images of sets of agential histories and keeps the two truth predicates distinct.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A predicate is expressible using a label when membership depends only on that label. The test allows any union of label classes."
+    },
+    {
+      "role": "Scope",
+      "claim": "The availability of a union gives no guarantee that it names a scientific kind or figures in a law."
+    },
+    {
+      "role": "Inherited model",
+      "claim": "The library’s two machine designs encode alarm and memory differently. The relevant fine label pairs design with wire setting."
+    },
+    {
+      "role": "Boundary",
+      "claim": "Failure of a single fine label indicates several realizers only for an occupied class and a classification fine enough to determine its coarse label."
+    }
+  ]
+}

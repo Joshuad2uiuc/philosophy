@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6762-747b-b409-6c6763a3d7e0",
+  "title": "Which activity belongs to which bearer?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.C, pp. 375–376",
+      "role": "Bulgakov identifies the copula with the starting point of the system and asks who knows and loves",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.C, pp. 74–75",
+      "role": "English discussion of substance and the relation of the human mind to God",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d6efb01933",
+      "locator": "Ip31, IIp1, Vp17 and corollary, Vp32 corollary, Vp35–36 and proof",
+      "role": "Thought as attribute, acts as modes, exclusion of divine passions and the human expression of intellectual love",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Meaning",
+      "claim": "A bearer is assigned at the level of each activity. The indices for substance and finite mode distinguish attributions without positing a second substance."
+    },
+    {
+      "role": "Premises",
+      "claim": "The whole intellectual love belongs to God. A human expression is part of it and belongs to the finite mind. Grant the critic that this finite mind is personal. No passion is assigned to God."
+    },
+    {
+      "role": "Distinction",
+      "claim": "Vp17 and its corollary exclude passions and love involving a change of perfection. Vp35–36 concern intellectual love. The proof keeps these forms distinct."
+    },
+    {
+      "role": "Constructed model",
+      "claim": "Use three activities including a real human passion. Knowing whether each activity is a passion or a proper expression distinguishes their bearers. Merely knowing each has a bearer, even with the intellectual character specified, fails to do so."
+    },
+    {
+      "role": "Limit",
+      "claim": "This tests the information expressed in selected attributions. It does not reduce Spinoza’s substance to the existence of a bearer."
+    },
+    {
+      "role": "Qualification",
+      "claim": "In Vp36 and its proof the human act is also God’s insofar as God is expressed through that very mind. Our second relation attributes the same act to God through its finite bearer."
+    },
+    {
+      "role": "Part and attribution",
+      "claim": "Require a qualified attribution to respect the levels of the human act and the encompassing intellectual activity. The part relation alone allows the qualified attribution either to be included or omitted."
+    },
+    {
+      "role": "Control",
+      "claim": "Include the qualified attribution and grant personality to the finite mind. Neither divine personality nor direct divine ownership of that particular act at the finite level follows."
+    }
+  ]
+}

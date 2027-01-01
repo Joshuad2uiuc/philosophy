@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6761-73d4-99ca-42736fcfe181",
+  "title": "Which aspects of resistance help distinguish grass from an insect?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.A, pp. 352–353 and Excursus III, pp. 503–506, 510–514, especially p. 514",
+      "role": "The difference between the schema of a world and a particular natural thing, with Bulgakov’s account of the check",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.A, pp. 47–49",
+      "role": "English discussion of deriving a world from the I",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee1a18e771c",
+      "locator": "Part III, §5, discussion of the Anstoß required for empirical life. https://johann-gottlieb-fichte.org/works/grundlage-der-gesammten-wissenschaftslehre/dritter-theil",
+      "role": "Fichte grants a check without treating it as a transfer of ready-made contents",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee1a18e771c",
+      "access": "direct",
+      "locator": "Part III, §7 and §10 item 21. https://johann-gottlieb-fichte.org/works/grundlage-der-gesammten-wissenschaftslehre/dritter-theil",
+      "role": "Fichte distinguishes the feeling of resistance from the object we infer. Touch can be rough or smooth, hard or soft."
+    },
+    {
+      "source": "01a2cfd9-a6a9-74b1-a133-43839e1efef9",
+      "access": "direct",
+      "locator": "Excursus III.2.2, discussion of a bug and a blade of grass, parallel to p. 514 of the 1993 edition",
+      "role": "Bulgakov’s examples of concrete natural things"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Local premise",
+      "claim": "All encounters already involve opposition and resistance. The object can be grass or an insect."
+    },
+    {
+      "role": "Constructed control",
+      "claim": "In a restricted sample every insect moves and all grass stays still. The added observation determines kind there."
+    },
+    {
+      "role": "Premise change",
+      "claim": "Admit a still insect. The same contrast and the same observation can now accompany different kinds."
+    },
+    {
+      "role": "Limit",
+      "claim": "The insect and grass come from Bulgakov. The movement test is our example. Its failure concerns this evidence alone."
+    },
+    {
+      "role": "Revision",
+      "claim": "Hold formal opposition and stillness fixed. Vary tactile qualities of the encounter. This grants more information than the mere occurrence of a check."
+    },
+    {
+      "role": "New sample",
+      "claim": "Grass feels soft and smooth. Insects feel hard or rough, possibly both. Each individual feature leaves an ambiguity. The pair determines kind unless a soft, smooth insect is admitted."
+    },
+    {
+      "role": "Scope",
+      "claim": "The correlation between touch and kind is our hypothesis. Fichte supplies the examples of felt qualities."
+    }
+  ]
+}

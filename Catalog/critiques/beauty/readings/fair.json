@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cfe4-5d34-7098-aeca-1af88baaa09c",
+  "title": "Does the later half settle the waking credence?",
+  "sources": [
+    {
+      "source": "01a2cf51-e0b9-72e2-aaab-1afff8fd851f",
+      "locator": "pp. 292–293, (1)–(5), proof and following paragraph",
+      "role": "Source of the conflict between the equation and two half answers. Dorr accepts the equation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e09d-7257-8ecc-8e3dbd7eaa3e",
+      "locator": "§I, pp. 297–299, (1)–(5) and n. 8, §VII p. 315 n. 45. Author’s manuscript pp. 6–9, 36–37 n. 39.",
+      "role": "Pust credits Dorr’s proof and questions the equation. He leaves further objections to retaining both halves open. The comparison uses Pust.keep_prior and Pust.two_halves_require_revision.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§2, author’s PDF pp. 2–4, method 2",
+      "role": "Equal weights for the two Tails awakenings and the backward argument from a future fair toss. The reconstruction retains Elga.one_third.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 173–175, (1)–(6), E1–E5 and L1–L6",
+      "role": "Lewis separates the earlier conditional from its use after the news. The reconstruction retains Lewis.half_then_two_thirds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Keep one half for Heads after the announcement with the fair toss still ahead. This is Elga’s premise and a challenge to Lewis, who permits the later news to outweigh the known chance.",
+      "role": "test premise"
+    },
+    {
+      "claim": "Use the same hypothetical answer about the day after learning Tails and the same later half on two live priors. Elga’s prior respects the equation. A waking half is also possible if the equation is dropped.",
+      "role": "Elga"
+    },
+    {
+      "claim": "Keep Lewis’s argument for his waking half and equal Tails weights. His conditional is two thirds. A later half rules out both the equation and the same-day proxy. Taking the earlier conditional as the later answer restores both.",
+      "role": "Lewis"
+    },
+    {
+      "claim": "Equal Tails weights identify the particular numbers. The incompatibility of both halves with the equation already follows from the protocol. These results test consistency without prescribing a rational update.",
+      "role": "limit"
+    }
+  ]
+}

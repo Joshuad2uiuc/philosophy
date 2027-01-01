@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-6761-73d4-99ca-4270fa068e50",
+  "title": "What does self-positing supply without opposition?",
+  "sources": [
+    {
+      "source": "01a2cfd2-675f-76de-b1ba-62bf6a49dcc8",
+      "locator": "I.2.A, pp. 350–353 and Excursus III.2.2, pp. 510–512",
+      "role": "Bulgakov’s criticism of the derivation of the non-I",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee0dd99dd05",
+      "locator": "I.2.A, pp. 47–49",
+      "role": "English presentation of the idealist starting point",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-6760-74b9-8c6e-7ee1a18e771c",
+      "locator": "Part I, §§1–3, especially §2 item 4 and the opening of §3. https://johann-gottlieb-fichte.org/works/grundlage-der-gesammten-wissenschaftslehre/erster-theil",
+      "role": "Fichte distinguishes the independent form of opposition from its conditioned content",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Target",
+      "claim": "Given the further act of opposition, what is already posited fixes the term opposed to it."
+    },
+    {
+      "role": "Reconstruction",
+      "claim": "Two labels mark the two sides of one contrast. Specify the I’s place and separately whether opposing has been invoked. The answer is absent without the act and otherwise names the other place."
+    },
+    {
+      "role": "Revision",
+      "claim": "Holding the I fixed while introducing opposition tests two stages of an argument. Giving the act answers the restricted formal question."
+    },
+    {
+      "role": "Limit",
+      "claim": "The case without opposition represents a partial specification. It makes no assertion about the possibility of an actual consciousness without a non-I."
+    }
+  ]
+}

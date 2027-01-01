@@ -1,5 +1,7 @@
 # Gödel, Scott and the range of properties
 
+[Compare the full and restricted property readings under six objections](Comparisons.md#ontological-arguments).
+
 [Lean modules](../Philosophy/Arguments/Ontological/All.lean) · [Readings](../Catalog/arguments/ontological/readings/) · [Selected results](../Catalog/arguments/ontological/results/) · [Sources](../Catalog/arguments/ontological/sources/)
 
 Suppose every world has a possible Godlike individual. Does it follow that **every successor** has one? Does **this world** have one? Scott’s axioms with symmetric accessibility give both answers. The unrestricted interpretation also makes every true sentence necessary. Vary the property language and those consequences come apart.

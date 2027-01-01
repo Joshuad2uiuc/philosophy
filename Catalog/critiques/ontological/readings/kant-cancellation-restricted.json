@@ -1,0 +1,70 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de1-76bd-906c-8bd5e9c2147f",
+  "title": "Kant on withdrawing the subject · Scott · restricted",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A593–598/B621–626, especially A596/B624 note, and A601–602/B629–630",
+      "role": "Removing an instance and denying a predicate of an existing subject have different consequences.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e9c7bf865d",
+      "locator": "§3, pp. 9–11, IN1–IN3",
+      "role": "The restriction of properties and closure conditions motivate this variation. Our examples leave open which properties count as intrinsic.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "What if properties cannot always pick out a particular person?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The quantifiers over properties have a restricted range shared by the rules and definitions. This family of tests allows several different choices of range."
+    },
+    {
+      "role": "objection",
+      "claim": "A definition can settle what any instance would be like while leaving open whether there is one. What prevents us from withdrawing every instance?"
+    },
+    {
+      "role": "test",
+      "claim": "Keep the same two worlds, three individuals and admitted properties. Evaluating positivity at one designated person gives a bearer everywhere. Requiring two votes out of three removes every bearer and breaks the positivity of Godlikeness."
+    },
+    {
+      "role": "limit",
+      "claim": "The defining formula stays fixed. The interpretation of positivity changes. With all the restricted axioms restored, cancellation fails."
+    }
+  ]
+}

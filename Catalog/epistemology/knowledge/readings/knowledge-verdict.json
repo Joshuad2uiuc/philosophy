@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd2-c2bc-729e-99d2-f08ec18f0e76",
+  "title": "Where does the denial of knowledge enter?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93e026404793",
+      "locator": "Case II, p. 123, final assessment of (h)",
+      "role": "Gettier denies knowledge even though the three conditions hold.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fff-73d1-854d-3e83b8b534aa",
+      "locator": "Evidence.Knows, Ford.miss, Ford.setup and Ford.case_ii",
+      "role": "An optional test against every situation matching the visible evidence supplies a reason for the denial.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fc0-7027-965e-3e7641869cfd",
+      "locator": "Cities.knowledge_iff, lines 300–316",
+      "role": "Independent precedent for making the choice of further relevant alternatives explicit.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "For any proposed test of knowledge on these disjunctions, rejection of the Barcelona case suffices to refute the sufficiency of justified true belief.",
+      "role": "argument premise"
+    },
+    {
+      "claim": "Require truth in every situation with the same observations. Another rental with Brown in Boston defeats the Barcelona conclusion. Restricting the alternatives can change this verdict.",
+      "role": "alternative interpretation"
+    }
+  ]
+}

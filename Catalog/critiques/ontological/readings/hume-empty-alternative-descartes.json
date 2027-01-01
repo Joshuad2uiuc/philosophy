@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-526a1978d469",
+  "title": "Hume on an empty alternative · Descartes",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1920090e49e5",
+      "locator": "Part IX, §§5–6, KS 189–190",
+      "role": "Cleanthes is answering Demea’s argument from necessity. His words enter the other proofs here as a test of their scope.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "The exchange with Demea concerns a demonstration from necessity. This application to another proof is ours."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "Cleanthes replies to Demea that a distinct conception of nonexistence defeats a demonstration. We test the strong denial that nothing answers the description."
+    },
+    {
+      "role": "test",
+      "claim": "A possible bearer would exist everywhere and keep the features of the idea. In the counterexample the enduring candidate lacks wisdom and the wise one can disappear."
+    },
+    {
+      "role": "limit",
+      "claim": "The test holds the other Cartesian premises fixed. Descartes can question whether the imagined absence represents a genuine possibility."
+    }
+  ]
+}

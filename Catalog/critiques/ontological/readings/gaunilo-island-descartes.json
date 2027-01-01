@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de0-76a8-aa40-2f68fcddab49",
+  "title": "Gaunilo on the lost island · Descartes",
+  "sources": [
+    {
+      "source": "01a2cf56-13ff-74f8-8383-646f56c6c78f",
+      "locator": "Gaunilo §6 and Anselm’s Apologetic III and V, trans. Sidney Norton Deane (1903, reprinted 1926)",
+      "role": "The island is Gaunilo’s parody of Anselm. A parallel argument must preserve the kind of thing being compared.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf56-13ff-74f8-8383-6470ffc1c501",
+      "locator": "Fifth Meditation, AT VII 65–68, Jonathan Bennett’s version, PDF pp. 25–26",
+      "role": "The comparison with a triangle and the reply to the mountain and valley objection motivate testing necessity separately.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "Can necessary existence belong to a nature as inseparably as three angles belong to a triangle?"
+    },
+    {
+      "role": "meaning",
+      "claim": "The domain contains possible individuals. A single individual must qualify throughout. Each feature having its own possible instance is weaker."
+    },
+    {
+      "role": "objection",
+      "claim": "Gaunilo tries the reasoning on a land richer than all others. Anselm asks whether the whole inference transfers. The later comparisons test what changes when a description is restricted to one kind."
+    },
+    {
+      "role": "test",
+      "claim": "The sole candidate with the distinguishing feature exists only in another situation. It meets the weaker description there. Add necessary existence while holding the candidates fixed and neither candidate qualifies anywhere."
+    },
+    {
+      "role": "limit",
+      "claim": "The example uses a contingent feature as an analogy. To repeat the Cartesian proof the stronger description must still have a possible instance."
+    }
+  ]
+}

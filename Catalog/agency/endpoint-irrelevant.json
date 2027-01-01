@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfd6-bfc3-7218-948b-26ec5493151b",
+  "title": "Every possible assignment to the dashed endpoint leaves the agential continuation lists unchanged",
+  "reading": "01a2cfd1-35aa-72db-96e5-2be50bf02494",
+  "declaration": "Philosophy.Agency.Continuations.endpoint_irrelevant"
+}

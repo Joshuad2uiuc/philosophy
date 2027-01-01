@@ -1,0 +1,76 @@
+{
+  "kind": "reading",
+  "id": "01a2cfdc-3de2-778c-9f29-5264ff296b59",
+  "title": "Kant on existence as a predicate · Scott · full",
+  "sources": [
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-191f8145a3dc",
+      "locator": "Transcendental Dialectic, Book II, Chapter III, Section IV, A598–601/B626–629, especially A599/B627",
+      "role": "The test of which instances a predicate separates follows a disputed reading of Kant. Compare Stang and Bader.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e3b9fed106",
+      "locator": "Monatshefte für Mathematik 208 (2025), §§4.2 and 5",
+      "role": "The tests use Scott’s requirement that an individual possess its essence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e26dcb66f5",
+      "locator": "Appendix B, pp. 145–146",
+      "role": "Scott’s version through the modern reconstruction coauthored by Scott",
+      "access": "indirect",
+      "via": "01a2cf57-56f5-7671-a8cc-55e3b9fed106"
+    },
+    {
+      "source": "01a2cf57-56f5-7671-a8cc-55e4b23f1ae2",
+      "locator": "Definitions and proof of T3",
+      "role": "Formal precedent for the modal argument",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-19216967c075",
+      "locator": "Noûs 49 (2015), abstract",
+      "role": "Proops argues that the real predicate objection specifically targets Leibniz. Applying it to other proofs is a comparative experiment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1922a386f587",
+      "locator": "Chapter 1, §1.6, esp. p. 39",
+      "role": "Stang asks whether a determination can divide the possible instances of a concept. The tests of necessity here adapt that idea.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfdc-3dde-7257-8e5b-1923fffc2ad6",
+      "locator": "§2.1, Determination as extension-dividing predication",
+      "role": "Bader questions whether this test handles features shared necessarily by every instance.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "attribution",
+      "claim": "This is our comparison. It makes no claim that the critic addressed this argument in this form."
+    },
+    {
+      "role": "target",
+      "claim": "What must follow if being Godlike means having every positive property?"
+    },
+    {
+      "role": "meaning",
+      "claim": "Individuals are fixed. Every predicate of individuals and worlds is admitted. Accessibility is symmetric. Necessary existence concerns the recurrence of essences."
+    },
+    {
+      "role": "objection",
+      "claim": "Actual possession of a hundred thalers changes the owner’s wealth. Does it change what a hundred thalers are? Separate bare existence from necessary existence."
+    },
+    {
+      "role": "test",
+      "claim": "A world sees itself and a second world which sees only itself. The sole individual has necessary existence only at the second. With symmetric access and unrestricted properties this split is impossible, yet Scott’s proof can still succeed."
+    },
+    {
+      "role": "limit",
+      "claim": "The comparison allows every property. It asks whether the individual differs across worlds. With symmetry restored, the division disappears. This is one disputed interpretation of a real predicate."
+    }
+  ]
+}

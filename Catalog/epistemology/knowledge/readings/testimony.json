@@ -1,0 +1,37 @@
+{
+  "kind": "reading",
+  "id": "01a2cfd3-212b-7434-901f-e7f688cd4cfd",
+  "title": "Did Brown know the history he reported?",
+  "sources": [
+    {
+      "source": "01a2cfd2-4f5d-7152-b073-7f6db47977fe",
+      "locator": "Reprint pp. 447–448, (1), the two versions of Brown’s testimony, questions and replies (2)–(7), then (iv′)",
+      "role": "Source of both failures. Question (4) and the paragraph on invention supply a commitment easy to miss in reply (3).",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cfd2-4fff-73d1-854d-3e83b8b534aa",
+      "locator": "Evidence.Favoured, Evidence.Supported and Evidence.available",
+      "role": "Imported way to represent defeasible support by checking all favored alternatives and ensuring there is at least one.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "claim": "Count Jones’s history as the immediate ground. Include Smith’s assumption that Brown knows it, the report, Brown’s general reliability and Smith’s favorable recollection. Approximate Brown’s knowledge by an informed source with a correct history.",
+      "role": "meaning postulate"
+    },
+    {
+      "claim": "Check only that Brown said it, that he is generally reliable and that Smith has the stated recollection. This takes the numbered replies at face value.",
+      "role": "rival reading"
+    },
+    {
+      "claim": "In favored situations, recollection supports reliability, a reliable speaker reports an informed and accurate history, and ownership continues. Each expectation can fail in the actual case. Smith accepts the conclusion and appreciates the evidence.",
+      "role": "interpretive choice"
+    },
+    {
+      "claim": "Replace the lucky inventor with an informed speaker while holding the report and both ownership claims fixed. Then allow a sale, preserving the history but changing present ownership.",
+      "role": "constructed controls"
+    }
+  ]
+}

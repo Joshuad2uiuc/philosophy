@@ -16,6 +16,11 @@ In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree
 | --- | --- |
 | Start with the same two reports in four logics | [The parcel example](Docs/LogicExamples.md) |
 | Find a system by its Stanford Encyclopedia entry | [Logic by SEP entry](Docs/Stanford.md) |
+| Try six objections against five ontological readings | [Gaunilo, Kant and Hume](Docs/Comparisons.md#ontological-arguments) |
+| Ask what a philosophical system can derive | [Bulgakov on Fichte, Hegel and Spinoza](Docs/Bulgakov.md) |
+| Follow the Ford example across three papers | [Gettier, Clark and Goldman](Docs/Knowledge.md) |
+| Ask when multiple realization yields alternatives | [Putnam, Fodor and List](Docs/Agency.md) |
+| Supply a premise missing from another proof | [Leibniz and Descartes](Docs/Perfections.md) |
 | Compare the proposed readings of Descartes | [Cogito](Docs/Cogito.md) |
 | Inspect modal assumptions in the ontological argument | [Gödel and Scott](Docs/Ontological.md) |
 | Follow an inference from one paper to another | [Sleeping Beauty](Docs/SleepingBeauty.md) |
