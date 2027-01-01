@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded2-7293-bb07-f5941bc2e044",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44afbfc678c6",
+      "locator": "First Dialogue, pp. 23–24",
+      "role": "Contrasts two viewers of Caesar’s portrait and compares hearing a coach.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§43–44",
+      "role": "Explains how one sensation suggests another object.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Assess attention to a particular in the correct situation. Thought of that very object is one way of attending to it."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The list of immediate sensory experiences already specifies all objects thought of on that occasion."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Require an act of attention to the particular in the given situation, counting recognition from a learned sign when exercised there."
+    },
+    {
+      "role": "Effect",
+      "claim": "A visitor can think of an unseen oak on recognizing a painting. That need supply neither immediate perception of the tree nor evidence of an observer in the depicted park."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The associations and their use are inputs. A genuine thought may fail to identify the sitter correctly. The case does not adjudicate the existence of the tree without perception."
+    }
+  ]
+}

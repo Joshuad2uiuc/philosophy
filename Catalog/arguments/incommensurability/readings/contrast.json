@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec2-767d-b1b2-569f501e7df2",
+  "title": "Matching reports object by object",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the old and new planet categories cannot both fit one hierarchy, can the new vocabulary still express the old reports?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Translate old planets as new planets except Earth, together with the Sun and Moon. Mars belongs to both planet categories, the Sun only to the old one and Earth only to the new one, so these categories cross."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A substitution into the richer vocabulary preserves every old Boolean report on all six objects. No common hierarchy contains all the old and new categories. Keeping just the old names alongside all the new categories permits one."
+    }
+  ]
+}

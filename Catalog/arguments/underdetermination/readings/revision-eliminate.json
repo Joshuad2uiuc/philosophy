@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df27-75bf-a208-23bd6a0b55af",
+  "title": "Revision · Eliminate",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f5221bef13",
+      "locator": "§23, p. 309 and note",
+      "role": "Recovery of focus at Sobral challenges a fixed calibration assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A test bears on the conjunction. Distinguish a signal's loss of support under conditioning from elimination."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The calibration has the very same error state as the live exposure."
+    },
+    {
+      "role": "Change",
+      "claim": "Use decisive rejection on unchanged wiring as the criterion of loss."
+    },
+    {
+      "role": "Test · locked",
+      "claim": "The meter gives zero on a live exposure and on zero-input controls before and after. One error state governs all readings. Prior masses for signal normal, signal reversed, absent normal, absent reversed are 1,3,1,3. The evidence must strictly lower the probability of a signal."
+    },
+    {
+      "role": "Answer · locked",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · recovered",
+      "claim": "Same readings and live prior. A temporary live reversal could disappear before the final control. The allowed arrangements include controls that always give normal readings whatever happens during exposure. The evidence must strictly lower the probability of a signal."
+    },
+    {
+      "role": "Answer · recovered",
+      "claim": "yes"
+    }
+  ]
+}

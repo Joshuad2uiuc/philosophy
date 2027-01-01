@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4b-7681-8cd3-385878170ed9",
+  "title": "Abilities gained through experience",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c137ceadfc",
+      "locator": "ch. 5, pp. 78, 98–102 and manuscript pp. 17–18",
+      "role": "Tests the roles of recognition, memory, imagination and traces of experience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a reader who knows the physics of echolocation still lack a concept of the experience or a set of abilities?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Reading off the code suffices to label the echo. The near echo already falls outside the visual standpoint. The model grants the novice only recognition for echoes and grants the trained subject all three skills."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The labels decode both echoes correctly, although the repertoire includes labels outside the human standpoint. For each echo the novice has recognition but lacks the full set of skills, while the trained subject has all three."
+    }
+  ]
+}

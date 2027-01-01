@@ -1,0 +1,82 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-defa-739c-98f3-2ac9a0fbce1c",
+  "title": "Purpose · Can an explanation be supported when learning its explanatory factor depended on observing the fact to be explained?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.13, 78a22–b",
+      "role": "Reverses the order of observation and causal explanation for planets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eed3c30ebfa",
+      "locator": "pp. 42–44",
+      "role": "Describes the later Paduan account of causal priority.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d0b96c53c5",
+      "locator": "§II, pp. 149–150",
+      "role": "Connects the modes with suspension of judgment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee3de6c0d78",
+      "locator": "I.164–169, as rendered by Machuca",
+      "role": "Presents the five modes as routes to suspension.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93d0b96c53c5"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Inductively generated grounding in a directed graph. A reachable missing grant or an endless path defeats this fixed defense."
+    },
+    {
+      "role": "Vocabulary · N x y : Prop",
+      "claim": "The defense of x requires y."
+    },
+    {
+      "role": "Vocabulary · b x : Prop",
+      "claim": "A leaf x has independent warrant."
+    },
+    {
+      "role": "Vocabulary · grounded N b x : Prop",
+      "claim": "x is supported by a construction from warranted leaves, discharging all required premises."
+    },
+    {
+      "role": "Vocabulary · result, sign, fact : Question",
+      "claim": "Observed steadiness, the inference from steadiness to nearness and the planets' nearness."
+    },
+    {
+      "role": "Vocabulary · cause, why : Question",
+      "claim": "The causal rule and the explanation of the observed steadiness."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The fact requires result and sign. Explaining the result requires fact and cause."
+    },
+    {
+      "role": "Premise",
+      "claim": "The three basic premises have no further dependencies."
+    },
+    {
+      "role": "Test",
+      "claim": "Given the sign warrant and matched observations, explanation is equivalent to the archived forward grounding plus the causal grant."
+    }
+  ]
+}

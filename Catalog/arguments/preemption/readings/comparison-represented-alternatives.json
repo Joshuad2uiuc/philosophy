@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df34-75a7-a20b-d06e5117886c",
+  "title": "Comparison · Represented alternatives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b63ca79082",
+      "locator": "pp. 82, 86–87, 89–92, and §2.2, pp. 93–99",
+      "role": "Varies the timing of rival throws and defends causal ancestry in countermove cases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed3f6d01c039",
+      "locator": "pp. 287–289 and §VIII, pp. 295–299, figure 7 and n. 38",
+      "role": "The trainee and the ducking hiker test whether a chain suffices for causation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the first event count as an actual cause of this outcome?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Use the stated deterministic comparisons. Hold earlier starts fixed when testing the middle. Credit an actual course of production if withdrawing its origin would lose the outcome with the ordinary competing process kept at its actual value where a serious comparison permits this. Permit direct dependence. Exclude an invented separation of a threat from its only source. Negative answers withhold causal credit in the specified comparison, without denying local dependence."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Test direct dependence or dependence with a represented branch fixed at its actual value."
+    },
+    {
+      "role": "Test · lead",
+      "claim": "Both rivals initiate. C blocks the reserve, and produces D. With C retained but D absent the effect is lost. Without C the reserve would succeed. The reserve can independently be kept inactive. C caused the effect."
+    },
+    {
+      "role": "Answer · lead",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · reserve",
+      "claim": "Same circumstances. The reserve’s initiation produces no further event while C acts, and removing it leaves C and D intact. The reserve’s initiation caused the effect."
+    },
+    {
+      "role": "Answer · reserve",
+      "claim": "no"
+    },
+    {
+      "role": "Test · direct",
+      "claim": "C produces D and only D produces the outcome. No backup exists. C caused the outcome."
+    },
+    {
+      "role": "Answer · direct",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · late",
+      "claim": "Two initiated processes. The reserve succeeds if D is missing even when C is present. Only the coarse outcome matters, with no other intermediates or independent hold on the reserve. The chain through D suffices to establish C caused the outcome."
+    },
+    {
+      "role": "Answer · late",
+      "claim": "no"
+    },
+    {
+      "role": "Test · rock",
+      "claim": "Only the fall prompts a timely duck. Without ducking the falling rock kills. Otherwise the hiker survives. No fall means no peril. The fall caused survival."
+    },
+    {
+      "role": "Answer · rock",
+      "claim": "no"
+    },
+    {
+      "role": "Test · named",
+      "claim": "Same as rock. Mark the rock’s late position a meter away, with no way for the threat to appear there absent the fall. The fall caused survival."
+    },
+    {
+      "role": "Answer · named",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · device",
+      "claim": "The fall prompts ducking and triggers a device sending a rock past the hiker too late to react. It may also be triggered separately as a serious comparison. The hiker survives by ducking. The fall caused survival."
+    },
+    {
+      "role": "Answer · device",
+      "claim": "yes"
+    }
+  ]
+}

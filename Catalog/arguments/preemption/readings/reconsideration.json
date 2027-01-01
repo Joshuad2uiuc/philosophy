@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df36-7447-8dfb-8c3e77fad646",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "example 3.2, manuscript p. 5",
+      "role": "Holding Billy’s miss fixed distinguishes two throws at an intact bottle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A suppressed intermediate event can expose or restore a backup, affecting credit for the initiating event."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The backup’s status is settled independently of the intermediate event."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Admit a separate comparison for a backup hit that responds to interrupting the first hit. This is an additional hypothesis about permitted interventions."
+    },
+    {
+      "role": "Effect",
+      "claim": "Suppressing the middle while retaining the first throw activates the backup. Holding its hit at zero instead recovers credit for Suzy. The narrower repair keeps the earlier hiker judgments."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The intervention model tests individual causes only. Variable choice and the admissibility of a hold remain open."
+    }
+  ]
+}

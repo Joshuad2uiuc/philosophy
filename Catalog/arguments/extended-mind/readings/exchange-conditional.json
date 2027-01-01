@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df66-74a5-bd3e-d32e19785922",
+  "title": "Conditional · Can a comparison of 53 with 54 reveal actual source when the source may depend on the number?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "pp. 1 and 5",
+      "role": "A backup can mask the contribution of the route actually used.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1b22d7f5df",
+      "locator": "§3, pp. 8–12, Olivia and criterion 5, and §4.1, p. 13, Otto*",
+      "role": "Distinguishes preserving an endorsed entry from acquiring a belief through a directory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b626693122",
+      "locator": "closing discussion of Rupert’s electronic phone book",
+      "role": "Transparent access offers a rival ground for attribution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Evaluation of two deterministic routing rules under history-sensitive parity"
+    },
+    {
+      "role": "Vocabulary · Bank",
+      "claim": "Nat → Option Record, records by device"
+    },
+    {
+      "role": "Vocabulary · tasks",
+      "claim": "List Transfer, copies, losses and independent directory writes"
+    },
+    {
+      "role": "Vocabulary · intact",
+      "claim": "List Transfer → Nat → Prop, some device retains the original entry"
+    },
+    {
+      "role": "Vocabulary · followsAt",
+      "claim": "List Transfer → Nat → Prop, final number at a device matches the initial number for every possible endorsement"
+    },
+    {
+      "role": "Vocabulary · delivered",
+      "claim": "List Transfer → Nat → Case, consult device zero after all transfers"
+    },
+    {
+      "role": "Vocabulary · Forced",
+      "claim": "For every attribution matching the internal anchors and respecting equal profiles, the indicated address is believed"
+    },
+    {
+      "role": "Vocabulary · filtered",
+      "claim": "Nat → Nat → Case, parity accepted by the assistant and the street initially endorsed"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Start with the entered n at device zero and empty records elsewhere. Copies preserve origin and content. A loss clears a device. A directory writes a fixed supplied number."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Only the record on device zero is consulted. All other consultation conditions remain fixed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An Inga storing p is credited with exactly p. Equal profiles require agreement on every candidate address."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use restored information on accepted numbers and a directory fixed at 53 on all other numbers."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare both odd and even filters on inputs 53 and 54."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The even rule changes the output while 53 was imported. The odd rule leaves the output constant while 53 was restored."
+    }
+  ]
+}

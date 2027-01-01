@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee2-75f2-896f-eecf0aa9e7db",
+  "title": "Strict · Can a list of productive descriptions containing every productive description admit its own copier?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§2, p. 233",
+      "role": "Defines continuing production of figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Inductive finite evidence gives a well-founded ordering of dependency on a source."
+    },
+    {
+      "role": "Vocabulary · M",
+      "claim": "type of descriptions"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "Nat → M, one selected description at each zero-based rank"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "diagonal description in M"
+    },
+    {
+      "role": "Vocabulary · W",
+      "claim": "W(q,i,b) says a finite derivation gives bit b at position i of description q"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Productive means that for every position some bit has a finite derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A copy step for W(p,i,b) needs W(L(i),i,b) as a strictly smaller derivation."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Description coverage requires each productive q to equal some L(i)."
+    },
+    {
+      "role": "Premise",
+      "claim": "p is the copier for L."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every listed description is productive. Test coverage against what follows."
+    },
+    {
+      "role": "Test",
+      "claim": "Only the diagonal bit from each listed description is needed."
+    },
+    {
+      "role": "Test",
+      "claim": "The same writing would have to occur as a proper subderivation."
+    },
+    {
+      "role": "Test",
+      "claim": "The preceding prefix exists and cannot extend through the self-hit. The soundness requirement on the full list is dropped here."
+    },
+    {
+      "role": "Test",
+      "claim": "It supplies every digit but cannot occur at any rank. Availability of each requested bit suffices."
+    }
+  ]
+}

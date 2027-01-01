@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df21-70f0-a20c-610db6d19c53",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7d33f4b0e72",
+      "locator": "section on Nicod’s condition, opening paragraphs",
+      "role": "Even a black raven can refute the law when only ravenless populations satisfy it.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Confront equivalent hypotheses with the very same background and observation."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Each hypothesis can be represented by selecting one of its possible populations."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Apply the likelihood test after conditioning on the background distribution over populations."
+    },
+    {
+      "role": "Effect",
+      "claim": "Changing the relative weight of the population without ravens can reverse the support supplied by a black raven."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The law is vacuously true in the population without ravens. The population weights are stipulated."
+    }
+  ]
+}

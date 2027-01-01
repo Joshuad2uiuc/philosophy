@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee0-750c-903e-66bec97962ee",
+  "title": "Revision · Direct subsistence",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2438e3f249f1",
+      "locator": "I.60–61, CSM I, pp. 213–214",
+      "role": "Distinguishes substances from the shape and motion of one stone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Grant possible realization of the clear separations. Keep a real distinction between substances separate from bare nonidentity."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the assumption that the things being compared can themselves subsist independently."
+    },
+    {
+      "role": "Change",
+      "claim": "Require the modes themselves to subsist alone."
+    },
+    {
+      "role": "Test · stones",
+      "claim": "One stone moves and a second has this square shape. Each mode can occur without the other but requires its own bearer. Each stone can be kept in being without the other. Both are extended. License calling the distinction between the two modes real in the extended sense of §61."
+    },
+    {
+      "role": "Answer · stones",
+      "claim": "no"
+    },
+    {
+      "role": "Test · stone",
+      "claim": "The motion and square shape belong to one stone. Each can still occur without the other. Each requires that stone. License that same extended classification."
+    },
+    {
+      "role": "Answer · stone",
+      "claim": "no"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5a-75d8-9bd0-9cbc88d5ba56",
+  "title": "When do physical time stamps identify the decisions covered by a law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef5b0aea2a0",
+      "locator": "supplement C.1, Causal Closure of the Physical in the Argument for Monism",
+      "role": "Biological causes test whether closure ensures physical coverage of every causal pair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef43378a48a",
+      "locator": "§5.1, Token Identity",
+      "role": "Yalowitz reads Davidson’s later replies as relaxing the requirement of unique description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d7f6849d81",
+      "locator": "pp. 639–640",
+      "role": "The region covered by a strict law may exceed the individual event.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2ef43378a48a"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three decisions and movements, one repeated candidate law, and tests of Boolean and relational descriptions."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A time stamp can distinguish one activation while also fitting its movement. Combining time and kind identifies each decision with a unique activation time. If two decisions share a stamp, a third can still establish the existential identity conclusion."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Describing a decision by its unique effect separates the tied events. Whether this description qualifies as physical remains open."
+    }
+  ]
+}

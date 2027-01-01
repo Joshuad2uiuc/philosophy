@@ -1,0 +1,63 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee4-71fc-a092-581547ea80e2",
+  "title": "Equations · Does matching every required digit alone rule out listing the copier?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§2, p. 233",
+      "role": "Defines continuing production of figures.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Total bit assignments abstract from how outputs are obtained."
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "natural-number description"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "Nat → Nat → Bool specifying answers by description and position"
+    },
+    {
+      "role": "Vocabulary · k",
+      "claim": "copier description"
+    },
+    {
+      "role": "Vocabulary · L",
+      "claim": "identity listing"
+    },
+    {
+      "role": "Meaning",
+      "claim": "The copying equation is B(k,i) = B(L(i),i) at each i."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require every description to occur."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the equation with a direct all-zero producer at every position in the list except the copier’s own."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All zeroes solve it for the identity listing. Actual copying there loses the prefix of length k+1."
+    }
+  ]
+}

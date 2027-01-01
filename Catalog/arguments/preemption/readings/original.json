@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df30-772d-aa28-502b3a7b27bb",
+  "title": "A chain through the flight",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Why credit Suzy’s throw if Billy’s stone would have broken the bottle anyway?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A link joins distinct actual events when the second occurs in every lowest-cost history with the first and is absent in every lowest-cost history without it. A finite chain of such links runs from the lead throw to the shattering if and only if the case is early and p exceeds 2."
+    }
+  ]
+}

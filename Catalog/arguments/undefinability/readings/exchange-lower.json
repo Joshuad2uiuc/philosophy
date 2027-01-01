@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded5-7605-a484-8d8067be714d",
+  "title": "Lower · Can all lower truth equivalences coexist with substantive upper certification?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§12, p. 354 and notes 17–18, pp. 372–373",
+      "role": "Connects definability of proof with the argument about truth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77c586648f4",
+      "locator": "Satz VI, pp. 187–189",
+      "role": "Distinguishes the uses of consistency and ω-consistency.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cfdcb3e690",
+      "locator": "§4.1",
+      "role": "Distinguishes internal provability from external truth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Inductive closure under coding and detachment, with truth interpreted in the resulting registry."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "language level with unary predicate indices below n"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "interpretation of predicate indices as sets of natural numbers"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "closed sentence at level n"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "unary formula at level n"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "V(q) is truth of q in r"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "P(q) is truth of p on the numeral coding q"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "fixed point of the negation of p"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "set of accepted formulas"
+    },
+    {
+      "role": "Vocabulary · claim",
+      "claim": "predicate 0 applied to a numeral coding its argument"
+    },
+    {
+      "role": "Vocabulary · registry",
+      "claim": "interpret predicate 0 by the codes of members of T"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use n = 1 and p equal to predicate 0. T is the least set containing every true level-zero sentence, closed under q ↦ claim(q) and detachment for ¬(q ∧ ¬s) with q."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use the registry of this very T as r."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test exact truth on level zero and one-way soundness at level one."
+    },
+    {
+      "role": "Test",
+      "claim": "The classical definition of implication suffices for detachment."
+    },
+    {
+      "role": "Test",
+      "claim": "Every closed level-zero sentence has the same value in every library."
+    },
+    {
+      "role": "Test",
+      "claim": "The certification rule has a witness to membership at the preceding derivation."
+    },
+    {
+      "role": "Test",
+      "claim": "The registry is correct at level zero and permits internal positive claims."
+    },
+    {
+      "role": "Test",
+      "claim": "Every certificate for a numeral identity is accepted. Neither D nor ¬D is accepted."
+    }
+  ]
+}

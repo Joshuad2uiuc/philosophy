@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-debd-7385-8de6-411dcafd6b85",
+  "title": "A final transition should defeat access on its cold side.",
+  "reading": "01a2cf62-debd-7385-8de6-411c3a7220f1",
+  "declaration": "Philosophy.Arguments.Sorites.Exchange.cold_step"
+}

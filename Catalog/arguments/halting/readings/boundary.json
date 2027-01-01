@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee2-75f2-896f-eec666709754",
+  "title": "Can an honest halting tester miss two programs that disagree about halting on the same control input?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41be66aaa90e",
+      "locator": "§2.1, p. 309, variant G and Proposition 1",
+      "role": "Separates arbitrary inputs from self-input and explicit abstention from nontermination.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "p. 241, two description numbers",
+      "role": "Illustrates how an irrelevant instruction changes a description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three wrappers in the pinned register language. For an honest printing tester the same construction followed by a single announcement also separates the missed programs."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. On zero one program stops and another runs forever. On every positive input both implement the same inversion. Both force missed self-queries. The first program and a third give different outputs at zero while their halting domains coincide."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Silence means no return. Explicit abstention and infinitely many distinct halting domains are untested. The printing comparison concerns one mark."
+    }
+  ]
+}

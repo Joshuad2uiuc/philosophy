@@ -1,0 +1,107 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded6-763a-a29e-1e6349bb5f91",
+  "title": "Base · Can a consistent theory with these local consequences still decide D?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§12, p. 354 and notes 17–18, pp. 372–373",
+      "role": "Connects definability of proof with the argument about truth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77c586648f4",
+      "locator": "Satz VI, pp. 187–189",
+      "role": "Distinguishes the uses of consistency and ω-consistency.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cfdcb3e690",
+      "locator": "§4.1",
+      "role": "Distinguishes internal provability from external truth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Consistency on closed sentences plus two internal consequences of the fixed point."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "language level with unary predicate indices below n"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "interpretation of predicate indices as sets of natural numbers"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "closed sentence at level n"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "unary formula at level n"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "V(q) is truth of q in r"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "P(q) is truth of p on the numeral coding q"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "fixed point of the negation of p"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "set of accepted formulas"
+    },
+    {
+      "role": "Vocabulary · claim",
+      "claim": "predicate 0 applied to a numeral coding its argument"
+    },
+    {
+      "role": "Vocabulary · registry",
+      "claim": "interpret predicate 0 by the codes of members of T"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use n = 1, p = predicate 0 and r = registry(T)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The two consequences require T(D) → T(¬claim(D)) and T(¬D) → T(claim(D))."
+    },
+    {
+      "role": "Premise",
+      "claim": "T accepts no legal sentence together with its negation."
+    },
+    {
+      "role": "Premise",
+      "claim": "T has the two stated consequences."
+    },
+    {
+      "role": "Test",
+      "claim": "For either constant predicate its semantic theory decides every pair, validates detachment and the two consequences, and fails registry soundness."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The constant-false interpretation accepts D. Its registry makes D false."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec6-7441-8a44-5cc27527e30f",
+  "title": "Fragment · Can unique occupants at every local use fail to realize the whole?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§3–4, pp. 674–679",
+      "role": "Presents Kitcher’s local identifications and asks how a manual could preserve one explanatory principle.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bb67d79abe",
+      "locator": "pp. 429–433 and 438–439",
+      "role": "Supplies uniform substitution and unique realization.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "First-order quantification over candidates in a fixed record. This models a single theoretical term and retains the variables for its possible occupants."
+    },
+    {
+      "role": "Vocabulary · d : Record R",
+      "claim": "Candidate intervention profiles and resulting effects."
+    },
+    {
+      "role": "Vocabulary · Fits d r : Prop",
+      "claim": "Candidate r applies at enrichment of air and donor loss, and every intervention it covers has the local effect."
+    },
+    {
+      "role": "Vocabulary · Clue d t : Prop",
+      "claim": "Some fitting candidate applies at t."
+    },
+    {
+      "role": "Vocabulary · Stable d : Prop",
+      "claim": "All fitting candidates agree on the four interventions."
+    },
+    {
+      "role": "Vocabulary · fragment d t r : Prop",
+      "claim": "Candidate r applies to intervention t and the local law holds for that use."
+    },
+    {
+      "role": "Meaning",
+      "claim": "At each separate test count candidates applying and respecting its law."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare the assignment using one label for air and another for donor and ore to a constant assignment."
+    },
+    {
+      "role": "Premise",
+      "claim": "Also vary the ore label alone, then add an imagined single role beyond the initial candidates."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Every individual application succeeds. Air enrichment and donor loss require incompatible labels, so stability is vacuous."
+    },
+    {
+      "role": "Test",
+      "claim": "The single profile with the ore application enabled meets both. The two twins also support substitution."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The postulate explicitly requires only air enrichment and donor loss, so it can uniquely select the other candidate."
+    },
+    {
+      "role": "Test",
+      "claim": "Expanding to one stipulated theoretical role preserves the effects and makes substitution possible. This changes the available vocabulary."
+    }
+  ]
+}

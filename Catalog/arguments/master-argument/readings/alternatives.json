@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-decc-7754-a7ea-1dba890a40d8",
+  "title": "Can a purely sensory denial isolate an unattended scene?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§22–24, especially §23",
+      "role": "Tests whether omitting observers in a picture suffices to conceive unperceived objects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1e306b8151",
+      "locator": "Ch. IV, Idealism, the tree and the table’s color",
+      "role": "Distinguishes apprehension from the object apprehended.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Finite combinations of positive and negative feature claims, interpreted on the stipulated scenes."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes in the footprint example. With finitely many features, no signed description forces absence exactly when every present scene has a fully matching attended copy. An infinite vocabulary breaks the converse."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The test does not determine whether sensory absence can be imagined or what Berkeley treats as conceivable."
+    }
+  ]
+}

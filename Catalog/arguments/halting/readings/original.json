@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee1-76b1-be08-4986e540ca61",
+  "title": "A verdict for every machine",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a halting tester answer some questions correctly without ever giving a wrong answer?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No test program in this language can halt on every valid query and correctly signal whether the given program halts on the given input. A nonzero value in register 0 signals yes and zero signals no."
+    }
+  ]
+}

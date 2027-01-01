@@ -1,0 +1,42 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0e-71fc-9a40-24f68e31b9f0",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f794406c7af6",
+      "locator": "§2",
+      "role": "Explains how an appeal to counting can shift the skeptical question to further vocabulary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "pp. 15–16, excerpts quoted by Sprevak",
+      "role": "Supplies the marble procedure and its deviant reinterpretation.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f794406c7af6"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "The answer is fixed locally when the counting direction rules out a different answer in this application."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The instruction to count the combined heap guarantees ordinary recursion across changes in how a heap was made."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Use ordinary counting for an assembled collection only where a link to intact counting is warranted."
+    },
+    {
+      "role": "Effect",
+      "claim": "Agreement among all ways of assembling each total carries the low table through 112 exactly. A link to an intact count at 125 can settle that answer without settling every addition."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The low table is granted in full. This tests determination by supplied constraints and cannot establish what the speaker meant."
+    }
+  ]
+}

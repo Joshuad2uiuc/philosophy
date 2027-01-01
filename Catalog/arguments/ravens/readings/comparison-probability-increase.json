@@ -1,0 +1,116 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df20-73b7-a39b-cca4a105af57",
+  "title": "Comparison · Probability increase",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ef41fa23c0",
+      "locator": "§§3.2–4.2, PE1 and PE2",
+      "role": "Makes sampling design relevant and considers Godfrey-Smith’s proposed restriction to nonblack objects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240e0976e8a1",
+      "locator": "p. 215",
+      "role": "A random sample of nonblack objects motivates the finite comparison.",
+      "access": "indirect",
+      "via": "01a2cf62-dd5d-75be-99d0-93ef41fa23c0"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5a22e206d5",
+      "locator": "appendix, pp. 7–8, red-herring examples 1–2",
+      "role": "Alternative populations can reverse the evidential force of a random observation.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the report positively confirm that all ravens in the sampled population are black?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Before sampling choose one of two populations with equal probability. Counts in order black raven, pale raven, nonblack nonraven, black nonraven are T = (2,0,1,3) and F = (1,1,3,1) unless stated otherwise. A leaf denotes the complete third category. Draw uniformly within the eligible class of the chosen population unless hand-picked. The report gives no identity. Require a strict rise in probability from the prior at the start of this experiment. All unfiltered random samples are designed for Hempel’s third formulation."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require a strict increase over the equal-population prior under the actual sample design."
+    },
+    {
+      "role": "Test · bird",
+      "claim": "Sample among ravens. Observe a black raven. There is positive support."
+    },
+    {
+      "role": "Answer · bird",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · restricted",
+      "claim": "Sample among nonblack things. Observe a leaf. There is positive support."
+    },
+    {
+      "role": "Answer · restricted",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · all",
+      "claim": "Sample among all six. Observe a leaf. There is positive support."
+    },
+    {
+      "role": "Answer · all",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pass",
+      "claim": "Sample among all six. The observer reports only that this object is not a counterexample. There is positive support."
+    },
+    {
+      "role": "Answer · pass",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · indoor",
+      "claim": "A collector deliberately fetches a leaf, always available in both populations. Only that outcome is reported. There is positive support."
+    },
+    {
+      "role": "Answer · indoor",
+      "claim": "no"
+    },
+    {
+      "role": "Test · shoe",
+      "claim": "Sample among all six. Find a black nonraven. There is positive support."
+    },
+    {
+      "role": "Answer · shoe",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · against",
+      "claim": "As in Freedman’s first example, sample any object, with T=(2,0,0,4) and F=(1,1,3,1). The third category is red herrings. Find one. There is positive support."
+    },
+    {
+      "role": "Answer · against",
+      "claim": "no"
+    },
+    {
+      "role": "Test · for",
+      "claim": "As in Freedman’s second example, sample any object, with T=(2,0,1,3) and F=(1,1,0,4). The third category is red herrings. Find one. There is positive support."
+    },
+    {
+      "role": "Answer · for",
+      "claim": "yes"
+    }
+  ]
+}

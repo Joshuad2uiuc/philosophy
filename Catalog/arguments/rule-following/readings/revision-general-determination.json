@@ -1,0 +1,50 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0d-777e-867a-78c74f8b7d09",
+  "title": "Revision · General determination",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f794406c7af6",
+      "locator": "§2",
+      "role": "Explains how an appeal to counting can shift the skeptical question to further vocabulary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "pp. 15–16, excerpts quoted by Sprevak",
+      "role": "Supplies the marble procedure and its deviant reinterpretation.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f794406c7af6"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The answer is fixed locally when the counting direction rules out a different answer in this application."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The instruction to count the combined heap guarantees ordinary recursion across changes in how a heap was made."
+    },
+    {
+      "role": "Change",
+      "claim": "Grant that link but require a unique full addition operation."
+    },
+    {
+      "role": "Test · recount",
+      "claim": "Two disjoint heaps of 68 and 57 are combined. Uninterrupted counting is fixed through 125 only. Recounting these marbles gives the uninterrupted result regardless of assembly. The answer is the recount. Require the answer 125."
+    },
+    {
+      "role": "Answer · recount",
+      "claim": "no"
+    },
+    {
+      "role": "Test · assembly",
+      "claim": "The same uninterrupted counting and answer instruction apply. Earlier sums have inputs below 57. Nothing relates counting this particular union to counting an equal intact collection. Require the answer 125."
+    },
+    {
+      "role": "Answer · assembly",
+      "claim": "no"
+    }
+  ]
+}

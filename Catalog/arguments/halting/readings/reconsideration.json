@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee8-7687-a9c3-95ad8cb11b6f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "Appendix, pp. 263–264",
+      "role": "Supplies the ordered search for convertible numerals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a4caa87871",
+      "locator": "Theorem 1, Corollary 2, p. 479",
+      "role": "Guarantees uniqueness of normal form up to renaming.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A trigger must actually be attainable in finite time. A witness for either numeral settles its digit under the stated soundness assumptions."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the assumption that the desired output is just one marker anywhere. Compare ranks of output with indices of certificate searches for one rank."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Permit search attempts to run out of order while preserving the order of actual digit production."
+    },
+    {
+      "role": "Effect",
+      "claim": "A silent attempt need not block the second digit. A completely uncertified first digit still does."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Traces specify finite availability under a numeral guarantee. No conversion algorithm is constructed."
+    }
+  ]
+}

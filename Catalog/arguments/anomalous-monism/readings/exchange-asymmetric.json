@@ -1,0 +1,121 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5c-75d2-a11f-87a9d02c608d",
+  "title": "Asymmetric · Does the extra link now distinguish the decisions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef43378a48a",
+      "locator": "§5.1, Token Identity",
+      "role": "Yalowitz reads Davidson’s later replies as relaxing the requirement of unique description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d9fc79a1c2",
+      "locator": "§5",
+      "role": "Causal positions offer an early test of event identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2aeb16ff34",
+      "locator": "pp. 166–167, Sebastian and the ball",
+      "role": "Questions causal individuation and tests coincident rotation and heating.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245378eea6c1",
+      "locator": "§3",
+      "role": "Traces Davidson’s change of position on the causal criterion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d857b2a300",
+      "locator": "reprint pp. 309–311",
+      "role": "Withdraws the causal criterion and distinguishes the persisting cloud from its changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction over descriptions testing existence of a causal neighbor"
+    },
+    {
+      "role": "Vocabulary · Event",
+      "claim": "Tokens, two pulses, two decisions and one movement"
+    },
+    {
+      "role": "Vocabulary · cause",
+      "claim": "Event → Event → Prop, directed causal links"
+    },
+    {
+      "role": "Vocabulary · SameLinks",
+      "claim": "Event → Event → Prop, equality of all incoming and outgoing neighbors by token"
+    },
+    {
+      "role": "Vocabulary · Formula",
+      "claim": "Physical descriptions built from kinds, a marker, negation, conjunction and existential tests on a cause or effect"
+    },
+    {
+      "role": "Vocabulary · Physical",
+      "claim": "Event → Prop, uniquely satisfies some physical description"
+    },
+    {
+      "role": "Vocabulary · Mental",
+      "claim": "Event → Prop, uniquely satisfies some mental description"
+    },
+    {
+      "role": "Vocabulary · extra",
+      "claim": "Bool → Event → Event → Prop, optionally connect the true pulse also to the false decision"
+    },
+    {
+      "role": "Vocabulary · multiple",
+      "claim": "Bool → Event → Prop, has at least two distinct effects"
+    },
+    {
+      "role": "Vocabulary · permit",
+      "claim": "Bool, whether multiple can figure in descriptions"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each intention description picks out just its own decision. Movement is unique."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A candidate law is strict if each event fitting its antecedent causes an event fitting its consequent."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Every physical predicate counts as a potential description. To name a token it must apply to that token alone."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Replace the external marker by the two-effect predicate when allowed, otherwise leave it empty."
+    },
+    {
+      "role": "Premise",
+      "claim": "Connect the true pulse to both decisions and the false pulse to the false decision. Both decisions cause the movement."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep both candidate laws and withhold the two-effect predicate."
+    },
+    {
+      "role": "Test",
+      "claim": "Without either the added link or the counting predicate, both signals and both decisions satisfy the same respective formulas."
+    },
+    {
+      "role": "Test",
+      "claim": "One directed link now lacks a matching link under the swap."
+    },
+    {
+      "role": "Test",
+      "claim": "Every decision fits a physical term and participates in a covered causal pair for each setting."
+    }
+  ]
+}

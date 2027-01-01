@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0e-71fc-9a40-24fb0fd9f63e",
+  "title": "Keep conjunction within a context",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If I accept a loss for each ticket separately, must I accept that all tickets will lose?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "List two winners weighted 1 and 9 and let H contain just the heavier one. Any event meeting H includes weight 9 inside and at most 1 outside."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The accepted claims are exactly those true of every listed winner in H."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3e-779b-a293-77edd43cf5c8",
+  "title": "When fair odds apply",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can betting settle whether Sleeping Beauty should give Heads one half or one third on waking?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Consider the probabilities of Monday given tails, heads given Monday and heads upon waking without knowing the day. No weighting makes all three equal to one half. For each pair, some weighting makes both equal to one half."
+    }
+  ]
+}

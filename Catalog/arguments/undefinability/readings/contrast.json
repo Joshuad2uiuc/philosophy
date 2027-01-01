@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded3-76df-98cd-aa0ecfb63a2a",
+  "title": "Truth for the preceding language",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Why can a truth predicate succeed for every sentence of a lower language and fail for the language that contains it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "At level 3 the new predicate is correct for every level 2 sentence. The diagonal argument rules out correctness on its enlarged language."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The new predicate is a legal one-input test at level n + 1. It judges every level n sentence correctly and gets at least one sentence of level n + 1 wrong."
+    }
+  ]
+}

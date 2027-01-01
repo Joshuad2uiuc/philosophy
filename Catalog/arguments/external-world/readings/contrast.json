@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df01-744a-a2c0-f96207bff2c1",
+  "title": "What perception presupposes",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41baf60ced4c",
+      "locator": "Manuscript pp. 4–5 and 21–23",
+      "role": "Distinguishes presupposing an external world from having prior warrant for it.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can pointing out two hands give someone a first reason to accept an external world?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The illusion contains no objects, so the added assumption excludes it. A different scene puts both hands on one side, showing why having two hands alone does not guarantee the display."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Given the appearance and the presence of two distinct independent objects, the display is known, as is the presence of two such objects. One hand on each side entails two distinct hands, although two hands can occur without that display. Appearance alone gives knowledge of neither the display nor the independent pair."
+    }
+  ]
+}

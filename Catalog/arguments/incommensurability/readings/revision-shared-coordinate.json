@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-decb-7780-be42-cb8ae749917f",
+  "title": "Revision · Shared coordinate",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d14a0bffc8a",
+      "locator": "pp. 338 and 342",
+      "role": "Reports the later Kuhnian restriction on overlap and tests it against electrolyte strength and acid classification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Require consistent application of a reusable target kind whenever a source term occurs in the encountered range. Permit renaming."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the assumption that a single label exhausts the classification of each sample. Two dimensions may cross."
+    },
+    {
+      "role": "Change",
+      "claim": "Keep compound kinds and preserve whether either coordinate agrees."
+    },
+    {
+      "role": "Test · swap",
+      "claim": "All four combinations of two binary dimensions occur. Each sample's target description gives strength then acid or base with consistently renamed terms. Distinct pairs stay distinct. Every source kind can be carried over by a single target kind term, allowing exchange of the two dimensions."
+    },
+    {
+      "role": "Answer · swap",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · cross",
+      "claim": "Same four samples. Code acid or base and weak or strong as bits. The target terms record the first bit and whether the two bits agree. Each compound label still identifies one combination. No other atomic terms are offered. Every source kind can be carried over by a single target kind term, allowing exchange of the two dimensions."
+    },
+    {
+      "role": "Answer · cross",
+      "claim": "no"
+    }
+  ]
+}

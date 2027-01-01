@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded2-7293-bb07-f596b3a90261",
+  "title": "Truth applied to its own language",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Why can a truth predicate succeed for every sentence of a lower language and fail for the language that contains it?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For at least one closed sentence of level n, the truth value of p on the sentence’s code differs from the truth value of the sentence itself."
+    }
+  ]
+}

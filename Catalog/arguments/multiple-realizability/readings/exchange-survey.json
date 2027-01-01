@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df54-7118-8953-67530f1f2d15",
+  "title": "Survey · Does a definite majority in each containing group preserve the exceptional verdict across groups?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bc53d80a25",
+      "locator": "pp. 219–221",
+      "role": "Tests how a population supplies the relevant role for exceptional individuals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240c4baca9dd",
+      "locator": "pp. 73–75",
+      "role": "The robot comparison tests overlapping criteria for population membership.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed6305590d65",
+      "locator": "ch. 8, pp. 146–148",
+      "role": "Questions how to choose among candidate groups containing the same subject.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite lists and counts of Boolean states"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Member, lineage plus current Physical state"
+    },
+    {
+      "role": "Vocabulary · fixed",
+      "claim": "Member → Bool, wire setting"
+    },
+    {
+      "role": "Vocabulary · current",
+      "claim": "Member → Design, current organization"
+    },
+    {
+      "role": "Vocabulary · body",
+      "claim": "Member → Design, lineage design"
+    },
+    {
+      "role": "Vocabulary · occupies",
+      "claim": "Design → Bool → Prop, setting matches damage and prompts unopposed withdrawal"
+    },
+    {
+      "role": "Vocabulary · byGroup",
+      "claim": "(Member → Design) → Member → Prop, the observed wire occupies the role for the designated type"
+    },
+    {
+      "role": "Vocabulary · kind",
+      "claim": "Assignment and member → Design × Bool, designated type and current wire"
+    },
+    {
+      "role": "Vocabulary · ds",
+      "claim": "List Design, reference sample"
+    },
+    {
+      "role": "Vocabulary · normal",
+      "claim": "List Design → Design → Prop, design setting wins a strict majority"
+    },
+    {
+      "role": "Vocabulary · survey",
+      "claim": "List Design → Member → Prop, member has majority setting"
+    },
+    {
+      "role": "Meaning",
+      "claim": "On cues without urgency or warning, the candidate setting occurs after update exactly for damage and suffices for withdrawal at rest with either memory value."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A local correlate classifies by a wire value within each assigned design. One global atom would need a single design and wire for every positive case and no negative cases."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A setting wins when its count strictly exceeds the count of its opposite."
+    },
+    {
+      "role": "Premise",
+      "claim": "Two ordinary members have opposite settings and matching roles. A third member has mammal lineage but the opposite organization with wire on."
+    },
+    {
+      "role": "Premise",
+      "claim": "The smaller community lies inside the larger population. Vary inclusion of the focal member."
+    },
+    {
+      "role": "Test",
+      "claim": "Given a winning design, the surveyed attribution coincides with that design’s occupant."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The larger group yields pain and the smaller group does not, with or without the subject."
+    },
+    {
+      "role": "Test",
+      "claim": "One dissenter need not change the verdict, while equal votes select no design."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df09-72c9-aeec-e4dc3cf1d4ee",
+  "title": "Tails · Can a fallible record select a unique lawful operation?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Reprinted selection 37, p. 533, points (3)–(4)",
+      "role": "Questions whether dispositions justify answers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c941c3d997",
+      "locator": "§§1 and 3, including the network example",
+      "role": "Distinguishes the extent of a disposition from its normative force.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "pp. 22–28, passages quoted by Shagrir",
+      "role": "Raises the finitude and error problems for hypothetical responses.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7c941c3d997"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c767c3ba49",
+      "locator": "§§1–5 and 7",
+      "role": "Asks whether a continuation can fit prior practice before a complete rule is grasped.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over ideal response functions."
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "total function on numeral pairs"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "lawful candidate"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "row-dependent threshold"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Fit means that for every x there is n with a(x,z)=r(x,z) for all z≥n."
+    },
+    {
+      "role": "Premise",
+      "claim": "At least one lawful candidate fits."
+    },
+    {
+      "role": "Test",
+      "claim": "Two fits agree eventually in each row, so transfer fixes every sum."
+    },
+    {
+      "role": "Test",
+      "claim": "Agreement with this record far out on rows 68, 57 and 125 still forces 125."
+    }
+  ]
+}

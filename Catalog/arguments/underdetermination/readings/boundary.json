@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df22-7402-b3bb-94e4c2775ab4",
+  "title": "Can two equally concise descriptions of one failed experiment recommend opposite repairs?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2420487e9c48",
+      "locator": "II.vi §§II–III, pp. 306–311, and §X",
+      "role": "Foucault’s comparison tests an optical system and leaves room for alternative repairs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§VI, opening paragraphs, Elm Street and closing remarks",
+      "role": "Wider revision raises the question of how to measure conservatism.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24220e942c43",
+      "locator": "propositions 8 and 10",
+      "role": "Reversible recoding can disturb distance comparisons preserved by mere renaming.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "A fixed binary meter and a separate model where one adjustment can repair an entire class of observations. Logical fit is tested before ranking repairs."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. With the same four possible packages, counting changed coordinates favors either keeping the signal or keeping the wiring, depending on which is recorded beside the predicted reading. Transporting the original costs preserves every choice. An independent control can settle the case regardless of cost."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Neither theory supplies this cost rule. The decisive control assumes correct observations and shared wiring."
+    }
+  ]
+}

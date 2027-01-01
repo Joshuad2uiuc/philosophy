@@ -1,0 +1,95 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df47-74a5-968d-28655b1b26d0",
+  "title": "Selected · Every such panel has direct accuracy at most 70 percent.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef7e36f6ef8",
+      "locator": "§1, pp. 542–545",
+      "role": "Distinguishes direct identification from comparing a machine with a human imitator.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c09266f7f6",
+      "locator": "abstract",
+      "role": "Identifying the woman can differ from identifying the machine.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Averages over finite lists of decision trees"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "State × Question → Bool × State, each respondent answering locally"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "List State, machine starts"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "List State, human imitator starts"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "List State, helper starts"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "Nat, maximum number of questions"
+    },
+    {
+      "role": "Vocabulary · j",
+      "claim": "Binary tree of questions addressed to X or Y, leaves assigning A"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "Nat, correct A assignments with both arrangements counted"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "Nat, starts consistent with a given local transcript"
+    },
+    {
+      "role": "Vocabulary · J",
+      "claim": "List Judge, five equally weighted slots"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each list entry receives the same weight. Paired play updates only the respondent addressed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Agreement requires equal T for each local transcript of length at most n."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Panel score sums both assignments for each slot. A pass permits seven correct calls in ten."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use singleton m, h and b and the same starts in each round."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every member of J ties across substitutions and succeeds perfectly in both."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "All are perfect with the helper. A one-slot change moves direct accuracy from 7/10 to 8/10."
+    },
+    {
+      "role": "Test",
+      "claim": "With stable B marginal, detector ties suffice for no advantage under direct product play. This adds coverage beyond any particular panel."
+    }
+  ]
+}

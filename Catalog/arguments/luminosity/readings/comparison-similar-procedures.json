@@ -1,0 +1,105 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def4-7046-aaf7-82329fdf059e",
+  "title": "Comparison · Similar procedures",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93db91067d43",
+      "locator": "§§2–4, especially PDF pp. 3–4 and §4 n. 10",
+      "role": "Contrasts sources of belief when evaluating nearby error.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does a nearby error defeat the indicated route to knowledge at the last cold instant?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires that the listed error rules out the specified knowledge via a necessary condition. All comparison cases are near in time, question and confidence unless noted. Count sufficiently similar grounds for ordinary discriminative judgments. For basic avowals of feeling, allow the state itself to warrant a true judgment. A no leaves the issue unsettled. For position to know under full attention, all available routes must be blocked."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Match the apparent route and permit signal changes of one unit."
+    },
+    {
+      "role": "Test · same",
+      "claim": "The next warm instant brings a false belief by exactly the same fallible discriminative method and on the same signal. Rule out knowledge by this method at the cold instant."
+    },
+    {
+      "role": "Answer · same",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · near",
+      "claim": "Both judgments use the same discrimination rule, with distinct input signals stipulated sufficiently close in every relevant underlying respect. The second is false. Rule out knowledge by this route."
+    },
+    {
+      "role": "Answer · near",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · switch",
+      "claim": "The first judgment uses immediate self-expression. Explicit inference from testimony supplies the only later false belief. Rule out the earlier immediate knowledge."
+    },
+    {
+      "role": "Answer · switch",
+      "claim": "no"
+    },
+    {
+      "role": "Test · clear",
+      "claim": "A discrimination rule supports the true judgment. No admitted comparison contains any error. Rule out knowledge for failure of safety."
+    },
+    {
+      "role": "Answer · clear",
+      "claim": "no"
+    },
+    {
+      "role": "Test · counterfeit",
+      "claim": "A basic avowal expresses present cold. In the undetectably similar next instant, the speaker falsely self-ascribes cold without switching procedures or explicitly inferring it. Rule out knowledge at the cold instant."
+    },
+    {
+      "role": "Answer · counterfeit",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · lookalike",
+      "claim": "A true judgment is based on classification of a feeling by a fallible sign. The same procedure misclassifies an indistinguishable sign at the next warm instant. Rule out knowledge by classification."
+    },
+    {
+      "role": "Answer · lookalike",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · single",
+      "claim": "The discrimination in same exhausts all routes available to a fully attentive subject. Deny a position to know at the cold instant."
+    },
+    {
+      "role": "Answer · single",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · dual",
+      "claim": "The same discrimination and its error remain. Independently, basic expression as in counterfeit is available with that apparent counterpart. The two exhausting routes are both attended. Deny a position to know at this instant."
+    },
+    {
+      "role": "Answer · dual",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · other",
+      "claim": "The failed discrimination and a separate route with no nearby error exhaust the attentive subject’s possibilities. Deny a position to know."
+    },
+    {
+      "role": "Answer · other",
+      "claim": "no"
+    }
+  ]
+}

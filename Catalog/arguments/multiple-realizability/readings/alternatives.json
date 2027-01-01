@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df52-70cf-89aa-f2d6fcc5334b",
+  "title": "Do two locally separable designs necessarily admit a single physical threshold for pain?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44da97a0b368",
+      "locator": "pp. 54–57, especially pp. 56–57",
+      "role": "Mammals, octopuses and disabled motor pathways test whether one physical kind tracks pain.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a8e47d032e4",
+      "locator": "pp. 202–204",
+      "role": "The hunger comparison challenges mismatched levels of physical and psychological detail.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two frozen circuit designs and transformations of the assigned natural-number readings. Pain is identified with the alarm by assumption."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. A common increasing scale preserves separation. Shifting only mollusc levels by two destroys the common threshold while preserving both local cuts and a classification using two scores."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The scale is a surrogate for comparability, with no biological validation or claim about felt pain."
+    }
+  ]
+}

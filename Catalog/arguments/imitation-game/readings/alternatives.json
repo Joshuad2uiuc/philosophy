@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df45-7425-8580-5d3d3b89aa85",
+  "title": "Do matching reply frequencies and matching response times prevent identification?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef7e36f6ef8",
+      "locator": "§1, pp. 542–545",
+      "role": "Distinguishes direct identification from comparing a machine with a human imitator.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two balanced batches, one recorded binary reply, two possible arrival times, a shared deadline and a deterministic visible timing flag."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Each field alone hides the role. Pairing reply and delay identifies all four trials. Hiding the timing difference restores chance performance for every judge of this record."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An inspection reads one field of the same record. The model measures neither fresh turns nor average human performance."
+    }
+  ]
+}

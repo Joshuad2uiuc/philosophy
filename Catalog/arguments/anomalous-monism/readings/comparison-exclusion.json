@@ -1,0 +1,116 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5e-7599-89b1-9c490585631f",
+  "title": "Comparison · Exclusion",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef5b0aea2a0",
+      "locator": "supplement C.1, Causal Closure of the Physical in the Argument for Monism",
+      "role": "Biological causes test whether closure ensures physical coverage of every causal pair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef43378a48a",
+      "locator": "§5.1, Token Identity",
+      "role": "Yalowitz reads Davidson’s later replies as relaxing the requirement of unique description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c492271b54",
+      "locator": "pp. 8–10, causal argument, premises 1–3 and comments 1–2",
+      "role": "Tests the event reading of completeness, mental efficacy and opposition to universal overdetermination.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d6c69a44d7",
+      "locator": "pp. 653–654",
+      "role": "The later wording invites a weaker reading of physical predication.",
+      "access": "indirect",
+      "via": "01a2cf62-dd62-706f-b4ac-2ef43378a48a"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the named mental event m have an identifying physical description? One probe asks about some interacting mental token."
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means entailment of token physicality. A strict physical cover allows a unique description when individuation is granted. A third vocabulary may exist. Closure provides a physically identified sufficient cause. Local exclusion means all sufficient causes of this effect coincide. Absent premises are open."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Translate the determination and exclusion warrants. Omit the law-to-description warrant."
+    },
+    {
+      "role": "Test · source",
+      "claim": "Mental decision m causes a movement under a strict physical law with physical individuation. m is physical."
+    },
+    {
+      "role": "Answer · source",
+      "claim": "no"
+    },
+    {
+      "role": "Test · effect",
+      "claim": "A physical event causes mental m under a strict physical law with individuation. No effects of m are given. m is physical."
+    },
+    {
+      "role": "Answer · effect",
+      "claim": "no"
+    },
+    {
+      "role": "Test · third",
+      "claim": "The decision causes a movement. Only a strict biological cover is supplied with neither mental nor physical terms. Physical terms could individuate if available. m is physical."
+    },
+    {
+      "role": "Answer · third",
+      "claim": "no"
+    },
+    {
+      "role": "Test · general",
+      "claim": "Decision m causes a movement under a strict physical law. Its physical predicate need not distinguish m. m is physical."
+    },
+    {
+      "role": "Answer · general",
+      "claim": "no"
+    },
+    {
+      "role": "Test · unique",
+      "claim": "m sufficiently causes physical e. Closure and local exclusion hold for e. No physical law is supplied. m is physical."
+    },
+    {
+      "role": "Answer · unique",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · part",
+      "claim": "m contributes to physical e. Closure and local exclusion hold at e. No sufficiency of m or physical law is supplied. m is physical."
+    },
+    {
+      "role": "Answer · part",
+      "claim": "no"
+    },
+    {
+      "role": "Test · some",
+      "claim": "Two mental events each sufficiently cause a respective physical effect. Closure holds for both. At least one effect satisfies local exclusion, unspecified. No physical law is supplied. At least one mental event is physical."
+    },
+    {
+      "role": "Answer · some",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · which",
+      "claim": "Same two pairs, with exclusion only guaranteed somewhere. The first mental event is physical."
+    },
+    {
+      "role": "Answer · which",
+      "claim": "no"
+    }
+  ]
+}

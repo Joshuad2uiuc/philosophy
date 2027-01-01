@@ -1,0 +1,135 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deed-7171-897e-cf8e66592c16",
+  "title": "Comparison · Present warrant",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§22–23 and 26, especially the drunkenness objection",
+      "role": "Distinguishes human evidence of responsibility from final judgment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.6, pp. 147–149, officer and observations 1–2",
+      "role": "Uses forgetting to challenge direct recall as an identity test.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.4, pp. 140–142",
+      "role": "Separates recollection from evidence available to third parties.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44cc8fd0cd83",
+      "locator": "Chapter on quasi-memory, pp. 146–147 and 154–156",
+      "role": "Reconstructs and questions Shoemaker’s nonbranching causal condition.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2efb31efae17",
+      "locator": "Abstract only",
+      "role": "Disputes the account of continuing warrant after fission.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f24d3170f69",
+      "locator": "Opening and pp. 460–461",
+      "role": "Separates acquired information from preserved first-person reference.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77bedf3ebf1",
+      "locator": "pp. 686–688 and 694–696",
+      "role": "Examines reports of knowing an episode was one’s own without feeling ownership.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Can a tribunal use that inference to identify the boy on the basis of a claimant’s memories or a dossier?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires a warrant in the present evidence, with disjunction requiring a supported side. Negative claims must survive every refinement. A no withholds that inference. Identity is transitive and two distinct simultaneous stages cannot be one person. All two-claimant tests have simultaneous L and R. Coaching means rehearsing supplied details. Where explicitly stipulated, the audit rule says each report with a documented trace and coaching excluded establishes that claimant’s identity with the boy."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Retain the first-person trace rule. Require one supported disjunct now."
+    },
+    {
+      "role": "Test · chain",
+      "claim": "The officer remembers undergoing the punishment and L genuinely remembers taking the standard as the officer. L has forgotten the punishment. L is the boy."
+    },
+    {
+      "role": "Answer · chain",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · recall",
+      "claim": "Same facts as chain. L remembers being punished."
+    },
+    {
+      "role": "Answer · recall",
+      "claim": "no"
+    },
+    {
+      "role": "Test · witness",
+      "claim": "L reports the event, has a documented trace and did not rehearse supplied details. The trace could come from seeing another child punished. No audit rule is given. L is the boy."
+    },
+    {
+      "role": "Answer · witness",
+      "claim": "no"
+    },
+    {
+      "role": "Test · transfer",
+      "claim": "L claims first-person recollection of the punishment, has an event-linked trace and no rehearsal. An independent transfer of another subject’s experience remains possible. No audit rule is given. L is the boy."
+    },
+    {
+      "role": "Answer · transfer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · chosen",
+      "claim": "Both report and have traces. The audit rule applies. L is cleared of coaching. L is the boy and R is not."
+    },
+    {
+      "role": "Answer · chosen",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · uncertain",
+      "claim": "Both report and have traces. The audit rule applies. Neither coaching nor absence of coaching is settled for either. L or R is the boy."
+    },
+    {
+      "role": "Answer · uncertain",
+      "claim": "no"
+    },
+    {
+      "role": "Test · negative",
+      "claim": "As in uncertain, now add only the negation of equivalence of the two coaching claims, as in logic current-8. L or R is the boy."
+    },
+    {
+      "role": "Answer · negative",
+      "claim": "no"
+    },
+    {
+      "role": "Test · cannotFail",
+      "claim": "Same facts as negative. It is impossible that neither claimant is the boy."
+    },
+    {
+      "role": "Answer · cannotFail",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · positive",
+      "claim": "Both report and have traces. The audit rule applies. A positive disjunction states that L is clear and R coached or R is clear and L coached. L or R is the boy."
+    },
+    {
+      "role": "Answer · positive",
+      "claim": "yes"
+    }
+  ]
+}

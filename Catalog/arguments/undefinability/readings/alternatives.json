@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded3-76df-98cd-aa101593c280",
+  "title": "Can infinitely many uniform errors express different truth conditions?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "p. 694 n. 9 and p. 708, sentence (9)",
+      "role": "Highlights total classical predicates and the effect of empirical facts.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Truth conditions are compared across libraries over standard arithmetic, allowing the extra predicate to vary."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "An always-rejecting test has only universally true errors. For a test using a freely interpreted predicate, a family of uniform errors can realize every pattern of truth. All become true in the fixed hierarchy."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Free variation need not preserve a predicate’s intended use as a truth test."
+    }
+  ]
+}

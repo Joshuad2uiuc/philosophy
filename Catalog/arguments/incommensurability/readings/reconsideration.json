@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-decb-7780-be42-cb8cfa67793f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d14a0bffc8a",
+      "locator": "pp. 338 and 342",
+      "role": "Reports the later Kuhnian restriction on overlap and tests it against electrolyte strength and acid classification.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "Require consistent application of a reusable target kind whenever a source term occurs in the encountered range. Permit renaming."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the assumption that a single label exhausts the classification of each sample. Two dimensions may cross."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Preserve repeated application of the component kinds wherever a single target term is required."
+    },
+    {
+      "role": "Effect",
+      "claim": "A complete lookup for combinations can erase a reusable strength term. Shared-coordinate similarity recovers the distinction here."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The equivalence uses a full binary square. Composed descriptions and newly introduced terms are outside the test."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def1-7385-aa4f-5b01f63dc570",
+  "title": "How much mismatch can the two belief and feeling cutoffs tolerate?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Discrete warming, full attention, factivity, knowledge requiring belief, and coarse safety among adjacent times."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Any earlier or later belief cutoff blocks being in a position to know at the final cold moment. Alignment allows a luminous profile while also allowing a subject who knows earlier and misses that moment."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Single sharp cutoffs and a linear score are idealizations. Safety is a necessary condition here."
+    }
+  ]
+}

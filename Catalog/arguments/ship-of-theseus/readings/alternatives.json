@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df16-70d8-8af1-7890b0ca5363",
+  "title": "Can treating the planks impartially select when the original ship disappears?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f0ad56390ce",
+      "locator": "II.xi.7, pp. 136–138",
+      "role": "Reassembly in the original order challenges strict identity through repair.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-242d4ef31fb9",
+      "locator": "23.1",
+      "role": "Records the dispute about gradual replacement before the second ship enters.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two planks, a common assignment of identity by layout across alternative routes and distinct identities for the rebuilt and fully repaired ships."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With two replacement orders and one break per route, symmetry requires the same break on both routes. It permits losing identity at the first replacement or at the last."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The requirement of exactly one break is a modern diagnostic. No criterion of partial sameness is supplied."
+    }
+  ]
+}

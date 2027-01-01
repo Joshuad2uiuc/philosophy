@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df40-7432-a265-e5cdd49e7cdc",
+  "title": "Prophet · What outcome discrimination would permit departures from Sunday odds?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f781ef87f28c",
+      "locator": "§§2, 5 and appendix A.1",
+      "role": "The lucid dream introduces a Tuesday perspective even on Heads.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite relative frequencies and a separate two-outcome payoff comparison distinguish a reliable report from a settlement convention."
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "Relative report rate or counted Heads settlements"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "Relative Tails rate or settlements"
+    },
+    {
+      "role": "Vocabulary · price",
+      "claim": "Cost per ticket when comparing two for a payout of three to one for a payout of two"
+    },
+    {
+      "role": "Vocabulary · stake",
+      "claim": "Natural Sunday stake returning twice that amount on Tails"
+    },
+    {
+      "role": "Meaning",
+      "claim": "An informative favorable report changes trial odds from p:q to h·p:t·q with h>t. Compare two tickets per counted settlement with the stake in each outcome."
+    },
+    {
+      "role": "Premise",
+      "claim": "Take rates n:1 against 1:1. For the ticket example n=2, p=q and price two. Assume all transactions executed."
+    },
+    {
+      "role": "Test",
+      "claim": "Relative rates n:1 multiply these odds by n while rates 1:1 leave them unchanged."
+    },
+    {
+      "role": "Test",
+      "claim": "Two for a prize of three breaks even on a 2:1 panel and fails on 2:2. Once per trial a stake forces loss at that price while one for two avoids such a stake."
+    }
+  ]
+}

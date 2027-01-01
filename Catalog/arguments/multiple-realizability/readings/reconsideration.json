@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df59-760b-81aa-e814bf5bda73",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d797ec5833",
+      "locator": "pp. 51–52",
+      "role": "Contrasts electrical correlations with independently checked decoding across populations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "The physical candidate must cover all pains and exclude all quiet states across the comparisons in question."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "One fixed inventory of powers in the calibration population suffices."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Identify one group of powers whose joint presence coincides with the target in every admissible continuation."
+    },
+    {
+      "role": "Effect",
+      "claim": "Within calibration the common power suffices. Transport requires additional constraints even when each population separately admits an exact classifier."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The tests use separate names, fixed target labels and conjunctions of powers. No probabilistic theory of cross-checking or identification of pain with a physical state follows."
+    }
+  ]
+}

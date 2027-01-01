@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded9-72ad-ae0e-2488b08e7335",
+  "title": "Revision · Kleene stages",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "p. 709, sentence (12), following contrast and n. 25",
+      "role": "Compares sentences that can be true but cannot be false at a fixed point.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Retain the dependence of the text on the sentence it names and test a value for compatibility with the semantic clauses."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Withdraw the exclusive focus on values reached from an initially empty partial assignment."
+    },
+    {
+      "role": "Change",
+      "claim": "Start with no verdict and await a positive value."
+    },
+    {
+      "role": "Test · own",
+      "claim": "A sentence says of itself that it or its negation is true. Use strong Kleene fixed points. Allow truth at an intrinsic fixed point."
+    },
+    {
+      "role": "Answer · own",
+      "claim": "no"
+    },
+    {
+      "role": "Test · borrowed",
+      "claim": "A truth teller simply affirms its own truth. A second sentence is the disjunction of the truth teller with its negation. Allow truth of this second sentence at an intrinsic strong Kleene fixed point."
+    },
+    {
+      "role": "Answer · borrowed",
+      "claim": "no"
+    }
+  ]
+}

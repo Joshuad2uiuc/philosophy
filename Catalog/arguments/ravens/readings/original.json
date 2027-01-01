@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1b-7683-9c91-ecf6e47d92a5",
+  "title": "A confirming instance",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a green leaf confirm that every raven is black even if seeing it lowers the probability of that claim?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The three requirements are to accept every object with both properties, reject every P that lacks Q and give the same verdict on each object for equivalent formulations. They hold together if and only if, for every P and Q, the test accepts exactly the objects that lack P or have Q."
+    }
+  ]
+}

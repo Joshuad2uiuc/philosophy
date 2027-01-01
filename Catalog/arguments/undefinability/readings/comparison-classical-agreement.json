@@ -1,0 +1,119 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded7-7549-9e5e-92fedc4cc176",
+  "title": "Comparison · Classical agreement",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ed9aa8b3fbd",
+      "locator": "pp. 696–697, (4)–(5), and pp. 710–711",
+      "role": "Supplies the Dean and Nixon assertions and alternative treatments of gaps.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Can the indicated truth or falsity verdict be warranted for the sentence?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes requires a definite verdict of the stated kind by grounded evaluation, using strong Kleene clauses with open semantic values initially and previously assigned facts retained. No withholds the verdict. Include the explicit diagnostic about a total classical assignment separately. All extra remarks in the Nixon and Dean cases have definite ordinary values."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require a classical solution and agreement among all solutions on the verdict."
+    },
+    {
+      "role": "Test · ordinary",
+      "claim": "The indicated place names a different sentence whose ordinary content is known false. Warrant the truth of the denial that the indicated sentence is true."
+    },
+    {
+      "role": "Answer · ordinary",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · liar",
+      "claim": "The indicated place names the very denial under evaluation. Warrant its falsity."
+    },
+    {
+      "role": "Answer · liar",
+      "claim": "no"
+    },
+    {
+      "role": "Test · total",
+      "claim": "The same denial must receive a classical truth value agreeing with its semantic clause. Conclude that neither total Boolean assignment satisfies the requirement."
+    },
+    {
+      "role": "Answer · total",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · repeat",
+      "claim": "A statement simply affirms its own truth. Warrant its truth."
+    },
+    {
+      "role": "Answer · repeat",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dean",
+      "claim": "Dean and Nixon each say all the other’s statements are false, including these declarations. Dean has another true assertion. Every additional Nixon assertion is false. Warrant Dean’s declaration as true."
+    },
+    {
+      "role": "Answer · dean",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · nixon",
+      "claim": "Reverse the independent evidence so Nixon has another true assertion and all additional Dean assertions are false. Warrant Nixon’s declaration as true."
+    },
+    {
+      "role": "Answer · nixon",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · both",
+      "claim": "Each has another true assertion. Warrant both declarations as false."
+    },
+    {
+      "role": "Answer · both",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · bare",
+      "claim": "There are no further statements. Warrant a definite value for Dean’s declaration."
+    },
+    {
+      "role": "Answer · bare",
+      "claim": "no"
+    },
+    {
+      "role": "Test · either",
+      "claim": "A further report says that Dean’s declaration in bare is true or that it is not true. Warrant this further report as true."
+    },
+    {
+      "role": "Answer · either",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · aside",
+      "claim": "A separate report states that the self-denial in liar is true or that it is not true. Warrant this separate report as true."
+    },
+    {
+      "role": "Answer · aside",
+      "claim": "no"
+    }
+  ]
+}

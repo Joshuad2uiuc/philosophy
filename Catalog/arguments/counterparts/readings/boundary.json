@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb6-765b-88b2-bcc0550da8fc",
+  "title": "When can a counterpart still represent someone once a second person is named?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "§4.2, pp. 199–201",
+      "role": "Uses a hand’s internal arrangement to challenge overlap between worlds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "pp. 233–234 and 259",
+      "role": "Considers representation of more than one individual together.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b8254acfc2",
+      "locator": "§I, pp. 114–118 and §IV, p. 124",
+      "role": "Tests tied twins, shared representatives and failures of transitivity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd63-7228-9841-3a93a879aba3",
+      "locator": "§§2.2 and 7.1",
+      "role": "Explores joint representation in duplicate families.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two occupied positions in one destination, with the individual counterpart links fixed."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A joint choice can prevent one person from splitting without banning tied counterparts. If it must also prevent two people from merging, every individual option survives exactly when a person’s sole option is theirs alone. Even then siblings may be assigned to different copies of their family."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Equality does not settle how closely a pair resembles another pair. Missing representatives are outside the comparison."
+    }
+  ]
+}

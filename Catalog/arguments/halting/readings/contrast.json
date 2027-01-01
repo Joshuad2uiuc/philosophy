@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee1-76b1-be08-49886320b460",
+  "title": "Correctness whenever an answer arrives",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41be66aaa90e",
+      "locator": "§2.1, p. 309, variant G and Proposition 1",
+      "role": "Separates arbitrary inputs from self-input and explicit abstention from nontermination.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a halting tester answer some questions correctly without ever giving a wrong answer?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Only the program that does nothing has code zero. The tester returns yes for that program and never answers for the other codes."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Every answer the cautious tester returns is correct. It returns an answer for every input to the program that does nothing."
+    }
+  ]
+}

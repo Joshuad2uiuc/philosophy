@@ -1,0 +1,69 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df39-74c1-b541-8f7772b86479",
+  "title": "Causal · Can supported observational agreement alone license the fixed-deposit comparison?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Potential outcomes compare two actions on one list of people."
+    },
+    {
+      "role": "Vocabulary · trial",
+      "claim": "Usual act, deposit under one and under both, natural weight"
+    },
+    {
+      "role": "Vocabulary · doValue",
+      "claim": "Total earnings under one intervention on the population"
+    },
+    {
+      "role": "Vocabulary · file",
+      "claim": "A fixed datum assigned to each trial, with one Boolean deposit forecast used for both actions"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Only the deposit indexed by the usual act contributes to the observed table. Compare weighted totals on the same list under the two acts."
+    },
+    {
+      "role": "Premise",
+      "claim": "Contrast equal deposits for each person with hidden responses that leave the observed information intact."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the positive control require both potential deposits to equal the forecast of that same file."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "For the favorable redundant group two populations yield identical observations and opposite switched earnings. Only the sealed version enforces the fixed-deposit hypothesis."
+    },
+    {
+      "role": "Test",
+      "claim": "The common output constraint entails deposit equality. With positive total weight both wins at box stakes."
+    }
+  ]
+}

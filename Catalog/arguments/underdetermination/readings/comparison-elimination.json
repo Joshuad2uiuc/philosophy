@@ -1,0 +1,116 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df25-7603-81b6-287848f2dea2",
+  "title": "Comparison · Elimination",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2420487e9c48",
+      "locator": "II.vi §§II–III, pp. 306–311, and §X",
+      "role": "Foucault’s comparison tests an optical system and leaves room for alternative repairs.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2c44915160",
+      "locator": "§VI, opening paragraphs, Elm Street and closing remarks",
+      "role": "Wider revision raises the question of how to measure conservatism.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243d44baf112",
+      "locator": "§§3.5–3.5.1",
+      "role": "Presents Dorling’s unpublished Bayesian reply, including the independence assumption.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2946dd3d98",
+      "locator": "pp. 229–230, condition BC",
+      "role": "Measures the direction of support by change from the prior.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d474e0f7c5b",
+      "locator": "extracts in Jeffrey §§3.5–3.5.1",
+      "role": "Contrasts the evidential impact on a theory and on its auxiliaries.",
+      "access": "indirect",
+      "via": "01a2cf62-dd61-74f8-b307-243d44baf112"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does a zero live reading count against the signal hypothesis, even when one can blame the wiring?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means the evidence strictly decreases the probability of a signal. No withholds that conclusion. Use the archived exact binary meter. Each tuple gives positive prior masses in order signal normal, signal reversed, no signal normal, no signal reversed. Reversal flips both tests. Condition on a zero live reading and only on that unless an extra check is specified. Logical refutation is stronger and will also be tested."
+    },
+    {
+      "role": "Assumption",
+      "claim": "All allowed auxiliary assignments must fail."
+    },
+    {
+      "role": "Test · balanced",
+      "claim": "Weights (3,1,3,1). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · balanced",
+      "claim": "no"
+    },
+    {
+      "role": "Test · confidence",
+      "claim": "Weights (27,9,3,1). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · confidence",
+      "claim": "no"
+    },
+    {
+      "role": "Test · equal",
+      "claim": "Weights (1,1,1,1). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · equal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · minority",
+      "claim": "Weights (1,3,9,27). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · minority",
+      "claim": "no"
+    },
+    {
+      "role": "Test · base",
+      "claim": "Weights (1,1,9,9). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · base",
+      "claim": "no"
+    },
+    {
+      "role": "Test · dependent",
+      "claim": "Weights (10,5,1,4). The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · dependent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · control",
+      "claim": "Weights (27,9,3,1). A zero input also gives zero on the same wiring. The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · control",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · opposite",
+      "claim": "Weights (3,1,3,1). A zero input gives one on the same wiring. The evidence counts against the signal."
+    },
+    {
+      "role": "Answer · opposite",
+      "claim": "no"
+    }
+  ]
+}

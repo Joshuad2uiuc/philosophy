@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df29-735c-8e79-8b4bb894683b",
+  "title": "Geometry · Could two permitted sets of positions jointly refute the law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§6, 13, pp. 18–19, 40–41",
+      "role": "Oscillators and human heights distinguish unrestricted laws from finite enumerations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§21–22, pp. 65–67 and notes, §§29–30, pp. 85, 91, §39, pp. 114–115",
+      "role": "Combined observations may contradict a law before a reproducible effect is corroborated.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2452aa20c108",
+      "locator": "pp. 26–27",
+      "role": "Practical falsification remains fallible.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed629d21bc9a",
+      "locator": "§§3.2 and 4(a)",
+      "role": "Tests the minimum number of observations against exact collinearity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical reasoning about compatible sets of exact integer coordinates."
+    },
+    {
+      "role": "Vocabulary · Visit",
+      "claim": "East, west, north and south positions of the same planet."
+    },
+    {
+      "role": "Vocabulary · r : Int",
+      "claim": "Vertical distance of the two points from the origin."
+    },
+    {
+      "role": "Vocabulary · Covers r s : Prop",
+      "claim": "Some single equation d(x²+y²) = ax + by + c with integer coefficients and d > 0 fits all visits selected by s."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each raw position contributes one equation. A conflict means the equations have no common solution."
+    },
+    {
+      "role": "Premise",
+      "claim": "The positions are (±1,0) and (0,±r) for r > 0. Compare r = 1 and r = 2."
+    },
+    {
+      "role": "Test",
+      "claim": "The horizontal and vertical pairs force the same constant term exactly at r = 1."
+    },
+    {
+      "role": "Test",
+      "claim": "The omitted point determines an explicit equation."
+    },
+    {
+      "role": "Test",
+      "claim": "At r = 2 failure of joint fit is equivalent to including all four visits."
+    },
+    {
+      "role": "Test",
+      "claim": "Each triple is possible. Their union fails, with the unit displacement as a positive control."
+    }
+  ]
+}

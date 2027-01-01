@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def0-719a-9888-1c5d4fcefeea",
+  "title": "Revision · Unbranched continuation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§§I–II, pp. 4 and 10–13",
+      "role": "Tests the importance of a second successor in a branching case.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A present identification with the officer can support identification with the boy through transitivity."
+    },
+    {
+      "role": "Retraction",
+      "claim": "A verified route without copying rules out a rival psychological continuation."
+    },
+    {
+      "role": "Change",
+      "claim": "Also rule out another successful route, regardless of who speaks."
+    },
+    {
+      "role": "Test · sole",
+      "claim": "One successor has a continuous causal and psychological route from the officer, reports the flag in the first person with a trace and is cleared of copying and coaching. The other half was destroyed. There is no rival continuation. The reporting successor can be identified as the officer."
+    },
+    {
+      "role": "Answer · sole",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · silent",
+      "claim": "Exactly the same reporting successor. The other half also succeeds. There are two equally continuous, currently distinct successors, with no copying or coaching. The second gives no report. The reporting successor can be identified as the officer."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "no"
+    }
+  ]
+}

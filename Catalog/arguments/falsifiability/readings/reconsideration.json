@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df30-772d-aa28-5028d04b166f",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2a065d627b",
+      "locator": "ch. 4, pp. 114–115, N2–N3",
+      "role": "Questions how using an anomaly to fit parameters affects confirmation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d467610edf3",
+      "locator": "pp. 55–56",
+      "role": "Fringe spacing distinguishes fitting a wavelength from independently testing a framework.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "An eligible successor preserves unrefuted successes and has corroborated excess content. A supported conflict can separately count against the old rule."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Drop the presumption that an already observed anomaly could only have been fitted after the fact. Compare the role of the datum while keeping its date fixed."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "For independent support from an old anomaly, compare what a separately fixed family predicts without fitting to that datum."
+    },
+    {
+      "role": "Effect",
+      "claim": "The same final prediction supports the framework under independent calibration while the old law fails in both tests."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The candidate space is supplied. Partial evidence for a range can survive when the exact value remains unsettled."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deda-7619-9a12-3003c1e7094c",
+  "title": "Divine power to separate",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the possibility of existing apart establish that mind and body are different substances, or does their difference explain that possibility?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The subjects x and y are distinct. There is a possible world where x exists without y and a possible world where y exists without x."
+    }
+  ]
+}

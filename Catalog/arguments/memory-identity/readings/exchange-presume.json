@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deec-77c9-ae10-bfa433ca446f",
+  "title": "Presume · Voluntary and involuntary cases diverge under uncertainty and agree when absence is established.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§9–10",
+      "role": "Relates personal identity to the reach and interruption of consciousness.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§22–23 and 26, especially the drunkenness objection",
+      "role": "Distinguishes human evidence of responsibility from final judgment.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3289ab82f5",
+      "locator": "II.xxvii §§11–12 and 28 in Gutenberg numbering",
+      "role": "Connects appropriation of particular deeds with accountability.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.6, pp. 147–149, officer and observations 1–2",
+      "role": "Uses forgetting to challenge direct recall as an identity test.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d3194653471",
+      "locator": "19 January as printed in Essay II.xxvii §22 n. 2, and Familiar Letters, pp. 297–299, May 1694",
+      "role": "Tests whether voluntary drinking affects presumptions about genuine ignorance.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f796a239c59d",
+      "locator": "Concluding discussion",
+      "role": "Connects appropriation of actions to forensic personhood.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245b83ad7828",
+      "locator": "Manuscript p. 6",
+      "role": "Discusses Locke’s fever objection.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over two possible states of awareness for a given proved act."
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "Bool, actual awareness"
+    },
+    {
+      "role": "Vocabulary · file",
+      "claim": "Bool → E, public evidence"
+    },
+    {
+      "role": "Vocabulary · human",
+      "claim": "permit punishment unless every compatible case lacks awareness"
+    },
+    {
+      "role": "Vocabulary · bar",
+      "claim": "permit punishment under human or a culpable cause"
+    },
+    {
+      "role": "Vocabulary · voluntary",
+      "claim": "Prop, responsibility for inducing condition"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Require proof of awareness unless voluntary. If voluntary, use human."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare separating and merged files."
+    },
+    {
+      "role": "Test",
+      "claim": "Only the involuntary case always requires positive proof."
+    },
+    {
+      "role": "Test",
+      "claim": "The absolute bar alone overrides that proof."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-ded4-7221-81aa-3fb509cf75ac",
+  "title": "Liar · Rule out P(q) ↔ V(q) for all q.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§7–8, pp. 347–349, premises I–III",
+      "role": "Identifies the role of semantic closure, classical reasoning and the printed sentence’s identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§§9–11, pp. 350–353",
+      "role": "Separates language levels and develops recursive satisfaction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a1fb116418",
+      "locator": "§12, p. 354 and notes 17–18, pp. 372–373",
+      "role": "Connects definability of proof with the argument about truth.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f77c586648f4",
+      "locator": "Satz VI, pp. 187–189",
+      "role": "Distinguishes the uses of consistency and ω-consistency.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7cfdcb3e690",
+      "locator": "§4.1",
+      "role": "Distinguishes internal provability from external truth.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical satisfaction in one interpretation allows substitution of equal sentence codes."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "language level with unary predicate indices below n"
+    },
+    {
+      "role": "Vocabulary · r",
+      "claim": "interpretation of predicate indices as sets of natural numbers"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "closed sentence at level n"
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "unary formula at level n"
+    },
+    {
+      "role": "Vocabulary · V",
+      "claim": "V(q) is truth of q in r"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "P(q) is truth of p on the numeral coding q"
+    },
+    {
+      "role": "Vocabulary · D",
+      "claim": "fixed point of the negation of p"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Using the polynomial code for closing a formula gives V(D) ↔ ¬P(D)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "To test adequacy, let T consist of the true sentences in r. Then P(q) ↔ T(q) would force V(D) ↔ ¬V(D)."
+    },
+    {
+      "role": "Premise",
+      "claim": "p is legal in the very language being tested."
+    },
+    {
+      "role": "Test",
+      "claim": "With T(q) = V(q), exact testing entails V(D) iff ¬V(D). The theorem supplies legality and the diagonal equation."
+    }
+  ]
+}

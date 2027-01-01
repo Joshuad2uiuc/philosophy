@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1d-76f2-8c48-452eba556b0e",
+  "title": "Flip · Would symmetry under reversing either predicate and equifrequent types suffice for a positive leaf?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Exact arithmetic on finite weights. Cross multiplication compares conditional probabilities on positive events."
+    },
+    {
+      "role": "Vocabulary · w : Item → Item → Nat",
+      "claim": "Weight of each ordered pair of complete descriptions."
+    },
+    {
+      "role": "Vocabulary · law x y : Prop",
+      "claim": "Neither position contains a pale raven."
+    },
+    {
+      "role": "Vocabulary · good w x, bad w x : Nat",
+      "claim": "Weights of pairs beginning with x where the law holds or fails."
+    },
+    {
+      "role": "Vocabulary · mix a b : Weights",
+      "claim": "Give each pair weight a and add b if the two items share color but differ in bird status."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Reverse one predicate everywhere, leaving the other unchanged. Compare the result to a table with independent uniform positions."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use mix 1 4 and mix 2 0 for equal marginal weights and full support. Also test the limiting mix 0 1."
+    },
+    {
+      "role": "Test",
+      "claim": "Each row has the same total. Position exchange and global flips preserve weights."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The same-color pair can settle the law negatively. Mixing with positive weights preserves the adverse sign. Uniform independent pairs restore the gain."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The positive-instance rule fails in the mixture, though the black raven still raises the law."
+    }
+  ]
+}

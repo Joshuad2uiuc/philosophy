@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df62-7787-b362-b5b7b1c5accf",
+  "title": "How the address guides action",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does Otto already believe the museum is on 53rd Street if his notebook guides him like Inga’s memory but responds differently to correction?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Otto believes the address is 53 with entry 53, but with entry 51 he believes it is 51 and lacks the belief that it is 53. His internal state is identical in both cases, so internal state alone does not determine belief. Entry 53 guides him to 53, and without the notebook he has no guiding answer."
+    }
+  ]
+}

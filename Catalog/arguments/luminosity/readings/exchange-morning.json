@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def1-7385-aa4f-5b0dce85b5d4",
+  "title": "Morning · Locate a cold case immediately before warmth where both knowledge and access fail.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite induction or an adjacent boundary suffices. No monotone feeling is assumed."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Luminosity requires C(i) → P(i) through n."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The margin means K(i) → C(i+1) before n."
+    },
+    {
+      "role": "Premise",
+      "claim": "C(0) and ¬C(n)."
+    },
+    {
+      "role": "Premise",
+      "claim": "For i < n, P(i) → K(i)."
+    },
+    {
+      "role": "Premise",
+      "claim": "The margin holds at each i < n."
+    },
+    {
+      "role": "Test",
+      "claim": "After a specific practical warrant provides the margin, the archived argument rules out knowledge and access at a transition."
+    }
+  ]
+}

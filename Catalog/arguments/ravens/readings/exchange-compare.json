@@ -1,0 +1,73 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1d-76f2-8c48-4529df7edcd3",
+  "title": "Compare · Can a black raven outrank a leaf while the leaf lowers the probability of the law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Exact arithmetic on finite weights. Cross multiplication compares conditional probabilities on positive events."
+    },
+    {
+      "role": "Vocabulary · w : Item → Item → Nat",
+      "claim": "Weight of each ordered pair of complete descriptions."
+    },
+    {
+      "role": "Vocabulary · law x y : Prop",
+      "claim": "Neither position contains a pale raven."
+    },
+    {
+      "role": "Vocabulary · good w x, bad w x : Nat",
+      "claim": "Weights of pairs beginning with x where the law holds or fails."
+    },
+    {
+      "role": "Vocabulary · More w : Prop",
+      "claim": "The black raven has higher good-to-bad odds than the leaf."
+    },
+    {
+      "role": "Vocabulary · Matched w : Prop",
+      "claim": "The nonblack-to-raven ratios coincide in the two groups, by cross multiplication."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A report is stronger in this comparison when its posterior odds of the law are higher."
+    },
+    {
+      "role": "Meaning",
+      "claim": "For family k n the individual frequencies of leaf, black raven, pale raven and black nonraven are 12, 6, 8 and 34 parts in 60. The leaf followed by pale raven has weight n."
+    },
+    {
+      "role": "Premise",
+      "claim": "The matched comparison requires positive mass for pale ravens. In the family use 0 < n < 6k and total weight 60k."
+    },
+    {
+      "role": "Test",
+      "claim": "Every pair remains possible. The law has prior weight 45k out of 60k."
+    },
+    {
+      "role": "Test",
+      "claim": "The ranking holds precisely when leaf weight among good cases exceeds black-raven weight there."
+    },
+    {
+      "role": "Test",
+      "claim": "In the family, a leaf raises the law exactly for n < 3k. The raven outranks it exactly for 2k < n and always raises the law."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "At k = 7 and n = 34 the ratio is 10/7 on both sides. The posterior after a leaf is 50/84, less than the prior 3/4."
+    }
+  ]
+}

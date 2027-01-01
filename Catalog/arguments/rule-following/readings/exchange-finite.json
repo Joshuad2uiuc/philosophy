@@ -1,0 +1,70 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0a-7170-95ad-12c06d0422f1",
+  "title": "Finite · Can a finite capacity and a follow-up test identify addition?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Reprinted selection 37, p. 533, points (3)–(4)",
+      "role": "Questions whether dispositions justify answers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c941c3d997",
+      "locator": "§§1 and 3, including the network example",
+      "role": "Distinguishes the extent of a disposition from its normative force.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "pp. 22–28, passages quoted by Shagrir",
+      "role": "Raises the finitude and error problems for hypothetical responses.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7c941c3d997"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c767c3ba49",
+      "locator": "§§1–5 and 7",
+      "role": "Asks whether a continuation can fit prior practice before a complete rule is grasped.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Partial responses and finite adaptive questioning."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "natural ceiling"
+    },
+    {
+      "role": "Vocabulary · t",
+      "claim": "terminating sum and successor test"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A speaker answers inside the square through n and gives no answer outside it."
+    },
+    {
+      "role": "Premise",
+      "claim": "Answers and the test transcript match ordinary arithmetic."
+    },
+    {
+      "role": "Test",
+      "claim": "Some later sum differs even after the follow-up."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def9-7419-a67c-bdaf08c25e01",
+  "title": "Can every disputant justify a claim without a common defense?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d3aafdf23e",
+      "locator": "IX.88–91, especially the pores and emanations example",
+      "role": "Reports Agrippa’s modes and challenges borrowed support and starting premises.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41cae6ad3023",
+      "locator": "I.2–3, especially 72b",
+      "role": "Defends knowledge of first premises and distinguishes orders of priority.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Nonempty panels and the archived inductive definition of grounding."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "For one fixed graph of required reasons, grounding for every judge amounts to grounding from shared grants. Allow different routes and each judge can succeed while no single defense works for all."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Independent credit for the observation and for explanatory structure is stipulated."
+    }
+  ]
+}

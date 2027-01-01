@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df62-7787-b362-b5bbfc2603c3",
+  "title": "Does comparing Otto with two internal memories change the interference objection?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244bb5044c9c",
+      "locator": "§V, manuscript pp. 30–35 and 38",
+      "role": "Paired associates reveal interference and learning differences despite similar retrieval.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two compatible standards, shared guidance, endorsement and responses to every single correction."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Adding an immediately updating internal memory forces Otto’s recorded address even under the correction test. A trusted, unendorsed directory remains undecided."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The fast internal standard is hypothetical and its authority as a benchmark is assumed."
+    }
+  ]
+}

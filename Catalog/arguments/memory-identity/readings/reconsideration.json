@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def0-719a-9888-1c5f86a1b7b8",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93ccd3ff2d20",
+      "locator": "§§I–II, pp. 4 and 10–13",
+      "role": "Tests the importance of a second successor in a branching case.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A present identification with the officer can support identification with the boy through transitivity."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "A verified route without copying rules out a rival psychological continuation."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "Retain transitivity through the officer. Narrow certification by checking the rival continuation independently of reports."
+    },
+    {
+      "role": "Effect",
+      "claim": "A silent division permits a consistent but unwarranted selection on both old tests. The revision licenses only the sole route on these facts."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Two possible successors are modeled for one source. The absence of identification leaves questions of survival open."
+    }
+  ]
+}

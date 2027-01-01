@@ -1,0 +1,79 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-debb-7070-8ea5-7ddf775263ff",
+  "title": "Plain · Does failure to give a common transition exclude an actual transition?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d7122d139b5",
+      "locator": "pp. 275–276 and 285–286",
+      "role": "Distinguishes a cutoff in each sharpening from one shared cutoff.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1aa9e85b5b",
+      "locator": "§2, pp. 219–221",
+      "role": "Tests whether dismantling a heap reveals the boundary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed465a1ffe39",
+      "locator": "II.92–94",
+      "role": "Reports Chrysippus’s early silence and Carneades’ renewed question.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "§4.3, conditional (1i)",
+      "role": "Tests safety at adjacent moments.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cf6bf9036b",
+      "locator": "§3.2",
+      "role": "Connects ignorance of the cutoff to a margin for error.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical threshold order at a designated practice."
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "largest practice index, a natural number"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "index in 0,…,N"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "grain count, a natural number"
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "H(a,i) means i > 1+a"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A crossing at i means ¬H(a,i) and H(a,i+1). Uniformity requires that same crossing in every practice."
+    },
+    {
+      "role": "Premise",
+      "claim": "N > 0."
+    },
+    {
+      "role": "Premise",
+      "claim": "Select a as actual."
+    },
+    {
+      "role": "Test",
+      "claim": "Every practice is increasing and counts N+2 as a heap."
+    },
+    {
+      "role": "Test",
+      "claim": "The archived hiddenCut yields a unique crossing for each chosen practice while ruling out uniformity there."
+    }
+  ]
+}

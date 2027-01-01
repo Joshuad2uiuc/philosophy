@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-debb-7070-8ea5-7dd1ddf6569b",
+  "title": "Does disagreement about a heap’s boundary suffice to make a correct judgment unsafe?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d7122d139b5",
+      "locator": "pp. 275–276 and 285–286",
+      "role": "Distinguishes a cutoff in each sharpening from one shared cutoff.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1aa9e85b5b",
+      "locator": "§2, pp. 219–221",
+      "role": "Tests whether dismantling a heap reveals the boundary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed465a1ffe39",
+      "locator": "II.92–94",
+      "role": "Reports Chrysippus’s early silence and Carneades’ renewed question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Monotone practices and a fixed judgment. The individual margin result assumes a positive greatest nonheap count and both neighboring shifts."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Distant disagreement can leave a crossing safe. If nearby uses shift the cutoff by one in either direction, exactly the last nonheap and first heap judgments become unsafe, even with perfect counting."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Which practices are nearby and whether the same method would make an unchanged judgment are independent assumptions."
+    }
+  ]
+}

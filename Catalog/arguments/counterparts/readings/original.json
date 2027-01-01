@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-deb5-77a4-b860-11977047d51b",
+  "title": "A hand shared by worlds",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93bd53710dc7",
+      "locator": "§4.2, pp. 199–201",
+      "role": "Uses a hand’s internal arrangement to challenge overlap between worlds.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Could the same hand have five fingers in one possible world and six in another?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A single assignment of properties to objects fits every occurrence of each object if and only if no object has a property in one world and lacks it in another world in which it also occurs."
+    }
+  ]
+}

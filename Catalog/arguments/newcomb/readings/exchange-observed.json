@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df38-76cc-927d-5baedb93e3f4",
+  "title": "Observed · Does observing an informative signal remove the evidential case for taking one?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Disaggregated finite tables permit the same conditional comparison on revised information."
+    },
+    {
+      "role": "Vocabulary · signal",
+      "claim": "A partition of a table into supported groups"
+    },
+    {
+      "role": "Vocabulary · choice",
+      "claim": "Act indexing a row within a group"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Condition on the observed group before conditioning on the act. Compare the two means in that group."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep the same pooled frequencies while varying what the agent learns."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "A 51% versus 50% share preserves the academic advantage but favors one box at a 1000:1 ratio."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Either signal value still favors baseball or one box at the respective stakes."
+    }
+  ]
+}

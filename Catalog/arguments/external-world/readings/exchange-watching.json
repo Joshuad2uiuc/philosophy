@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df03-7026-9671-40be8f229ac3",
+  "title": "Watching · Can each hand be external to each observer taken separately yet dependent on being perceived?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed34027cce28",
+      "locator": "§§2–3.1 and 4",
+      "role": "Questions whether ordinary talk of hands entails independence from minds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 35, 48 and 90",
+      "role": "Preserves ordinary objects through perception by another mind.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite alternatives with two minds. Switching the observer is separate from removing every observer."
+    },
+    {
+      "role": "Vocabulary · w : Option Bool × Bool",
+      "claim": "Which observer, if any, is attending and whether hands are apart."
+    },
+    {
+      "role": "Vocabulary · witness w i x : Prop",
+      "claim": "Observer i perceives hand x at w."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Both hands are present precisely when a watcher is selected. Exactly that watcher has experience."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Outside a particular observer means that the present tokens could occur while another perceives them in that observer's absence."
+    },
+    {
+      "role": "Premise",
+      "claim": "Both choices of watcher and an empty case without experience are available."
+    },
+    {
+      "role": "Premise",
+      "claim": "The information set allows either watcher with the hands apart. At most one observer can be active."
+    },
+    {
+      "role": "Test",
+      "claim": "The model gives the biconditional object by object."
+    },
+    {
+      "role": "Test",
+      "claim": "Each observer can be absent separately. Independence and combination both fail."
+    },
+    {
+      "role": "Test",
+      "claim": "Both alternative observers keep the hands in place. Another arrangement distinguishes the count. The empty case leaves no experience."
+    }
+  ]
+}

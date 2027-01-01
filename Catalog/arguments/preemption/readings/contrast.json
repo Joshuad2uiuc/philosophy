@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df31-702d-a682-441276ac3dec",
+  "title": "A difference in timing",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b63ca79082",
+      "locator": "pp. 82, 86–87, 89–92, and §2.2, pp. 93–99",
+      "role": "Varies the timing of rival throws and defends causal ancestry in countermove cases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Why credit Suzy’s throw if Billy’s stone would have broken the bottle anyway?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Take p = 8. Without the lead throw, the reserve alone breaks the glass. Without the reserve throw, the lead stone flies and the glass breaks promptly."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "The actual shattering is prompt. Every cheapest history without the lead throw has a shattering that is not prompt. Every cheapest history without the reserve throw has a prompt shattering."
+    }
+  ]
+}

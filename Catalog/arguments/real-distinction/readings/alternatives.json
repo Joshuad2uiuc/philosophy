@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedb-732c-9f4d-1f21ef5ed325",
+  "title": "Can a mind exist alone yet fail to realize the idea of unextended thought there?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f797e8b591db",
+      "locator": "pp. 34–35, §3 pp. 46–49 and §7 pp. 61–62, steps 4–11",
+      "role": "Reconstructs the appeal to principal attributes and tests a shared underlying property.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243599ba5301",
+      "locator": "AT VII 221–225",
+      "role": "Distinguishes conceiving a complete thing from exhaustive knowledge.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "All population reductions retaining the subject, under independent existence and the frozen retention rule."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Preserving thought can still let extension appear. Keeping affirmed traits and preventing newly acquired denied traits suffices for an isolated realization."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The countermodel challenges the existence rule alone. An exclusive principal attribute could independently exclude it."
+    }
+  ]
+}

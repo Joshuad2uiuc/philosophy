@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df28-7262-b534-798004a8697c",
+  "title": "A law linking the cases",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§12, p. 38 and n. *1, §18, p. 56 n. 2, and pp. 108–109",
+      "role": "The overloaded thread requires initial conditions and an interpretation of the measurement.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a finite sequence of tests settle whether every case passes when there are infinitely many cases?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Every case passes in one world. In another only case zero fails. Both worlds satisfy persistence, and the first test gives opposite answers."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Case zero passes if and only if the law holds."
+    }
+  ]
+}

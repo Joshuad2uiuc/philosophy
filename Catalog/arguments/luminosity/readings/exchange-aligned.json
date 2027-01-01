@@ -1,0 +1,71 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def2-71ab-84ea-98cbef7bb359",
+  "title": "Aligned · Can the final cold case remain known without nearby false belief?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Safety of outright beliefs quantifies over nearby occasions of belief."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · B",
+      "claim": "outright belief that C"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Nearby means at most one step apart within 0,…,n."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Coarse safety requires K(i) ∧ B(j) → C(j) for nearby times."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use coincident thresholds for belief and cold."
+    },
+    {
+      "role": "Premise",
+      "claim": "Consider a profile assigning P and K wherever cold."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The luminous example is safe under belief. It violates the margin and the one-unit test for confidence."
+    }
+  ]
+}

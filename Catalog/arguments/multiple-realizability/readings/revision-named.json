@@ -1,0 +1,43 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df58-75cf-b31f-7ae4d87b413e",
+  "title": "Revision · Named",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d797ec5833",
+      "locator": "pp. 51–52",
+      "role": "Contrasts electrical correlations with independently checked decoding across populations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "The physical candidate must cover all pains and exclude all quiet states across the comparisons in question."
+    },
+    {
+      "role": "Retraction",
+      "claim": "One fixed inventory of powers in the calibration population suffices."
+    },
+    {
+      "role": "Change",
+      "claim": "Check the separately named calibration types."
+    },
+    {
+      "role": "Test · decode",
+      "claim": "A and B alone have a common diagnostic power in calibration. Each state has its own name. Independent checks of the same coding across tasks and populations constrain all admitted continuations to preserve that diagnostic distinction. There is a candidate that survives the transfer test."
+    },
+    {
+      "role": "Answer · decode",
+      "claim": "no"
+    },
+    {
+      "role": "Test · spike",
+      "claim": "Same calibration and separate names. The sole common indicator is an electrical peak. The comparison allows the quiet state C to generate the same peak in the second population. The calibration warrants a candidate covering both populations under all admitted continuations."
+    },
+    {
+      "role": "Answer · spike",
+      "claim": "no"
+    }
+  ]
+}

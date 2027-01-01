@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df04-75db-b637-4968e5c68895",
+  "title": "Comparison · Immediate support",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-9405d627802b",
+      "locator": "pp. 164–169, especially the soap bubble, two hands and three proof conditions",
+      "role": "Distinguishes knowing the hand premise, inferring externality and answering the dream challenge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41baf60ced4c",
+      "locator": "Manuscript pp. 4–5 and 21–23",
+      "role": "Distinguishes presupposing an external world from having prior warrant for it.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44edb3f0b9b9",
+      "locator": "Manuscript pp. 21–23",
+      "role": "Distinguishes opposing evidence from doubt that obstructs use of a warrant.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed4b2987370c",
+      "locator": "p. 472",
+      "role": "Specifies rival conditions for perceptual warrant.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does the display give someone grounds for the hand premise, and what can that person use it to establish?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Assume a genuine display, a normal visual impression of a hand and understanding of the entailment. A warrant is available support. Its rational use while holding a contrary commitment and its ability to supply the first warrant for an assumption are further questions. Count taking an external world for granted as a condition of perceptual support, even without independent warrant. A specific undefeated reason to distrust the display defeats that support."
+    },
+    {
+      "role": "Assumption",
+      "claim": "An undefeated impression can support the gesture without background commitments."
+    },
+    {
+      "role": "Test · settled",
+      "claim": "The observer relies on a material world and has independent warrant for doing so. Nothing counts against the display. The display warrants the hand premise."
+    },
+    {
+      "role": "Answer · settled",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · trust",
+      "claim": "The observer takes the material world for granted, without independent warrant or reason for doubt. The display warrants the hand premise."
+    },
+    {
+      "role": "Answer · trust",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · neutral",
+      "claim": "The material world is neither presupposed nor doubted. The agent has no independent warrant either way. The display warrants the hand premise."
+    },
+    {
+      "role": "Answer · neutral",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · warning",
+      "claim": "A normally reliable technician gives an undefeated warning of a fabricated display. The observer has independent warrant for the material world. The impression alone still warrants the hand premise."
+    },
+    {
+      "role": "Answer · warning",
+      "claim": "no"
+    },
+    {
+      "role": "Test · possible",
+      "claim": "An observer with the settled background merely considers the possibility of a dream and finds no ground for it. The observer can rationally rely on this display for the hand premise."
+    },
+    {
+      "role": "Answer · possible",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · suspicion",
+      "claim": "While taking the material world for granted, an observer groundlessly believes this local display is a dream. The observer still has available perceptual warrant for the hand."
+    },
+    {
+      "role": "Answer · suspicion",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · obstacle",
+      "claim": "The same observer retains that groundless local belief. The observer can rationally rely on this impression to answer the dream challenge while retaining the belief."
+    },
+    {
+      "role": "Answer · obstacle",
+      "claim": "no"
+    },
+    {
+      "role": "Test · first",
+      "claim": "The material world is taken for granted, with no independent warrant, doubt or obstacle to reasoning. Inferring an external world from the hand supplies a first warrant for that very background assumption."
+    },
+    {
+      "role": "Answer · first",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · closure",
+      "claim": "The settled observer knows the hand premise and competently deduces existence of something external. The conclusion follows and can be known without proving every auxiliary claim to a skeptic."
+    },
+    {
+      "role": "Answer · closure",
+      "claim": "yes"
+    }
+  ]
+}

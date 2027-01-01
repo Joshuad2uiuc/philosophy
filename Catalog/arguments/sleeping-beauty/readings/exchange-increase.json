@@ -1,0 +1,83 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3f-7313-9a24-37e0002fdc2d",
+  "title": "Increase · Is the same increase diagnostic of either starting distribution?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f781ef87f28c",
+      "locator": "§§2, 5 and appendix A.1",
+      "role": "The lucid dream introduces a Tuesday perspective even on Heads.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Rational probabilities with positive natural weights. Cross multiplication separates probability increments from odds factors."
+    },
+    {
+      "role": "Vocabulary · p",
+      "claim": "Positive Sunday Heads weight"
+    },
+    {
+      "role": "Vocabulary · q",
+      "claim": "Positive Sunday Tails weight"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "Number of Tails positions, greater than one"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "Heads Monday weight"
+    },
+    {
+      "role": "Vocabulary · y",
+      "claim": "Weight of each Tails position"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare Heads shares x/(x+n·y) at waking and x/(x+y) at Monday. Elga uses (x,y)=(p,q). Lewis uses (n·p,q) to keep Sunday odds."
+    },
+    {
+      "role": "Premise",
+      "claim": "Vary the bias and number of positions. Only Monday occurs under Heads. Treat all Tails positions as equally weighted."
+    },
+    {
+      "role": "Test",
+      "claim": "With n>1 the rise is strict and odds multiply by n."
+    },
+    {
+      "role": "Test",
+      "claim": "For n=u+1 the cross-product difference is x·u·y."
+    },
+    {
+      "role": "Test",
+      "claim": "The two increases agree exactly at p=q for n>1."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df59-760b-81aa-e8171ca33704",
+  "title": "The same event under two descriptions",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If a decision causes a movement under a strict law with no mental terms, what makes the decision itself a physical event?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Some event has both a mental description that uniquely identifies it and a physical description that uniquely identifies it."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-decf-7142-bba3-ec7713a2243f",
+  "title": "Comparison · Sensation alone",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§22–24, especially §23",
+      "role": "Tests whether omitting observers in a picture suffices to conceive unperceived objects.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44aec633c530",
+      "locator": "Part I, §§3, 6 and 48",
+      "role": "Raises the alternatives of renewed sensation and perception by another spirit.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44afbfc678c6",
+      "locator": "First Dialogue p. 5, Second pp. 29–30, Third pp. 48–49",
+      "role": "Connects intense heat with pain and raises the question of divine knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2eeee46767fd",
+      "locator": "§9.1 and concluding paragraphs, pp. 138–145",
+      "role": "Relates pain to what a finite perceiver grasps.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When do these facts establish apprehension of the particular object, and which experience follows?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Say yes for a consequence of the stated evidence. Count knowledge of this very object or event as apprehension alongside sensory awareness. Distinguish suffering from knowing an episode to be painful. Assess the represented situation on its own terms. Test the inference to mind dependence without presupposing idealism or omniscience."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Require passive sensory acquaintance in this scene."
+    },
+    {
+      "role": "Test · imagine",
+      "claim": "I picture a particular tree in an empty park. No spirit in the depicted park has been specified. The park description itself ensures some mind there apprehends this tree."
+    },
+    {
+      "role": "Answer · imagine",
+      "claim": "no"
+    },
+    {
+      "role": "Test · visitor",
+      "claim": "A visitor in the represented scene sees this tree. The tree is apprehended in the represented scene."
+    },
+    {
+      "role": "Answer · visitor",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · eternal",
+      "claim": "No visitor is present. An eternal spirit knows this particular tree in that scene. The tree is apprehended there."
+    },
+    {
+      "role": "Answer · eternal",
+      "claim": "no"
+    },
+    {
+      "role": "Test · sensory",
+      "claim": "Same as eternal. That spirit senses the tree passively like a human visitor."
+    },
+    {
+      "role": "Answer · sensory",
+      "claim": "no"
+    },
+    {
+      "role": "Test · kind",
+      "claim": "A mind understands what pain is in general. It apprehends this patient's particular pain."
+    },
+    {
+      "role": "Answer · kind",
+      "claim": "no"
+    },
+    {
+      "role": "Test · suffer",
+      "claim": "A person actually undergoes a painful sensation. That person apprehends this pain."
+    },
+    {
+      "role": "Answer · suffer",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · divine",
+      "claim": "God knows the particular episode painful to the patient. God apprehends the episode."
+    },
+    {
+      "role": "Answer · divine",
+      "claim": "no"
+    },
+    {
+      "role": "Test · hylas",
+      "claim": "God knows the particular episode and causes the patient's pain. God must suffer that very pain."
+    },
+    {
+      "role": "Answer · hylas",
+      "claim": "no"
+    }
+  ]
+}

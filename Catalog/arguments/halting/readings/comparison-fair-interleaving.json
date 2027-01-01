@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee6-7446-a2ab-ad37e1bfddac",
+  "title": "Comparison · Fair interleaving",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41be66aaa90e",
+      "locator": "§2.1, p. 309, variant G and Proposition 1",
+      "role": "Separates arbitrary inputs from self-input and explicit abstention from nontermination.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1fa5e204ea",
+      "locator": "§§4.3–4.5 and 5.1–5.3, pp. 8–13",
+      "role": "Distinguishes finite prefixes, repeated output and the modern halting question.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When can the test for ever printing zero supply a correct verdict on printing infinitely many zeroes?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Mask k hides exactly the first k zeroes. Its honest answer is yes if a further zero occurs, no if none occurs, or absent for a partial test. A marker must actually be printed in finite time on receiving a no. A claimed decision through the outer test requires an available exact outer answer and the indicated translation to be justified by the stated information. The main standard permits fair interleaving. Never treat a missing return as a negative verdict."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Give each mask arbitrarily long simulations and print on any returning negative."
+    },
+    {
+      "role": "Test · empty",
+      "claim": "The source prints no zeroes. Mask 0 answers no. The constructed search prints a marker."
+    },
+    {
+      "role": "Answer · empty",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · finite",
+      "claim": "The source prints exactly two zeroes. All masked tests are exact and total. The constructed search prints a marker."
+    },
+    {
+      "role": "Answer · finite",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · infinite",
+      "claim": "The source prints infinitely many zeroes. Every masked answer is honest, though some may be absent. The search eventually prints a marker."
+    },
+    {
+      "role": "Answer · infinite",
+      "claim": "no"
+    },
+    {
+      "role": "Test · gap",
+      "claim": "The source prints exactly two zeroes. Mask 0 never returns and all later masked tests are exact and total. The search prints a marker."
+    },
+    {
+      "role": "Answer · gap",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · silent",
+      "claim": "The source prints two zeroes. Only masks 0 and 1 return, each affirmatively. An exact outer negative on the marker program warrants classifying the source as infinite."
+    },
+    {
+      "role": "Answer · silent",
+      "claim": "no"
+    },
+    {
+      "role": "Test · reuse",
+      "claim": "The family of masked tests is total and exact for arbitrary sources. The exact outer call on the compiled marker program is available. Inverting that outer verdict yields a correct decision on infinite zero output."
+    },
+    {
+      "role": "Answer · reuse",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · outside",
+      "claim": "Masked tests are total and exact for the given source. Testing the resulting program itself is unavailable. The proposed two-call construction still supplies a completed verdict for every such source."
+    },
+    {
+      "role": "Answer · outside",
+      "claim": "no"
+    },
+    {
+      "role": "Test · covered",
+      "claim": "The source prints exactly two zeroes. Only mask 0 is unanswered. All later masked tests and the outer call are exact and total. Inverting the outer call correctly classifies this source as finite in zeroes."
+    },
+    {
+      "role": "Answer · covered",
+      "claim": "yes"
+    }
+  ]
+}

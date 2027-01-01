@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df28-7262-b534-797e1e6d2a92",
+  "title": "An unrestricted law",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§6, 13, pp. 18–19, 40–41",
+      "role": "Oscillators and human heights distinguish unrestricted laws from finite enumerations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Can a finite sequence of tests settle whether every case passes when there are infinitely many cases?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "A single finite plan can correctly decide in every possible world whether all cases pass if and only if some finite list contains every case in the domain."
+    }
+  ]
+}

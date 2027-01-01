@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df08-73ff-bcd5-c0b9125d2a7b",
+  "title": "Past answers leave room",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "What fixes the answer to a new sum if past examples leave several rules open?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "For every test and bound, some interpretation reproduces the exact questions, answers and verdict of ordinary arithmetic, yet x ⊕ 1 differs from x + 1 for some x above the bound. Its successor is one-to-one, never returns zero and reaches every number by iteration from zero. Its addition is commutative and associative and satisfies x ⊕ 0 = x and x ⊕ S(y) = S(x ⊕ y) for all x and y."
+    }
+  ]
+}

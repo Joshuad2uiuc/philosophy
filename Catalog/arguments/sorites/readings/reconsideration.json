@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec2-767d-b1b2-569a467adc60",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c98883ab5e",
+      "locator": "Manuscript pp. 25–28, the coffee scoop",
+      "role": "Relates practical similarity to the costs and benefits of discrimination.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "When two adjacent options are the same for present purposes a denial for the lesser carries to the greater."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "Attention to the resemblance on its own makes the quantities alike for present purposes."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "A noticed comparison protects a pair only under the stated practical constraint."
+    },
+    {
+      "role": "Effect",
+      "claim": "Measuring by hand and using the automatic meter can support different inferences even when the two amounts are equally salient."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An unnoticed but costly live comparison separates the last two views. A simultaneous demand to protect every pair is incompatible with the endpoints."
+    }
+  ]
+}

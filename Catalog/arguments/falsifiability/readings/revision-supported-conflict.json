@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df2f-76b1-925a-f471637da6d8",
+  "title": "Revision · Supported conflict",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d2a065d627b",
+      "locator": "ch. 4, pp. 114–115, N2–N3",
+      "role": "Questions how using an anomaly to fit parameters affects confirmation.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d467610edf3",
+      "locator": "pp. 55–56",
+      "role": "Fringe spacing distinguishes fitting a wavelength from independently testing a framework.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "An eligible successor preserves unrefuted successes and has corroborated excess content. A supported conflict can separately count against the old rule."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the presumption that an already observed anomaly could only have been fitted after the fact. Compare the role of the datum while keeping its date fixed."
+    },
+    {
+      "role": "Change",
+      "claim": "Treat a corroborated failure as sufficient for the new comparison."
+    },
+    {
+      "role": "Test · independent",
+      "claim": "An old prediction failed reproducibly before the rival was announced. The rival preserves all unrefuted successes. Other calibrations already force the rival's correct value for that anomaly. No other excess is corroborated. The anomaly can count as independent excess support for the proposed replacement."
+    },
+    {
+      "role": "Answer · independent",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · tuned",
+      "claim": "Same dates, supported failure and final successful predictions. Two settings agree on every other calibration and disagree about the anomaly. The rival's free parameter was fixed using that very observation. No other excess is corroborated. The anomaly can count as independent excess support for the proposed replacement."
+    },
+    {
+      "role": "Answer · tuned",
+      "claim": "yes"
+    }
+  ]
+}

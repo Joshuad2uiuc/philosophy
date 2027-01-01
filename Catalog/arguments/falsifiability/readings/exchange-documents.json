@@ -1,0 +1,93 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df2a-7069-83e7-c5825d286391",
+  "title": "Documents · Can earlier reports force a violation without singling out any bird or requiring a new sighting?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§6, 13, pp. 18–19, 40–41",
+      "role": "Oscillators and human heights distinguish unrestricted laws from finite enumerations.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§21–22, pp. 65–67 and notes, §§29–30, pp. 85, 91, §39, pp. 114–115",
+      "role": "Combined observations may contradict a law before a reproducible effect is corroborated.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2452aa20c108",
+      "locator": "pp. 26–27",
+      "role": "Practical falsification remains fallible.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed629d21bc9a",
+      "locator": "§§3.2 and 4(a)",
+      "role": "Tests the minimum number of observations against exact collinearity.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Classical quantification over sources and possible histories."
+    },
+    {
+      "role": "Vocabulary · origin : I → S",
+      "claim": "Source of each report."
+    },
+    {
+      "role": "Vocabulary · says : I → World X → Prop",
+      "claim": "Content of each report about a history."
+    },
+    {
+      "role": "Vocabulary · fits origin says w : Prop",
+      "claim": "Some source can be set aside, leaving all other reports true in w."
+    },
+    {
+      "role": "Vocabulary · settles origin says p : Prop",
+      "claim": "Every fitting history satisfies p."
+    },
+    {
+      "role": "Vocabulary · clean : World X",
+      "claim": "The all-passing history, the only history satisfying the unrestricted binary law."
+    },
+    {
+      "role": "Vocabulary · white a w : Prop",
+      "claim": "Both members of family a fail to be black in history w."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Set aside at most one origin, regardless of the number of copies derived from it. Remaining sources need only speak truthfully about what they report."
+    },
+    {
+      "role": "Premise",
+      "claim": "Assume a nonempty source domain. For the zoo example take the members and family identifications as given."
+    },
+    {
+      "role": "Test",
+      "claim": "With one lawful binary history, exclusion is equivalent to two reports from distinct sources each false there."
+    },
+    {
+      "role": "Test",
+      "claim": "Two distinct origins, each reporting enough to imply the claim, suffice."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The all-passing history fits on disregarding that source."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "The law fails. Neither any named family nor any individual is forced to be white. Both reports may also be true together."
+    },
+    {
+      "role": "Test",
+      "claim": "The named family and the violation are each forced exactly when the two origins differ."
+    },
+    {
+      "role": "Test",
+      "claim": "Consistent affirmative and negative files settle opposite conclusions about the family. A divided file permits both."
+    }
+  ]
+}

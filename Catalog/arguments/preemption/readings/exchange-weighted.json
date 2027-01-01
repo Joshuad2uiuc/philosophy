@@ -1,0 +1,59 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df32-7620-aa08-81e2fdf1d7d5",
+  "title": "Weighted · When do both inequalities needed for a chain hold under the proposed priorities?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b7bcf6d3f9",
+      "locator": "pp. 472–473",
+      "role": "Priorities for comparing alternatives permit limited violations of law.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5a-77ca-b8ee-0ae8c2ae0460",
+      "locator": "§§5–7",
+      "role": "Challenges the assumption that restoring later agreement requires a large miracle.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite ranks on the same cases separate the choice of priorities from the logic of dependence."
+    },
+    {
+      "role": "Vocabulary · back",
+      "claim": "Mark for removal"
+    },
+    {
+      "role": "Vocabulary · cut",
+      "claim": "Mark for interruption"
+    },
+    {
+      "role": "Vocabulary · rescue",
+      "claim": "Mark for interference failure"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Assign (a,i,r) = (cost back, cost cut, cost rescue) to the three no-d rows. Test the original chain and direct removals."
+    },
+    {
+      "role": "Premise",
+      "claim": "Compare a local rescue with a rescue requiring a major violation, keeping all other marks fixed."
+    },
+    {
+      "role": "Test",
+      "claim": "The cut must strictly precede both competitors."
+    },
+    {
+      "role": "Test",
+      "claim": "Changing just this flag reverses the chain verdict."
+    }
+  ]
+}

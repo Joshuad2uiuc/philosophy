@@ -1,0 +1,23 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec2-767d-b1b2-569d12dc329f",
+  "title": "Keeping both kinds",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d14a0bffc8a",
+      "locator": "pp. 350–351, Systems 1 and 2",
+      "role": "Tests importing kinds across competing classifications of planets.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If the old and new planet categories cannot both fit one hierarchy, can the new vocabulary still express the old reports?"
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "One taxonomy can include all the retained kinds from the first lexicon and every kind from the second if and only if no retained kind crosses any kind in the second lexicon."
+    }
+  ]
+}

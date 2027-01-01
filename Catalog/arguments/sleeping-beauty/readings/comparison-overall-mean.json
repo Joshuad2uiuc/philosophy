@@ -1,0 +1,115 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df41-708e-89fe-0cc196e1517f",
+  "title": "Comparison · Overall mean",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41d7e3f15cc7",
+      "locator": "p. 244",
+      "role": "Reflection compares present conditional credence to the predicted future value.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee677428062",
+      "locator": "pp. 418–420, n. 9 and R3",
+      "role": "Requires the future credence variable to be well defined.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "Does the predicted future credence satisfy Reflection for the specified way of locating Beauty?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Yes means numerical agreement for each future answer that can occur. Conditional on each answer, the current Heads fraction in that group equals the reported value. Weights are HM, TM, TT in that order. A report is a prospective credence, not a wager. For a randomly selected encounter the calculation tests an extension of the principle. Normative applicability under suspected erasure remains open."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Check the weighted mean of the predicted answers."
+    },
+    {
+      "role": "Test · firstElga",
+      "claim": "From Sunday predict the unannounced first waking. Weights (1,1,0), both answers 1/3. The forecast satisfies Reflection."
+    },
+    {
+      "role": "Answer · firstElga",
+      "claim": "no"
+    },
+    {
+      "role": "Test · firstLewis",
+      "claim": "Same first waking, both answers 1/2. The forecast satisfies Reflection."
+    },
+    {
+      "role": "Answer · firstLewis",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · told",
+      "claim": "From Sunday predict the answer after being told Monday. Weights (1,1,0), both answers 2/3. The forecast satisfies Reflection."
+    },
+    {
+      "role": "Answer · told",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pool",
+      "claim": "Select an awakening from pooled fair trials. Weights (1,1,1), every answer 1/3. The forecast satisfies the numerical test."
+    },
+    {
+      "role": "Answer · pool",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · one",
+      "claim": "Select one awakening uniformly within each fair trial. Weights (2,1,1), every answer 1/3. The forecast satisfies the numerical test."
+    },
+    {
+      "role": "Answer · one",
+      "claim": "no"
+    },
+    {
+      "role": "Test · days",
+      "claim": "Weights (2,1,1). Reveal the day. Monday answers 2/3, Tuesday answer zero. The forecast satisfies the numerical test."
+    },
+    {
+      "role": "Answer · days",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · pooledDays",
+      "claim": "Weights (1,1,1). Reveal the day. Monday answers 1/2, Tuesday answer zero. The forecast satisfies the numerical test."
+    },
+    {
+      "role": "Answer · pooledDays",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · offset",
+      "claim": "A forecast with imperfect future assessment. Weights (1,1,0). HM reports 2/3 and TM reports 1/3. The forecast satisfies Reflection."
+    },
+    {
+      "role": "Answer · offset",
+      "claim": "yes"
+    }
+  ]
+}

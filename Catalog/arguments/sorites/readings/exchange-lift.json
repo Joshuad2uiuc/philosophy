@@ -1,0 +1,103 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-debd-7385-8de6-411edf479ce7",
+  "title": "Lift · When must a last eligible denial be one the speaker cannot know to be eligible?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d7122d139b5",
+      "locator": "pp. 275–276 and 285–286",
+      "role": "Distinguishes a cutoff in each sharpening from one shared cutoff.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1aa9e85b5b",
+      "locator": "§2, pp. 219–221",
+      "role": "Tests whether dismantling a heap reveals the boundary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed465a1ffe39",
+      "locator": "II.92–94",
+      "role": "Reports Chrysippus’s early silence and Carneades’ renewed question.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "§4.3, conditional (1i)",
+      "role": "Tests safety at adjacent moments.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93cf6bf9036b",
+      "locator": "§3.2",
+      "role": "Connects ignorance of the cutoff to a margin for error.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Transfer a one-step temporal margin into a relation between count and depth."
+    },
+    {
+      "role": "Vocabulary · N",
+      "claim": "largest practice index, a natural number"
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "index in 0,…,N"
+    },
+    {
+      "role": "Vocabulary · i",
+      "claim": "grain count, a natural number"
+    },
+    {
+      "role": "Vocabulary · H",
+      "claim": "H(a,i) means i > 1+a"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "adjacency of practice indices differing by at most one, including equality"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "Kp(a) means p(b) at every b with R(a,b)"
+    },
+    {
+      "role": "Vocabulary · d",
+      "claim": "number of applications of K"
+    },
+    {
+      "role": "Vocabulary · A",
+      "claim": "position to know that denial is licensed at depth d"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "P(d,i) = Kᵈ(¬H(·,i))(a)"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Read C(i) as P(d,i) and knowledge of C(i) as P(d+1,i)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "The margin requires P(d+1,i) → P(d,i+1) for every i < N+2."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test the margin before relying on it."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the loss result require A(i) → P(d+1,i) for i < N+2 and d < a."
+    },
+    {
+      "role": "Test",
+      "claim": "At depth d it holds exactly when d < a."
+    },
+    {
+      "role": "Test",
+      "claim": "When d < a the final permissible denial is inaccessible under the extra test and the attention rule."
+    }
+  ]
+}

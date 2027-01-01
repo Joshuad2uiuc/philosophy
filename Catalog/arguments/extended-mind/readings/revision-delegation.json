@@ -1,0 +1,50 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df69-7079-9bdc-c310d2a8c30a",
+  "title": "Revision · Delegation",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b8caf58c97",
+      "locator": "manuscript pp. 4–7",
+      "role": "Quote Weiskopf’s demolition objection and distinguish registering information from integrating it when needed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed5660b0cf6d",
+      "locator": "museum demolition passage quoted on manuscript pp. 4–7",
+      "role": "A second entry can conflict with the stored address.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7b8caf58c97"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "Use parity with ordinary memory for a settled standing guide to action."
+    },
+    {
+      "role": "Retraction",
+      "claim": "The stored answer is the only candidate record on the topic."
+    },
+    {
+      "role": "Change",
+      "claim": "Apply the authority test to the correction alone."
+    },
+    {
+      "role": "Test · priority",
+      "claim": "Otto endorsed 53. His appointed assistant adds a binding correction to 51 on this topic. Both pages remain readable and are individually eligible. An existing rule consults both and follows the correction whenever he plans a visit. Before consultation parity warrants a settled standing answer of 51."
+    },
+    {
+      "role": "Answer · priority",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · tie",
+      "claim": "The same two available records are individually eligible. There is no precedence rule. Either record can be consulted alone and automatically guide the visit. Before consultation parity warrants a settled standing answer of 51."
+    },
+    {
+      "role": "Answer · tie",
+      "claim": "yes"
+    }
+  ]
+}

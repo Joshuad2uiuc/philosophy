@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1b-7683-9c91-ecf8e3d74f89",
+  "title": "A change in probability",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does a green leaf confirm that every raven is black even if seeing it lowers the probability of that claim?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The initial probability is 4 out of 8. Restricting attention to scenes with the leaf gives 1 out of 4."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Out of 8 units of weight, 4 satisfy “All ravens are black”, 4 show a green leaf first and only 1 does both. Observing that leaf lowers the probability of the generalization."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df46-74cf-9c42-9b680fb01c8f",
+  "title": "Substitution · m and h agree on every bounded local transcript.",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-4199ef986eb3",
+      "locator": "§§1–2, pp. 433–435, §§5–6, pp. 442, 447",
+      "role": "The written exchange, changing roles and five-minute forecast motivate competing scoring rules.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef7e36f6ef8",
+      "locator": "§1, pp. 542–545",
+      "role": "Distinguishes direct identification from comparing a machine with a human imitator.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c09266f7f6",
+      "locator": "abstract",
+      "role": "Identifying the woman can differ from identifying the machine.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Finite counts and adaptive decision trees"
+    },
+    {
+      "role": "Vocabulary · s",
+      "claim": "State × Question → Bool × State, each respondent answering locally"
+    },
+    {
+      "role": "Vocabulary · m",
+      "claim": "List State, machine starts"
+    },
+    {
+      "role": "Vocabulary · h",
+      "claim": "List State, human imitator starts"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "List State, helper starts"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "Nat, maximum number of questions"
+    },
+    {
+      "role": "Vocabulary · j",
+      "claim": "Binary tree of questions addressed to X or Y, leaves assigning A"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "Nat, correct A assignments with both arrangements counted"
+    },
+    {
+      "role": "Vocabulary · T",
+      "claim": "Nat, starts consistent with a given local transcript"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each list entry receives the same weight. Paired play updates only the respondent addressed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Agreement requires equal T for each local transcript of length at most n."
+    },
+    {
+      "role": "Premise",
+      "claim": "m and h have equal length and b is nonempty."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use every pair in m × b and h × b, each in both orders. Every j of depth ≤ n has equal C in those comparisons."
+    },
+    {
+      "role": "Test",
+      "claim": "An X detector recovers each local count."
+    },
+    {
+      "role": "Test",
+      "claim": "Separate transcripts factor under product sampling."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Each imitator faces its twin, so every judge ties although a direct judge gets both calls right."
+    }
+  ]
+}

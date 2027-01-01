@@ -1,0 +1,45 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df3f-7313-9a24-37d268f3818d",
+  "title": "Does a half after hearing Monday imply a third on waking?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-240f79bb0afb",
+      "locator": "theorem 3.1(a),(d) and n. 3",
+      "role": "Identifies conditions for conditioning on a message and its content to agree.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7b360199770",
+      "locator": "§3",
+      "role": "Imaging relocates Tuesday probability to Monday while preserving the toss outcome.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Three centers, truthful reporting with rational delivery rates and observed silence."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "With equal Tails weights and neutral reporting, ordinary conditioning gives Elga’s third. Selective reporting and moving Tuesday mass to Tails Monday can both preserve half. After silence, later Monday disclosure distinguishes the updates, giving four fifths versus half in one test."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Selective reporting changes the experiment. The rival transfer assumes outcome-preserving proximity."
+    }
+  ]
+}

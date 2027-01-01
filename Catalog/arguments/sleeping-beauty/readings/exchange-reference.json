@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df40-7432-a265-e5cbf62ebe73",
+  "title": "Reference · Would a rise from waking establish that trials receiving Monday news disproportionately favor Heads?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f781ef87f28c",
+      "locator": "§§2, 5 and appendix A.1",
+      "role": "The lucid dream introduces a Tuesday perspective even on Heads.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Positive odds ratios distinguish two comparisons sharing the same multiplier."
+    },
+    {
+      "role": "Vocabulary · base",
+      "claim": "Sunday odds p:q"
+    },
+    {
+      "role": "Vocabulary · factor",
+      "claim": "n when new odds equal n times old odds"
+    },
+    {
+      "role": "Vocabulary · reports",
+      "claim": "Monday report counts h:t across Heads and Tails trials"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Compare p·h:q·t with p:q for trial relevance. Compute the independent change in centered odds from n·p:n·q to n·p:q."
+    },
+    {
+      "role": "Premise",
+      "claim": "One Monday per trial. A separate favorable report can be more common on Heads trials."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Monday occurs on every trial, while centered odds n·p:n·q become n·p:q."
+    }
+  ]
+}

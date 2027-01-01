@@ -1,0 +1,67 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df41-708e-89fe-0cba30eba7de",
+  "title": "Discard · Can Monday raise Heads exactly to chance?",
+  "sources": [
+    {
+      "source": "01a2cf51-e080-7463-9ded-9258309ce2ab",
+      "locator": "§§2–5, pp. 172–175, n. 1, E6, L1–L7",
+      "role": "Defends one half on waking and two thirds after learning Monday.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf51-e060-77b9-b524-580a8925a89c",
+      "locator": "§§1–3, especially manuscript pp. 3–5",
+      "role": "Deferring the toss supports one third on awakening and pressures Reflection.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d51a9a18a90",
+      "locator": "§§4.3–4.4, especially pp. 16–17",
+      "role": "Repeated bets and bets settled once per trial count different events.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c1e47e3a07",
+      "locator": "pp. 61–62 and 2006 manuscript p. 3",
+      "role": "Possible earlier memory loss complicates the admissibility of evidence.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f781ef87f28c",
+      "locator": "§§2, 5 and appendix A.1",
+      "role": "The lucid dream introduces a Tuesday perspective even on Heads.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "The surviving centers permit the archived comparisons."
+    },
+    {
+      "role": "Vocabulary · awake",
+      "claim": "HM as a share of the three"
+    },
+    {
+      "role": "Vocabulary · monday",
+      "claim": "HM as a share of HM and TM"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Restrict first to waking centers and then to Monday."
+    },
+    {
+      "role": "Premise",
+      "claim": "Use a positive fair independent dream prior with equal Tails weights, then weaken it."
+    },
+    {
+      "role": "Test",
+      "claim": "The original third follows by Reconstruction.elga."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both examples yield 3/7 on waking. Equal Tails weights alone give 3/5 here, independence alone gives 1/2."
+    }
+  ]
+}

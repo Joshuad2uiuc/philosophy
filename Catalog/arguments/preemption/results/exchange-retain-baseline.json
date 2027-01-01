@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-df32-7620-aa08-81e1c6145a06",
+  "title": "Fixing i=2 and r=3 should reproduce the old threshold.",
+  "reading": "01a2cf62-df32-7620-aa08-81db618407a2",
+  "declaration": "Philosophy.Arguments.Preemption.Exchange.baseline"
+}

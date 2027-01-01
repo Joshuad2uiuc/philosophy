@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedb-732c-9f4d-1f1f8fe0ecb0",
+  "title": "Different principal attributes",
+  "sources": [
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f797e8b591db",
+      "locator": "pp. 34–35, §3 pp. 46–49 and §7 pp. 61–62, steps 4–11",
+      "role": "Reconstructs the appeal to principal attributes and tests a shared underlying property.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Does the possibility of existing apart establish that mind and body are different substances, or does their difference explain that possibility?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "The world containing both subjects realizes both ideas. Keeping either subject requires keeping both. This rules out either subject existing alone even though the attributes distinguish them."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "Each clear idea can be realized. Thought is essential to mind and extension to body. Every world meets the requirements, and any set meeting them can be used to restrict an existing world. Mind and body are distinct, yet neither can exist without the other."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cf62-dee2-75f2-896f-eece94b866ae",
+  "title": "Can an honest halting tester miss two programs that disagree about halting on the same control input? · Realized",
+  "reading": "01a2cf62-dee2-75f2-896f-eec666709754",
+  "declaration": "Philosophy.Arguments.Halting.Boundary.realized"
+}

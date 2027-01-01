@@ -1,0 +1,89 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df63-7455-a33e-219e14fe431a",
+  "title": "Withdraw · Does removing endorsement detect every case in which the entered record survives?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "pp. 1 and 5",
+      "role": "A backup can mask the contribution of the route actually used.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1b22d7f5df",
+      "locator": "§3, pp. 8–12, Olivia and criterion 5, and §4.1, p. 13, Otto*",
+      "role": "Distinguishes preserving an endorsed entry from acquiring a belief through a directory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b626693122",
+      "locator": "closing discussion of Rupert’s electronic phone book",
+      "role": "Transparent access offers a rival ground for attribution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Counterfactual comparison of deterministic runs"
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "Nat, initially endorsed street"
+    },
+    {
+      "role": "Vocabulary · es",
+      "claim": "List Edit, ordered record operations"
+    },
+    {
+      "role": "Vocabulary · actual",
+      "claim": "List Edit → Nat → Option Record, result of starting with an entered address"
+    },
+    {
+      "role": "Vocabulary · result",
+      "claim": "List Edit → Nat → Option Nat, street at the end"
+    },
+    {
+      "role": "Vocabulary · Forced",
+      "claim": "For every attribution matching the internal anchors and respecting equal profiles, the indicated address is believed"
+    },
+    {
+      "role": "Vocabulary · guide",
+      "claim": "Case → Option Nat, address used when the question matters"
+    },
+    {
+      "role": "Vocabulary · withHistory",
+      "claim": "Case → Option Nat × Option Bool, guide and endorsed status"
+    },
+    {
+      "role": "Vocabulary · difference",
+      "claim": "Result equals n and the same run from an empty start does not yield n"
+    },
+    {
+      "role": "Vocabulary · traced",
+      "claim": "Actual result is the entered n with origin retained"
+    },
+    {
+      "role": "Meaning",
+      "claim": "An Inga storing p is credited with exactly p. Equal profiles require agreement on every candidate address."
+    },
+    {
+      "role": "Meaning",
+      "claim": "A pass preserves the record. A backup fills an empty slot, replacement writes a supplied value regardless of the old record and erasure empties the slot."
+    },
+    {
+      "role": "Premise",
+      "claim": "Let the notebook start with Otto’s endorsed n. There is no competing internal answer. Consultation, access and automatic acceptance are fixed."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "An entry remains active in front of a matching backup, but removing that entry would leave the same street. Independent replacement and erasure supply controls."
+    }
+  ]
+}

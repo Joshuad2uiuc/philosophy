@@ -1,0 +1,93 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df65-77e8-a2f4-39c01134d933",
+  "title": "Restored · Is the original belief compelled after recovery, or if only a remote backup survives?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41b630371c02",
+      "locator": "§§4–5, Twin Otto, fourth feature and footnote, social extension",
+      "role": "The mistaken address tests prior belief and whether earlier endorsement is necessary.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d50faff6c62",
+      "locator": "pp. 1 and 5",
+      "role": "A backup can mask the contribution of the route actually used.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d1b22d7f5df",
+      "locator": "§3, pp. 8–12, Olivia and criterion 5, and §4.1, p. 13, Otto*",
+      "role": "Distinguishes preserving an endorsed entry from acquiring a belief through a directory.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44b626693122",
+      "locator": "closing discussion of Rupert’s electronic phone book",
+      "role": "Transparent access offers a rival ground for attribution.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Universal quantification over attributions after a sequence of copies and losses"
+    },
+    {
+      "role": "Vocabulary · Bank",
+      "claim": "Nat → Option Record, records by device"
+    },
+    {
+      "role": "Vocabulary · tasks",
+      "claim": "List Transfer, copies, losses and independent directory writes"
+    },
+    {
+      "role": "Vocabulary · intact",
+      "claim": "List Transfer → Nat → Prop, some device retains the original entry"
+    },
+    {
+      "role": "Vocabulary · followsAt",
+      "claim": "List Transfer → Nat → Prop, final number at a device matches the initial number for every possible endorsement"
+    },
+    {
+      "role": "Vocabulary · delivered",
+      "claim": "List Transfer → Nat → Case, consult device zero after all transfers"
+    },
+    {
+      "role": "Vocabulary · Forced",
+      "claim": "For every attribution matching the internal anchors and respecting equal profiles, the indicated address is believed"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Start with the entered n at device zero and empty records elsewhere. Copies preserve origin and content. A loss clears a device. A directory writes a fixed supplied number."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Only the record on device zero is consulted. All other consultation conditions remain fixed."
+    },
+    {
+      "role": "Meaning",
+      "claim": "An Inga storing p is credited with exactly p. Equal profiles require agreement on every candidate address."
+    },
+    {
+      "role": "Premise",
+      "claim": "Allow any finite list of transfers independent of the endorsed number."
+    },
+    {
+      "role": "Test",
+      "claim": "The original profile forces n exactly when every possible input reaches device zero faithfully."
+    },
+    {
+      "role": "Test",
+      "claim": "Remote retention can leave no guidance. Restoration and import match on the visible address, but only restoration compels the prior judgment on the historical profile."
+    },
+    {
+      "role": "Test",
+      "claim": "After copying through two other devices, the twin with 51 is credited with 51 and denied 53 despite identical internal states."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "One admissible rule credits every matching import with exactly its street. Another credits none of these imports."
+    }
+  ]
+}

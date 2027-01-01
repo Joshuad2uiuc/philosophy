@@ -1,0 +1,49 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee7-7285-b74d-edcc8e88ea34",
+  "title": "Revision · Local fair search",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "Appendix, pp. 263–264",
+      "role": "Supplies the ordered search for convertible numerals.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41a4caa87871",
+      "locator": "Theorem 1, Corollary 2, p. 479",
+      "role": "Guarantees uniqueness of normal form up to renaming.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Shared premise",
+      "claim": "A trigger must actually be attainable in finite time. A witness for either numeral settles its digit under the stated soundness assumptions."
+    },
+    {
+      "role": "Retraction",
+      "claim": "Drop the assumption that the desired output is just one marker anywhere. Compare ranks of output with indices of certificate searches for one rank."
+    },
+    {
+      "role": "Change",
+      "claim": "Accept a trigger anywhere at the requested rank alone."
+    },
+    {
+      "role": "Test · inside",
+      "claim": "At rank zero the first search for a certificate never returns but a second produces a correct zero. At rank one the first search produces a one. All returns are sound and unambiguous. Permit a construction by fair search within each rank to print through the second digit in order."
+    },
+    {
+      "role": "Answer · inside",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · before",
+      "claim": "At rank zero no branch ever certifies any numeral. At rank one the same first search produces a one. No separate means of determining digits is supplied. Permit that construction to print through the second digit in order."
+    },
+    {
+      "role": "Answer · before",
+      "claim": "yes"
+    }
+  ]
+}

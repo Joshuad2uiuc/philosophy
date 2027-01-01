@@ -1,0 +1,90 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df09-72c9-aeec-e4d98e4fd5e7",
+  "title": "Bridge · Can agreement far out in three rows fix a single earlier sum?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Reprinted selection 37, p. 533, points (3)–(4)",
+      "role": "Questions whether dispositions justify answers.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f7c941c3d997",
+      "locator": "§§1 and 3, including the network example",
+      "role": "Distinguishes the extent of a disposition from its normative force.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "pp. 22–28, passages quoted by Shagrir",
+      "role": "Raises the finitude and error problems for hypothetical responses.",
+      "access": "indirect",
+      "via": "01a2cf62-dd60-7548-a92d-f7c941c3d997"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c767c3ba49",
+      "locator": "§§1–5 and 7",
+      "role": "Asks whether a continuation can fit prior practice before a complete rule is grasped.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Natural-number arithmetic with potentially different successor functions."
+    },
+    {
+      "role": "Vocabulary · a",
+      "claim": "first candidate"
+    },
+    {
+      "role": "Vocabulary · b",
+      "claim": "second candidate"
+    },
+    {
+      "role": "Vocabulary · x",
+      "claim": "row index"
+    },
+    {
+      "role": "Vocabulary · z",
+      "claim": "second input"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Nearness at x means a(x,z)=b(x,z) for every z beyond some threshold."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Lawful candidates use zero, an injective generating successor missing zero, recursion, associativity and commutativity."
+    },
+    {
+      "role": "Premise",
+      "claim": "The rows x, y and t are near."
+    },
+    {
+      "role": "Premise",
+      "claim": "a(x,y)=t."
+    },
+    {
+      "role": "Test",
+      "claim": "A large common continuation and cancellation force b(x,y)=t."
+    },
+    {
+      "role": "Test",
+      "claim": "Generating every input and injective succession suffice with recursion."
+    }
+  ]
+}

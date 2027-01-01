@@ -1,0 +1,75 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-def2-71ab-84ea-98cddbfee739",
+  "title": "Shared · When is the margin valid for every factive profile at a fixed pattern of reliance?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f1b58c9f58c",
+      "locator": "Ch. 4, §§4.2–4.4, pp. 95–102, especially pp. 97–98",
+      "role": "Argues for a margin for knowledge using adjacent moments and similar bases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ee02b9b0ce0",
+      "locator": "Manuscript p. 6, p. 10 n. 16 and §4, pp. 12–14, Fig. 1",
+      "role": "Distinguishes nearby falsity from false belief and tests aligned thresholds.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41ad55da31db",
+      "locator": "pp. 309–315, CONF and CONF*, especially p. 314 and n. 37",
+      "role": "Tests the practical use of residual confidence after belief ceases.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Test a condition for inferring the margin from the safety of practical reasoning."
+    },
+    {
+      "role": "Vocabulary · n",
+      "claim": "index of the last stage"
+    },
+    {
+      "role": "Vocabulary · C",
+      "claim": "predicate of times when one feels cold"
+    },
+    {
+      "role": "Vocabulary · P",
+      "claim": "being in a position to know C"
+    },
+    {
+      "role": "Vocabulary · K",
+      "claim": "knowing C"
+    },
+    {
+      "role": "Vocabulary · R",
+      "claim": "R(i,a) says that decision a can use the claim of cold as a premise at time i"
+    },
+    {
+      "role": "Meaning",
+      "claim": "A shared decision at i,j means ∃a, R(i,a) ∧ R(j,a)."
+    },
+    {
+      "role": "Meaning",
+      "claim": "If K(i) and there is a shared decision, then C(j) is required at any j within one step of i."
+    },
+    {
+      "role": "Premise",
+      "claim": "Keep R fixed."
+    },
+    {
+      "role": "Premise",
+      "claim": "Knowledge is factive."
+    },
+    {
+      "role": "Premise",
+      "claim": "Require shared-decision safety."
+    },
+    {
+      "role": "Test",
+      "claim": "Across all factive profiles the margin follows from safety exactly when each consecutive pair shares a decision."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df28-7262-b534-798206b1e94e",
+  "title": "Does perpetual repeatability of failures allow a finite decision?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d637af3f98e",
+      "locator": "§§21–22, pp. 65–67 and notes, §§29–30, pp. 85, 91, §39, pp. 114–115",
+      "role": "Combined observations may contradict a law before a reproducible effect is corroborated.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed484bbc5a3f",
+      "locator": "§3.2, straight rule",
+      "role": "Convergence offers a different standard from a guaranteed finite decision.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "An always-passing history plus single switches to permanent failure. Exact binary observations."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "A guaranteed finite decision exists exactly when possible failure onsets share an upper bound. Without it the latest observation still eventually gives the right answer for each history."
+    },
+    {
+      "role": "Limitation",
+      "claim": "Permanent failure models a special kind of repetition. Its onset bound must be independently warranted."
+    }
+  ]
+}

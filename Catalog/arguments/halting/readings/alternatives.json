@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee2-75f2-896f-eec1e0cf8284",
+  "title": "Can an honest partial halting tester confine its abstentions to finitely many self-queries?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-419a838b425a",
+      "locator": "§8, pp. 246–248",
+      "role": "Distinguishes the diagonal construction for circle-freedom from deciding whether a symbol ever appears.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41be66aaa90e",
+      "locator": "§2.1, p. 309, variant G and Proposition 1",
+      "role": "Separates arbitrary inputs from self-input and explicit abstention from nontermination.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The pinned register language, program numbering and honest testers in that language."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. For every code bound a larger valid program, run on its own code, forces silence. All these programs can have exactly the same execution relation."
+    },
+    {
+      "role": "Limitation",
+      "claim": "The witnesses vary syntax and self-input together. No density estimate or fixed-input result follows."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df5c-75d2-a11f-87a66957a159",
+  "title": "Labels · When does the physical language name a particular action?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d54994daac",
+      "locator": "parts I and III, reprint pp. 137–140, 146–147",
+      "role": "The identity inference needs a physical description of the particular interacting event.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2ef43378a48a",
+      "locator": "§5.1, Token Identity",
+      "role": "Yalowitz reads Davidson’s later replies as relaxing the requirement of unique description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d9fc79a1c2",
+      "locator": "§5",
+      "role": "Causal positions offer an early test of event identity.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f2aeb16ff34",
+      "locator": "pp. 166–167, Sebastian and the ball",
+      "role": "Questions causal individuation and tests coincident rotation and heating.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-245378eea6c1",
+      "locator": "§3",
+      "role": "Traces Davidson’s change of position on the causal criterion.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93d857b2a300",
+      "locator": "reprint pp. 309–311",
+      "role": "Withdraws the causal criterion and distinguishes the persisting cloud from its changes.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Induction over generated predicates in a directed graph"
+    },
+    {
+      "role": "Vocabulary · Node",
+      "claim": "Branch endpoint, action on a branch, or common node"
+    },
+    {
+      "role": "Vocabulary · tag",
+      "claim": "I → K, public endpoint label"
+    },
+    {
+      "role": "Vocabulary · rev",
+      "claim": "Bool, whether to reverse all arrows"
+    },
+    {
+      "role": "Vocabulary · Public",
+      "claim": "Predicate generation from endpoint tags, action kind, common node, negation, conjunction and existential tests of incoming and outgoing links"
+    },
+    {
+      "role": "Vocabulary · named",
+      "claim": "Unique applicability of some public predicate to the specified action"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Each tag identifies its full class of endpoints. Incoming and outgoing exchange when all arrows reverse."
+    },
+    {
+      "role": "Premise",
+      "claim": "Each endpoint leads to its own action and each action to the common node, or all arrows are reversed."
+    },
+    {
+      "role": "Test",
+      "claim": "Tags identify an action via the adjacent endpoint exactly when they occur only once."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Exactly one action is identified with this mark. Separate labels for all three recover them in both directions."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dedf-76a4-839e-e4237d805d81",
+  "title": "Comparison · Unique by meaning",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24368db90745",
+      "locator": "Meditation VI, AT VII 78–79",
+      "role": "Links clear conceptions of mind and body with divine power to separate.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f797e8b591db",
+      "locator": "pp. 34–35, §3 pp. 46–49 and §7 pp. 61–62, steps 4–11",
+      "role": "Reconstructs the appeal to principal attributes and tests a shared underlying property.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243599ba5301",
+      "locator": "AT VII 221–225",
+      "role": "Distinguishes conceiving a complete thing from exhaustive knowledge.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5b-702b-aef4-41bdf6f3489e",
+      "locator": "AT VII 200–203",
+      "role": "Tests abstraction against the omission of a necessary property.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "When does a conception warrant excluding the other defining attribute and so support a distinction?"
+    },
+    {
+      "role": "Standard",
+      "claim": "Treat the alleged idea as clear only where specified. To infer nonidentity via exclusion require a complete conception of a substance, warranted exclusion of the rival essential property, and the granted possibility of realizing such content. No exhaustive inventory of properties is required. Count an independently supplied uniqueness principle, but do not silently build it into the label principal. Distinguish failure to exclude from discovery that a property must be present."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Build uniqueness into principal and require independent subsistence without exhaustive knowledge."
+    },
+    {
+      "role": "Test · sixth",
+      "claim": "Mind and body are clearly grasped as substances. Each conception excludes the other's essential feature. Realization is granted, with no explicit uniqueness premise. The subjects must be distinct."
+    },
+    {
+      "role": "Answer · sixth",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · partial",
+      "claim": "A clear thought of mind as a substance positively excludes extension, essential to body. Realization is granted. Other properties remain unknown and no reverse conception is given. The subjects must be distinct."
+    },
+    {
+      "role": "Answer · partial",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · silence",
+      "claim": "One grasps a thinking thing as a substance. Extension goes unmentioned. Only thought has been established as principal. The conception warrants excluding extension."
+    },
+    {
+      "role": "Answer · silence",
+      "claim": "no"
+    },
+    {
+      "role": "Test · names",
+      "claim": "Thought and extension are different and each is called principal for its substance. Neither a rule limiting their number nor a negative judgment is supplied. The subjects must be distinct on those grounds."
+    },
+    {
+      "role": "Answer · names",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · unique",
+      "claim": "As in names, but each substance is independently known to admit only one principal attribute. The subjects must be distinct."
+    },
+    {
+      "role": "Answer · unique",
+      "claim": "yes"
+    },
+    {
+      "role": "Test · modes",
+      "claim": "Thinking and extension are recognized as different properties. Each is considered in abstraction from the other. Neither subject is grasped as a complete thing. The subjects must be distinct."
+    },
+    {
+      "role": "Answer · modes",
+      "claim": "no"
+    },
+    {
+      "role": "Test · geometry",
+      "claim": "A student clearly sees the triangle's right angle without noticing the relation of the three squares. The student's omission warrants excluding equality of the square on the hypotenuse with the sum on the other sides."
+    },
+    {
+      "role": "Answer · geometry",
+      "claim": "no"
+    },
+    {
+      "role": "Test · denial",
+      "claim": "The same student now denies the equality outright, with no further clear grasp of the relation. The student has acquired a clear exclusion that warrants a possible counterexample."
+    },
+    {
+      "role": "Answer · denial",
+      "claim": "no"
+    },
+    {
+      "role": "Test · limited",
+      "claim": "A thinker understands a complete substance and clearly excludes the rival essential property. Further attributes remain to be discovered. This incompleteness of the inventory is compatible with the required grasp of a complete thing."
+    },
+    {
+      "role": "Answer · limited",
+      "claim": "yes"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df31-702d-a682-4414cc9735f3",
+  "title": "Can changing both stones’ timing distinguish the actual winner from its backup?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b5bb7cef1f",
+      "locator": "pp. 560–563, 566–567",
+      "role": "An intermediate dependence chain may survive backup causes.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93b63ca79082",
+      "locator": "pp. 82, 86–87, 89–92, and §2.2, pp. 93–99",
+      "role": "Varies the timing of rival throws and defends causal ancestry in countermove cases.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-24133f2a22c7",
+      "locator": "§3, discussion following the influence analysis",
+      "role": "Moving Billy’s throw far enough forward challenges the range of nearby alterations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Two sufficient stones, integer times, first arrival breaks the bottle. Both throws still occur. The stronger tracking test assumes a nontrivial range."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Vary one arrival while holding the other fixed. Breaking time varies somewhere exactly if a nontrivial range starts before the rival. It tracks the varied arrival throughout exactly if the range ends no later than the rival."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A wide range can make either throw influential. The model supplies no independent standard of closeness, significant variation or causal credit at a tie."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-decc-7754-a7ea-1db8e490d6cb",
+  "title": "Separating the thought from the tree",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed1e306b8151",
+      "locator": "Ch. IV, Idealism, the tree and the table’s color",
+      "role": "Distinguishes apprehension from the object apprehended.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "If you must think of a tree to imagine it, must someone also think of it inside the scene you imagine?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Any sensory description that fits the unattended scene also fits its attended copy. The extra test rules out just that copy."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No satisfiable sensory description guarantees the tree is unattended. Yet the tree can be present unattended. Sensory descriptions cannot single out each scene, and adding a test for nobody attending lets a description guarantee absence of attention."
+    }
+  ]
+}

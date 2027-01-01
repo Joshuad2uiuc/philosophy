@@ -1,0 +1,27 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dee8-7687-a9c3-95b2bd427819",
+  "title": "Identity despite forgetting",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f12fb8eac31",
+      "locator": "III.6, pp. 147–149, officer and observations 1–2",
+      "role": "Uses forgetting to challenge direct recall as an identity test.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Question",
+      "claim": "Must the general remember his childhood punishment to be the same person as the boy who suffered it?"
+    },
+    {
+      "role": "Alternative",
+      "claim": "Transitivity joins the two recall links. The identity of the endpoints survives even though the general has no direct memory of the boyhood episode."
+    },
+    {
+      "role": "Proposed conclusion",
+      "claim": "No admissible rule also requires direct recall for identity across times. Joining stages by chains of recall in either direction is admissible. Every admissible rule identifies the general with the boy despite the missing recall."
+    }
+  ]
+}

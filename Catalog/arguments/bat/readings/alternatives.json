@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df4b-7681-8cd3-385a3a7633f2",
+  "title": "Does decoding separately for each ability supply one representation supporting all three?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f10804bb6cb",
+      "locator": "pp. 438–439, 441–442 n. 8, 446 and 449",
+      "role": "Understanding a qualitative ascription may require access to a shareable type of standpoint.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93c137ceadfc",
+      "locator": "ch. 5, pp. 78, 98–102 and manuscript pp. 17–18",
+      "role": "Tests the roles of recognition, memory, imagination and traces of experience.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "The frozen echo reports and a proposed relation between skills and individual labels."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Separate decoders can succeed while no label supports all the skills. If co-denoting labels can be combined without losing any enabled skills, a joint decoder follows."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An agent might coordinate representations without ever possessing one that supports every skill."
+    }
+  ]
+}

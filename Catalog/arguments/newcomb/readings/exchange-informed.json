@@ -1,0 +1,81 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df39-74c1-b541-8f70892b4cda",
+  "title": "Informed · Does a signal that screens off further evidence reconcile the rankings?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 134–135",
+      "role": "An earlier examination explains both choice and deposit while the final move leaves the deposit fixed.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 115–116",
+      "role": "The record of similar players supports a competing prediction about earnings.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-244ff81157c3",
+      "locator": "pp. 125–126, 130, 133 and 144–145 n. 11",
+      "role": "The career example questions whether choice remains evidence once preferences are known.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed40d6809fa5",
+      "locator": "§5, pp. 10–12",
+      "role": "Tests whether access to motives screens off predictive evidence.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Cross-products avoid division and handle the distinction between a missing comparison and a tie."
+    },
+    {
+      "role": "Vocabulary · group",
+      "claim": "A conditional table"
+    },
+    {
+      "role": "Vocabulary · screen",
+      "claim": "a·d=b·c"
+    },
+    {
+      "role": "Vocabulary · overlap",
+      "claim": "Both rows have positive weight"
+    },
+    {
+      "role": "Meaning",
+      "claim": "Use the conditional rankings in each observed table. Under overlap, screening means equal probabilities of a full box across acts."
+    },
+    {
+      "role": "Premise",
+      "claim": "Test both positive rows and an unsupported alternative. Hold the bonus strictly positive for the general comparison."
+    },
+    {
+      "role": "Test",
+      "claim": "Both supported groups favor the dominant act."
+    },
+    {
+      "role": "Test",
+      "claim": "Two-boxing wins iff m·a·d is below m·b·c plus k times the product of row totals."
+    },
+    {
+      "role": "Test",
+      "claim": "With overlap and a positive bonus, both wins at every prize iff a·d ≤ b·c."
+    },
+    {
+      "role": "Test",
+      "claim": "Supported screened rows award the bonus at any prize."
+    },
+    {
+      "role": "Test",
+      "claim": "Both 95% groups in the first population give the dominant recommendation at both stake ratios."
+    },
+    {
+      "role": "Countermodel",
+      "claim": "Both 95% groups in the second population favor the other act at both ratios."
+    }
+  ]
+}

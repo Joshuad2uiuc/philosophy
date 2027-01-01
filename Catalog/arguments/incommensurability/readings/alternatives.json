@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-dec3-71a0-a494-a64374ffc162",
+  "title": "Do paraphrases for separate applications guarantee a single reusable manual?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5f-76b6-8023-4d14a0bffc8a",
+      "locator": "pp. 350–351, Systems 1 and 2",
+      "role": "Tests importing kinds across competing classifications of planets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2f14f0a6a542",
+      "locator": "§§5–6, pp. 679–683, especially p. 683",
+      "role": "Allows varying criteria while preserving categories and relations.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "Boolean phrases with one compositional manual over fixed object and predicate types."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "No. Uniform translation is equivalent to finite modern support per old term across all application–object pairs. A context flag restores it in the example."
+    },
+    {
+      "role": "Limitation",
+      "claim": "A flag reporting which application holds may be unavailable. Similarity and joint taxonomic admission are separate tests."
+    }
+  ]
+}

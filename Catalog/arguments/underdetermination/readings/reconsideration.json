@@ -1,0 +1,35 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df28-7262-b534-797bff50208c",
+  "title": "Reconsidering the comparison",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5d-75be-99d0-93f5221bef13",
+      "locator": "§23, p. 309 and note",
+      "role": "Recovery of focus at Sobral challenges a fixed calibration assumption.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Common ground",
+      "claim": "A test bears on the conjunction. Distinguish a signal's loss of support under conditioning from elimination."
+    },
+    {
+      "role": "Reconsidered commitment",
+      "claim": "The calibration has the very same error state as the live exposure."
+    },
+    {
+      "role": "Proposed rule",
+      "claim": "State how the controls constrain the live exposure before diagnosing a change in support."
+    },
+    {
+      "role": "Effect",
+      "claim": "The same controls eliminate the signal on fixed wiring yet need not even lower its probability if a temporary fault could leave both controls untouched."
+    },
+    {
+      "role": "Limitation",
+      "claim": "These binary readings and masses illustrate a problem with temporary failures. They give no numerical conclusion about Sobral."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0a-7170-95ad-12c24756dbc9",
+  "title": "Comparison · Separate tables",
+  "sources": [
+    {
+      "source": "01a2cf62-dd62-706f-b4ac-2edb76fb5ee9",
+      "locator": "Ch. 2, reprinted selection 37, pp. 526–528",
+      "role": "Distinguishes the present sum of 68 and 57 from the operation intended in the past.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-243acc9b1399",
+      "locator": "The Nature and Meaning of Numbers, Theorem 126 and ch. XI, nos. 135–136, especially conditions II–III",
+      "role": "Defines addition recursively from a given successor, starting at one.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c767c3ba49",
+      "locator": "§§1–5 and 7",
+      "role": "Asks whether a continuation can fit prior practice before a complete rule is grasped.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd60-7548-a92d-f78b19ddc1d1",
+      "locator": "§185",
+      "role": "Introduces the pupil continuing a series beyond 1000.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Claim under test",
+      "claim": "How far do the stated constraints fix the numerical continuation?"
+    },
+    {
+      "role": "Standard",
+      "claim": "A yes means that all candidate operations satisfying the given constraints return the stated numeral or agree everywhere if specified. A given +2 step advances by two applications of the candidate counting step. Reading that as an addition instruction requires the connection between counting and addition. Whether the facts explain the speaker’s past intentions is a further question."
+    },
+    {
+      "role": "Assumption",
+      "claim": "Accept explicit equations on the operation. Mere counting instructions constrain only the step."
+    },
+    {
+      "role": "Test · low",
+      "claim": "Both inputs were below 57 in every old example. All those sums are ordinary. 68 + 57 must give 125."
+    },
+    {
+      "role": "Answer · low",
+      "claim": "no"
+    },
+    {
+      "role": "Test · count",
+      "claim": "Add the recursive equations, generation and ordinary structural laws, allowing different counting orders that agree on the old examples. 68 + 57 must give 125."
+    },
+    {
+      "role": "Answer · count",
+      "claim": "no"
+    },
+    {
+      "role": "Test · whole",
+      "claim": "Take 1 as the first step after zero. Globally two counting steps advance each numeral by two. Apply this as the counting instruction for addition. All sums are ordinary."
+    },
+    {
+      "role": "Answer · whole",
+      "claim": "no"
+    },
+    {
+      "role": "Test · enough",
+      "claim": "Apply the same counting instruction for addition. The first step is 1. Two steps advance by two only as far as certified for starting numerals below 124. 68 + 57 must give 125."
+    },
+    {
+      "role": "Answer · enough",
+      "claim": "no"
+    },
+    {
+      "role": "Test · beyond",
+      "claim": "Use the same information as enough. Every sum is ordinary."
+    },
+    {
+      "role": "Answer · beyond",
+      "claim": "no"
+    },
+    {
+      "role": "Test · private",
+      "claim": "Counting steps are standard everywhere. The addition table agrees on the low examples and has no stated connection with counting. The sum of 68 and 57 must be 125."
+    },
+    {
+      "role": "Answer · private",
+      "claim": "no"
+    },
+    {
+      "role": "Test · pupil",
+      "claim": "Start with 1 after zero. Two counting steps advance by two for every start below 1000. The next term is obtained by counting twice from 1000. The pupil must write 1002."
+    },
+    {
+      "role": "Answer · pupil",
+      "claim": "no"
+    },
+    {
+      "role": "Test · lesson",
+      "claim": "Include the two-step constraint for start 1000 as well. The pupil must write 1002 next."
+    },
+    {
+      "role": "Answer · lesson",
+      "claim": "yes"
+    }
+  ]
+}

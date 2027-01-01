@@ -1,0 +1,61 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df1e-7354-bc6e-fca86f6729f7",
+  "title": "Relabel · Does treating all four complete descriptions interchangeably force every conformer to raise the law?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed2e4d644c09",
+      "locator": "pp. 11–15, especially S1–S3, and §5.2(b), pp. 19–20",
+      "role": "Equivalent formulations admit a green leaf and invite a test of blackness alone.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5c-75e4-940d-ed22c18f978c",
+      "locator": "pp. 248–256, 259–260, corollary 1 and n. 12",
+      "role": "Distinguishes probability increase from conformity and reconstructs Good’s challenge using background assumptions.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Logic",
+      "claim": "Exact arithmetic on finite weights. Cross multiplication compares conditional probabilities on positive events."
+    },
+    {
+      "role": "Vocabulary · w : Item → Item → Nat",
+      "claim": "Weight of each ordered pair of complete descriptions."
+    },
+    {
+      "role": "Vocabulary · law x y : Prop",
+      "claim": "Neither position contains a pale raven."
+    },
+    {
+      "role": "Vocabulary · good w x, bad w x : Nat",
+      "claim": "Weights of pairs beginning with x where the law holds or fails."
+    },
+    {
+      "role": "Vocabulary · Indifferent w : Prop",
+      "claim": "Any two ordered pairs with the same equality pattern receive equal weight."
+    },
+    {
+      "role": "Meaning",
+      "claim": "Distinguish only identical pairs and pairs of different types."
+    },
+    {
+      "role": "Premise",
+      "claim": "Every ordered pair has positive weight."
+    },
+    {
+      "role": "Test",
+      "claim": "Diagonal and off-diagonal weights characterize this condition."
+    },
+    {
+      "role": "Test",
+      "claim": "Each conformer has one third of the law's mass and a quarter of the whole table."
+    },
+    {
+      "role": "Test",
+      "claim": "Strict gain follows from full support and the two proportions."
+    }
+  ]
+}

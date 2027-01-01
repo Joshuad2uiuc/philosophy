@@ -1,0 +1,33 @@
+{
+  "kind": "reading",
+  "id": "01a2cf62-df0e-71fc-9a40-24fde497aa84",
+  "title": "Can every ticket’s loss be accepted somewhere without breaking conjunction within any one context?",
+  "sources": [
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44d453a04e96",
+      "locator": "pp. 55–56 and 59, theorem 1",
+      "role": "Joining individual loss forecasts conflicts with the accepted lottery description.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd5e-773c-a451-44c9ff9589bb",
+      "locator": "§2, definition 1 and theorem 1, pp. 139–141, 147, 157, and §4, pp. 161–163",
+      "role": "Changing which winners are distinguished can change stable beliefs.",
+      "access": "direct"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Scope",
+      "claim": "One possible winner per ticket, at least two tickets, and policies defined on every event."
+    },
+    {
+      "role": "Interpretation of the tests",
+      "claim": "Yes. Moving the question with the ticket preserves symmetry. Pooling any context’s answers loses conjunction. Keeping only unanimous answers leaves events true for every possible winner."
+    },
+    {
+      "role": "Limitation",
+      "claim": "An equal-weight advantage for losing requires at least three tickets. The focal policy is stipulated."
+    }
+  ]
+}
