@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf54-e513-72f2-809a-cde57d69d191",
+  "kind": "result",
+  "title": "A conjunction on the right requires and suffices for its conjuncts tested separately and together on the right",
+  "reading": "01a2cf53-4b71-72ca-bed0-a2595e41f571",
+  "declaration": "Philosophy.Logic.Reasons.conj_right_iff"
+}

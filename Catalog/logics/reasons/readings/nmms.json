@@ -1,0 +1,53 @@
+{
+  "id": "01a2cf53-4b71-72ca-bed0-a2595e41f571",
+  "kind": "reading",
+  "title": "What logical vocabulary adds to a material base",
+  "sources": [
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Robert B. Brandom, ch. 2, pp. 55–56, 66–67",
+      "role": "Expressing implication by a conditional and incompatibility by negation"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 103–104 and 108–115, Definition 1, the proof tree on p. 110 and Fact 3. See also pp. 155–156, notes 8–9.",
+      "role": "NMMS, finite sets, the eight rules, conservativity and inversion"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-00241ebf6b8a",
+      "access": "direct",
+      "locator": "Axioms of NMM and the rule presentation immediately following them",
+      "role": "Earlier use of material implications as axioms in a single-conclusion system"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-002598089bf1",
+      "access": "direct",
+      "locator": "NM-MS rule display and note 3, Theorem 4 and Corollary 1",
+      "role": "Multiple conclusions, reversibility and conservativity. Kaplan uses multisets and two premises in branching rules."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Domain",
+      "claim": "Begin with an arbitrary relation on pairs of finite sets of atoms. Each pair it licenses is an axiom. The representation tags a formula with its side and ignores repeated occurrences on that side."
+    },
+    {
+      "role": "Interpretation",
+      "claim": "A set of claims gives a reason for A exactly when it licenses the sequent with A alone on the right. It gives a reason against A exactly when adding A on the left licenses an empty right side. Failure to support A alone leaves opposition to A open."
+    },
+    {
+      "role": "Proof rules",
+      "claim": "Close under the left and right rules for negation, conjunction, disjunction and the conditional. Left disjunction, right conjunction and left conditional each require a third premise combining the two active contributions."
+    },
+    {
+      "role": "Scope",
+      "claim": "The relation records which claims count as reasons in the given vocabulary. A verdict on what an agent should accept would require further commitments."
+    },
+    {
+      "role": "Test case",
+      "claim": "Use the three atomic leaves of the proof tree on p. 110 to test the right conditional, left disjunction and left conjunction. Test the need for a joint premise separately in the left conditional rule on a two-atom base satisfying Containment."
+    }
+  ]
+}

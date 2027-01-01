@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf57-faa5-75dd-83f4-f340bbb3c1b2",
+  "kind": "result",
+  "title": "Containment and Mixed-Cut imply Weakening when the completely empty sequent is excluded",
+  "reading": "01a2cf53-4b71-72ca-bed0-a25a24a92503",
+  "declaration": "Philosophy.Logic.Reasons.weakening_of_mixed_cut"
+}

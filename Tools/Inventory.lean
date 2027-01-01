@@ -11,7 +11,10 @@ import Tests.LiarBridge
 import Tests.Ontological
 import Tests.Persistence.All
 import Tests.ReadingExamples
+import Tests.Reasons
+import Tests.ReasonsBridge
 import Tests.SleepingBeauty
+import Tests.Translations
 
 /- Collect declarations by defining module, including those outside the root namespace.
    Reference lists are for navigation. They do not establish premise independence. -/

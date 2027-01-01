@@ -1,0 +1,63 @@
+{
+  "id": "01a2cf53-4b71-72ca-bed0-a25b56d3831a",
+  "kind": "reading",
+  "title": "Interpreting finite sequents by families of candidate implications",
+  "sources": [
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 5, pp. 211–220, Definitions 61–72, especially 63–70. See the preface, pp. xi–xii, and p. 278, note 14.",
+      "role": "Roles, content, the two operations and the interpretation of the connectives. The preface and note credit Daniel Kaplan."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 5, pp. 221–223, Definition 75 and Theorem 76, and pp. 256–259, Propositions 105, 106 and 108, Lemma 107 and Theorem 109",
+      "role": "Fitness, the semantic interpretation of sequent rules and the canonical argument for completeness"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0026bb5974e6",
+      "access": "direct",
+      "locator": "Appendix A.2, pp. 225–229, especially Definitions A.2.9–11",
+      "role": "Earlier semantics using paired inferential roles. The closure in the dissertation differs from binary union closure here."
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 152–153, Proposition 29",
+      "role": "Reducing a sequent uniformly to atomic requirements"
+    },
+    {
+      "source": "01a2cf55-bb85-7727-9b9b-c7285f92cb9f",
+      "access": "direct",
+      "locator": "Definition 1.9, p. 3, and §4, pp. 8–9, especially Definition 4.1 and Lemma 4.2",
+      "role": "Independent algebraic precedent found during review. Brown restricts to idempotents and adds the product term to a binary join. This development tests closure on representatives."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Each candidate has a finite premise side and a finite conclusion side. A frame specifies which candidates are good. The range of a family consists of those additions that make every candidate in the family good. Equal ranges represent one role."
+    },
+    {
+      "role": "Meaning postulate",
+      "claim": "Adjunction takes unions of all pairs of candidates, one from each family. Symjunction takes the union of the families. A formula contributes a potentially different role on each side."
+    },
+    {
+      "role": "Reconstruction",
+      "claim": "Require a representative closed under binary union for each role assigned to an atom. This selects exactly the roles unchanged by adjunction with themselves. It restricts the assignments allowed by a reading of Definition 66 that permits arbitrary pairs of roles."
+    },
+    {
+      "role": "Scope",
+      "claim": "The formalization allows arbitrary predicates on finite candidates. It omits the assumptions of a nonempty bearer domain, a bad empty candidate and a good greatest candidate on p. 212."
+    },
+    {
+      "role": "Fitness",
+      "claim": "A fit interpretation validates every atomic sequent of the supplied base. A sequent holds under that interpretation when every candidate obtained by adjoining the roles on its two sides is good."
+    },
+    {
+      "role": "Counterexample test",
+      "claim": "Allow arbitrary representatives for comparison. If each of two candidates is good but their union fails, a single use of the family and its adjunction with itself can disagree. Test this against the left rule for conjunction."
+    }
+  ]
+}

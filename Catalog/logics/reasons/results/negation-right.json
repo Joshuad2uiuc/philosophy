@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf54-e512-740a-a191-518a45bc77c9",
+  "kind": "result",
+  "title": "A negated conclusion can be exchanged for its unnegated formula on the left",
+  "reading": "01a2cf53-4b71-72ca-bed0-a2595e41f571",
+  "declaration": "Philosophy.Logic.Reasons.neg_right_iff"
+}

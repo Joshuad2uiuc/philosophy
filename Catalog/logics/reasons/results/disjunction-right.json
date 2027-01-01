@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf54-e513-72f2-809a-cde7740d10e8",
+  "kind": "result",
+  "title": "A disjunction on the right is equivalent to listing its disjuncts together on the right",
+  "reading": "01a2cf53-4b71-72ca-bed0-a2595e41f571",
+  "declaration": "Philosophy.Logic.Reasons.disj_right_iff"
+}

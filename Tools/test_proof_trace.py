@@ -1,0 +1,73 @@
+"""Navigation tests and end-to-end proof reuse checks on the Lean inventory."""
+import json
+import unittest
+
+from proof_trace import INVENTORY, declarations, resolve, route
+
+
+class TraceTests(unittest.TestCase):
+    rows = {
+        "A.q": {"bodyUses": ["A.p", "B.p"], "typeUses": ["A.r"]},
+        "A.p": {"bodyUses": ["A.q", "B.p"]},
+        "B.p": {"bodyUses": ["B.end", "Other"]},
+        "B.end": {"bodyUses": []},
+        "A.r": {"bodyUses": []},
+    }
+
+    def test_exact_or_unique_suffix(self):
+        self.assertEqual(resolve(self.rows, "q"), "A.q")
+        self.assertEqual(resolve(self.rows, "A.p"), "A.p")
+        with self.assertRaisesRegex(ValueError, "matches"):
+            resolve(self.rows, "p")
+        with self.assertRaisesRegex(ValueError, "Unknown"):
+            resolve(self.rows, "missing")
+
+    def test_shortest_path_ignores_types_and_handles_cycles(self):
+        self.assertEqual(route(self.rows, "A.q", "B.end"), ["A.q", "B.p", "B.end"])
+        self.assertEqual(route(self.rows, "A.q", "A.r"), [])
+        self.assertEqual(route(self.rows, "A.q", "A.q"), ["A.q"])
+
+
+@unittest.skipUnless(INVENTORY.is_file(), "Run Tools/Inventory.lean first")
+class CompositionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = declarations()
+
+    def assert_reuse(self, start, *targets):
+        start = resolve(self.rows, start)
+        for target in targets:
+            with self.subTest(start=start, target=target):
+                self.assertTrue(route(self.rows, start, resolve(self.rows, target)))
+
+    def test_later_papers_consume_the_earlier_derivations(self):
+        self.assert_reuse("Lewis.half_then_two_thirds", "Elga.restriction")
+        self.assert_reuse("Pust.three_policies", "Elga.one_third", "Lewis.half_then_two_thirds",
+                          "Pust.two_halves_require_revision")
+        self.assert_reuse("SleepingBeauty.live_divergence", "Pust.three_policies",
+                          "SleepingBeauty.Reconstruction.lewis")
+
+    def test_the_comparisons_use_both_sides(self):
+        self.assert_reuse("Liar.derivation_sound", "Liar.Reconstruction.sound_without_detach",
+                          "Liar.lp_table_iff")
+        self.assert_reuse("FixedModels.persistent_representation", "Incompatibility.Reconstruction.cut",
+                          "Reasons.conservative")
+        self.assert_reuse("FixedModels.no_fixed_support", "Context.support_of_discharge",
+                          "Reasons.Toy.contrasts")
+
+    def test_dependency_inside_a_simp_lemma(self):
+        self.assert_reuse("SleepingBeauty.Revision.actual_only",
+                          "SleepingBeauty.Comparison.single_answer")
+
+    def test_one_export_per_resolved_name(self):
+        entries = json.loads(INVENTORY.read_text())["declarations"]
+        self.assertEqual(len(entries), len(self.rows))
+
+    def test_generated_enum_lemma_stays_in_replay_only(self):
+        name = resolve(self.rows, "Reasons.Toy.Atom.ofNat_ctorIdx")
+        self.assertEqual(self.rows[name]["kind"], "theorem")
+        self.assertTrue(self.rows[name]["generated"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf57-fa65-7685-8457-84c900f741b1",
+  "kind": "result",
+  "title": "A role has a representative closed under binary union exactly when adjoining it to itself preserves its range",
+  "reading": "01a2cf53-4b71-72ca-bed0-a25b56d3831a",
+  "declaration": "Philosophy.Logic.Reasons.closed_representative_iff"
+}

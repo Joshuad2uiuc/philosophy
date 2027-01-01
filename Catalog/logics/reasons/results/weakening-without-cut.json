@@ -1,0 +1,7 @@
+{
+  "id": "01a2cf57-faa5-75dd-83f4-f341c01e61f1",
+  "kind": "result",
+  "title": "Weakening can hold without Mixed-Cut even with Containment and the completely empty sequent excluded",
+  "reading": "01a2cf53-4b71-72ca-bed0-a25a24a92503",
+  "declaration": "Philosophy.Logic.Reasons.weakening_without_cut"
+}
