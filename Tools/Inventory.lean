@@ -10,6 +10,7 @@ import Tests.Bulgakov
 import Tests.Cogito
 import Tests.Context
 import Tests.DivineExistence
+import Tests.FirstSteps
 import Tests.GauniloCritique
 import Tests.HumeCritique
 import Tests.Independent

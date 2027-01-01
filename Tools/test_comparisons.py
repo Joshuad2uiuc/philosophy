@@ -1,11 +1,11 @@
 """Cross-check the three tables, their source records and actual reuse of proofs."""
-from functools import lru_cache
 from itertools import product
 import json
 import re
 import subprocess
 import unittest
 
+from lean_index import locations
 from proof_trace import INVENTORY, ROOT, declarations, resolve, route
 
 GUIDE = ROOT / "Docs" / "Comparisons.md"
@@ -18,12 +18,6 @@ STAGES = ("bulgakov-bare-start", "bulgakov-add-relation", "bulgakov-limit")
 TARGETS = ("anselm", "descartes", "leibniz", "scott", "restricted")
 SYSTEMS = ("fichte", "hegel", "spinoza")
 MONDAY = ("beauty-identity", "beauty-proxy", "beauty-fair")
-
-
-@lru_cache(None)
-def locations(module):
-    index = ROOT / ".lake" / "build" / "lib" / "lean" / module.replace(".", "/")
-    return json.loads(index.with_suffix(".ilean").read_text())["decls"]
 
 
 @unittest.skipUnless(INVENTORY.exists(), "run Tools/check.sh for the compiled proofs")

@@ -1,10 +1,10 @@
 """Find possible reuse across numbered families and follow checked examples."""
 import argparse
 from collections import Counter, defaultdict
-from functools import lru_cache
 import json
 import re
 
+from lean_index import references
 from proof_trace import ROOT, declarations
 
 MATCHES = ROOT / ".lake/reuse.json"
@@ -66,14 +66,6 @@ def external_uses(rows, register):
             if target:
                 users[target].add(row["module"])
     return uses, users
-
-
-@lru_cache(None)
-def references(module):
-    """Lean 4.37 indexes both defining spans and uses as alternating keys and values."""
-    path = ROOT / ".lake/build/lib/lean" / (module.replace(".", "/") + ".ilean")
-    items = json.loads(path.read_text(encoding="utf-8"))["references"]
-    return {key[2]: info for key, info in zip(items[::2], items[1::2]) if len(key) == 3 and key[0] == 0}
 
 
 def evidence_links(rows, family, short, client):

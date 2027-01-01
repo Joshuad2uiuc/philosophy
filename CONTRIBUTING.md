@@ -4,7 +4,7 @@ Small, independently reviewable changes are welcome. A source correction, counte
 
 ## Choose a starting point
 
-* A focused correction, counterexample or test can go straight to a PR.
+* [Report a correction](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=correction.yml) or send a focused PR. A source locator, a counterexample or a reproducible error helps the reviewer. [Find a record and try the first proof](Docs/GettingStarted.md) for a worked example.
 * For a shared abstraction, a new dependency between areas or a change to a published claim, [propose the design](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=design-proposal.yml). Link an existing discussion if it already covers the question. Plain language is welcome.
 * For a study spanning several PRs, [start a research roadmap](https://github.com/Joshuad2uiuc/philosophy/issues/new?template=roadmap.yml). Split the work so each claim can be reviewed with its evidence.
 

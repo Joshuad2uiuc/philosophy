@@ -15,7 +15,7 @@ The arrows indicate how we use results in Lean. The last one runs backwards in h
 
 [Sharing a path proof](Foundations.md#3-which-paths-count) is a different kind of connection. A memory relation and a relation between names can both use equivalence closure while disagreeing about every edge. [The translations](../Philosophy/Connections/Paths.lean) state what the formal rules have in common.
 
-Try these queries after building. The trace follows references inside compiled proofs. An import or a mention in a theorem statement alone does not qualify.
+Try these queries after building. The trace follows references inside compiled proofs. Each step includes the declaring file and, when Lean records it, the line of the name. Use `--sources` for linked readings and bibliographic evidence. To [look up a result](GettingStarted.md#look-up-a-reading) before building, use `python3 Tools/catalog.py --find` with its declaration name. An import or a mention in a theorem statement alone does not qualify.
 
 ```sh
 python3 Tools/proof_trace.py Goldman.Barcelona.original --to Gettier.case_ii --sources

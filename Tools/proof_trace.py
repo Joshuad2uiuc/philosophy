@@ -4,6 +4,9 @@ from collections import deque
 import json
 from pathlib import Path
 
+from catalog import catalog_records
+from lean_index import definition_line
+
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY = ROOT / ".lake" / "inventory.json"
 
@@ -46,14 +49,6 @@ def route(rows, start, target):
     return []
 
 
-def catalog_records():
-    records = {}
-    for path in sorted((ROOT / "Catalog").rglob("*.json")):
-        row = json.loads(path.read_text(encoding="utf-8"))
-        records[row["id"]] = (row, path.relative_to(ROOT))
-    return records
-
-
 def credit(records, name):
     for result, path in records.values():
         if result.get("declaration") != name:
@@ -91,6 +86,10 @@ def main():
     print("Proof path" if args.to else "Declaration and immediate theorem references")
     for i, name in enumerate(path):
         print(("→ " if i else "  ") + name)
+        module = rows[name]["module"]
+        file = module.replace(".", "/") + ".lean"
+        line = definition_line(module, name)
+        print(f"  {file}:{line}" if line else f"  {file}")
         credit(records, name)
 
 

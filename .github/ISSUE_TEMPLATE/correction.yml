@@ -1,0 +1,22 @@
+name: Report a correction
+description: Flag a source, attribution, interpretation, proof or installation problem.
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Where did you find the problem?
+      description: A page link, record ID, theorem name or command is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What looks wrong?
+      description: Describe what you expected and what you found. A passage or counterexample is welcome. No Lean code is required.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Supporting details
+      description: Include an edition and locator or a minimal reproduction and version. Remove personal details, credentials and private paths.
