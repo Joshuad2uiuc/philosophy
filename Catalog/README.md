@@ -1,6 +1,6 @@
 # Catalog records
 
-Start with the [argument register](../Docs/Arguments.md) or the [cross-module comparisons](../Docs/Connections.md). A result points to a public Lean theorem and one proposed reading. Each reading records how sources inform the interpretation. The same declaration may contribute to multiple readings.
+Start with the [argument register](../Docs/Arguments.md), the [logic studies](../Docs/Logic.md) or the [cross-module comparisons](../Docs/Connections.md). A result points to a public Lean theorem and one proposed reading. Each reading records how sources inform the interpretation. The same declaration may contribute to multiple readings.
 
 [Argument families](arguments/) can share records from [sources](sources/). The [logic studies](logics/), [Sleeping Beauty papers](epistemology/sleeping-beauty/) and [connections](connections/) also have their own records. Identifiers resolve across the entire catalog. Open a reading for the assumptions, role and location of the source evidence. Use the [trace tool](../Docs/Connections.md#following-a-proof) to follow a declaration back to its sources and proofs.
 
