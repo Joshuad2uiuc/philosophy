@@ -6,12 +6,21 @@ A public Lean 4 library for studying what follows from philosophical commitments
 
 **Logical pluralism.** A contributor can work within a logic, compare rival logics, or question the rules of inference themselves. Share definitions and proofs where their assumptions agree. Make the differences visible where they diverge.
 
-This first release provides formalization tools and tests. The historical argument catalog is empty.
+**[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Bilateral.md)**
+
+In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree about the initial probability of Heads. Their reconstructions predict the same increase on learning the day. Joel Pust questions a premise both use. You can follow the dependency in Lean, remove that premise and see which conclusions survive.
 
 ## Start here
 
 | I want to… | Start with |
 | --- | --- |
+| Compare the proposed readings of Descartes | [Cogito](Docs/Cogito.md) |
+| Inspect modal assumptions in the ontological argument | [Gödel and Scott](Docs/Ontological.md) |
+| Follow an inference from one paper to another | [Sleeping Beauty](Docs/SleepingBeauty.md) |
+| Allow gaps, contradictions or both | [LP, FDE and classical consequence](Docs/Bilateral.md) |
+| Test whether a new premise can defeat a reason | [Hlobil and Brandom](Docs/Reasons.md) |
+| Find a boundary between two formalizations | [Transfers and counterexamples](Docs/Connections.md) |
+| Revisit simpler models of the same arguments | [Boolean](Docs/Boolean.md) and [constructive](Docs/Persistence.md) tests |
 | Separate shared commitments from local premises | [Context](Philosophy/Foundation/Context.lean) |
 | See how reclassifying a premise changes a later inference | [Context tests](Tests/Context.lean) |
 | Work without Foundation | [Independent semantics](Tests/Independent.lean) |
@@ -32,11 +41,19 @@ lake build
 
 The first command downloads selected Mathlib artifacts to speed up the first build. The check script builds the library and tests with warnings treated as errors, audits declarations, validates the catalog and replays exported theorem terms.
 
+To trace a dependency after building the inventory, run
+
+```sh
+python3 Tools/proof_trace.py Pust.three_policies --to Elga.restriction --sources
+```
+
 ## What a proof establishes
 
 A result is relative to its specified semantics and assumptions. The default context module separates two questions. Can the premises hold together? Does every model of them satisfy the conclusion? Its `Support` structure requires evidence for both.
 
 A further proof may discharge one premise. An objection may instead exhibit a model in which the premises hold and the conclusion fails. Neither operation by itself establishes how faithfully the model represents a text.
+
+The [reading guides](Docs/Arguments.md#scope-and-credit) describe how OpenAI Codex agents assisted with the formalizations, source research and checks. The interpretations still need independent human review.
 
 ## Acknowledgments and influences
 
