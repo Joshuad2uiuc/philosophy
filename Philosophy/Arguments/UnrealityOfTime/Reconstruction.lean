@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Value
 
 /-!
 # McTaggart — The unreality of time
@@ -30,24 +31,13 @@ def represents (S : E → T → Tense) (index : T → I) : Prop :=
 
 theorem index_criterion (S : E → T → Tense) (index : T → I) :
     represents S index ↔ ∀ t u, index t = index u → profile S t = profile S u := by
+  have criterion := Logic.Observation.recovers_iff index (profile S) (fun _ => present)
   constructor
-  · rintro ⟨readout, works⟩ t u eq
-    funext e
-    exact (works e t).symm.trans ((congrArg (readout e) eq).trans (works e u))
+  · rintro ⟨readout, works⟩
+    exact criterion.mp ⟨fun i e => readout e i, fun t => funext fun e => works e t⟩
   · intro invariant
-    classical
-    let chooseDate : I → Option T := fun i =>
-      if h : ∃ t, index t = i then some h.choose else none
-    let readout : E → I → Tense := fun e i =>
-      match chooseDate i with
-      | some t => S e t
-      | none => present
-    refine ⟨readout, ?_⟩
-    intro e t
-    have h : ∃ u, index u = index t := ⟨t, rfl⟩
-    have pick : chooseDate (index t) = some h.choose := dite_eq_left h
-    simp only [readout, pick]
-    exact congrFun (invariant h.choose t h.choose_spec) e
+    obtain ⟨readout, works⟩ := criterion.mpr invariant
+    exact ⟨fun e i => readout i e, fun e t => congrFun (works t) e⟩
 
 def changes (S : E → T → Tense) : Prop :=
   ∃ e t u, S e t ≠ S e u

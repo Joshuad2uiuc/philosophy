@@ -1,6 +1,7 @@
 module
 
-import Mathlib.Logic.Function.Basic
+import Philosophy.Logic.Observation.Basic
+import Philosophy.Logic.Observation.Value
 import Philosophy.Arguments.AnomalousMonism.Reconstruction
 import Philosophy.Arguments.Bat.Reconstruction
 import Philosophy.Arguments.Becoming.Reconstruction
@@ -118,8 +119,8 @@ example : Mary.Reconstruction.FixedByPhysics (fun _ : Bool => ()) (· = true) (�
 example : Bat.Reconstruction.Determines view value ↔ Function.FactorsThrough value view :=
   Iff.rfl
 
--- A Twin Earth theorem supplies the Fission criterion. The Bulgakov critique is
--- outside the numbered hundred and supplies a second proof of the same statement.
+-- The Twin Earth theorem supplies the Fission criterion. The Bulgakov critique
+-- uses the same proof through its own interface outside the numbered hundred.
 example (fallback : B) :
     Fission.Comparison.plan view value ↔ ∀ x y, view x = view y → value x = value y :=
   TwinEarth.Reconstruction.decoder_iff view value fallback
@@ -128,7 +129,7 @@ example (fallback : B) :
     (∃ f : A → B, ∀ x, f (view x) = value x) ↔ TwinEarth.Reconstruction.Fixes view value :=
   Bulgakov.recovery_iff view value fallback
 
--- A second route through Mathlib's extension theorem.
+-- Check that Mathlib's extension also plugs directly into the old interface.
 example (h : Function.FactorsThrough value view) (fallback : B) :
     Fission.Comparison.plan view value :=
   ⟨_, h.extend_apply (fun _ => fallback)⟩
@@ -162,5 +163,27 @@ example {E D : Type} (m : Model E D) :
     have eq : ∀ x, m.fits d x ↔ m.fits e x := fun x => iff_of_eq (congrFun same x)
     exact ⟨fun hd => h d e c hd eq, fun he => h e d c he (fun x => (eq x).symm)⟩
   · exact fun h d e c hd eq => (h c d e (funext fun x => propext (eq x))).mp hd
+
+-- A genuinely empty observation type requires no fallback, even for values
+-- in Empty. Compare the unused Unit observation above.
+example : Fission.Comparison.plan (@id Empty) (@id Empty) :=
+  (Philosophy.Logic.Observation.recovers_iff_function _ _).mpr
+    ⟨Function.FactorsThrough.rfl, ⟨id⟩⟩
+
+-- A total rule must still respect collisions even with a fallback.
+example : ¬ Philosophy.Logic.Observation.Recovers (fun _ : Bool => ()) (@id Bool) :=
+  fun h => Bool.false_ne_true (h.factorsThrough (a := false) (b := true) rfl)
+
+-- The predicate criterion makes no demands on unobserved inputs.
+example : Philosophy.Logic.Observation.Descends (fun _ : Empty => ()) (fun _ => False) :=
+  (Philosophy.Logic.Observation.descends_iff _ _).mpr fun x => x.elim
+
+-- The bat study restricts its reports to the image. Even a uniquely
+-- determined experience needs an available concept to express it.
+open Bat.Reconstruction in
+example : Determines (@id Unit) id ∧ ¬ Decodes (@id Unit) id (fun _ : Unit => False) id := by
+  refine ⟨fun _ _ => id, fun h => ?_⟩
+  obtain ⟨_, impossible, _⟩ := ((decoder_criterion _ _ _ _).mp h).2 ()
+  exact impossible
 
 end Reuse.Observation

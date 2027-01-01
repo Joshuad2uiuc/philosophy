@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Basic
 
 /-!
 # Nozick — The experience machine
@@ -38,12 +39,15 @@ theorem trace_criterion (v : Outlook Life) (trace : Life → Feel) :
     rw [← same]
     exact (h x x).mp (v.refl x)
   · intro h
-    refine ⟨fun a b => ∃ x y, trace x = a ∧ trace y = b ∧ v.ranks x y, ?_⟩
-    intro x y
-    constructor
-    · exact fun good => ⟨x, y, rfl, rfl, good⟩
-    · rintro ⟨u, w, hu, hw, pref⟩
-      exact v.trans (h x u hu.symm) (v.trans pref (h w y hw))
+    -- Descend the comparison along the two traces together.
+    have desc : Logic.Observation.Descends (fun z : Life × Life => (trace z.1, trace z.2))
+        (fun z => v.ranks z.1 z.2) := by
+      apply (Logic.Observation.descends_iff_preserved _ _).mpr
+      intro x y eq pref
+      exact v.trans (h _ _ (congrArg Prod.fst eq).symm)
+        (v.trans pref (h _ _ (congrArg Prod.snd eq)))
+    obtain ⟨r, correct⟩ := desc
+    exact ⟨fun x y => r (x, y), fun x y => correct (x, y)⟩
 
 theorem duplicate (v : Outlook Life) (trace : Life → Feel) {live plug : Life}
     (same : trace live = trace plug) (judgment : Strict v live plug) :

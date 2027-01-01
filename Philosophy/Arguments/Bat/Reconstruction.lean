@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Nagel — What is it like to be a bat?
@@ -33,21 +34,24 @@ def Decodes (d : E → D) (feel : E → F) (has : C → Prop) (means : C → F) 
 
 theorem decoder_criterion (d : E → D) (feel : E → F) (has : C → Prop) (means : C → F) :
     Decodes d feel has means ↔ Determines d feel ∧ Repertoire has means feel := by
+  -- Reports have witnesses. No default concept or experience is assumed.
+  have issued_all : Function.Surjective (issued d) := by
+    rintro ⟨_, e, rfl⟩
+    exact ⟨e, rfl⟩
+  have criterion := Logic.Observation.recovers_iff_of_surjective (issued d) feel issued_all
   constructor
   · rintro ⟨read, usable, correct⟩
-    refine ⟨?_, fun e => ⟨_, usable _, correct e⟩⟩
-    intro x y h
-    have eq : issued d x = issued d y := Subtype.ext h
-    exact (correct x).symm.trans ((congrArg (fun r => means (read r)) eq).trans (correct y))
+    have same := criterion.mp ⟨fun r => means (read r), correct⟩
+    exact ⟨fun _ _ h => same (Subtype.ext h), fun e => ⟨_, usable _, correct e⟩⟩
   · rintro ⟨determines, words⟩
-    have localRead (r : Report d) :
-        ∃ c, has c ∧ ∀ e, d e = r.val → means c = feel e := by
-      obtain ⟨x,hx⟩ := r.property
-      obtain ⟨c,hc,he⟩ := words x
-      exact ⟨c, hc, fun e h => he.trans (determines x e (hx.trans h.symm))⟩
-    exact ⟨fun r => Classical.choose (localRead r),
-      fun r => (Classical.choose_spec (localRead r)).1,
-      fun e => (Classical.choose_spec (localRead (issued d e))).2 e rfl⟩
+    obtain ⟨label, correct⟩ := criterion.mpr
+      (fun x y e => determines x y (congrArg Subtype.val e))
+    have readable (r : Report d) : ∃ c, has c ∧ means c = label r := by
+      obtain ⟨e, rfl⟩ := issued_all r
+      rw [correct]
+      exact words e
+    exact ⟨fun r => (readable r).choose, fun r => (readable r).choose_spec.1,
+      fun e => (readable (issued d e)).choose_spec.2.trans (correct e)⟩
 
 -- A shared type of point of view, independent of its individual bearer.
 def Grounded (has : C → Prop) (means : C → F) (kind : F → K) (adopts : K → Prop) :=

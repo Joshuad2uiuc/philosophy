@@ -2,6 +2,7 @@ module
 
 public import Philosophy.Arguments.TheGiven.Readings
 public import Philosophy.Arguments.TheGiven.Comparison
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Sellars — The Myth of the Given
@@ -80,20 +81,8 @@ def accurate (read : W → V) (episode : W → Bool) :=
   ∃ answer : V → Bool, ∀ w, answer (read w) = episode w
 
 theorem discrimination (read : W → V) (episode : W → Bool) :
-    accurate read episode ↔ ∀ x y, read x = read y → episode x = episode y := by
-  classical
-  constructor
-  · rintro ⟨a,h⟩ x y eq
-    rw [← h x,← h y,eq]
-  · intro h
-    refine ⟨fun v => decide (∃ x, read x = v ∧ episode x = true),?_⟩
-    intro y
-    by_cases b : episode y = true
-    · simp [b,show ∃ x, read x = read y ∧ episode x = true from ⟨y,rfl,b⟩]
-    · have bad : ¬ ∃ x, read x = read y ∧ episode x = true := by
-        rintro ⟨x,e,g⟩
-        exact b ((h x y e).symm.trans g)
-      simp [bad,Bool.eq_false_iff.mpr b]
+    accurate read episode ↔ ∀ x y, read x = read y → episode x = episode y :=
+  Logic.Observation.recovers_iff read episode false
 
 theorem split :
     accurate (fun s : Situation => s.impression) Situation.impression ∧

@@ -1,6 +1,8 @@
 module
 
 public import Std
+public import Philosophy.Logic.Observation.Basic
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Does mutual presupposition rule out recovery?
@@ -26,13 +28,12 @@ variable {W A B : Type}
 
 /-- The same decoder must work across all cases in W. -/
 def Recovers (view : W → A) (target : W → B) : Prop :=
-  ∃ decode : A → B, ∀ w, decode (view w) = target w
+  Logic.Observation.Recovers view target
 
 theorem Recovers.agree {view : W → A} {target : W → B}
     (h : Recovers view target) {x y : W} (eq : view x = view y) :
-    target x = target y := by
-  obtain ⟨f, hf⟩ := h
-  exact (hf x).symm.trans ((congrArg f eq).trans (hf y))
+    target x = target y :=
+  Logic.Observation.Recovers.factorsThrough h eq
 
 theorem no_recovery {view : W → A} {target : W → B} (x y : W)
     (eq : view x = view y) (neq : target x ≠ target y) :
@@ -41,16 +42,8 @@ theorem no_recovery {view : W → A} {target : W → B} (x y : W)
 
 /-- A fallback supplies the decoder on inputs that never occur. -/
 theorem recovery_iff (view : W → A) (target : W → B) (fallback : B) :
-    Recovers view target ↔ ∀ x y, view x = view y → target x = target y := by
-  classical
-  constructor
-  · exact fun h _ _ => h.agree
-  · intro same
-    refine ⟨fun a => if h : ∃ w, view w = a then target h.choose else fallback, ?_⟩
-    intro w
-    have h : ∃ v, view v = view w := ⟨w, rfl⟩
-    simp only [dite_eq_left h]
-    exact same _ _ h.choose_spec
+    Recovers view target ↔ ∀ x y, view x = view y → target x = target y :=
+  Logic.Observation.recovers_iff view target fallback
 
 namespace Judgment
 

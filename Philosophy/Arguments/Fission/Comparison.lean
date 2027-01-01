@@ -1,6 +1,8 @@
 module
 
 public import Philosophy.Arguments.Fission.Reconstruction
+public import Philosophy.Logic.Observation.Basic
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Parfit — Personal identity and fission
@@ -57,20 +59,11 @@ theorem isolate :
     direct [keep,{change with action:=0}] = false := by decide
 
 variable {B M A : Type}
-def plan (mark : B → M) (goal : B → A) := ∃ p : M → A, ∀ b, p (mark b) = goal b
+def plan (mark : B → M) (goal : B → A) :=
+  Logic.Observation.Recovers mark goal
 theorem policy (mark : B → M) (goal : B → A) (fallback : A) :
-    plan mark goal ↔ ∀ b c, mark b = mark c → goal b = goal c := by
-  constructor
-  · rintro ⟨p,h⟩ b c e
-    rw [← h b, ← h c,e]
-  · intro h
-    classical
-    let p := fun m : M => if w : ∃ b, mark b = m then goal w.choose else fallback
-    refine ⟨p,?_⟩
-    intro b
-    have w : ∃ c, mark c = mark b := ⟨b,rfl⟩
-    simp only [p,dite_eq_left w]
-    exact h _ _ w.choose_spec
+    plan mark goal ↔ ∀ b c, mark b = mark c → goal b = goal c :=
+  Logic.Observation.recovers_iff mark goal fallback
 
 theorem exact_test (rs : List Report) :
     direct rs = true ↔ (∃ p : Bool → Nat, ∀ r ∈ rs, p r.mark = r.task) ∧
@@ -80,7 +73,7 @@ theorem exact_test (rs : List Report) :
   intro _
   have test := policy (fun r : {x // x ∈ rs} => r.val.mark)
       (fun r => r.val.task) 0
-  simpa only [plan,Subtype.forall] using test.symm
+  simpa only [plan, Logic.Observation.Recovers, Subtype.forall] using test.symm
 
 def heads (world b : Bool) := if world then b else !b
 theorem lottery :

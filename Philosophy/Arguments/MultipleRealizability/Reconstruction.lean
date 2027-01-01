@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Observation.Basic
 
 /-!
 # Putnam — Multiple realizability
@@ -25,19 +26,18 @@ def atoms (label : X → K) (f : X → Prop) :=
   ∃ k, ∀ x, f x ↔ label x = k
 
 def unions (label : X → K) (f : X → Prop) :=
-  ∃ accepted : K → Prop, ∀ x, f x ↔ accepted (label x)
+  Logic.Observation.Descends label f
 
 def Homogeneous (p : X → Prop) (label : X → K) :=
   ∀ x y, label x = label y → p x → p y
 
 theorem disjunction_iff (p : X → Prop) (label : X → K) :
     Correlate p (unions label) ↔ Homogeneous p label := by
+  refine Iff.trans ?_ (Logic.Observation.descends_iff_preserved label p)
   constructor
-  · rintro ⟨f, ⟨accepted, shape⟩, same⟩ x y eq hx
-    exact (same y).mpr ((shape y).mpr (eq ▸ (shape x).mp ((same x).mp hx)))
-  · intro h
-    refine ⟨p, ⟨fun k => ∃ z, label z = k ∧ p z, ?_⟩, fun _ => Iff.rfl⟩
-    exact fun x => ⟨fun hx => ⟨x,rfl,hx⟩, fun ⟨z,eq,hz⟩ => h z x eq hz⟩
+  · rintro ⟨f, ⟨accepted, shape⟩, same⟩
+    exact ⟨accepted, fun x => (same x).trans (shape x)⟩
+  · exact fun h => ⟨p, h, fun _ => Iff.rfl⟩
 
 theorem single_iff {p : X → Prop} (label : X → K) {a : X} (ha : p a) :
     Correlate p (atoms label) ↔

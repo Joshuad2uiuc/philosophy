@@ -1,6 +1,7 @@
 module
 
 public import Std
+import Philosophy.Logic.Observation.Basic
 
 /-!
 # Descartes — The dream argument
@@ -59,15 +60,11 @@ def Discriminable (obs : W → E) (p : W → Prop) :=
 
 theorem test_criterion :
     Discriminable obs p ↔ ∀ x, p x → Settled obs AllCases p x := by
-  constructor
-  · rintro ⟨answer,correct⟩ x hx v ⟨_,e⟩
-    apply (correct v).mp
-    rw [e]
-    exact (correct x).mpr hx
-  · intro stable
-    refine ⟨fun e => ∃ x, obs x = e ∧ p x,fun v => ⟨?_,fun h => ⟨v,rfl,h⟩⟩⟩
-    rintro ⟨x,e,h⟩
-    exact stable x h v ⟨trivial,e.symm⟩
+  have flip : Discriminable obs p ↔ Logic.Observation.Descends obs p :=
+    ⟨fun ⟨q, h⟩ => ⟨q, fun x => (h x).symm⟩, fun ⟨q, h⟩ => ⟨q, fun x => (h x).symm⟩⟩
+  refine (flip.trans (Logic.Observation.descends_iff_preserved obs p)).trans ?_
+  exact ⟨fun stable x hx v live => stable x v live.2.symm hx,
+    fun settled x v eq hx => settled x hx v ⟨trivial, eq.symm⟩⟩
 
 theorem no_sure_sign {dream : W → Prop} (pair : ErrorDream obs dream p w) :
     ¬Discriminable obs p ∧ ¬Discriminable obs dream := by

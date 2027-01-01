@@ -1,6 +1,8 @@
 module
 
 public import Std
+public import Philosophy.Logic.Observation.Basic
+import Philosophy.Logic.Observation.Value
 
 /-!
 # Mill — The case for free speech
@@ -19,22 +21,12 @@ variable {W O M S A B : Type}
 -- An opportunity to answer a question correctly in every live situation.
 -- The investigator must give the same answer on identical evidence.
 def Answerable (see : W → O) (target : W → A) : Prop :=
-  ∃ rule : O → A, ∀ w, rule (see w) = target w
+  Logic.Observation.Recovers see target
 
 theorem answer_iff [Nonempty A] (see : W → O) (target : W → A) :
     Answerable see target ↔ ∀ x y, see x = see y → target x = target y := by
-  constructor
-  · rintro ⟨r,h⟩ x y same
-    rw [← h x, ← h y, same]
-  classical
-  intro h
-  let r (o : O) : A :=
-    if k : ∃ w, see w = o then target (Classical.choose k) else Classical.choice (inferInstance : Nonempty A)
-  refine ⟨r, ?_⟩
-  intro w
-  have k : ∃ x, see x = see w := ⟨w,rfl⟩
-  simp only [r, dite_eq_left k]
-  exact h _ _ (Classical.choose_spec k)
+  obtain ⟨fallback⟩ := ‹Nonempty A›
+  exact Logic.Observation.recovers_iff see target fallback
 
 theorem pair_iff (see : W → O) (p : W → A) (q : W → B) :
     Answerable see (fun w => (p w, q w)) ↔ Answerable see p ∧ Answerable see q := by
