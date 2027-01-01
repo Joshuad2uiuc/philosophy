@@ -19,6 +19,8 @@ In [Descartes.lean](../Philosophy/Arguments/Cogito/Descartes.lean), under `Philo
 
 [Hintikka](https://doi.org/10.2307/2183678) provides the performative challenge. In this model the affirmative and negative tests for every proposed text are equivalent to grounding conceptions and conscious avowals. The [general inference](../Catalog/arguments/cogito/readings/inference.json) covers sensations too. `Tests.performance_weaker` puts a sensation outside the reflective guarantee. [FiniteCues](../Philosophy/Arguments/Cogito/FiniteCues.lean) separately tests a proposal to infer ownership from observations. Who actually owns the act remains a substantive question.
 
+What if we quantify only over subjects already counted as existing? The [empty-domain test](Premises.md#the-restricted-cogito) shows why that restriction leaves the key inference open.
+
 ## Is the subject a substance?
 
 [Hobbes and Descartes, Third Objections and Replies, pp. 42–44](https://earlymoderntexts.com/assets/pdfs/descartes1642.pdf#page=44) distinguish an activity, its subject and the nature of that subject. [Attribution](../Philosophy/Arguments/Cogito/Attribution.lean) compares six answers. Start by requiring [existence alone](../Catalog/arguments/cogito/readings/bare-existence.json). Now suppose two people are proposed as subjects of one act. The condition that [some candidate is a substance](../Catalog/arguments/cogito/readings/some-bearer.json) can be satisfied by the other candidate.

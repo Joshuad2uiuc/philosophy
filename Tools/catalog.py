@@ -9,6 +9,7 @@ from pathlib import Path
 from uuid import UUID
 
 from architecture import check_layout
+from lean_index import definition_line
 from reader import describe, find, summary
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,7 +120,7 @@ def catalog_records(root=ROOT):
 
 
 def random_uuid7(milliseconds, random_bytes):
-    """Random-tail layout from RFC 9562 `5.7 for Python before 3.14."""
+    """Random-tail layout from RFC 9562 section 5.7 for Python before 3.14."""
     data = bytearray(milliseconds.to_bytes(6, "big") + random_bytes)
     data[6] = 0x70 | (data[6] & 0x0f)
     data[8] = 0x80 | (data[8] & 0x3f)
@@ -132,12 +133,42 @@ def new_id():
     return random_uuid7(time.time_ns() // 1_000_000, secrets.token_bytes(10))
 
 
+def premise_report(inventory, records):
+    """Review the compiled snapshot. Flags ask questions and never reject a proof."""
+    modules = {r["name"]: r["module"] for r in inventory["declarations"]
+               if r["kind"] == "theorem" and not r["generated"]}
+    data = inventory.get("premises", {})
+    require(modules.keys() == data.keys(), "Rebuild the premise inventory with ./Tools/check.sh")
+    cataloged = {r["declaration"] for r in records if r["kind"] == "result"}
+    lines = ["Premise review from the last build. See Docs/Premises.md."]
+    for name in sorted(data):
+        entry = data[name]
+        if not entry["repeated"] and not entry["absent"]:
+            continue
+        module = modules[name]
+        line = definition_line(module, name)
+        location = module.replace(".", "/") + ".lean" + (f":{line}" if line else "")
+        group = "catalog" if name in cataloged else "supporting theorem"
+        lines.append(f"\n{name} ({group})\n  {location}")
+        for index in entry["repeated"]:
+            lines.append(f"  premise {index} repeats the conclusion")
+        for index in entry["absent"]:
+            lines.append(f"  premise {index} is absent from the proof term")
+    total = sum(d["hypotheses"] for d in data.values())
+    with_premises = sum(d["hypotheses"] > 0 for d in data.values())
+    lines.extend(["", f"{total} proof hypotheses across {with_premises} of {len(data)} public theorems.",
+                  f"Excludes generated lemmas. {len(cataloged)} distinct theorems have catalog results."])
+    return "\n".join(lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--new-id", action="store_true", help="Print a new UUIDv7")
     mode.add_argument("--find", metavar="WORDS", help="Match all words in the path or record")
     mode.add_argument("--show", metavar="ID_OR_PATH", help="Read a record and its links")
+    mode.add_argument("--premises", action="store_true",
+                      help="Review repeated or absent premises from the last compiled inventory")
     parser.add_argument("--kind", choices=FIELDS, help="Limit --find to one kind of record")
     parser.add_argument("--limit", type=int, help="Number of matches to print (default 12)")
     opts = parser.parse_args()
@@ -165,7 +196,11 @@ def main():
     require(inventory_file.is_file(), "Run ./Tools/check.sh first, or use --find and --show without Lean.")
     inventory = json.loads(inventory_file.read_text(encoding="utf-8"))
     modules, tests = check_layout(inventory, ROOT)
-    count = validate((row for row, _ in entries()), eligible_declarations(inventory))
+    rows = [row for row, _ in entries()]
+    count = validate(rows, eligible_declarations(inventory))
+    if opts.premises:
+        print(premise_report(inventory, rows))
+        return
     print(f"Checked {modules} library module(s), {tests} test module(s) and {count} catalog records.")
 
 

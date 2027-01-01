@@ -82,12 +82,13 @@ class PublicGuideTests(unittest.TestCase):
                 record = json.loads(read(page.parent / url))
                 self.assertTrue(("." + record["declaration"]).endswith("." + label), url)
 
-    def test_first_proof_links_point_to_the_named_declarations(self):
-        links = re.findall(r"\[[^\]]*`(\w+)[^\]]*`\]\(([^)]+\.lean)#L(\d+)\)", read(GUIDE))
-        self.assertIn("collapse", [name for name, _, _ in links])
-        for name, path, number in links:
-            line = read(GUIDE.parent / path).splitlines()[int(number) - 1]
-            self.assertRegex(line, rf"\b(?:theorem|def) {name}\b")
+    def test_proof_links_point_to_the_named_declarations(self):
+        for guide, example in [(GUIDE, "collapse"), (GUIDE.with_name("Premises.md"), "fixed_case")]:
+            links = re.findall(r"\[[^\]]*`(\w+)[^\]]*`\]\(([^)]+\.lean)#L(\d+)\)", read(guide))
+            self.assertIn(example, [name for name, _, _ in links])
+            for name, path, number in links:
+                line = read(guide.parent / path).splitlines()[int(number) - 1]
+                self.assertRegex(line, rf"\b(?:theorem|def) {name}\b")
 
     def test_reader_project_matches_compiled_client(self):
         example, = re.findall(r"```lean\n(.*?)```", read(GUIDE), re.S)

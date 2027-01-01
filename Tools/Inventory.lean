@@ -20,6 +20,7 @@ import Tests.LeibnizBridge
 import Tests.LiarBridge
 import Tests.Ontological
 import Tests.Persistence.All
+import Tests.Premises
 import Tests.ReadingExamples
 import Tests.Reasons
 import Tests.ReasonsBridge
@@ -48,6 +49,28 @@ import Tests.Translations
 /- Collect declarations by defining module, including those outside the root namespace.
    Reference lists are for navigation. They do not establish premise independence. -/
 open Lean
+
+/- Review prompts only. A proof can mention a hypothesis without needing it.
+   Count proposition-valued binders in order, including unnamed arrows.
+   Keep these observations separate from the public dependency graph. -/
+private def inspectPremises (t : TheoremVal) : MetaM Json := do
+  let env ← getEnv
+  Meta.forallTelescope t.type fun xs goal => do
+    let proof := (mkAppN t.value xs).headBeta
+    let context ← getLCtx
+    let mut count := 0
+    let mut repeated := #[]
+    let mut absent := #[]
+    for x in xs do
+      let d ← x.fvarId!.getDecl
+      unless ← Meta.isProp d.type do continue
+      count := count + 1
+      if Kernel.isDefEqGuarded env context d.type goal then
+        repeated := repeated.push count
+      unless proof.containsFVar x.fvarId! do
+        absent := absent.push count
+    return Json.mkObj [
+      ("hypotheses", toJson count), ("repeated", toJson repeated), ("absent", toJson absent)]
 
 run_cmd do
   let env ← getEnv
@@ -85,6 +108,7 @@ run_cmd do
   let mut rows := #[]
   let mut edges := #[]
   let mut extraTheorems := #[]
+  let mut claims : Array TheoremVal := #[]
   for mod in modules, data in env.header.moduleData do
     if mod.getRoot != `Philosophy && mod.getRoot != `Tests then continue
     unless data.isModule do throwError "Begin {mod} with 'module'"
@@ -118,16 +142,24 @@ run_cmd do
       let enumLemma := match n with
         | .str typeName "ofNat_ctorIdx" => (env.find? typeName matches some (.inductInfo _))
         | _ => false
+      let generated := generated || enumLemma || env.isProjectionFn n
+      if let .thmInfo t := info then
+        unless generated do
+          claims := claims.push t
       rows := rows.push <| Json.mkObj [
         ("name", toJson n.toString), ("module", toJson mod.toString),
-        ("kind", toJson kind), ("generated", toJson (generated || enumLemma || env.isProjectionFn n)),
+        ("kind", toJson kind), ("generated", toJson generated),
         ("axioms", toJson (axioms.map Name.toString)),
         ("typeUses", toJson (references info.type)), ("bodyUses", toJson body)]
     unless extra.isEmpty do
       extraTheorems := extraTheorems.push (mod.toString, toJson extra)
   let imports := (modules.filter library.contains).map Name.toString
   let tests := (modules.filter fun n => n.getRoot == `Tests).map Name.toString
+  let premises ← Elab.Command.liftTermElabM do
+    claims.mapM fun t => do
+      return (t.name.toString, ← inspectPremises t)
   let inventory := Json.mkObj [
+    ("premises", Json.mkObj premises.toList),
     ("imports", Json.mkObj edges.toList), ("extraTheorems", Json.mkObj extraTheorems.toList),
     ("modules", toJson imports), ("tests", toJson tests), ("declarations", Json.arr rows)]
   IO.FS.writeFile ".lake/inventory.json" inventory.pretty
