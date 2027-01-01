@@ -7,7 +7,7 @@ Small, independently reviewable changes are welcome. A source correction, counte
 1. Identify the question and the claims or declarations it affects. For a textual proposal, include the work, location and prior scholarship. Say which sources you consulted directly.
 2. State what should follow and what should remain open. Explain any new assumptions. Preserve serious rival readings and credit earlier reconstructions.
 3. For a change to a definition, list affected claims and give a distinguishing example. Keep changes to a target visible to reviewers. A weaker claim needs its own identity.
-4. For code, run `./Tools/check.sh` and summarize the evidence and remaining limits in the pull request. For discussion alone, [open an issue](https://github.com/Joshuad2uiuc/philosophy-in-lean/issues/new).
+4. For code, run `./Tools/check.sh` and summarize the evidence and remaining limits in the pull request. For discussion alone, [open an issue](https://github.com/Joshuad2uiuc/philosophy/issues/new).
 
 ## Place code by dependency
 

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Cite the revision you used and credit individual sources and formalizations separately."
-title: "Philosophy in Lean"
+title: "Philosophy"
 type: software
 authors:
-  - name: "Philosophy in Lean contributors"
-repository-code: "https://github.com/Joshuad2uiuc/philosophy-in-lean"
+  - name: "Philosophy contributors"
+repository-code: "https://github.com/Joshuad2uiuc/philosophy"
 license: Apache-2.0

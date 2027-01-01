@@ -1,6 +1,6 @@
-# Philosophy in Lean
+# Philosophy
 
-[![Check library](https://github.com/Joshuad2uiuc/philosophy-in-lean/actions/workflows/check.yml/badge.svg)](https://github.com/Joshuad2uiuc/philosophy-in-lean/actions/workflows/check.yml)
+[![Check library](https://github.com/Joshuad2uiuc/philosophy/actions/workflows/check.yml/badge.svg)](https://github.com/Joshuad2uiuc/philosophy/actions/workflows/check.yml)
 
 A public Lean 4 library for studying what follows from philosophical commitments and how the answer changes across interpretations.
 
@@ -50,4 +50,4 @@ See the [design notes](Docs/Design.md) for implementation details and the [catal
 
 ## License
 
-Philosophy in Lean is licensed under the [Apache License, Version 2.0](LICENSE).
+Philosophy is licensed under the [Apache License, Version 2.0](LICENSE).
