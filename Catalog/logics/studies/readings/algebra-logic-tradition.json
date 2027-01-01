@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9125-736c-b1bc-bddaf84ec038",
+  "title": "The calculus of binary relations",
+  "sources": [
+    {
+      "source": "01a2cfbe-9125-736c-b1bc-bdd763b1ff87",
+      "access": "direct",
+      "locator": "§6, De Morgan and Peirce on relations and quantifiers",
+      "role": "Stanley Burris and Javier Legris describe De Morgan’s composition and converse and Peirce’s use of Boolean operations on sets of pairs."
+    },
+    {
+      "source": "01a2cfbe-9125-736c-b1bc-bdd763b1ff87",
+      "access": "direct",
+      "locator": "§11, Tarski and the Revival of Algebraic Logic",
+      "role": "Burris and Legris explain Tarski’s shift from reasoning about individuals to equations between relations."
+    },
+    {
+      "source": "01a2cfbe-9125-736c-b1bc-bdd820208ed2",
+      "access": "direct",
+      "locator": "pp. 3–4, external multiplication, converse and elementary formulas",
+      "role": "Peirce reverses the order of the factors when taking the converse of a product. We use the Boolean case."
+    },
+    {
+      "source": "01a2cfbe-9125-736c-b1bc-bdd95ea28e43",
+      "access": "direct",
+      "locator": "pp. 75–76, clauses 6–12, and p. 80, XVI",
+      "role": "The interpretation of the operators and the test for a forbidden triangle follow Tarski. The route diagram and service problem are our applications."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "A relation is a set of ordered pairs. Composition joins two legs at a shared stop. A bus connects North to Red and Blue, and South to Red. Red has a train to Port and Blue has a ferry to Port."
+    },
+    {
+      "role": "Scope",
+      "claim": "These are semantic proofs about concrete relations. They leave open which laws can be derived from any proposed set of abstract axioms."
+    }
+  ]
+}

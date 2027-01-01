@@ -36,4 +36,4 @@ Only implications with a two-atom conjunction as antecedent and an atom or pair 
 
 ## Compare
 
-[Natural deduction](natural-deduction.md)
+[Medieval obligationes and the order of replies](obligationes.md) · [Natural deduction](natural-deduction.md)

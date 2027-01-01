@@ -35,4 +35,4 @@ The partial computations illustrate the semantics. Lean does not decide whether 
 
 ## Compare
 
-[Two questions about a parcel](parcel.md) · [Which depot has the parcel?](parcel-lp.md) · [A disputed catalogue entry](catalogue-fde.md) · [Bochvar’s weak Kleene logic (B₃)](bochvar.md) · [Paraconsistent weak Kleene logic (PWK)](pwk.md) · [Strict–tolerant consequence (ST)](strict-tolerant.md) · [Tolerant–strict consequence (TS)](tolerant-strict.md)
+[Kleene’s logic of order (KO)](kleene-order.md) · [A disputed catalogue entry](catalogue-fde.md) · [Which depot has the parcel?](parcel-lp.md) · [Two questions about a parcel](parcel.md) · [Bochvar’s weak Kleene logic (B₃)](bochvar.md) · [Paraconsistent weak Kleene logic (PWK)](pwk.md) · [Strict–tolerant consequence (ST)](strict-tolerant.md) · [Tolerant–strict consequence (TS)](tolerant-strict.md)

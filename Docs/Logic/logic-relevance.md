@@ -35,4 +35,4 @@ This study uses the functional case of ternary semantics for implication. It var
 
 ## Compare
 
-[Linear logic](logic-linear.md) · [Substructural logics and the Lambek calculus](logic-substructural.md) · [Connexive logic](logic-connexive.md)
+[Relevant logic B with Routley star](routley-star.md) · [Connexive logic](logic-connexive.md) · [Linear logic](logic-linear.md) · [Substructural logics and the Lambek calculus](logic-substructural.md)

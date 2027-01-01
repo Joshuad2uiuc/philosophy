@@ -35,4 +35,4 @@ The interaction principles are optional. The group examples use two ideal observ
 
 ## Compare
 
-[Public announcement logic](dynamic-epistemic.md) · [Justification logic with explicit reasons](logic-justification.md)
+[Action models and product update](action-models.md) · [Public announcement logic](dynamic-epistemic.md) · [Justification logic with explicit reasons](logic-justification.md)

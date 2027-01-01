@@ -46,4 +46,4 @@ The results quantify over all unary predicates on individuals and worlds. They g
 
 ## Compare
 
-[Normal modal logic from K to S5](logic-modal.md) · [Hybrid logic with names and a binder](logic-hybrid.md) · [Intensional logic and the scope of possibility](logic-intensional.md) · [Positive and negative free logic](logic-free.md)
+[Intuitionistic predicate logic](intuitionistic-predicate.md) · [Intuitionistic propositional logic](logic-intuitionistic.md) · [Normal modal logic from K to S5](logic-modal.md) · [Hybrid logic with names and a binder](logic-hybrid.md) · [Intensional logic and the scope of possibility](logic-intensional.md) · [Positive and negative free logic](logic-free.md)

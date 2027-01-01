@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9121-72ba-a5d6-fc6ba44cb4bc",
+  "title": "In LP, “smoke or no smoke” and “alarm or no alarm” entail each other. Can we exchange them under negation? No. Give smoke both signs and the alarm only positive support. LP accepts the negation of the first disjunction and rejects the negation of the second. KO already distinguishes the original disjunctions when smoke is intermediate and the alarm true. Mutual KO entailment always survives negation.",
+  "reading": "01a2cfbe-9121-72ba-a5d6-fc68e3df92e6",
+  "declaration": "Philosophy.Logic.Studies.KleeneOrder.Examples.under_negation"
+}

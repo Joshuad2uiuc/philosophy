@@ -35,4 +35,4 @@ The table stipulates which reports count as reasons. A missing report leaves a f
 
 ## Compare
 
-[Is the book on the shelf?](library-nmms.md) · [Two buttons and a stage curtain](curtain-nmms.md) · [Preferential and ranked nonmonotonic logic](logic-nonmonotonic.md) · [Reiter’s default logic](reiter.md)
+[Input/output logics](input-output.md) · [Deontic logic and contrary-to-duty obligations](logic-deontic.md) · [Is the book on the shelf?](library-nmms.md) · [Two buttons and a stage curtain](curtain-nmms.md) · [Preferential and ranked nonmonotonic logic](logic-nonmonotonic.md) · [Reiter’s default logic](reiter.md)

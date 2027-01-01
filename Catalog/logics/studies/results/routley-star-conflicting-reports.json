@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9126-75d2-958b-265ddc3a3b90",
+  "title": "Can p and ¬p both hold without q or p → q? Yes. Take two points 0 and 1 paired by star, with only 0 normal. Let p hold only at 0 and q only at 1. At 0 both p and ¬p hold. The link R000 defeats p → q, even though ¬p ∨ q holds there. At 1 neither p nor ¬p holds.",
+  "reading": "01a2cfbe-9126-75d2-958b-265c02676503",
+  "declaration": "Philosophy.Logic.Studies.Star.conflicting_reports"
+}

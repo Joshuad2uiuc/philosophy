@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-911c-71de-aae8-8fd70c6e095d",
+  "title": "What if the same message arrives in complete secrecy and the outsider is sure no information was sent? The reader still knows p. The outsider remains unsure about p and falsely believes the reader is unsure too. The outsider considers only events that convey nothing, excluding the actual delivery.",
+  "reading": "01a2cfbe-911c-71de-aae8-8fd43fcf6af6",
+  "declaration": "Philosophy.Logic.Studies.Actions.Message.completely_private"
+}

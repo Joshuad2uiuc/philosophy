@@ -37,4 +37,4 @@ These examples cover truthful public communication. The children see one another
 
 ## Compare
 
-[Knowledge, belief and pooled information](logic-epistemic.md) · [Justification logic with explicit reasons](logic-justification.md)
+[Action models and product update](action-models.md) · [Knowledge, belief and pooled information](logic-epistemic.md) · [Justification logic with explicit reasons](logic-justification.md)

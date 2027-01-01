@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9121-72ba-a5d6-fc68e3df92e6",
+  "title": "Kleene’s logic of order (KO)",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.2, From two to three truth values: gaps and gluts",
+      "role": "João Marcos, Adam Přenosil and Paul Egré give the order definition and trace the name KO to Rivieccio. We express the minimum condition through lower bounds, including when there are no premises."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.3, True, False, Neither, and Both",
+      "role": "The authors pose the intersection and the separating inference from a contradiction to an instance of excluded middle. Belnap–Dunn logic here is first-degree entailment (FDE)."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e310118343bd",
+      "access": "direct",
+      "locator": "§2.5, The inferential behavior of logical connectives",
+      "role": "The LP example tests whether mutual entailment survives negation. We prove the corresponding reversal law for single-premise KO inferences."
+    },
+    {
+      "source": "01a2cf9e-97ef-7416-90b1-e31127c769a4",
+      "access": "direct",
+      "locator": "p. 12, Figure 2 and discussion of KO",
+      "role": "Přenosil describes the intersection and gives a rule carrying an extra disjunct on both sides, crediting Rivieccio for the observation. We also test exactly when that disjunct may be dropped from the conclusion."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "False, intermediate and true have degrees 0, ½ and 1. Conjunction takes the minimum, disjunction the maximum and negation subtracts the degree from 1. Preserving both nonzero thresholds gives exactly the inferences shared by K₃ and Priest’s LP."
+    },
+    {
+      "role": "Scope",
+      "claim": "The proofs allow arbitrary sets of premises and one conclusion in the language without truth constants. They test particular rules without claiming a complete proof system."
+    }
+  ]
+}

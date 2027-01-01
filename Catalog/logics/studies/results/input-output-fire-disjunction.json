@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9122-7763-b439-9be8c79f2333",
+  "title": "The report says smoke or heat, without saying which. Is the alarm required? Yes under out₂ and out₄. Each possible case triggers the alarm. Under out₁ and out₃ neither trigger follows from the report alone, so there is no duty to reuse.",
+  "reading": "01a2cfbe-9122-7763-b439-9be6c3d15fb4",
+  "declaration": "Philosophy.Logic.Studies.Outputs.Fire.disjunction"
+}

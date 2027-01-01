@@ -1,0 +1,41 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-9124-771c-b0d5-b238e687ac95",
+  "title": "Quantifiers in LP and first-degree entailment",
+  "sources": [
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§3.6, Many-Valued Logics",
+      "role": "Graham Priest, Koji Tanaka and Zach Weber explain the propositional comparison between LP and Dunn’s relational semantics for FDE. The quantifier clauses come from the sources below."
+    },
+    {
+      "source": "01a2cf52-8fcb-7459-a0e4-c27dc51c4702",
+      "access": "direct",
+      "locator": "§2.3.2, Set Theory",
+      "role": "The authors present Russell’s substitution into comprehension. We test a material reading of the biconditional against equality of both signs."
+    },
+    {
+      "source": "01a2cf52-8f67-7569-9d35-a3e0440b8505",
+      "access": "direct",
+      "locator": "§III, pp. 224–225, clause (v) and the definition of the existential",
+      "role": "Priest gives the three-valued universal clause and defines the existential by negating a universal denial. We prove that duality in the shared semantics."
+    },
+    {
+      "source": "01a2cfbe-9124-771c-b0d5-b23747b9ec9e",
+      "access": "direct",
+      "locator": "§6.1, Dunn semantics, pp. 1042–1043, Definitions 35–36",
+      "role": "The two quantifier clauses for each sign and the preservation of positive support guide this implementation. Bound variables use assignment slots."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "Both logics allow support for and against a claim. First-degree entailment (FDE) also allows neither. A universal claim needs positive support at every instance, and one negative instance counts against it. An existential claim needs one positive instance, and negative support at every instance counts against it."
+    },
+    {
+      "role": "Scope",
+      "claim": "The study uses finite nonempty domains with binary predicates. It examines one proposed condition on membership. It leaves unrestricted comprehension and derivations for full first-order logic open."
+    }
+  ]
+}

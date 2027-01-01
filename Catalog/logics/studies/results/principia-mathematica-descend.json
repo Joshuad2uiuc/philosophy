@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9125-736c-b1bc-bdd57953fcf1",
+  "title": "Why does agreement at the next order imply agreement below it? Having every property of a at order n is itself a property at order n + 1. It holds of a. If every such higher property passes from a to b, this one passes too. Its quantifier prevents placing this definition at order n.",
+  "reading": "01a2cfbe-9124-771c-b0d5-b23e9819b759",
+  "declaration": "Philosophy.Logic.Studies.Ramification.descend"
+}

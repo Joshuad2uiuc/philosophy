@@ -1,0 +1,29 @@
+{
+  "kind": "reading",
+  "id": "01a2cfbe-911d-77c2-85ce-8fa81cbf2ab0",
+  "title": "Intuitionistic predicate logic",
+  "sources": [
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a8b897f5c1",
+      "access": "direct",
+      "locator": "§5.1, Kripke and Beth semantics for intuitionistic logic",
+      "role": "Joan Moschovakis gives the Kripke forcing clauses and the delayed singleton countermodel. The branching example varies her construction."
+    },
+    {
+      "source": "01a2cf9e-97ee-7540-858e-54a96b8a47fd",
+      "access": "direct",
+      "locator": "pp. 101–102, Figure 3 and accompanying note",
+      "role": "Kripke gives the growing-domain countermodel, notes that the shift holds with a fixed domain and explains the two quantifier clauses. The registration example adapts his diagram."
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Interpretation",
+      "claim": "In Kripke semantics for intuitionistic predicate logic (IQC), information persists as domains grow. An existential requires a witness here. A universal covers the current domain and every individual available at every later node."
+    },
+    {
+      "role": "Scope",
+      "claim": "The study works directly with persistent propositions and families of them. It leaves out equality and proof-system completeness. The characterization of constant domains uses classical reasoning about the models."
+    }
+  ]
+}

@@ -36,4 +36,4 @@ The example imposes one membership rule on a chosen domain. It gives no general 
 
 ## Compare
 
-[Frege’s Basic Law V for concept extensions](frege-logic.md) · [Finite Hume’s principle and the logicist program](logicism.md) · [Second-order and higher-order quantification](logic-higher-order.md)
+[Quantifiers in LP and first-degree entailment](quantified-lp.md) · [A disputed catalogue entry](catalogue-fde.md) · [Frege’s Basic Law V for concept extensions](frege-logic.md) · [Finite Hume’s principle and the logicist program](logicism.md) · [Second-order and higher-order quantification](logic-higher-order.md)

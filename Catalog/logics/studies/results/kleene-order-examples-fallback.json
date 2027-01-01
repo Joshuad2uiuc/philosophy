@@ -1,0 +1,7 @@
+{
+  "kind": "result",
+  "id": "01a2cfbe-9121-72ba-a5d6-fc6af34a9f9c",
+  "title": "Suppose either the smoke reports contradict each other or there is a drill. Can we still conclude “alarm or no alarm”? Only if the alternative itself supports that conclusion. A definite drill raises the premise to 1 even when the alarm is at ½. Keeping “or there is a drill” in the conclusion restores the inference. If the alternative was the alarm itself, we could drop the repetition.",
+  "reading": "01a2cfbe-9121-72ba-a5d6-fc68e3df92e6",
+  "declaration": "Philosophy.Logic.Studies.KleeneOrder.Examples.fallback"
+}

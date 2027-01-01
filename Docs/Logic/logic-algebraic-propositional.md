@@ -35,4 +35,4 @@ The replacement argument covers this signature. The reduction example uses a spe
 
 ## Compare
 
-[Combining logics by pairing connectives](logic-combining.md) · [Quantum logic with two polarization tests](qt-quantlog.md)
+[The calculus of binary relations](algebra-logic-tradition.md) · [Peirce’s Alpha existential graphs](peirce-logic.md) · [Combining logics by pairing connectives](logic-combining.md) · [Quantum logic with two polarization tests](qt-quantlog.md)

@@ -36,4 +36,4 @@ This is a shallow reading using all Lean predicates at the indicated types. The 
 
 ## Compare
 
-[Combinatory logic with S and K](logic-combinatory.md) · [The lambda calculus](lambda-calculus.md) · [Intuitionistic type theory](type-theory-intuitionistic.md)
+[Ramified types in Principia Mathematica](principia-mathematica.md) · [Finite Hume’s principle and the logicist program](logicism.md) · [Combinatory logic with S and K](logic-combinatory.md) · [The lambda calculus](lambda-calculus.md) · [Intuitionistic type theory](type-theory-intuitionistic.md)

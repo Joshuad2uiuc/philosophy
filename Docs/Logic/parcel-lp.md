@@ -36,4 +36,4 @@ The model checks what follows from the reports. Establishing that a particular s
 
 ## Compare
 
-[Two questions about a parcel](parcel.md) · [Strong Kleene logic and its neighbors](logic-manyvalued.md) · [A disputed catalogue entry](catalogue-fde.md) · [LP with an explicit consistency operator](formal-consistency.md) · [Priest’s minimally inconsistent LP](minimal-lp.md) · [Adaptive logic with two ways to handle conflicts](adaptive.md)
+[Kleene’s logic of order (KO)](kleene-order.md) · [Strong Kleene logic and its neighbors](logic-manyvalued.md) · [A disputed catalogue entry](catalogue-fde.md) · [Two questions about a parcel](parcel.md) · [LP with an explicit consistency operator](formal-consistency.md) · [Priest’s minimally inconsistent LP](minimal-lp.md) · [Adaptive logic with two ways to handle conflicts](adaptive.md)

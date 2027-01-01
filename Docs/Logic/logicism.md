@@ -37,4 +37,4 @@ The proofs use Lean’s natural numbers and induction in the metatheory. They le
 
 ## Compare
 
-[Russell’s class and self-membership](russell-lp.md) · [Frege’s Basic Law V for concept extensions](frege-logic.md) · [Second-order and higher-order quantification](logic-higher-order.md)
+[Ramified types in Principia Mathematica](principia-mathematica.md) · [Church’s simple type theory](type-theory-church.md) · [Russell’s class and self-membership](russell-lp.md) · [Frege’s Basic Law V for concept extensions](frege-logic.md) · [Second-order and higher-order quantification](logic-higher-order.md)
