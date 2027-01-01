@@ -149,11 +149,11 @@ structure Base (R : Access W) (P : Positive W I) : Prop where
 
 theorem positive_at (a : A1b P) {x : I} {w : W} (gx : G P x w)
     (q : Property W I) (holds : q x w) : P q w :=
-  Classical.byContradiction fun no => gx _ (a q w no) holds
+  Logic.Scott.positive_at a gx q holds
 
 theorem essence (a : A1b P) (d : A4 R P) {x : I} {w : W}
     (gx : G P x w) : ess R (G P) x w :=
-  ⟨gx,fun q h v e _ gy => gy q (d q _ (positive_at a gx q h) v e)⟩
+  Logic.Scott.godlike_essence a d gx
 
 def actualNE (r : Access W) (e : Property W I) : Property W I :=
   fun x w => ∀ q, ess r q x w → ∀ v, r w v → ∃ y, q y v ∧ e y v

@@ -144,7 +144,7 @@ Under Scott’s axioms and symmetry, a property is positive exactly when a Godli
 [`Philosophy.Critiques.Ontological.Gaunilo.island_scott`](../Philosophy/Critiques/Ontological/Gaunilo.lean#L356) · [Record](../Catalog/critiques/ontological/results/gaunilo-island-scott.json)
 
 - [`Philosophy.Critiques.Ontological.Gaunilo.island_test`](../Philosophy/Critiques/Ontological/Gaunilo.lean#L377)
-- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L202)
+- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L178)
 
 <a id="gaunilo-island-restricted"></a>
 
@@ -274,7 +274,7 @@ A world sees itself and a second world which sees only itself. The sole individu
 
 [`Philosophy.Critiques.Ontological.Kant.Determination.scott`](../Philosophy/Critiques/Ontological/Kant.lean#L385) · [Record](../Catalog/critiques/ontological/results/kant-determination-scott.json)
 
-- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L202)
+- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L178)
 
 <a id="kant-determination-restricted"></a>
 
@@ -342,8 +342,8 @@ Even before asking about a missing bearer, noncontradictory positivity, closure 
 
 [`Philosophy.Critiques.Ontological.Hume.denial_scott`](../Philosophy/Critiques/Ontological/Hume.lean#L114) · [Record](../Catalog/critiques/ontological/results/hume-empty-alternative-scott.json)
 
-- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L202)
-- [`Philosophy.Arguments.Ontological.ScottKB.Tests.omit_a5`](../Philosophy/Arguments/Ontological/ScottKB.lean#L409)
+- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L178)
+- [`Philosophy.Arguments.Ontological.ScottKB.Tests.omit_a5`](../Philosophy/Arguments/Ontological/ScottKB.lean#L380)
 
 <a id="hume-empty-alternative-restricted"></a>
 
@@ -408,8 +408,8 @@ With every property available, the negation and closure rules A1a and A2, positi
 
 [`Philosophy.Critiques.Ontological.Hume.separate_scott`](../Philosophy/Critiques/Ontological/Hume.lean#L251) · [Record](../Catalog/critiques/ontological/results/hume-separate-loss-scott.json)
 
-- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L202)
-- [`Philosophy.Arguments.Ontological.ScottKB.two_world_model`](../Philosophy/Arguments/Ontological/ScottKB.lean#L290)
+- [`Philosophy.Arguments.Ontological.ScottKB.diagonal`](../Philosophy/Arguments/Ontological/ScottKB.lean#L178)
+- [`Philosophy.Arguments.Ontological.ScottKB.two_world_model`](../Philosophy/Arguments/Ontological/ScottKB.lean#L261)
 
 <a id="hume-separate-loss-restricted"></a>
 

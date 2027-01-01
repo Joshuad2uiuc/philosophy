@@ -24,6 +24,7 @@ public import Philosophy.Logic.Bilateral.Examples
 public import Philosophy.Logic.Persistence
 public import Philosophy.Logic.Reasons.Controls
 public import Philosophy.Logic.Relational
+public import Philosophy.Logic.Scott
 public import Philosophy.Logic.Studies
 
 /-!

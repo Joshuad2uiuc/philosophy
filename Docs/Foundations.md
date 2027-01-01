@@ -1,16 +1,16 @@
 # Where the hundred arguments can share mathematics
 
-Start with the **Scott lemmas**. Five theorem statements in the Gödel–Scott and Kant studies agree exactly in Lean. A second opportunity spans more subjects. Several studies ask whether observations preserve enough information to recover a claim or a value. Some require an extra assumption to make that recovery possible.
+The Gödel–Scott and Kant studies now share [five proofs](../Philosophy/Logic/Scott.lean). A second opportunity spans more subjects. Several studies ask whether observations preserve enough information to recover a claim or a value. Some require an extra assumption to make that recovery possible.
 
 [Find a family and its checked example](FoundationRegister.md) · [Read the design principles](../DESIGN.md) · [Follow existing dependencies](Connections.md)
 
-This audit covers the formalizations at [20f89e5](https://github.com/Joshuad2uiuc/philosophy/tree/20f89e598dd58873c0e61b4f3dffd1cae923725d). It adds comparison proofs in Tests. The public library, its import graph and the catalog claims remain unchanged. The recommendations below are judgments about code reuse. Source fidelity and the warrant for each premise still require independent review.
+This audit covers the formalizations at [20f89e5](https://github.com/Joshuad2uiuc/philosophy/tree/20f89e598dd58873c0e61b4f3dffd1cae923725d). The counts below describe that snapshot. [The original audit](https://github.com/Joshuad2uiuc/philosophy/pull/7) added comparisons in Tests. The sections below track how the library uses them. Source fidelity and the warrant for each premise still require independent review.
 
-## What to extract first
+## Reuse decisions
 
-### 1. Share the Scott proofs
+### 1. Scott’s clauses and five shared proofs
 
-The [existence reconstruction](../Philosophy/Arguments/Existence/Reconstruction.lean#L16) credits the opening definitions and four lemmas to the Scott study. The search found a fifth matching statement in a later comparison. [These five clients](../Tests/Reuse/Scott.lean) use the Scott proofs directly in the other study’s vocabulary.
+The [existence reconstruction](../Philosophy/Arguments/Existence/Reconstruction.lean) credits the opening definitions and four lemmas to the Scott study. The search found a fifth matching statement in a later comparison. [These five clients](../Tests/Reuse/Scott.lean) use the Scott proofs directly in the other study’s vocabulary.
 
 | Gödel–Scott | Existence | Shared result |
 | --- | --- | --- |
@@ -20,9 +20,11 @@ The [existence reconstruction](../Philosophy/Arguments/Existence/Reconstruction.
 | `diagonal` | `diagonal` | The listed axioms and symmetry force accessibility onto the diagonal. |
 | `godlike_essence` | `Exchange.essence` | Under the stated axioms, being Godlike is an essence of each Godlike individual. |
 
-**Proposed change.** Put the common clauses and their supporting proofs in a small subject module that imports neither historical study. Keep the old names and argument order as wrappers. Use the [existing relational clauses](../Philosophy/Logic/Relational.lean) for accessibility. Keep each axiom as an explicit premise. Preserve any independently interesting alternative proof.
+**Where to start.** Import `Philosophy.Logic.Scott` to use the five results with the [relational modalities](../Philosophy/Logic/Relational.lean). Its `positive_at` lemma comes from the [existence comparison](../Philosophy/Arguments/Existence/Readings.lean). Both studies keep their own bundles of premises, declaration names and argument order. A proof that explicitly simplifies a wrapper may need the underlying definition too, as in `simp [neg, Philosophy.Logic.Scott.neg]`.
 
-**Failure to guard against.** Removing the requirement that an individual have its essence admits the empty property. The last example in [Scott](../Tests/Reuse/Scott.lean) checks both answers. An extraction must preserve that disagreement.
+**What the proof uses.** `ne_iff` can name a world by a property. A restricted property language needs its own argument. A world with no successors already satisfies the local test for necessary existence. For the stronger conclusion that the relation is exactly equality, `diagonal` uses A1a, A2, A5 and symmetry. After a full check, trace either study with `python3 Tools/proof_trace.py Existence.Reconstruction.diagonal --to Logic.Scott.point_essence` or substitute `Ontological.ScottKB.diagonal`.
+
+**Failure to guard against.** Removing the requirement that an individual have its essence admits the empty property. The [Scott tests](../Tests/Reuse/Scott.lean) check both answers and include a two-world model in which the diagonal holds without one common bearer.
 
 ### 2. Share the test for recovering information
 

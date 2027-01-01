@@ -1,6 +1,7 @@
 module
 
 public import Std
+public import Philosophy.Logic.Scott
 
 /-!
 # Kant — Existence and the ontological proof
@@ -14,8 +15,8 @@ namespace Philosophy.Arguments.Existence
 
 /-!
 Kant's test of determination and Scott's necessary existence.
-The opening definitions and four supporting lemmas are reproduced from
-Study 01, ScottKB, with only the surrounding namespace and comments changed.
+The opening definitions and four supporting lemmas from Study 01, ScottKB,
+now delegate to Philosophy.Logic.Scott. The bundle of premises remains local.
 The new comparison begins at "Positing an instance".
 -/
 namespace Reconstruction
@@ -27,35 +28,27 @@ abbrev Positive (W I : Type) := Property W I → Sentence W
 
 variable {W I : Type} {R : Access W} {P : Positive W I}
 
-def valid (f : Sentence W) : Prop := ∀ w, f w
-def box (r : Access W) (f : Sentence W) : Sentence W :=
-  fun w => ∀ v, r w v → f v
-def dia (r : Access W) (f : Sentence W) : Sentence W :=
-  fun w => ∃ v, r w v ∧ f v
-def ex (p : Property W I) : Sentence W := fun w => ∃ x, p x w
-def neg (p : Property W I) : Property W I := fun x w => ¬ p x w
-def entails (r : Access W) (p q : Property W I) : Sentence W :=
-  box r (fun v => ∀ x, p x v → q x v)
-def B (r : Access W) : Prop := ∀ w v, r w v → r v w
+def valid (f : Sentence W) : Prop := Logic.Scott.valid f
+def box (r : Access W) (f : Sentence W) : Sentence W := Logic.Relational.box r f
+def dia (r : Access W) (f : Sentence W) : Sentence W := Logic.Relational.dia r f
+def ex (p : Property W I) : Sentence W := Logic.Scott.ex p
+def neg (p : Property W I) : Property W I := Logic.Scott.neg p
+def entails (r : Access W) (p q : Property W I) : Sentence W := Logic.Scott.entails r p q
+def B (r : Access W) : Prop := Logic.Scott.B r
 
 -- D1, D2 and D3. In D2 Scott requires actual possession.
-def G (pos : Positive W I) : Property W I :=
-  fun x w => ∀ p, pos p w → p x w
-def ess (r : Access W) (p : Property W I) : Property W I :=
-  fun x w => p x w ∧ ∀ q, q x w → entails r p q w
-def NE (r : Access W) : Property W I :=
-  fun x w => ∀ p, ess r p x w → box r (ex p) w
+def G (pos : Positive W I) : Property W I := Logic.Scott.G pos
+def ess (r : Access W) (p : Property W I) : Property W I := Logic.Scott.ess r p
+def NE (r : Access W) : Property W I := Logic.Scott.NE r
 
 -- These propositions are global. In particular A2 is evaluated at the
 -- world where the positivity premise holds, with necessity relative to it.
-def A1a (pos : Positive W I) : Prop := ∀ p w, pos (neg p) w → ¬ pos p w
-def A1b (pos : Positive W I) : Prop := ∀ p w, ¬ pos p w → pos (neg p) w
-def A2 (r : Access W) (pos : Positive W I) : Prop :=
-  ∀ p q w, pos p w → entails r p q w → pos q w
-def A3 (pos : Positive W I) : Prop := valid (pos (G pos))
-def A4 (r : Access W) (pos : Positive W I) : Prop :=
-  ∀ p w, pos p w → box r (pos p) w
-def A5 (r : Access W) (pos : Positive W I) : Prop := valid (pos (NE r))
+def A1a (pos : Positive W I) : Prop := Logic.Scott.A1a pos
+def A1b (pos : Positive W I) : Prop := Logic.Scott.A1b pos
+def A2 (r : Access W) (pos : Positive W I) : Prop := Logic.Scott.A2 r pos
+def A3 (pos : Positive W I) : Prop := Logic.Scott.A3 pos
+def A4 (r : Access W) (pos : Positive W I) : Prop := Logic.Scott.A4 r pos
+def A5 (r : Access W) (pos : Positive W I) : Prop := Logic.Scott.A5 r pos
 
 structure Scott (r : Access W) (pos : Positive W I) : Prop where
   a1a : A1a pos
@@ -66,44 +59,25 @@ structure Scott (r : Access W) (pos : Positive W I) : Prop where
   a5 : A5 r pos
 
 theorem t1 (a1a : A1a P) (a2 : A2 R P) (p : Property W I) (w : W)
-    (hp : P p w) : dia R (ex p) w := by
-  apply Classical.byContradiction
-  intro impossible
-  have entail : entails R p (neg p) w := by
-    intro v edge y h
-    exact fun _ => impossible ⟨v, edge, y, h⟩
-  exact a1a p w (a2 p (neg p) w hp entail) hp
+    (hp : P p w) : dia R (ex p) w :=
+  Logic.Scott.positive_possible a1a a2 p w hp
 
-def point (x : I) (w : W) : Property W I := fun y v => x = y ∧ w = v
+def point (x : I) (w : W) : Property W I := Logic.Scott.point x w
 
-theorem point_essence (r : Access W) (x : I) (w : W) : ess r (point x w) x w := by
-  refine ⟨⟨rfl, rfl⟩, ?_⟩
-  intro q qx v _ y atPoint
-  obtain ⟨rfl, rfl⟩ := atPoint
-  exact qx
+theorem point_essence (r : Access W) (x : I) (w : W) : ess r (point x w) x w :=
+  Logic.Scott.point_essence r x w
 
 theorem ne_iff (r : Access W) (x : I) (w : W) :
-    NE r x w ↔ ∀ v, r w v → w = v := by
-  constructor
-  · intro ne v edge
-    obtain ⟨_, h⟩ := ne (point x w) (point_essence r x w) v edge
-    exact h.2
-  · intro same p hp v edge
-    cases same v edge
-    exact ⟨x, hp.1⟩
+    NE r x w ↔ ∀ v, r w v → w = v :=
+  Logic.Scott.ne_iff r x w
 
-def Diagonal (r : Access W) : Prop := ∀ w v, r w v ↔ w = v
+def Diagonal (r : Access W) : Prop := Logic.Scott.Diagonal r
 
 -- t1 at NE supplies a successor v. By symmetry w is a successor of v.
 -- Thus v = w. Now NE at w forces every edge out of w to be its self-loop.
 theorem diagonal (a1a : A1a P) (a2 : A2 R P) (a5 : A5 R P) (sym : B R) :
-    Diagonal R := by
-  intro w v
-  obtain ⟨u, edge, x, ne⟩ := t1 a1a a2 (NE R) w (a5 w)
-  have same := (ne_iff R x u).mp ne
-  have hw : u = w := same w (sym w u edge)
-  subst u
-  exact ⟨same v, fun h => h ▸ edge⟩
+    Diagonal R :=
+  Logic.Scott.diagonal a1a a2 a5 sym
 
 /-! Positing an instance. A candidate is available for description even
 where it fails to be present. No existence follows from the type. -/
