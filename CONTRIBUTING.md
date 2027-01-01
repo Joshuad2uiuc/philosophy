@@ -35,10 +35,10 @@ Agents should read [AGENTS.md](AGENTS.md). The [computational hermeneutics skill
 ## Place code by dependency
 
 - Give each reusable module one home under `Philosophy/`. Use `UpperCamelCase.lean`, a descriptive namespace and `snake_case` theorem names. Follow [Mathlib conventions](https://mathlib.org/contribute/naming.html) when applicable.
-- Begin with `module`. Import the smallest set of modules you need. Expose the intended API through `Philosophy.lean`. Use scoped notation and local instances for choices that other contributors may dispute.
+- Begin with `module`. Import the smallest set of modules you need. Expose each library module with public declarations through a chain of `public import` statements from `Philosophy.lean`. A proof can still use a plain `import` for a dependency the module itself need not re-export. Use scoped notation and local instances for choices that other contributors may dispute.
 - Use Foundation when it helps. An independent semantics may import Lean alone or a different library. Explain assumptions about worlds, domains, connectives and consequence. Show what translations preserve before relying on them.
 - Keep historical and philosophical commitments explicit as parameters or hypotheses. Avoid global axioms, unfinished proofs and unreviewed changes to shared definitions.
-- Add tests in `Tests/` and import each new module in [Tools/Inventory.lean](Tools/Inventory.lean) for the axiom audit. Pair a successful case with a nearby failure when possible. A tactic failing to find a proof leaves the question open. Use a checked counterexample to establish failure.
+- Add tests in `Tests/` and import each new module in [Tools/Inventory.lean](Tools/Inventory.lean) for the axiom audit. Use a named `private theorem` for a contract that should survive compilation for [replay](Docs/Design.md#proof-replay). Lean checks anonymous `example`s during the build. Pair a successful case with a nearby failure when possible. A tactic failing to find a proof leaves the question open. Use a checked counterexample to establish failure.
 - Use parameters for ordinary variations. Give independent definitions, proof methods or alternative readings descriptive names. Avoid numbered trial files in the public API.
 
 ## Review

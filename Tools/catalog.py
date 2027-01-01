@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from uuid import UUID
+from architecture import check_layout
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {
@@ -100,14 +101,7 @@ def main():
         return
 
     inventory = json.loads((ROOT / ".lake/inventory.json").read_text())
-    modules = {".".join(p.relative_to(ROOT).with_suffix("").parts)
-               for p in (ROOT / "Philosophy").rglob("*.lean")}
-    missing = modules - set(inventory["modules"])
-    require(not missing, f"missing from Philosophy.lean imports: {sorted(missing)}")
-    tests = {".".join(p.relative_to(ROOT).with_suffix("").parts)
-             for p in (ROOT / "Tests").rglob("*.lean")}
-    missing = tests - set(inventory["tests"])
-    require(not missing, f"missing test imports in Tools/Inventory.lean: {sorted(missing)}")
+    modules, tests = check_layout(inventory, ROOT)
     declarations = eligible_declarations(inventory)
     rows = []
     for path in sorted((ROOT / "Catalog").rglob("*.json")):
@@ -117,7 +111,7 @@ def main():
         except ValueError as error:
             raise ValueError(f"{path}: {error}") from error
     count = validate(rows, declarations)
-    print(f"Checked {len(modules)} library module(s), {len(tests)} test module(s) and {count} catalog records.")
+    print(f"Checked {modules} library module(s), {tests} test module(s) and {count} catalog records.")
 
 
 if __name__ == "__main__":

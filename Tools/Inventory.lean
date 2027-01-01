@@ -82,20 +82,31 @@ run_cmd do
         if dep.module.getRoot == `Philosophy then library := library.insert dep.module
   let mut listed : NameSet := {}
   let mut rows := #[]
+  let mut edges := #[]
+  let mut extraTheorems := #[]
   for mod in modules, data in env.header.moduleData do
     if mod.getRoot != `Philosophy && mod.getRoot != `Tests then continue
+    unless data.isModule do throwError "Begin {mod} with 'module'"
+    let deps := data.imports.filter fun dep =>
+      dep.module.getRoot == `Philosophy || dep.module.getRoot == `Tests
+    edges := edges.push (mod.toString, Json.mkObj <| deps.toList.map fun dep =>
+      (dep.module.toString, toJson dep.isExported))
+    let mut extra := #[]
     for n in data.constNames do
-      let some info := env.find? n | continue
+      let some info := env.find? n | throwError "Cannot inspect {n} in {mod}"
       if info matches .axiomInfo _ then throwError "Local axiom {n}"
       let axioms ← collectAxioms n
       for a in axioms do
         unless #[`propext, `Classical.choice, `Quot.sound].contains a do
           throwError "{n} depends on unapproved axiom {a}"
-      if !library.contains mod || n.isInternal || isPrivateName n then continue
       -- Two independent clients can both trigger generation of the same equation
       -- lemma. Audit the imports above, then report the resolved name just once.
       if listed.contains n then continue
       listed := listed.insert n
+      -- Keep the full replay separate from the names that readers can cite.
+      if !library.contains mod || n.isInternal || isPrivateName n then
+        if info.isTheorem then extra := extra.push n.toString
+        continue
       let (kind, body) := match info with
         | .thmInfo t => ("theorem", references t.value)
         | .defnInfo d => ("definition", references d.value)
@@ -111,8 +122,11 @@ run_cmd do
         ("kind", toJson kind), ("generated", toJson (generated || enumLemma || env.isProjectionFn n)),
         ("axioms", toJson (axioms.map Name.toString)),
         ("typeUses", toJson (references info.type)), ("bodyUses", toJson body)]
+    unless extra.isEmpty do
+      extraTheorems := extraTheorems.push (mod.toString, toJson extra)
   let imports := (modules.filter library.contains).map Name.toString
   let tests := (modules.filter fun n => n.getRoot == `Tests).map Name.toString
   let inventory := Json.mkObj [
+    ("imports", Json.mkObj edges.toList), ("extraTheorems", Json.mkObj extraTheorems.toList),
     ("modules", toJson imports), ("tests", toJson tests), ("declarations", Json.arr rows)]
   IO.FS.writeFile ".lake/inventory.json" inventory.pretty
