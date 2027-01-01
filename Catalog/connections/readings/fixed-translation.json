@@ -1,0 +1,65 @@
+{
+  "kind": "reading",
+  "id": "01a2cf6b-efb2-7701-8fc6-f2381acd7061",
+  "title": "Which finite inferences have a fixed representation by model consequence?",
+  "sources": [
+    {
+      "source": "01a2cf6b-efaf-75dc-9335-1185fc19adcd",
+      "locator": "Ch. 1, §3, especially 3.1–3.3, p. 12",
+      "role": "Closure bases and theories. The finite-list representation and its application to this library are our reconstruction.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "ch. 5, p. 128 and Appendix 1, pp. 141–142, n. 12 and §1.2",
+      "role": "Introduces conjunction and tests consequence against auxiliary sets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Robert B. Brandom, ch. 2, pp. 55–56, 66–67",
+      "role": "Expressing implication by a conditional and incompatibility by negation"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 103–104 and 108–115, Definition 1, the proof tree on p. 110 and Fact 3. See also pp. 155–156, notes 8–9.",
+      "role": "NMMS, finite sets, the eight rules, conservativity and inversion"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 110–111, 115–119, especially examples (1)–(10), base T and the five formulas on p. 118",
+      "role": "Weakening and Mixed-Cut, with counterexamples in a specified material base"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Translation",
+      "claim": "Translate each sentence the same way as premise and as conclusion. Keep the background and all model truth conditions fixed across lists. Restrict the test to finitely many premises and a single conclusion."
+    },
+    {
+      "role": "Criterion",
+      "claim": "Each premise follows, and supplying grounds for every intermediate premise licenses composition. A canonical point records all consequences of one finite list."
+    },
+    {
+      "role": "Application",
+      "claim": "Test the atomic fragment of NMMS first on a persistent incompatibility base and then on Hlobil’s base T."
+    },
+    {
+      "role": "Objection",
+      "claim": "An additional premise can make a context unsatisfiable. Test failure of discharge separately to address a reading that checks possibility as well as consequence."
+    },
+    {
+      "role": "Limit",
+      "claim": "An encoding of whole sequents can change the question. The criterion concerns fixed translations of individual sentences and assumes no specific truth clauses for connectives."
+    }
+  ]
+}

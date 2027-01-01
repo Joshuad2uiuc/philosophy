@@ -1,0 +1,55 @@
+{
+  "kind": "reading",
+  "id": "01a2cf6b-efb2-7701-8fc6-f230b3033f50",
+  "title": "Incompatibility as an atomic base for finite NMMS",
+  "sources": [
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2446c2f22a3e",
+      "locator": "ch. 5, pp. 123–125, nn. 5–6",
+      "role": "The blackberry case motivates consequence by inclusion of incompatible challenges.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf62-dd61-74f8-b307-2444a024ab6f",
+      "locator": "ch. 5, p. 128 and Appendix 1, pp. 141–142, n. 12 and §1.2",
+      "role": "Introduces conjunction and tests consequence against auxiliary sets.",
+      "access": "direct"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Robert B. Brandom, ch. 2, pp. 55–56, 66–67",
+      "role": "Expressing implication by a conditional and incompatibility by negation"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 103–104 and 108–115, Definition 1, the proof tree on p. 110 and Fact 3. See also pp. 155–156, notes 8–9.",
+      "role": "NMMS, finite sets, the eight rules, conservativity and inversion"
+    },
+    {
+      "source": "01a2cf52-e507-7089-8c9d-0023e8283436",
+      "access": "direct",
+      "locator": "Ulf Hlobil, ch. 3, pp. 110–111, 115–119, especially examples (1)–(10), base T and the five formulas on p. 118",
+      "role": "Weakening and Mixed-Cut, with counterexamples in a specified material base"
+    }
+  ],
+  "commitments": [
+    {
+      "role": "Translation",
+      "claim": "A displayed sequent has finitely many claims on each side. It passes when every auxiliary context that clashes with each conclusion also clashes with the premises. The auxiliary context can be infinite."
+    },
+    {
+      "role": "Premise",
+      "claim": "For the transfer of weakening, assume that a conflict persists upon adding claims. The initial correspondence of atomic judgments does not need this assumption."
+    },
+    {
+      "role": "Objection",
+      "claim": "Use Hlobil’s base T to test the reverse translation, first with persistence and then against the earlier cut theorem."
+    },
+    {
+      "role": "Scope",
+      "claim": "This is a comparison of two reconstructions. The obstructions concern pointwise maps with the quantifiers in the respective theorems."
+    }
+  ]
+}
