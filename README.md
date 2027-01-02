@@ -8,8 +8,6 @@ A public Lean 4 library for studying what follows from philosophical commitments
 
 **[Read your first proof](Docs/GettingStarted.md)** · **[Browse one hundred arguments](Docs/Arguments.md)** · **[Follow a proof across papers](Docs/Connections.md)** · **[Compare logics](Docs/Logic.md)**
 
-In [Sleeping Beauty](Docs/SleepingBeauty.md), Adam Elga and David Lewis disagree about the initial probability of Heads. Their reconstructions predict the same increase on learning the day. Joel Pust questions a premise both use. You can follow the dependency in Lean, remove that premise and see which conclusions survive.
-
 ## Start here
 
 | I want to… | Start with |
@@ -71,13 +69,23 @@ For a smaller first build, run `lake build Tests.FirstSteps --wfail`. To trace a
 python3 Tools/proof_trace.py Pust.three_policies --to Elga.restriction --sources
 ```
 
-## What a proof establishes
+## Repository structure
 
-A result is relative to its specified semantics and assumptions. The default context module separates two questions. Can the premises hold together? Does every model of them satisfy the conclusion? Its `Support` structure requires evidence for both.
+[`Docs/`](Docs/) explains the arguments in plain language. [`Catalog/`](Catalog/) records the sources, interpretations and results. [`Philosophy/`](Philosophy/) contains the Lean definitions and proofs.
 
-A further proof may discharge one premise. An objection may instead exhibit a model in which the premises hold and the conclusion fails. Neither operation by itself establishes how faithfully the model represents a text.
+| Path | What lives here |
+| --- | --- |
+| [`Philosophy.lean`](Philosophy.lean) | The public entry point for `import Philosophy`. |
+| [`Philosophy/Logic/`](Philosophy/Logic/) and [`Philosophy/Foundation/`](Philosophy/Foundation/) | Shared logical definitions, semantics and tools for reasoning from assumptions. [`Logic/Studies/`](Philosophy/Logic/Studies/) explores particular systems. |
+| [`Philosophy/Arguments/`](Philosophy/Arguments/) | Argument families. Most pair a module like [`Knowability.lean`](Philosophy/Arguments/Knowability.lean) with a [folder of the same name](Philosophy/Arguments/Knowability/) for reconstructions, readings and comparisons. |
+| [`Philosophy/Epistemology/`](Philosophy/Epistemology/) and [`Philosophy/Agency/`](Philosophy/Agency/) | Studies grouped by subject, such as knowledge, justification and free will. |
+| [`Philosophy/Critiques/`](Philosophy/Critiques/) and [`Philosophy/Connections/`](Philosophy/Connections/) | Objections to specific readings and proofs that connect results across studies. |
+| [`Philosophy/Examples/`](Philosophy/Examples/) | Worked examples from the [guide to comparing logics](Docs/LogicExamples.md). |
+| [`Tests/`](Tests/) | Examples, counterexamples and checks that published theorems still work for other modules. |
+| [`Tools/`](Tools/) | Scripts for searching the catalog, tracing proofs and running the checks. |
+| [`skills/`](skills/) | Instructions for agents working on formalizations and reviews. |
 
-The [reading guides](Docs/Arguments.md#scope-and-credit) describe how OpenAI Codex agents assisted with the formalizations, source research and checks. The interpretations still need independent human review.
+To trace [Fitch’s paradox](Docs/GettingStarted.md#does-knowable-mean-known) across these folders, open its [result record](Catalog/arguments/knowability/results/original-collapse.json). The `declaration` field names the [Lean theorem](Philosophy/Arguments/Knowability/Reconstruction.lean#L124). The `reading` ID points to the [assumptions and source passages](Catalog/arguments/knowability/readings/original.json).
 
 ## Acknowledgments and influences
 
@@ -91,6 +99,8 @@ Their [discussion of Rudolf Carnap’s meaning postulates](https://arxiv.org/pdf
 - [PhilPapers](https://philpapers.org/help/categorization.html) and the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html) inspired multiple ways to find related work. [The Stacks Project](https://stacks.math.columbia.edu/tags) inspired the use of permanent identifiers that survive file moves.
 
 See the [design notes](Docs/Design.md) for implementation details and the [catalog guide](Catalog/README.md) for crediting individual interpretations and formalizations.
+
+The [reading guides](Docs/Arguments.md#scope-and-credit) describe how OpenAI Codex agents assisted with the formalizations, source research and checks. The interpretations still need independent human review.
 
 ## Citation and license
 
